@@ -66,12 +66,12 @@ Click a document to open its page. **Quick view** in its row's **⋮** menu - an
 ## Write a document
 
 1. In **Files**, use the arrow beside **Upload** and pick **New Document**.
-2. Give it a **Name** and a summary, pick its folder, and write it in the editor. Tables, images and formatting all work. To write it in Markdown instead, see [Write it in Markdown](#markdown).
+2. Give it a **Name** and a summary, pick its folder, and write it in the editor. The editor shows it as it will read on its page, headings and tables included, and its toolbar has what a document is made of: headings, bold, italic, struck text and colour, links, lists, quotes, code blocks, tables and lines. Pictures can be pasted or dropped in. To write it in Markdown instead, see [Write it in Markdown](#markdown).
 3. Click **Create**.
 
 With AI set up, **Draft it with AI** writes a first draft from what you say it's for, using what ITFlow knows about the client. See [Using AI](/getting-started/ai).
 
-**Edit**, on the document's page, opens it on a page of its own: the name, summary, tags and client portal switch along the top, and the editor filling the rest of the window. Long documents scroll inside the editor, so its toolbar stays in view. **Save** keeps what it said before as a version and goes back to the document. **Cancel** goes back without saving, and leaving with changes not saved asks first.
+**Edit**, on the document's page, opens it on a page of its own: the name, summary, tags and client portal switch along the top, and the editor filling the rest of the window. Long documents scroll inside the editor, so its toolbar stays in view. **Save** - or **Ctrl+S** - keeps what it said before as a version and goes back to the document. **Cancel** goes back without saving, and leaving with changes not saved asks first.
 
 ### Write it in Markdown {#markdown}
 
