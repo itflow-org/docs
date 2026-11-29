@@ -1,6 +1,6 @@
 ---
 title: Your account
-description: Your name, picture and email signature, your password and multi-factor sign-in, how ITFlow looks for you, and a record of everything you've done.
+description: Your name, picture and email signature, your password, multi-factor sign-in and passkeys, how ITFlow looks for you, and a record of everything you've done.
 where: Your name > Account
 ---
 
@@ -55,7 +55,26 @@ When you sign in, the code goes in the same six boxes and signs you in as soon a
 > [!NOTE]
 > Got a new phone? If you can turn MFA off yourself, turn it off and on again with the new phone. If your administrator requires MFA, ask them to reset it - you set it up again at your next sign in.
 
-![The Security page: password, multi-factor authentication and remembered browsers](gs-account-security.webp "Security: your password, MFA and the browsers that skip the code")
+### Add a passkey {#passkeys}
+
+A passkey signs you in with your fingerprint, face or PIN instead of your password. It's kept on your computer, your phone, a security key or your password manager, and it only works for your ITFlow, so it can't be guessed or given away on a fake sign-in page. It counts as multi-factor authentication: signing in with a passkey doesn't ask for your code, and it meets your administrator's requirement for MFA.
+
+1. Go to **Account > Security** and click **Add a Passkey**.
+2. Give it a **Name** so you can tell your passkeys apart - left empty, it's named after the device you're on - and type **Your password**.
+3. Click **Add Passkey**. Your browser asks where to keep it, and for your fingerprint, face or PIN. Some passkeys ask a second time, so they can open your credentials too.
+
+![The Add a Passkey window, with a name and your password](gs-account-passkey.webp "Name it and type your password - your browser does the rest")
+
+To sign in with it, click **Sign in with a passkey** on the sign-in page, or click in the email box and pick it from what your browser offers.
+
+**Passkeys**, on the same page, lists yours: when each was added and last used, whether it's synced between your devices, and whether it **opens your credentials**. A passkey that can opens the credential vault, just as your password does. One that can't still signs you in, but usernames, passwords and 2FA codes show as **Locked** - the first one you open asks for your password, once, and they stay open until you sign out.
+
+Click **Remove** beside a passkey you no longer use. You're emailed whenever one is added or removed. If you lose the device a passkey is on, remove it - or ask your administrator, whose MFA reset removes your passkeys too.
+
+> [!NOTE]
+> A passkey works only at your ITFlow's own address, over HTTPS. If ITFlow moves to a new address, add your passkeys again.
+
+![The Security page: password, multi-factor authentication, passkeys and remembered browsers](gs-account-security.webp "Security: your password, MFA, your passkeys and the browsers that skip the code")
 
 ## Preferences {#preferences}
 

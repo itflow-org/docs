@@ -1,13 +1,13 @@
 ---
 title: Security
-description: The sign-in page, a login key for agents, how long two-step sign-in remembers a browser, alerts for failed sign-ins, API keys in the address, and the rules for shared links.
+description: The sign-in page, a login key for agents, how long two-step sign-in remembers a browser, passkeys, alerts for failed sign-ins, API keys in the address, and the rules for shared links.
 where: Admin > Settings > Security
 access: Admins
 ---
 
 **Admin > Settings > Security** sets how your team signs in, and the rules for sharing passwords outside ITFlow.
 
-![Security settings](adm-security.webp "Security: the sign-in page, two-step sign-in, failed sign-ins and shared links")
+![Security settings](adm-security.webp "Security: the sign-in page, two-step sign-in, passkeys, failed sign-ins, API keys and shared links")
 
 ## The sign-in page
 
@@ -21,6 +21,14 @@ Agents and client contacts sign in on the same page.
 Each agent sets up two-step sign-in - a code from an authenticator app - from their own account. **Remember a browser for** so many days lets them skip the code on a browser they've used before. Each agent can see and forget their remembered browsers in their own security settings.
 
 To make it compulsory, require it for each user, or several at once - see [Users](/admin/users#two-step-sign-in). For portal contacts, see [Client portal settings](/admin/client-portal).
+
+## Passkeys {#passkeys}
+
+Agents and client contacts can sign in with a passkey - their fingerprint, face or PIN - instead of their email and password. Each adds their own, with their password: agents under [Account > Security](/getting-started/account#passkeys), and contacts under **Your Account** in the client portal. A passkey counts as two-step sign-in, so it meets the requirement wherever you require it.
+
+**Sign in with passkeys** is on. Switched off, the sign-in page doesn't offer passkeys and they don't sign anyone in, but the ones already added are kept for when you switch it back on.
+
+Passkeys are made for your ITFlow's address - the one shown here - and only work there, over HTTPS. If you move ITFlow to a new address, everyone adds theirs again. Failed passkey sign-ins count towards the same limit as passwords, below.
 
 ## Failed sign-ins
 

@@ -88,14 +88,14 @@ This suits a contractor who looks after one client, or keeping a sensitive clien
 
 The **No MFA** tab shows who isn't using two-step sign-in. Tick users and use **Bulk Action > Require MFA**: they're asked to set it up at their next sign-in, and can't turn it off.
 
-If someone loses their phone, open them with **Edit** and use **Reset it** under **Multi-factor authentication**. Their authenticator app and their remembered browsers are forgotten, and they set it up again.
+If someone loses their phone, open them with **Edit** and use **Reset it** under **Multi-factor authentication**, or **Reset MFA** from their row's menu. Their authenticator app, their [passkeys](/getting-started/account#passkeys) and their remembered browsers are forgotten, and they set it up again. **Reset MFA** shows for an agent with only passkeys, too.
 
 **Forget Remembered Browsers**, in the bulk menu, makes them enter a code again everywhere.
 
 ## When someone leaves
 
 - **Disable** stops them signing in, and keeps everything as it is - for someone on leave.
-- **Archive** is for good. They're signed out and can't sign in, their password and copy of the credential vault key are wiped, and you hand their open tickets to someone else - or leave them unassigned. Everything they did stays, under their name.
+- **Archive** is for good. They're signed out and can't sign in, their password, passkeys and copy of the credential vault key are wiped, and you hand their open tickets to someone else - or leave them unassigned. Everything they did stays, under their name.
 
 > [!WARNING]
 > If an agent's account may have been compromised, use **Incident Response** in the menu beside **New User**. It resets the password of every other agent, shows you the new passwords once to give out by phone, and forgets every remembered browser. Client portal logins are left alone. Change your own password first.
@@ -139,7 +139,7 @@ From a row's menu:
 - **Open Contact** goes to their contact page, and **View the Portal as Them** opens the portal as they see it, read only.
 - **Audit Log** shows their sign-ins and what they did.
 - **Email a Password Link** sends them a link to choose a new password, good for an hour. Their password stays as it is until they use it. For someone who has never signed in, **Send the Invite Again** sends their invite.
-- **Turn Off Two-step Sign-in** is for a lost or replaced phone. They sign in with their password alone until they set it up again, and are emailed that it was turned off.
+- **Turn Off Two-step Sign-in** is for a lost or replaced phone. They sign in with their password alone until they set it up again, and are emailed that it was turned off. Their passkeys are removed too.
 - **Forget Remembered Browsers** makes every browser ask for their code again.
 - **Turn Off Portal Access** signs them out on their next click, and they can't sign in. Their contact stays as it is.
 

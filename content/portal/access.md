@@ -53,7 +53,9 @@ They can't change their own record or another primary contact's. What they chang
 
 Each contact sets their own password, and can turn on **Two-step sign-in** with an authenticator app under **Your Account**. Your admin can require it for everyone who signs in with a password, in **Admin > Settings > Client portal**.
 
-If a contact loses their phone, open their contact page and use **Turn off two-step sign-in** - or an admin can from [Client portal logins](/admin/users#client-portal). They sign in with their password alone until they set it up again.
+Under **Your Account** they can also **Add** a passkey, with their password, and then sign in with their fingerprint, face or PIN instead - **Sign in with a passkey** on the sign-in page. A passkey counts as two-step sign-in, so it meets the requirement too. They're emailed when one is added or removed, and can **Remove** one they no longer use.
+
+If a contact loses their phone, open their contact page and use **Turn off two-step sign-in** - or an admin can from [Client portal logins](/admin/users#client-portal). They sign in with their password alone until they set it up again, and their passkeys are removed too. Their contact page says when they have a passkey, and the link shows for them even without an authenticator app.
 
 Each contact also has a **Phone PIN** you can ask for when they call, to check it's really them. They can see and change it under **Your Account**.
 
