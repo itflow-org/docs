@@ -61,6 +61,8 @@ A folder goes up 20 files at a time, so it can be bigger than an upload of files
 
 Click a file to open its quick look: a preview, its folder, who uploaded it and when, whether it's shared, and what it's linked to.
 
+Click a document to open its page. **Quick view** in its row's **⋮** menu - and the view button beside a document on an asset or contact - shows it in a window instead: what it says, laid out as on its page, with its folder, template and review above it and what it's linked to as a count of each kind, which opens to the list. **Open Document**, **Edit**, **Share** and **Export** are along the bottom.
+
 ## Write a document
 
 1. In **Files**, use the arrow beside **Upload** and pick **New Document**.
