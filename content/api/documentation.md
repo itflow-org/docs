@@ -675,16 +675,17 @@ Each takes `service_id` and `client_id`, the service's own client. `update.php` 
 | `client_id` | Just this client's documents |
 | `limit`, `offset` | [Paging](/api/requests#paging) |
 
-Archived documents are left out. `document_content` is the document as HTML.
+Archived documents are left out. `document_content` is the document as HTML. `document_markdown` is what a document written in Markdown says, as written, and `null` for one written in the editor.
 
-**Fields:** `document_id`, `document_name`, `document_description`, `document_content`, `document_content_raw`, `document_client_visible`, `document_favorite`, `document_folder_id`, `document_created_by`, `document_updated_by`, `document_reviewed_by`, `document_client_id`, `document_template_id`, `document_created_at`, `document_updated_at`, `document_archived_at`, `document_accessed_at`, `document_reviewed_at`, `tags`.
+**Fields:** `document_id`, `document_name`, `document_description`, `document_content`, `document_content_raw`, `document_markdown`, `document_client_visible`, `document_favorite`, `document_folder_id`, `document_created_by`, `document_updated_by`, `document_reviewed_by`, `document_client_id`, `document_template_id`, `document_created_at`, `document_updated_at`, `document_archived_at`, `document_accessed_at`, `document_reviewed_at`, `tags`.
 
 ### Create {#documents-create}
 
 | Field | Notes |
 |---|---|
 | `document_name` | Required |
-| `document_content` | Required - the document, as HTML. Images in it as `data:` URLs are saved as files. |
+| `document_content` | Required, unless `document_markdown` is given - the document, as HTML. Images in it as `data:` URLs are saved as files. |
+| `document_markdown` | The document in Markdown, instead of `document_content` - it's written in Markdown, and `document_content` is made from it. Images in it as `data:` URLs are saved as files. |
 | `client_id` | The client it's for |
 | `document_description` | |
 | `document_folder_id` | The client's folder to put it in |
@@ -698,7 +699,7 @@ curl -X POST https://itflow.example.com/api/v1/documents/create.php \
 
 ### Update, archive, unarchive and delete {#documents-update}
 
-Each takes `document_id` and `client_id`, the document's own client. `update.php` also takes any of the fields under [Create](#documents-create). The document as it was is kept in its versions, as when it's edited in ITFlow. `delete.php` needs **Full** on Support, and the document has to be archived first. Its versions and its images go with it.
+Each takes `document_id` and `client_id`, the document's own client. `update.php` also takes any of the fields under [Create](#documents-create). Sending `document_content` makes it a document written in the editor, and `document_markdown` one written in Markdown; sending neither leaves what it says as it is. The document as it was is kept in its versions, as when it's edited in ITFlow. `delete.php` needs **Full** on Support, and the document has to be archived first. Its versions and its images go with it.
 
 ## Files and folders {#files}
 

@@ -1,6 +1,6 @@
 ---
 title: Files and documents
-description: A client's written documentation and uploaded files in folders - runbooks, procedures, diagrams, contracts - with versions, reviews and templates.
+description: A client's written documentation and uploaded files in folders - runbooks, procedures, diagrams, contracts - with versions, reviews and templates, written in the editor or in Markdown.
 where: Clients > a client > Files
 ---
 
@@ -64,12 +64,39 @@ Click a file to open its quick look: a preview, its folder, who uploaded it and 
 ## Write a document
 
 1. In **Files**, use the arrow beside **Upload** and pick **New Document**.
-2. Give it a **Name** and a summary, pick its folder, and write it in the editor. Tables, images and formatting all work.
+2. Give it a **Name** and a summary, pick its folder, and write it in the editor. Tables, images and formatting all work. To write it in Markdown instead, see [Write it in Markdown](#markdown).
 3. Click **Create**.
 
 With AI set up, **Draft it with AI** writes a first draft from what you say it's for, using what ITFlow knows about the client. See [Using AI](/getting-started/ai).
 
 **Edit**, on the document's page, opens it on a page of its own: the name, summary, tags and client portal switch along the top, and the editor filling the rest of the window. Long documents scroll inside the editor, so its toolbar stays in view. **Save** keeps what it said before as a version and goes back to the document. **Cancel** goes back without saving, and leaving with changes not saved asks first.
+
+### Write it in Markdown {#markdown}
+
+A document can be written in Markdown, the plain-text formatting used on GitHub and in many notes apps, instead of the editor. Pick **Markdown** above the editor in **New Document** or **Edit**. **New Document** starts in whichever of the two you picked last.
+
+![Editing a document written in Markdown](doc-markdown.webp "Writing in Markdown: headings, lists, a table, a checklist and a quote, as plain text")
+
+- Write in the box. **Markdown help** shows how to write headings, bold and italic text, lists, checklists, links, code, tables and quotes.
+- **Preview** shows the document as it will look. **Write** goes back to the box.
+- Paste or drop a picture into the box to add it. It shows in the box as `![Pasted image 1](pasted:1)` until you save, and is then kept with the document, as a pasted picture is in the editor.
+- **Rich text** switches it to the editor, and **Markdown** switches it back. What is already written comes over, either way. Colours, underlining, a table with merged cells or a picture with a set size have no Markdown of their own - they come over as HTML in the Markdown, and still show as they did. Alignment and indents don't come over. Switching to Markdown says when either happened.
+
+![The same document in Preview](doc-markdown-preview.webp "Preview: how the Markdown will look, with the table, checklist and quote")
+
+The document shows the same way everywhere a document does: its page, its quick look, the client portal, shared links and its PDF. The line under its name says **Written in Markdown**. Saving keeps what it said before as a version, and restoring a version brings back the way it was written then.
+
+Markdown copied from somewhere else - GitHub, VS Code, Obsidian, an AI chat - and pasted into the editor goes in as formatting. To paste it as it is, use **Ctrl+Shift+V**. A few lines that only start with a dash, or a script with `#` comments, go in as they are.
+
+### Import Markdown files {#import-markdown}
+
+1. In **Files**, use the arrow beside **Upload** and pick **Import Markdown Files**.
+2. Choose the `.md` files - up to 50 at a time - and pick the folder they go in.
+3. Click **Import**.
+
+![The Import Markdown Files window](doc-markdown-import.webp "Import Markdown Files: pick the .md files and the folder")
+
+Each file becomes a document written in Markdown. It's named by the heading the file starts with (or the `title` in its front matter), and that heading is taken off the top, as the document's name shows above it. A file with neither is named by its file name. Pictures the file points to on your computer aren't brought in. One file opens on its new document, several on the folder.
 
 ### Start from a template
 
@@ -88,7 +115,7 @@ When a template is required for the client - every managed client should have a 
 
 ![A document's page with its contents and the records linked to it](doc-document.webp "A document: what it says, and what it's linked to")
 
-Along the top: **Edit**, **Share**, **PDF** and print, and the **⋮** menu with **Rename**, **Move**, **Copy**, **Link**, **Favorite**, **Show in client portal** (or **Hide from client portal**), **Copy to Knowledge Base**, **Archive** and **Delete**. **Copy to Knowledge Base** makes a draft [Knowledge Base](/service-desk/knowledge-base) article from it, for every client.
+Along the top: **Edit**, **Share**, **PDF**, **Markdown** and print, and the **⋮** menu with **Rename**, **Move**, **Copy**, **Link**, **Favorite**, **Show in client portal** (or **Hide from client portal**), **Copy to Knowledge Base**, **Archive** and **Delete**. **Copy to Knowledge Base** makes a draft [Knowledge Base](/service-desk/knowledge-base) article from it, for every client. **Markdown** downloads it as a `.md` file, with its name as the heading on top - a document written in the editor is turned into Markdown for it.
 
 - **Contents** - a document with three headings or more has a list of them beside it. Click one to jump to it.
 - **Linked** lists the assets, contacts, locations, licenses, vendors, services and files the document is about. Use **Link** to add more. A document linked to an asset shows on the asset's page, and so on.
