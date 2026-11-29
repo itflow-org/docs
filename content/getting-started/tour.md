@@ -94,4 +94,4 @@ ITFlow can be light or dark. Pick one under your name > **Account** > **Preferen
 
 ## On a phone or tablet
 
-ITFlow works on a phone. The menu folds away behind the **☰** button, lists change to a layout that fits the screen, and drop-down lists come up from the bottom of the screen.
+ITFlow works on a phone. The menu folds away behind the **☰** button, pages stack into one column, and drop-down lists come up from the bottom of the screen. The ticket, credential, asset and contact lists show each row as a card: its name and **⋮** menu on top, then every other column with its label - a ticket's status, priority and agent still change with a tap. The column names above the cards sort the list, as they do on a computer.
