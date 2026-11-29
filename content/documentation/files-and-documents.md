@@ -75,11 +75,13 @@ With AI set up, **Draft it with AI** writes a first draft from what you say it's
 
 A document can be written in Markdown, the plain-text formatting used on GitHub and in many notes apps, instead of the editor. Pick **Markdown** above the editor in **New Document** or **Edit**. **New Document** starts in whichever of the two you picked last.
 
-![Editing a document written in Markdown](doc-markdown.webp "Writing in Markdown: headings, lists, a table, a checklist and a quote, as plain text")
+![Editing a document written in Markdown](doc-markdown.webp "Writing in Markdown, with its toolbar: headings, lists, a table, a checklist and a quote, as plain text")
 
-- Write in the box. **Markdown help** shows how to write headings, bold and italic text, lists, checklists, links, code, tables and quotes.
+- Write in the box. The toolbar above it does what the editor's toolbar does - headings, bold, italic, struck text, links, lists, checklists, quotes, code, tables, lines and pictures - to what you've picked, or where the cursor is. Click a button again to take it off. **Ctrl+B**, **Ctrl+I** and **Ctrl+K** (a link) work too.
+- **Enter** in a list, checklist or quote starts the next item. **Enter** on an empty item ends the list.
+- The **?** at the end of the toolbar shows how each is written in Markdown, for typing it yourself.
 - **Preview** shows the document as it will look. **Write** goes back to the box.
-- Paste or drop a picture into the box to add it. It shows in the box as `![Pasted image 1](pasted:1)` until you save, and is then kept with the document, as a pasted picture is in the editor.
+- Paste or drop a picture into the box, or use the picture button, to add it. It shows in the box as `![Pasted image 1](pasted:1)` until you save, and is then kept with the document, as a pasted picture is in the editor.
 - **Rich text** switches it to the editor, and **Markdown** switches it back. What is already written comes over, either way. Colours, underlining, a table with merged cells or a picture with a set size have no Markdown of their own - they come over as HTML in the Markdown, and still show as they did. Alignment and indents don't come over. Switching to Markdown says when either happened.
 
 ![The same document in Preview](doc-markdown-preview.webp "Preview: how the Markdown will look, with the table, checklist and quote")
