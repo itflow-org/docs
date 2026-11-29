@@ -32,7 +32,7 @@ A device's page shows what it is, its serial number and operating system, who us
 
 ## Documents
 
-**Documents** holds the guides and records you share with the client - "How to get help", "Connecting to the Wi-Fi", "Your backup arrangements" - in tabs by folder, and searchable by what they say. They open as written, with any files attached, and can be printed.
+**Documents** holds the guides and records you share with the client - "How to get help", "Connecting to the Wi-Fi", "Your backup arrangements" - in tabs by folder, and searchable by what they say. They open as written, laid out as on the document's page in ITFlow, with any files attached, and can be printed. A long one - three headings or more - has its **Contents** beside it to jump to a section, or above it on a phone.
 
 ![The client's shared documents](portal-documents.webp "Documents: the guides and records you've shared with them")
 

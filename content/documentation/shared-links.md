@@ -42,7 +42,7 @@ They open the link and, if you set one, type the passphrase or the code from the
 
 ![The shared login, with copy buttons and a button to destroy the link](doc-share-revealed.webp "Then the login, with copy buttons and a way to destroy the link")
 
-Documents can be printed, and files and the IT documentation downloaded, from their link.
+A document opens laid out as on its page, with the **Contents** of a long one beside it, and can be printed. Files and the IT documentation are downloaded from their link.
 
 ## Ask the client for a login
 

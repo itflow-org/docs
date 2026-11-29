@@ -103,7 +103,7 @@ The list's **Who can read it** column shows each article's, and **Any audience**
 
 ### What clients see {#portal}
 
-Once a client has an article to read, their contacts see **Help** in the client portal's top bar. It lists the articles shared with their company, by category, with a search box. Each article has **Print**, **Still Stuck? Ask Us**, which starts a ticket about it, its files to download, and **Was this helpful?** under it - see [What readers think](#readers). Every contact with portal access can read them, whatever their roles.
+Once a client has an article to read, their contacts see **Help** in the client portal's top bar. It lists the articles shared with their company, by category, with a search box. Each article reads as it does here, with its **Contents** beside a long one, and has **Print**, **Still Stuck? Ask Us**, which starts a ticket about it, its files to download, and **Was this helpful?** under it - see [What readers think](#readers). Every contact with portal access can read them, whatever their roles.
 
 ![Help in the client portal](portal-help.webp "Help in the client portal: the articles shared with this client")
 
@@ -111,7 +111,7 @@ To see what one contact sees, use **View portal as them** on their page - see [W
 
 ### The public help center {#help-center}
 
-Articles for **Anyone** can also go on a public help center: a page of its own, with your logo, that anyone with the link can read without signing in. Put it on your website, or in your email signature. It has the same categories and search as the portal.
+Articles for **Anyone** can also go on a public help center: a page of its own, with your logo, that anyone with the link can read without signing in. Put it on your website, or in your email signature. It has the same categories and search as the portal, and a long article has its **Contents** beside it there too.
 
 ![The public help center](sd-kb-help-center.webp "The public help center: the articles anyone can read")
 

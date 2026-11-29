@@ -119,7 +119,7 @@ When a template is required for the client - every managed client should have a 
 
 Along the top: **Edit**, **Share**, **PDF**, **Markdown** and print, and the **⋮** menu with **Rename**, **Move**, **Copy**, **Link**, **Favorite**, **Show in client portal** (or **Hide from client portal**), **Copy to Knowledge Base**, **Archive** and **Delete**. **Copy to Knowledge Base** makes a draft [Knowledge Base](/service-desk/knowledge-base) article from it, for every client. **Markdown** downloads it as a `.md` file, with its name as the heading on top - a document written in the editor is turned into Markdown for it. **PDF** puts your logo and company details at the top, the client and the document's name at the top of each later page and page numbers at the foot, with its headings as bookmarks beside it.
 
-- **Contents** - a document with three headings or more has a list of them beside it. Click one to jump to it.
+- **Contents** - a document with three headings or more has a list of them beside it. Click one to jump to it. It has the same list in the client portal and on a shared link.
 - **Linked** lists the assets, contacts, locations, licenses, vendors, services and files the document is about. Use **Link** to add more. A document linked to an asset shows on the asset's page, and so on.
 - **Versions** keeps every earlier version. View one, restore it (the current one is kept as a version too), or delete it. See [What an edit changed](#changes).
 - **Show in client portal** lets the client's technical contacts read it in the portal - for how-tos written for them.
