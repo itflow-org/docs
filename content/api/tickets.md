@@ -70,7 +70,7 @@ curl -G https://itflow.example.com/api/v1/tickets/read.php \
 |---|---|
 | `ticket_subject` | Required |
 | `client_id` | The client. Leave it out for an internal ticket that isn't for any client. |
-| `ticket_details` | The description. HTML is kept. |
+| `ticket_details` | The description. HTML is kept. A picture in it as data (`<img src="data:image/png;base64,...">`) is kept as the ticket's file, and comes back pointing at `/agent/ticket_attachment.php?attachment_id=...`. |
 | `ticket_priority` | `Low`, `Medium`, `High` or `Urgent`. Anything else is `Medium`. |
 | `ticket_contact_id` | Who it's for - one of the client's contacts. Leave it out for the client's primary contact. |
 | `ticket_asset_id` | One of the client's assets |
@@ -204,7 +204,7 @@ To say why when you resolve, add a reply with `"ticket_status": 4` instead. See 
 | Field | Notes |
 |---|---|
 | `ticket_id` | Required |
-| `ticket_reply` | Required. HTML is kept. |
+| `ticket_reply` | Required. HTML is kept, and a picture in it as data is kept as the ticket's file, as for `ticket_details`. |
 | `ticket_reply_type` | `Internal`, a note only your team sees - the default - or `Public`, which emails the contact and anyone watching, and counts as the first response |
 | `ticket_reply_time_worked` | Time to log, as `HH:MM:SS`. None if you leave it out. |
 | `ticket_status` | Also set the ticket's status, by number - an active one, not New (`1`) or Closed (`5`). `4` resolves it once its tasks are done, and a working status reopens a resolved ticket. |

@@ -148,6 +148,17 @@ Replies from before ITFlow kept this are marked **Public**, as it isn't known wh
 
 Click a picture that's been shrunk to fit to see it full size. Click again, or press <kbd>Esc</kbd>, to close it.
 
+### Pictures in a ticket {#pictures}
+
+Paste or drop a screenshot straight into a reply, a note or the ticket's details. Pictures - yours, those a client puts in from the client portal, and those in a client's email - are kept with the ticket as files rather than inside the text, so a ticket full of screenshots still opens quickly.
+
+- A picture shows where it was put. It isn't listed with the ticket's files.
+- An email reply carries its pictures in the email, as you see them.
+- A picture from an internal note, put into a reply the client can see, is copied into that reply, so the client sees it too. Merging a ticket copies its pictures into the ticket it goes into.
+- Take a picture out when you edit a reply or the ticket's details, or redact it, and it's deleted.
+
+Pictures in tickets from before 26.12.3 move to files by themselves, a batch every minute, with the **Ticket Pictures** job in [Maintenance > Cron](/admin/maintenance#cron).
+
 A reply that came in by email keeps the email as it arrived, as **Original-parsed-email.eml** under it - and so does a ticket raised by email. **Read** beside it shows who it was from and to, when, its headers, and everything it said, including what ITFlow trimmed off below the reply line. **Download .eml** opens it in your email app.
 
 Each reply's **⋮** has **Edit**, **Redact** (to blank out something that shouldn't be kept, such as a password the client sent) and **Archive**. Editing an email reply changes it on the ticket and in the portal - the people it was emailed to keep the email as it was sent.
