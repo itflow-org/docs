@@ -148,6 +148,7 @@ return [
             'canned-responses' => 'Shared canned responses',
             'client-portal' => 'Client portal settings',
             'security' => 'Security and sign-in',
+            'identity-providers' => 'Identity providers',
             'ai' => 'AI providers and models',
             'api-keys' => 'API keys',
             'managed-instances' => 'Managing other ITFlow installs',

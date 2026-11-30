@@ -125,12 +125,12 @@ The **Client portal** tab lists every contact who can sign in to the client port
 
 ![The Client portal tab](adm-users-portal.webp "Client portal: every contact with a portal login, their client, how they sign in and when they last did")
 
-Each row shows the contact, their **Client**, how they **Sign in** - with a **Password** or **Microsoft 365**, and whether two-step sign-in is on - and when they **Last signed in** and from where. Search by name, email or client, and click a heading to sort by it.
+Each row shows the contact, their **Client**, how they **Sign in** - with a **Password** or only through an **Identity provider**, and whether two-step sign-in is on - and when they **Last signed in** and from where. Search by name, email or client, and click a heading to sort by it.
 
 Two pickers beside the search narrow the list:
 
 - the **client** - one client's logins
-- how they sign in - **Can sign in** (everyone with access, as it opens), **Password**, **Microsoft 365**, **No two-step**, **Never signed in** or **Access off**
+- how they sign in - **Can sign in** (everyone with access, as it opens), **Password**, **Identity provider**, **No two-step**, **Never signed in** or **Access off**
 
 **Never signed in** finds the invites nobody took up, and **No two-step** the people who sign in with a password alone. **Access off** lists the logins that can't be used, and says why: their access was turned off, their contact is archived, or their client is.
 

@@ -16,6 +16,8 @@ Agents and client contacts sign in on the same page.
 - **Sign-in page message** - shown above the sign-in form, such as "Authorised users only".
 - **Require a login key** - agents can then sign in only from the address with your **Login key** in it, such as `https://itflow.example.com/login.php?key=SUMMIT`. Without the key, the page is for client contacts only, which keeps the agents' sign-in out of sight. Pick a key that's easy for your team to remember.
 
+To let people sign in with their Microsoft 365, Google Workspace or Nextcloud account, or their mail password, see [Identity providers](/admin/identity-providers).
+
 ## Two-step sign-in
 
 Each agent sets up two-step sign-in - a code from an authenticator app - from their own account. **Remember a browser for** so many days lets them skip the code on a browser they've used before. Each agent can see and forget their remembered browsers in their own security settings.

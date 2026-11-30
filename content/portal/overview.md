@@ -15,7 +15,7 @@ It carries your company's name and works on a phone as well as a computer. What 
 
 ## Signing in
 
-Clients sign in at the same address as you, with their email and password, with a [passkey](/portal/access#signing-in-safely) they've added, or with their Microsoft account if you've set that up. **Forgot password?** emails them a link to choose a new one. When you [let people sign up](/portal/invites#sign-up), **Create an account** is there too.
+Clients sign in at the same address as you, with their email and password, with a [passkey](/portal/access#signing-in-safely) they've added, or with their Microsoft 365, Google Workspace or Nextcloud account if you've set up an [identity provider](/admin/identity-providers) for them. **Forgot password?** emails them a link to choose a new one. When you [let people sign up](/portal/invites#sign-up), **Create an account** is there too.
 
 ![The sign-in page](portal-login.webp "Clients sign in at the same address as your team")
 

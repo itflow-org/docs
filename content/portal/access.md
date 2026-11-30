@@ -22,7 +22,7 @@ Roles are set on the contact's **Roles** tab - see [Contacts](/clients/contacts)
 1. Open the contact and click **Edit**, then the **Access** tab.
 2. Under **Client portal**, pick the **Login**:
    - **With a password** - they sign in with their email address and a password
-   - **With their Microsoft (Entra ID) account** - they sign in with their work Microsoft account, once your admin has connected Microsoft
+   - **Only with** an identity provider - they sign in with their Microsoft 365, Google Workspace or Nextcloud account and have no password here, once your admin has set one up for client contacts (see [Identity providers](/admin/identity-providers))
 3. For a password login, leave **Password** empty and switch on **Email them an invite to the portal**. They get a link to set their own password, good for 7 days. The email never has a password in it.
 4. Click **Save**.
 

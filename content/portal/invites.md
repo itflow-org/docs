@@ -23,7 +23,7 @@ Each gets an email from you with a link to join. The link works once, for 7 days
 
 ## Joining {#join}
 
-The link opens a page in the portal's look. They put in their name, **Job title**, **Phone** and a password - or, when single sign-on is set up, choose their Microsoft 365 account instead - and click **Join**.
+The link opens a page in the portal's look. They put in their name, **Job title**, **Phone** and a password - or, when an [identity provider](/admin/identity-providers) signs in their address, choose that account instead - and click **Join**.
 
 ![Joining from an invite](portal-join.webp "Joining: their name, job title, phone and a password")
 

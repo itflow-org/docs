@@ -46,7 +46,7 @@ To add many at once - from a Microsoft 365 user export, say - use **Import**, un
 On the contact's **Access** tab, set **Login**:
 
 - **With a password** - they sign in to the client portal with their email and a password. Leave **Password** empty and tick **Email them an invite to the portal**, and they get a link to set their own.
-- **With their Microsoft (Entra ID) account** - they sign in with their work Microsoft account, if your admin has set this up.
+- **Only with** an identity provider - they sign in with their Microsoft 365, Google Workspace or Nextcloud account, with no password here. It's offered once your admin has set one up for client contacts - see [Identity providers](/admin/identity-providers).
 - **No access** - the default.
 
 What they see in the portal depends on their roles: billing contacts see invoices, technical contacts see devices and documentation, and the primary contact can manage their company's contacts. See [Giving contacts access](/portal/access).

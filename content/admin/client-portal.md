@@ -1,6 +1,6 @@
 ---
 title: Client portal settings
-description: Two-step sign-in for portal contacts, letting people sign up, signing in with Microsoft 365, and announcements on every client's portal home page.
+description: Two-step sign-in for portal contacts, letting people sign up, signing in with an identity provider, and announcements on every client's portal home page.
 where: Admin > Settings > Client portal
 access: Admins
 ---
@@ -11,7 +11,7 @@ The client portal mostly looks after itself: who sees what comes from each conta
 
 ## Two-step sign-in
 
-Switch on **Require two-step sign-in** and contacts who sign in with a password are asked for a code from an authenticator app too. Anyone who hasn't set it up is taken to set it up before anything else. A contact who signs in with a [passkey](/portal/access#signing-in-safely) has met it already. Contacts who sign in with Microsoft 365 are left to Microsoft.
+Switch on **Require two-step sign-in** and contacts who sign in with a password are asked for a code from an authenticator app too. Anyone who hasn't set it up is taken to set it up before anything else. A contact who signs in with a [passkey](/portal/access#signing-in-safely) has met it already. Contacts who sign in with Microsoft 365, Google Workspace or Nextcloud are left to it, and those who sign in with their mail password are asked for the code too - see [Identity providers](/admin/identity-providers#two-step).
 
 If a contact loses their phone, turn it off for them from their contact page - see [Giving contacts access](/portal/access#signing-in-safely). To see who has it on, and who signs in with a password alone, show **No two-step** on [Admin > Users > Client portal](/admin/users#client-portal).
 
@@ -21,17 +21,11 @@ Switch on **Signing up** to let the people at a client make their own portal acc
 
 They prove their address with an emailed link, and join as a plain contact who sees the tickets they raise. You and the client's primary contact are told. See [Invites and signing up](/portal/invites#sign-up).
 
-## Signing in with Microsoft 365
+## Signing in with an identity provider {#identity-providers}
 
-**Admin > Settings > Single Sign-on** lets contacts sign in to the portal with their Microsoft 365 work account, instead of a password.
+Contacts can sign in to the portal with their Microsoft 365, Google Workspace or Nextcloud account, or with their mail password, instead of a password of their own. Set it up in **Admin > Identity Providers**, with **Client contacts** switched on - see [Identity providers](/admin/identity-providers).
 
-![Single sign-on](adm-sso.webp "Single sign-on: contacts sign in with their Microsoft 365 account")
-
-1. In Microsoft Entra, register an app for ITFlow, for accounts in any organisation's directory. Under **Authentication**, add the **Redirect address** this page shows, as a Web platform.
-2. Copy its **Application (client) ID** from the app's Overview, and make a **Client secret** under **Certificates & secrets**. Paste both here - the secret's Value, not its ID - and save.
-3. On each contact who should use it, set **Login** to **With their Microsoft (Entra ID) account**.
-
-A contact's Microsoft email has to be their email in ITFlow. A client secret runs out - put the new one here before it does.
+To have a contact sign in only that way, with no password here, set their **Login** to **Only with** the provider.
 
 ## Announcements
 
