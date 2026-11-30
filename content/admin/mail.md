@@ -65,6 +65,21 @@ A reply to a **closed** ticket is kept on it as an internal note, and agents get
 
 An email from someone at a client, with almost the same subject as an open ticket of the client's from the last week, is a reply on that ticket when it's from its contact or a CC. From anyone else, it's a ticket of its own, linked to the other as [related](/service-desk/working-a-ticket#related) - two people with "Printer not working" in a week may not mean the same printer.
 
+### Sender checks {#sender-checks}
+
+The From line of an email can say anyone. Most mail servers check who really sent an email as it arrives - SPF, DKIM and DMARC - and write what they found in its **Authentication-Results** header. ITFlow reads what your mail server wrote there, and an email counts as failed when:
+
+- DMARC failed for a domain that asks for forged email to be rejected or quarantined, or
+- SPF failed outright, with no DKIM signature passing and no DMARC result.
+
+A failed email is treated as from a stranger, whoever it says it's from:
+
+- A reply on a ticket is kept as an internal note saying which check failed. It doesn't reopen the ticket, add anyone it copied in, or go on to anyone - and an email that says it's from one of your agents isn't taken as their note.
+- A new email still makes a ticket, so nothing is lost, with an internal note saying so first. Nobody it copied in is added, and it gets no "we have your email".
+- It never makes a new contact at a client's domain.
+
+A domain that asks for nothing (DMARC `p=none`) is taken as before - many such domains' own email fails these checks. So is an email your mail server vouched for anyway (ARC, or Microsoft 365's composite authentication), and one with no Authentication-Results at all.
+
 ### Email no one wrote {#automatic-email}
 
 - **A bounce** - a mail server saying an email couldn't be delivered - is read whatever your settings. The contacts it failed for are marked [Email bounced](/clients/contacts#bounced), the ticket the email was about gets a note saying who it couldn't reach and what their mail server said, and agents get a notice. It never makes a ticket. A notice that an email is only delayed is set aside.
