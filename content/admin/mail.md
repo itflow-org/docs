@@ -71,7 +71,9 @@ An email from someone at a client, with almost the same subject as an open ticke
 
 ITFlow's own automatic emails - "we have your email", "that ticket is closed", a client's reply passed on - say they're automatic, so out-of-office replies don't answer them, and no one address gets more than five of them an hour. Two systems can't keep answering each other.
 
-Anyone else in **To** or **Cc** on the email that raises a ticket, or on a reply from the client or a CC, becomes one of its CCs - so the rest of the conversation reaches them as it would by email. Never ITFlow's own addresses, other addresses at your own domain, or your agents.
+Anyone else in **To** or **Cc** on the email that raises a ticket, or on a reply from the client or a CC that answers one of the ticket's emails, becomes one of its CCs - so the rest of the conversation reaches them as it would by email. A reply found only by the number in its subject adds nobody: anyone can put a ticket's number in a subject, and a From line can be made up. Never ITFlow's own addresses, other addresses at your own domain, or your agents.
+
+Files with an email are added to its ticket - the same kinds you can attach yourself, up to 15 MB each. One that isn't - another kind, or bigger - is named in an internal note on the ticket. It's still in the email as it came, **Original-parsed-email.eml** on the ticket, and in the mailbox's **ITFlow** folder.
 
 ## From addresses
 

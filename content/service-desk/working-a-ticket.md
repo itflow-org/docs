@@ -227,7 +227,7 @@ The **Linked** card shows what the ticket is about and who's on it:
 - **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email and site, each with a copy button.
 - **Project** - the project it's part of, with its progress.
 - **Services** - the client services it affects, directly or through its asset.
-- **CC** - extra people copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client emails or copies in on the ticket are added for you.
+- **CC** - extra people copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client copies in when they email you are added for you - on the email that raises the ticket, or on a reply to one of its emails.
 
 Use the **+** on the card to **Change assets**, **Change vendor**, **Change project**, **Link a service** or **Add CC**.
 
