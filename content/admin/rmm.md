@@ -28,11 +28,11 @@ You also need the address of Tactical's API. Tactical's install puts it at an ad
 
 1. In **Admin > RMM Providers**, click **New Provider**.
 2. **RMM** is **Tactical RMM**. Leave the **Name** as it is, unless you have more than one Tactical - see [More than one](#more-than-one).
-3. Enter the **API address** and the **API key**. The **Dashboard address** can stay empty when it's the API's address with `rmm.` for `api.`.
-4. Under **Asset types**, pick what **Desktops**, **Laptops**, **Servers** and **Virtual machines** come in as - ITFlow's own types, or one of [your own](/admin/asset-types) such as a Workstation. Leave them as they are to keep ITFlow's.
+3. On **Connection**, enter the **API address** and the **API key**. The **Dashboard address** can stay empty when it's the API's address with `rmm.` for `api.`.
+4. On **Asset types**, pick what **Desktops**, **Laptops**, **Servers** and **Virtual machines** come in as - ITFlow's own types, or one of [your own](/admin/asset-types) such as a Workstation. Leave them as they are to keep ITFlow's.
 5. Click **Create**. ITFlow tries the key, brings in Tactical's clients and opens its **Clients** page. If something is wrong, it says what - a key Tactical turned away, or an address that isn't Tactical's API.
 
-![The New RMM Provider window](adm-rmm-provider-form.webp "New RMM Provider: which RMM, its API address and key, whether its alerts open tickets, and the asset type each kind of device comes in as")
+![The New RMM Provider window](adm-rmm-provider-form.webp "New RMM Provider: which RMM, and its API address and key - its alerts and the asset type each kind of device comes in as are on their own tabs")
 
 No devices come in yet. They come in once you link their client.
 
@@ -110,7 +110,7 @@ A client with devices in Tactical has a **Tactical RMM** card on its [overview](
 
 ## Alerts open tickets {#alerts}
 
-Tactical's alerts can open tickets. In the provider's **Edit**, set **Alerts open tickets**:
+Tactical's alerts can open tickets. In the provider's **Edit**, on **Alerts**, set **Alerts open tickets**:
 
 | Setting | Opens tickets for |
 |---|---|

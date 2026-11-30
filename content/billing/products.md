@@ -18,18 +18,17 @@ Tick items and use the bulk menu to set their category or archive them. **Archiv
 ## Add a service or product
 
 1. Click **New** and pick **New Service** or **New Product**. You can switch between the two at the top of the window.
-2. Give it a **Name** - what the client sees on the line - and a **Category**.
+2. On **Details**, give it a **Name** - what the client sees on the line - and a **Category**.
 3. Set its **Price**, and its **Cost** - what it costs you. Only agents see the cost; it's how ITFlow works out your margin, and a quote line added from the item starts with it (see [Your cost and margin](/billing/quotes#cost)).
 4. Pick its **Tax**. With **No tax**, its lines take the client's own rate when the client has one.
-5. Under **Billed**, pick **One time**, or **Monthly**, **Quarterly** or **Yearly** for something billed again and again. For a recurring item, **Counted** can be **Per user**, **Per device** or **Per managed device** - the client's devices in your [RMM](/admin/rmm): on a recurring invoice the quantity then comes from the client's own count (see [Recurring invoices](/billing/recurring-invoices#bill-per-user-per-device-or-per-seat)).
-6. Add a **Code** (your SKU), the **Vendor** you buy it from and the **Vendor part number** you order it as.
-7. Write the **Description** the client sees under the line on invoices and quotes, and any **Notes** for agents - lead time, where to order it, what to check before quoting.
-8. Add a **Picture**, if you like - click the box to add one and crop it to the product, or paste a link to it or to the product's page. A quote line added from the item shows a copy (see [Pictures](/billing/quotes#pictures)).
-9. Click **Create**.
+5. On **Billing**, under **Billed**, pick **One time**, or **Monthly**, **Quarterly** or **Yearly** for something billed again and again. For a recurring item, **Counted** can be **Per user**, **Per device** or **Per managed device** - the client's devices in your [RMM](/admin/rmm): on a recurring invoice the quantity then comes from the client's own count (see [Recurring invoices](/billing/recurring-invoices#bill-per-user-per-device-or-per-seat)).
+6. Write the **Description** the client sees under the line on invoices and quotes, and add a **Picture**, if you like - click the box to add one and crop it to the product, or paste a link to it or to the product's page. A quote line added from the item shows a copy (see [Pictures](/billing/quotes#pictures)).
+7. On **Ordering**, add a **Code** (your SKU), the **Vendor** you buy it from, the **Vendor part number** you order it as, and any **Notes** for agents - lead time, where to order it, what to check before quoting.
+8. Click **Create**.
 
-![The New Product or Service window](bill-product-form.webp "New Product or Service: what it is, what it costs, how it's billed and where it comes from")
+![The New Product or Service window](bill-product-form.webp "New Product or Service: what it is and what it costs - how it's billed, where it comes from and the asset it becomes are on their own tabs")
 
-For a product, the window also has **Track stock**, the reorder level and where it's kept, and **Client asset** (see below).
+For a product, **Ordering** also has **Track stock**, the reorder level and where it's kept, and an **Asset** tab has **Client asset** (see below).
 
 To add many at once, use **New > Import** with a CSV spreadsheet. See [Importing from a spreadsheet](/getting-started/importing).
 
@@ -74,7 +73,7 @@ For a year-end or quarterly count, use **New > Count Stock**. It lists every sto
 
 ## Hardware becomes client assets {#hardware-becomes-client-assets}
 
-For hardware the client keeps - a laptop, a switch, a firewall - pick an asset type under **Client asset**, with its **Make**, **Model** and **Warranty**.
+For hardware the client keeps - a laptop, a switch, a firewall - pick an asset type under **Client asset**, on the product's **Asset** tab, with its **Make**, **Model** and **Warranty**.
 
 When it's on an invoice, the invoice gets a **Hardware** card with **Add to Assets**. That adds each one to the client's assets with its serial number, this make and model, and the warranty counted from the invoice date - so the asset list stays complete without typing it twice.
 

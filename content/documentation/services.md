@@ -21,11 +21,12 @@ Tick services and use **Bulk Action** to set their importance, category or revie
 1. Open the client, go to **Services** and click **New Service**.
 2. Give it a **Name** - what the client calls it - a **Category** (pick a suggestion such as Email, Network or Backup, or type your own) and a **Description**.
 3. Set its **Importance**: **High**, **Medium** or **Low**.
-4. Under **Backup and recovery**, write how it's backed up and how to get it back.
-5. Under **Review it**, pick how often it should be reviewed - every month, 3 months, 6 months, year or 2 years - and the **Next review** date.
-6. Add notes, and click **Create**.
+4. Under **Review it**, pick how often it should be reviewed - every month, 3 months, 6 months, year or 2 years - and the **Next review** date.
+5. On **Recovery & notes**, write how it's backed up and how to get it back under **Backup and recovery**, and add notes.
+6. On **Depends on**, pick what it runs on, its logins, domains, people, vendors and documents, if they're already in ITFlow.
+7. Click **Create**.
 
-Then, on the service's page, link what it depends on.
+Later, link more of what it depends on from the service's page.
 
 To add many at once - with what they run on, their vendors, people and domains, by name - use **Import**, under the arrow beside **New Service**, with a CSV spreadsheet. See [Importing from a spreadsheet](/getting-started/importing).
 

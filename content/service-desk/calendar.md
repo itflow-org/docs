@@ -50,15 +50,15 @@ Drag one onto the calendar to book it again, for as long as it was booked before
 
 1. Click **New Event**, or click (or drag across) a time on the calendar.
 2. Give it a **Title**, and pick who it's **Assigned to** - the technicians it's for. It goes on their calendar, in their colour. With more than one calendar, also pick the **Calendar** it's kept on.
-3. Under **When**, set when it **Starts** and **Ends**, or switch on **All day**. Under **Repeats**, pick how often it repeats, if it does - every so many days, weeks, months or years, with an end date and dates to skip. A monthly or yearly one can repeat on a weekday rather than the same date: **Repeats on** offers what its start day is, such as **On the third Wednesday** or **On the last Friday**.
-4. Pick the **Client**, if it's for one, and the **Location** - a client site, a room, an address, or a Teams or Zoom link.
-5. Under **Invite**, add the client's contacts, and anyone else by email.
-6. Add **Notes**: what it's for, what to bring, who to ask for.
-7. Pick when to **Remind** you - when it starts, or from five minutes to two days before. See [Reminders](#reminders).
+3. On **When**, set when it **Starts** and **Ends**, or switch on **All day**. Under **Repeats**, pick how often it repeats, if it does - every so many days, weeks, months or years, with an end date and dates to skip. A monthly or yearly one can repeat on a weekday rather than the same date: **Repeats on** offers what its start day is, such as **On the third Wednesday** or **On the last Friday**.
+4. Pick when to **Remind** you - when it starts, or from five minutes to two days before. See [Reminders](#reminders).
+5. On **Who & where**, pick the **Client**, if it's for one, and the **Location** - a client site, a room, an address, or a Teams or Zoom link.
+6. Under **Invite**, add the client's contacts, and anyone else by email.
+7. Add **Notes**: what it's for, what to bring, who to ask for.
 8. Switch on **Email the invitation to the people on it** to send them a calendar invite their Outlook, Google or phone calendar adds.
 9. Click **Create**.
 
-![The New Event window](sd-event-new.webp "New Event: who it's assigned to, when, where, who else is invited, and whether to send them an invitation")
+![The New Event window](sd-event-new.webp "New Event: who it's assigned to, and when - every three months, with a reminder. Where it is and who's invited are on Who & where.")
 
 An event added while **Whose** shows one technician starts assigned to them, and shows on their calendar rather than yours.
 

@@ -76,10 +76,14 @@ ITFlow's five are marked **Built in**. They keep their names and stay switched o
 
 Click **New Status**, or **Edit** on a status's menu.
 
-![The window for the Scheduled status](adm-status-form.webp "A status: its badge, colour, SLA clock, what a client's reply does and whether it counts as the first response")
+![The window for the Scheduled status](adm-status-form.webp "A status: its badge, then what it does - its SLA clock, what a client's reply does and whether it counts as the first response")
+
+On **Details**:
 
 - **Name**, and a **Description** that shows when someone points at the status - in the pickers, on the board and on tickets.
 - **Color** - pick a swatch or any colour. **Looks like** shows the badge; its text turns dark or white, whichever reads on the colour.
+On **What it does**:
+
 - **SLA resolution clock** - **Keeps running**, or paused. A ticket in a paused status never warns or breaches on resolution; the time already spent is kept, and the deadline moves out when the ticket comes back. Pause it for statuses where you're waiting on someone else. The response clock always runs.
 - **When the client replies** - **Move it back to Open**, as a reply always has, **Leave it in this status**, or **Move it to** another status. Leave it for a status like Scheduled, where "thanks, see you then" shouldn't put the ticket back in the queue. Move it to a status such as "Client responded" - set on Open and On Hold too - and the tickets with a new answer from the client stand out on the list and the board. It's the same by email, in the portal or by text, and whoever the ticket is assigned to is told either way. If the status it moves to is switched off, the reply moves the ticket back to Open.
 - **Counts as the first response** - see below. Not for New, Resolved or Closed.

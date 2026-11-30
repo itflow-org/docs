@@ -58,10 +58,10 @@ Site Manager reaches each console through UniFi's cloud, so ITFlow needs no addr
 1. In **Admin > Network Platforms**, click **New Platform**.
 2. Pick the **Platform** - see [Which UniFi](#which-unifi). Give it a **Name** of its own, such as the controller's or the client's.
 3. Fill in what that platform asks for: its address, and the user name and password or the API key.
-4. Under **Asset types**, pick what **Gateways**, **Switches**, **Access points** and **Other UniFi devices** come in as - ITFlow's own types, or one of [your own](/admin/asset-types). Leave them as they are to keep ITFlow's.
+4. On **Asset types**, pick what **Gateways**, **Switches**, **Access points** and **Other UniFi devices** come in as - ITFlow's own types, or one of [your own](/admin/asset-types). Leave them as they are to keep ITFlow's.
 5. Click **Create**. ITFlow signs in, brings in its sites and opens its **Sites** page. If something is wrong, it says what - a password or key UniFi turned away, an account with two-step sign-in, or a certificate that needs **Accept the certificate it made for itself**.
 
-![The New Network Platform window](adm-np-platform-form.webp "New Network Platform: a classic controller, signed in to with a local admin, its offline alerts, and the asset type each kind of device comes in as")
+![The New Network Platform window](adm-np-platform-form.webp "New Network Platform: a classic controller, signed in to with a local admin - its offline alerts and the asset type each kind of device comes in as are on their own tabs")
 
 No devices come in yet. They come in once you link their site to a client.
 
