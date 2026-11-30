@@ -25,7 +25,7 @@ What a call does sets the level it needs in that area:
 |---|---|
 | `read.php`, `technicians/time.php`, `files/download.php` | Read |
 | `create.php`, `update.php`, `archive.php`, `unarchive.php`, and the calls that move a record along - `resolve.php`, `close.php`, `reopen.php`, `complete.php`, `send.php`, `mark_sent.php`, `cancel.php`, `accept.php`, `decline.php`, `approve.php`, `invoice.php`, `raise.php`, `apply_template.php`, `seats.php`, `renew.php`, `activate.php`, `skip.php`, `record.php`, `move_on.php`, `withdraw.php`, `draw.php`, `put_back.php`, `recurring.php`, `unlink.php`, `status.php` | Modify |
-| `delete.php` | Full |
+| `delete.php` | Full - but Modify for `ticket_ccs/delete.php`, as [taking a CC off](/api/tickets#ccs-delete) on the ticket page needs |
 
 An admin role can do everything. When the agent doesn't have the level, the call is turned away with a 403 that says what's missing:
 

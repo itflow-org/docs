@@ -1,6 +1,6 @@
 ---
 title: Tickets
-description: API reference for tickets, ticket replies, tasks, recurring tickets and technicians - raising, updating, replying to, resolving and closing tickets, their tasks and approvals, scheduled tickets, and the time worked on them.
+description: API reference for tickets, ticket replies, CCs, tasks, recurring tickets and technicians - raising, updating, replying to, resolving and closing tickets, who they copy in, their tasks and approvals, scheduled tickets, and the time worked on them.
 ---
 
 These endpoints need the **Support** area of the key's role. See [Keys and permissions](/api/permissions).
@@ -54,15 +54,16 @@ curl -G https://itflow.example.com/api/v1/tickets/read.php \
       "ticket_contact_id": "4",
       "ticket_asset_id": "1",
       "ticket_client_id": "1",
-      "tags": [ { "tag_id": 116, "tag_name": "Waiting on Vendor", "tag_kind": "ticket", "tag_color": "#ffc107", "tag_icon": "hourglass-half" } ]
+      "tags": [ { "tag_id": 116, "tag_name": "Waiting on Vendor", "tag_kind": "ticket", "tag_color": "#ffc107", "tag_icon": "hourglass-half" } ],
+      "ticket_ccs": [ { "ticket_cc_id": 41, "ticket_cc_name": null, "ticket_cc_email": "mwhitfield@ravenwooddental.example" } ]
     }
   ]
 }
 ```
 
-`ticket_id` is the record's id, and what other endpoints take. `ticket_prefix` and `ticket_number` make the number people see, such as TCK-93.
+`ticket_id` is the record's id, and what other endpoints take. `ticket_prefix` and `ticket_number` make the number people see, such as TCK-93. `ticket_ccs` is the ticket's [CCs](#ccs), as they were added.
 
-**Fields:** `ticket_id`, `ticket_prefix`, `ticket_number`, `ticket_source`, `ticket_category`, `ticket_subject`, `ticket_details`, `ticket_priority`, `ticket_status`, `ticket_sla_id`, `ticket_billable`, `ticket_schedule`, `ticket_onsite`, `ticket_vendor_ticket_number`, `ticket_feedback`, `ticket_url_key`, `ticket_created_at`, `ticket_updated_at`, `ticket_due_at`, `ticket_first_response_at`, `ticket_response_due_at`, `ticket_resolution_due_at`, `ticket_response_sla_met`, `ticket_resolution_sla_met`, `ticket_response_sla_alert_stage`, `ticket_resolution_sla_alert_stage`, `ticket_resolved_at`, `ticket_closed_at`, `ticket_archived_at`, `ticket_created_by`, `ticket_assigned_to`, `ticket_closed_by`, `ticket_vendor_id`, `ticket_client_id`, `ticket_contact_id`, `ticket_location_id`, `ticket_asset_id`, `ticket_quote_id`, `ticket_invoice_id`, `ticket_project_id`, `ticket_recurring_ticket_id`, `ticket_template_id`, `ticket_order`, `tags`. With `ticket_id`, also its status's `ticket_status_name`, `ticket_status_color`, `ticket_status_active`, `ticket_status_pauses_sla` and `ticket_status_order`.
+**Fields:** `ticket_id`, `ticket_prefix`, `ticket_number`, `ticket_source`, `ticket_category`, `ticket_subject`, `ticket_details`, `ticket_priority`, `ticket_status`, `ticket_sla_id`, `ticket_billable`, `ticket_schedule`, `ticket_onsite`, `ticket_vendor_ticket_number`, `ticket_feedback`, `ticket_url_key`, `ticket_created_at`, `ticket_updated_at`, `ticket_due_at`, `ticket_first_response_at`, `ticket_response_due_at`, `ticket_resolution_due_at`, `ticket_response_sla_met`, `ticket_resolution_sla_met`, `ticket_response_sla_alert_stage`, `ticket_resolution_sla_alert_stage`, `ticket_resolved_at`, `ticket_closed_at`, `ticket_archived_at`, `ticket_created_by`, `ticket_assigned_to`, `ticket_closed_by`, `ticket_vendor_id`, `ticket_client_id`, `ticket_contact_id`, `ticket_location_id`, `ticket_asset_id`, `ticket_quote_id`, `ticket_invoice_id`, `ticket_project_id`, `ticket_recurring_ticket_id`, `ticket_template_id`, `ticket_order`, `tags`, `ticket_ccs`. With `ticket_id`, also its status's `ticket_status_name`, `ticket_status_color`, `ticket_status_active`, `ticket_status_pauses_sla` and `ticket_status_order`.
 
 ### Create {#tickets-create}
 
@@ -73,6 +74,7 @@ curl -G https://itflow.example.com/api/v1/tickets/read.php \
 | `ticket_details` | The description. HTML is kept. A picture in it as data (`<img src="data:image/png;base64,...">`) is kept as the ticket's file, and comes back pointing at `/agent/ticket_attachment.php?attachment_id=...`. |
 | `ticket_priority` | `Low`, `Medium`, `High` or `Urgent`. Anything else is `Medium`. |
 | `ticket_contact_id` | Who it's for - one of the client's contacts. Leave it out for the client's primary contact. |
+| `ticket_ccs` | Its [CCs](#ccs) - people copied in on every email about it, whose replies count as the client's. Email addresses, as a list or one string separated by commas. One that isn't an email address is refused with `400`, and your own support addresses are left off. |
 | `ticket_asset_id` | One of the client's assets |
 | `ticket_vendor_id`, `ticket_vendor_ticket_number` | A vendor it's with - the client's or yours - and their reference for it |
 | `ticket_assigned_to` | An active agent's `technician_id`. An assigned ticket starts Open, and an unassigned one starts New. |
@@ -99,7 +101,7 @@ curl -X POST https://itflow.example.com/api/v1/tickets/create.php \
 { "success": "True", "count": "1", "data": [ { "insert_id": 1880 } ], "ticket_reference": "TCK-1880", "ticket_url": "https://itflow.example.com/guest/guest_view_ticket.php?ticket_id=1880&url_key=..." }
 ```
 
-`ticket_reference` is the number people see. `ticket_url` is the link its contact opens it with - the one in its emails - so a form on your website can link to it.
+`ticket_reference` is the number people see. `ticket_url` is the link its contact opens it with - the one in its emails - so a form on your website can link to it. When you send `ticket_ccs`, the answer's `ticket_ccs` is the ones added.
 
 #### From a template {#tickets-template}
 
@@ -128,7 +130,7 @@ The template's id is the number in its address in Admin > Templates > Tickets. F
 
 ### Update {#tickets-update}
 
-Send `ticket_id`, `client_id` (the ticket's own client), and any of the fields under [Create](#tickets-create) apart from `client_id`. Only what you send changes, and a closed ticket can't be changed. A new `ticket_priority` picks the ticket's SLA again, as on the ticket page. `ticket_project_id` `0` takes it off its project. To change a ticket's status, add a [reply](#replies-create) with `ticket_status`, or resolve or close it.
+Send `ticket_id`, `client_id` (the ticket's own client), and any of these fields under [Create](#tickets-create): `ticket_subject`, `ticket_details`, `ticket_priority`, `ticket_contact_id`, `ticket_asset_id`, `ticket_vendor_id`, `ticket_vendor_ticket_number`, `ticket_assigned_to`, `ticket_billable` and `ticket_project_id`. Its CCs are added and taken off with [CCs](#ccs). Only what you send changes, and a closed ticket can't be changed. A new `ticket_priority` picks the ticket's SLA again, as on the ticket page. `ticket_project_id` `0` takes it off its project. To change a ticket's status, add a [reply](#replies-create) with `ticket_status`, or resolve or close it.
 
 ```json
 { "client_id": 1, "ticket_id": 1880, "ticket_assigned_to": 2, "ticket_priority": "Urgent" }
@@ -225,6 +227,68 @@ Both take `ticket_reply_id` and `client_id`, the ticket's own client.
 
 - **Edit** (`update.php`) takes `ticket_reply`, `ticket_reply_type` and `ticket_reply_time_worked`, and changes only what you send. A client's own reply can't be edited. Making a reply Public doesn't email it. An agent newly @mentioned in an internal note is told, as in ITFlow.
 - **Archive** takes the reply off the ticket, and its time worked stops counting.
+
+## CCs {#ccs}
+
+A ticket's CCs are copied in on every email about it, and their replies count as the client's - the **CC** list on the ticket's [Linked card](/service-desk/working-a-ticket#linked-records).
+
+| Endpoint | Does |
+|---|---|
+| GET `ticket_ccs/read.php` | A ticket's CCs, or one CC |
+| POST `ticket_ccs/create.php` | Adds CCs to a ticket |
+| POST `ticket_ccs/delete.php` | Takes a CC off a ticket |
+
+### Read {#ccs-read}
+
+| Parameter | Does |
+|---|---|
+| `ticket_id` | This ticket's CCs, as they were added. You need this or `ticket_cc_id`. |
+| `ticket_cc_id` | Just this CC |
+| `client_id` | Only if the ticket is this client's |
+
+```json
+{
+  "success": "True",
+  "count": 1,
+  "data": [
+    { "ticket_cc_id": "41", "ticket_cc_name": null, "ticket_cc_email": "mwhitfield@ravenwooddental.example", "ticket_cc_ticket_id": "93", "ticket_prefix": "TCK-", "ticket_number": "93", "ticket_client_id": "1" }
+  ]
+}
+```
+
+[Tickets](#tickets-read) come with their CCs too, as `ticket_ccs`.
+
+### Add {#ccs-create}
+
+| Field | Notes |
+|---|---|
+| `ticket_id` | Required |
+| `ticket_cc_email` | Required. An email address, or several - a list, or one string separated by commas. One that isn't an email address is refused with `400`, and nothing is added. |
+| `ticket_cc_notify` | `1` to email each new CC a link to the ticket now, as **Email them a link to this ticket now** does on **Add CC** - when ITFlow sends email |
+| `client_id` | The ticket's client. Needed when the key's agent can see only some clients. |
+
+Addresses already on the ticket and your own support addresses are left off - with nothing left to add, it's refused with `400`. A closed ticket's CCs can't be changed. Each one added goes in the ticket's history, from the key's agent.
+
+```
+curl -X POST https://itflow.example.com/api/v1/ticket_ccs/create.php \
+  -H "X-API-Key: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"client_id": 1, "ticket_id": 93, "ticket_cc_email": "jlee@ravenwooddental.example, it@ravenwooddental.example", "ticket_cc_notify": 1}'
+```
+
+```json
+{ "success": "True", "count": "1", "data": [ { "insert_id": 42 } ], "added": [ { "ticket_cc_id": 42, "ticket_cc_email": "jlee@ravenwooddental.example" }, { "ticket_cc_id": 43, "ticket_cc_email": "it@ravenwooddental.example" } ], "notified": 2 }
+```
+
+`added` is each CC added, with the `ticket_cc_id` to take it off again. `notified` is how many were emailed.
+
+### Take one off {#ccs-delete}
+
+`delete.php` takes `ticket_cc_id`, or `ticket_id` and `ticket_cc_email`, with `client_id`, the ticket's client. It needs **Modify** on Support, as taking a CC off on the ticket page does - not **Full**. They get no more of the ticket's emails, and the ticket's history says who took them off. A closed ticket's CCs can't be changed.
+
+```json
+{ "client_id": 1, "ticket_id": 93, "ticket_cc_email": "jlee@ravenwooddental.example" }
+```
 
 ## Tasks {#tasks}
 
