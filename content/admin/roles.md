@@ -13,9 +13,9 @@ Each role shows its access at a glance and the agents who have it - click them t
 
 ## What a role can open
 
-Open a role with **Edit**. An **Admin** role opens everything: every part of ITFlow, every client, and **Admin** with users, roles and settings. Any other role has a level for each part:
+Open a role with **Edit**. Its name, description and the **Admin** switch are on **Details**. An **Admin** role opens everything: every part of ITFlow, every client, and **Admin** with users, roles and settings. Any other role has a level for each part, on **What it can open**:
 
-![Editing the Technician role](adm-role-edit.webp "A role: a level for each part of ITFlow, with what each level allows written out")
+![Editing the Technician role](adm-role-edit.webp "What it can open: a level for each part of ITFlow, with what the level picked allows under it")
 
 | Part | Covers |
 |---|---|
@@ -28,7 +28,7 @@ Open a role with **Edit**. An **Admin** role opens everything: every part of ITF
 | **Reports** | The reports - each needs access to what it reports on too |
 | **AI** | Rewording, summaries and drafts - see [Using AI](/getting-started/ai) |
 
-The levels are **None**, **Read** (see them), **Modify** (add and change them) and **Full** (delete them too - for **Purchasing**, approve and cancel purchase orders and undo a receipt). Under each part, the window spells out exactly what the level picked allows - "See and copy them", "Add, edit and share them" - so there's no guessing.
+The levels are **None**, **Read** (see them), **Modify** (add and change them) and **Full** (delete them too - for **Purchasing**, approve and cancel purchase orders and undo a receipt). Under each part, the window spells out what the level picked allows - "See and copy them · Add, edit and share them" - so there's no guessing. Point at a level for what it adds.
 
 A change applies to the role's agents from the next page they open.
 

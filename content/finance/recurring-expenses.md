@@ -17,15 +17,15 @@ The tabs are **Active**, **Next 7 days**, **Late**, **Paused**, **Ended** and **
 1. Go to **Finance > Expenses**, open the **Recurring** tab at the top and click **New Recurring Expense**.
 2. Pick the **Vendor** and the **Amount each time**, and the **Tax included** if any.
 3. Pick **How often** - monthly, quarterly or yearly - and when the **First one** is. Leave **Ends** empty unless it stops on a date, such as a lease or financing that's paid off. The schedule is written out in words under it.
-4. Pick the **Category**, and the account it's **Paid from** and how it's **Paid by**.
-5. If it's for one client, pick the **Client** and how it's billed:
+4. Pick the **Category**, and the account it's **Paid from** and how it's **Paid by**, and add a **Description**.
+5. On **Client & reference**, if it's for one client, pick the **Client** and how it's billed:
    - **Our cost - not billed on** - you pay it, and it counts against the client in Client Profitability
    - **Billed on to them each time** - each expense waits in Unbilled Time to go on their invoice
    - **Covered by their recurring invoice** - pick the recurring invoice that pays for it, so you can see the margin it leaves
-6. Add a **Reference**, such as the account or contract number - it goes on each expense - and a **Description**.
+6. Add a **Reference**, such as the account or contract number - it goes on each expense.
 7. Click **Create**.
 
-![The New Recurring Expense window](fin-recurring-expense-new.webp "New Recurring Expense: who, how much, how often, and whether a client pays for it")
+![The New Recurring Expense window](fin-recurring-expense-new.webp "New Recurring Expense: who, how much and how often - whether a client pays for it is on Client & reference")
 
 ## Run, pause and change
 

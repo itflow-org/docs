@@ -13,12 +13,12 @@ The list shows each one's client, **How often**, **Next run**, **Last ticket** a
 ## Set one up
 
 1. Go to **Support > Recurring Tickets** (or a client's **Recurring Tickets**) and click **New Recurring Ticket**.
-2. On **Details**, pick the **Client** and **Contact**, and a **Template** if one fits. Type the **Subject** and details, and set the **Priority**, **Category**, who to **Assign to**, and whether **The tickets it raises are billable**.
-3. On **Schedule**, pick the **Frequency** - every three days, weekly, biweekly, monthly, quarterly, twice a year or yearly - and the **First run**. For a monthly to yearly one, **Repeats on** picks the same date or the same weekday each time - see [Repeat on a weekday](#weekday). The schedule is written out in plain words, with when it will next run. To book the work, and to raise the tickets ahead of the day, see [Book the work and make it ahead](#ahead).
+2. On **Details**, pick the **Client** and **Contact**, and a **Template** if one fits. Type the **Subject** and details, and pick who to **Assign to**.
+3. On **Planning**, pick **How often** - every three days, weekly, biweekly, monthly, quarterly, twice a year or yearly - and the **First run**. For a monthly to yearly one, **Repeats on** picks the same date or the same weekday each time - see [Repeat on a weekday](#weekday). The schedule is written out in plain words, with when it will next run. To book the work, and to raise the tickets ahead of the day, see [Book the work and make it ahead](#ahead). Under **The tickets it raises**, set their **Priority** and **Category**, and whether **The tickets it raises are billable**.
 4. On **Related**, link the **Asset** it's for. On **Tasks**, add the steps.
 5. Click **Create**.
 
-![The New Recurring Ticket window](sd-recurring-new.webp "New Recurring Ticket: Details, Schedule, Related and Tasks")
+![The New Recurring Ticket window](sd-recurring-new.webp "New Recurring Ticket: Details, Planning, Related and Tasks")
 
 The nightly run raises the ticket on the day, then again each time it comes round. Monthly ones keep to the day they started on - the 31st runs on the last day of a shorter month - unless they repeat on a weekday.
 
@@ -29,17 +29,17 @@ The nightly run raises the ticket on the day, then again each time it comes roun
 
 Some work follows the week, not the date: patch night on the third Wednesday, the month-end check on the last Friday. A monthly, quarterly, twice-yearly or yearly recurring ticket can repeat that way.
 
-1. On **Schedule**, pick the **Frequency** and set the **First run** to a day it should fall on - the third Wednesday of the month, say.
+1. On **Planning**, pick **How often** and set the **First run** to a day it should fall on - the third Wednesday of the month, say.
 2. **Repeats on** appears under it, with what that day is: **On the 16th**, and **On the third Wednesday**. A day in the last week of the month also offers **On the last Wednesday**.
 3. Pick the weekday. A yearly one stays in its month - **On the third Wednesday of December**.
 
-![Repeats on, on the Schedule tab](sd-recurring-schedule.webp "Repeats on: the same date each time, or the same weekday of the month")
+![Repeats on, on the Planning tab](sd-recurring-schedule.webp "Repeats on: the same date each time, or the same weekday of the month")
 
 The list shows it under **How often** - "on the third Wednesday". When you move its next run, from **Edit** or **Set Next Run**, it keeps to the same kind of weekday: move a third-Wednesday one to the second Wednesday and it runs on second Wednesdays from then on. A last-Friday one stays on the last Friday whenever the new day allows it.
 
 ## Book the work and make it ahead {#ahead}
 
-Also on **Schedule**:
+Also on **Planning**:
 
 - **Book the work for** - a time, how long it takes, and **Remote** or **Onsite**. Each ticket it raises is booked for its run day at that time, for that long, as booking it on the ticket would: the technician, and the contact and watchers when client emails are on, get the time with a calendar invite, and it shows on the [calendar](/service-desk/calendar). Leave the time empty to book nothing.
 - **Make it ahead** - raise each ticket so many days before its run day, so it's on the board and on everyone's calendar in good time. The run day stays the day the work is for.

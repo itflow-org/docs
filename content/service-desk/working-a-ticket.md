@@ -304,7 +304,7 @@ The [tickets list](/service-desk/tickets) shows a link and a count on related ti
 
 ## Billing a ticket
 
-Set **Billing** in the Details card to **Billable** for work the client pays for. Once it's resolved, the ticket waits in [Unbilled time](/billing/unbilled-time) with everything else to bill - or click **Invoice** on the ticket to bill it on its own. The Invoice window shows the time each technician logged, the hours that bills, and the rate - the client's contract's, or your default. **Create Quote** in the menu starts a quote from the ticket, for work that needs agreeing first.
+Set **Billing** in the Details card to **Billable** for work the client pays for. Once it's resolved, the ticket waits in [Unbilled time](/billing/unbilled-time) with everything else to bill - or click **Invoice** on the ticket to bill it on its own. The Invoice window shows the time each technician logged, the hours that bills, and the rate - the client's contract's, or your default. A new invoice's scope is the ticket's number and subject - change it on the invoice if you like. **Create Quote** in the menu starts a quote from the ticket, for work that needs agreeing first.
 
 ## SLAs
 
