@@ -35,7 +35,7 @@ The **Day** view has a column for each technician, through the day. Hours outsid
 
 1. Drag a ticket from the queue onto a technician's column, at the time you want. Drop it at the top of the column, above the hours, to book it for the start of the working day.
 2. The **Schedule** window opens with the **Agent**, **Date and time**, **How long** and **Visit** (**Remote** or **Onsite**) filled in. Change anything you need.
-3. Leave **Email the contact and watchers the time** on to tell the client, or switch it off to book it quietly. (It's only there when emails to clients are on in [ticket settings](/admin/tickets#ticket-settings).)
+3. Leave **Email the contact and CCs the time** on to tell the client, or switch it off to book it quietly. (It's only there when emails to clients are on in [ticket settings](/admin/tickets#ticket-settings).)
 4. Click **Schedule It**.
 
 ![The Schedule window](sd-dispatch-schedule.webp "Schedule: who, when, how long, and whether the client is told")

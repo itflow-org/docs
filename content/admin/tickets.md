@@ -35,8 +35,8 @@ To see what an email would become before anyone sends one, click **Try an Email*
 - a bounce from a mail server - such as `MAILER-DAEMON@` - is read as one: never a ticket, whatever the settings
 - an automatic reply is a note on the ticket it answers, or set aside when it answers none
 - a reply to one of a ticket's emails, by its headers - a reply on that ticket, whatever its subject. An email typed in here has no headers, so this step only says so
-- a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact, another of the client's contacts or a watcher, a technician's own note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened - the email is kept on it as a note, and a contact or watcher is told.
-- the same subject as an open ticket of theirs from the last week - a reply on that ticket from its contact or a watcher, and from anyone else at the client a ticket of its own, linked to it as related
+- a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact, another of the client's contacts or a CC, a technician's own note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened - the email is kept on it as a note, and a contact or watcher is told.
+- the same subject as an open ticket of theirs from the last week - a reply on that ticket from its contact or a CC, and from anyone else at the client a ticket of its own, linked to it as related
 - a contact's address - a new ticket for their client
 - an address at a client's domain - a new contact, and their ticket
 - anyone else - a ticket with no client, when unknown senders are let in, or left in the mailbox
@@ -49,8 +49,8 @@ Nothing is made or sent - it uses your saved settings and the contacts, domains 
 
 Every email to a client about a ticket has the same subject, from the first to the last: its number in brackets, then its subject - `[TCK-123] Printer offline`. Each carries the headers mail programs keep a conversation together by, so the client sees one conversation, and a reply finds its ticket by them even when its subject was changed.
 
-- **One email, with the watchers copied in** - on to start with: an email about a ticket goes to its contact, with the watchers and the colleagues who asked for every update copied in (Cc). Everyone sees who else has it, and a reply to all reaches them all. Off, each gets an email of their own, as before.
-- **Pass a client's reply on to the watchers** - on to start with: when the client replies by email, text or in the portal, the people an agent's reply would go to get it too, with its files - not whoever it was already to or copied to. By email, only a reply to one of the ticket's emails is passed on: anyone can put a ticket number in a subject, and a forged email would go on to them from your own mailbox.
+- **One email, with the CCs copied in** - on to start with: an email about a ticket goes to its contact, with the CCs and the colleagues who asked for every update copied in. Everyone sees who else has it, and a reply to all reaches them all. Off, each gets an email of their own, as before.
+- **Pass a client's reply on to the CCs** - on to start with: when the client replies by email, text or in the portal, the people an agent's reply would go to get it too, with its files - not whoever it was already to or copied to. By email, only a reply to one of the ticket's emails is passed on: anyone can put a ticket number in a subject, and a forged email would go on to them from your own mailbox.
 
 ### Text to ticket {#text-to-ticket}
 
@@ -104,7 +104,7 @@ On **What it does**:
 Usually only a reply the client sees answers a ticket and meets the SLA's [response target](#slas). A status can count too - an "Assigned" status, say, that your team moves a ticket into as they pick it up:
 
 - **Yes - without an email** - moving a ticket into it counts as the first response, and nothing is sent.
-- **Yes - after emailing the client that it is assigned** - the contact and watchers are emailed the **"Ticket assigned" message** from [ticket settings](#ticket-settings) first, and it's kept on the ticket as a public note. If nobody could be emailed - no address, no mail set up, or client emails off - it doesn't count, and the ticket's history says so.
+- **Yes - after emailing the client that it is assigned** - the contact and CCs are emailed the **"Ticket assigned" message** from [ticket settings](#ticket-settings) first, and it's kept on the ticket as a public note. If nobody could be emailed - no address, no mail set up, or client emails off - it doesn't count, and the ticket's history says so.
 
 It counts once, for a ticket nobody has answered yet, when an agent moves it into the status: setting the status by hand or in a reply, or assigning a new ticket, which moves it to Open. A client's own reply moving a ticket never counts.
 

@@ -25,13 +25,13 @@ Tickets reach ITFlow in several ways:
    - The **Status** it starts in, if not the usual - it's New, or Open once it's assigned.
    - To book the work now, the **Schedule** date and time, how long it takes, and **Remote** or **Onsite**. Leave it empty to book it later from the ticket.
    - **Tags**, and **Mark Billable** if the client pays for this work.
-4. On **Related**, link the **Asset** it's about (and **Other assets**), the **Site**, a **Project**, and a **Vendor** with **Their reference** if a vendor is involved. Add **Watchers** - people who get a copy of every emailed reply.
+4. On **Related**, link the **Asset** it's about (and **Other assets**), the **Site**, a **Project**, and a **Vendor** with **Their reference** if a vendor is involved. Add anyone else to **CC** - people copied in on every email about the ticket.
 5. On **Tasks**, add the steps to work through.
 6. Click **Create**.
 
 ![The New Ticket window](sd-new-ticket.webp "New Ticket: who it's for, what it's about and who's on it. Open tickets for the contact show at the top.")
 
-The contact gets an email saying their ticket is raised, when client emails are on, and the technician you assigned it to is told. Work you scheduled is booked as it is from the ticket's **Schedule** window: the technician, and the contact and watchers when client emails are on, get the time with a calendar invite - see [Book a visit or a call](/service-desk/working-a-ticket#book-a-visit-or-a-call).
+The contact gets an email saying their ticket is raised, when client emails are on, and the technician you assigned it to is told. Work you scheduled is booked as it is from the ticket's **Schedule** window: the technician, and the contact and CCs when client emails are on, get the time with a calendar invite - see [Book a visit or a call](/service-desk/working-a-ticket#book-a-visit-or-a-call).
 
 To raise one like a ticket you already have - the same job for another client, say - use **Copy as a New Ticket** in that ticket's **⋮** menu. **New Ticket** opens filled in from it. See [Copy a ticket or apply a template](/service-desk/working-a-ticket#copy).
 

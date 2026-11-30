@@ -70,7 +70,7 @@ It also shows:
 - tasks waiting for the client's approval, and who was emailed the link to approve them
 - **Reply by email**, with the ticket number in the subject so the reply lands on the ticket, **Reply in the client portal**, and **Call** for an Urgent or High ticket
 
-Replies come by email or from the portal, where you know who wrote them - the link can also go to people watching the ticket. Internal notes and their files never show. Closing, reopening and rating the ticket are buttons on the page, so nothing that follows links in an email can close or reopen a ticket by itself.
+Replies come by email or from the portal, where you know who wrote them - the link can also go to people copied in on the ticket. Internal notes and their files never show. Closing, reopening and rating the ticket are buttons on the page, so nothing that follows links in an email can close or reopen a ticket by itself.
 
 > [!TIP]
 > Ticket emails carry the conversation too: the new message first, then the earlier public replies, newest first, and the request at the end - each as a short excerpt, with who wrote it and when. An email says what the ticket is about even when nothing new was written, such as Resolved or Work booked.

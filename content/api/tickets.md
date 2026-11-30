@@ -86,7 +86,7 @@ curl -G https://itflow.example.com/api/v1/tickets/read.php \
 
 A contact, asset or vendor that isn't the client's is left off. A project that isn't the client's or an internal one is refused with `400`. The ticket gets its number and SLA as any other ticket does, and its source is **API**.
 
-No email goes out unless you send `ticket_notify`. With `1`, the contact and the ticket's watchers get the **Ticket Created** email (when **Email clients about their tickets** is on, in [Admin > Settings > Notifications](/admin/mail#notifications)), the [new-ticket address](/admin/tickets) hears about it, and so does the agent it's assigned to. With `agents`, only the new-ticket address and the agent do - for a ticket the client already has an email about, such as its invoice.
+No email goes out unless you send `ticket_notify`. With `1`, the contact and the ticket's CCs get the **Ticket Created** email (when **Email clients about their tickets** is on, in [Admin > Settings > Notifications](/admin/mail#notifications)), the [new-ticket address](/admin/tickets) hears about it, and so does the agent it's assigned to. With `agents`, only the new-ticket address and the agent do - for a ticket the client already has an email about, such as its invoice.
 
 ```
 curl -X POST https://itflow.example.com/api/v1/tickets/create.php \
@@ -205,7 +205,7 @@ To say why when you resolve, add a reply with `"ticket_status": 4` instead. See 
 |---|---|
 | `ticket_id` | Required |
 | `ticket_reply` | Required. HTML is kept, and a picture in it as data is kept as the ticket's file, as for `ticket_details`. |
-| `ticket_reply_type` | `Internal`, a note only your team sees - the default - or `Public`, which emails the contact and anyone watching, and counts as the first response |
+| `ticket_reply_type` | `Internal`, a note only your team sees - the default - or `Public`, which emails the contact and the ticket's CCs, and counts as the first response |
 | `ticket_reply_time_worked` | Time to log, as `HH:MM:SS`. None if you leave it out. |
 | `ticket_status` | Also set the ticket's status, by number - an active one, not New (`1`) or Closed (`5`). `4` resolves it once its tasks are done, and a working status reopens a resolved ticket. |
 | `client_id` | The ticket's client. Needed when the key's agent can see only some clients. |

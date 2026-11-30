@@ -61,7 +61,7 @@ Above the conversation are the reply buttons. Nothing is picked for you, so who 
 |---|---|
 | **Internal note** | Only your team. For notes, findings and handovers. |
 | **Public note** | The client, in the client portal. No email is sent. |
-| **Email reply** | The people in its **To** line, by email - the contact and the ticket's watchers to start with - and it shows in the portal. Only there when mail is set up and the contact has an email address. |
+| **Email reply** | The people in its **To** line, by email - the contact and the ticket's CCs to start with - and it shows in the portal. Only there when mail is set up and the contact has an email address. |
 | **Text reply** | The contact, by text to their mobile, and it shows in the portal. Only there when [text messaging](/admin/text-messaging) is set up and the contact has a mobile number - or someone who isn't a contact is texting on the ticket. |
 
 Pick one and the reply box opens, with a line saying exactly who will see it. An email reply carries the conversation so far, as short excerpts, and a link to the ticket that opens without signing in - see [The ticket link in emails](/portal/tickets#ticket-link).
@@ -78,7 +78,7 @@ On a billable ticket, a reply with no time asks first: **Send without time**, or
 
 What you type is kept as you write. Leave the page, close the browser or get signed out, and it's still in the reply box next time, with a note saying so - pick who it's for to carry on, or **discard it**. Sending it clears it, and one left untouched for a month goes.
 
-Once an email reply is sent, the message at the top says how many people it went to. If nobody got it - the ticket has no contact or watcher with an email address, or mail isn't set up - it says so, and the reply is kept as a public note.
+Once an email reply is sent, the message at the top says how many people it went to. If nobody got it - the ticket has no contact or CC with an email address, or mail isn't set up - it says so, and the reply is kept as a public note.
 
 ### When the time was worked {#work-times}
 
@@ -115,12 +115,12 @@ When the phone rings and you don't know yet whether it needs a ticket, open the 
 
 ### Who an email reply goes to {#email-to}
 
-**Email reply** adds a **To** line above the reply. It starts with the contact, the watchers, and anyone at the client who asked for every update on their company's tickets.
+**Email reply** adds a **To** line above the reply. It starts with the contact, the CCs, and anyone at the client who asked for every update on their company's tickets.
 
 - Click the line to add the technician the ticket is assigned to or another of the client's contacts, or type an email address and press <kbd>Enter</kbd>.
 - Click **×** on anyone who shouldn't get this reply.
 - Everyone in To gets the email - one email, to the contact, with everyone else copied in (Cc), so they see who else has it and a reply to all reaches everyone. If your admin has switched that off, each gets an email of their own, told why they're getting it.
-- What you change is kept for the ticket, so its next email reply starts with the same people. Taking a watcher out of To doesn't stop them watching - they still get the ticket's other emails.
+- What you change is kept for the ticket, so its next email reply starts with the same people. Taking a CC out of To doesn't take them off the ticket - they still get its other emails.
 - When the client replies, the people in To who weren't on their reply get it too - see [Replies by email](#replies-by-email).
 
 A reply won't send with nobody in To, or with something in it that isn't an email address - pick **Public note** to post it without an email. A reply sent to several tickets at once with [Reply or add a note](/service-desk/tickets#bulk-reply) still goes to each one's contact and watchers.
@@ -129,9 +129,9 @@ A reply won't send with nobody in To, or with something in it that isn't an emai
 
 Every email about a ticket - your replies, and the ones ITFlow sends as it moves along - has the same subject: its number in brackets, then its subject, like `[TCK-123] Printer offline`. The client's mail program keeps them together as one conversation. When the client replies, it goes on the ticket - even with a changed subject, as the reply says which of the ticket's emails it answers.
 
-- The people in its To line who weren't on the client's reply get it by email too, with its files, so the watchers hear what the client said as they hear your replies. So does a reply in the client portal or by text. By email, it has to be a reply to one of the ticket's emails - one that only has the number in its subject isn't passed on, as anyone can type a number. Your admin can switch this off.
-- Anyone else the client wrote to or copied in on their reply becomes a watcher, and the ticket's history says so. Your own team and addresses at your own domain never do.
-- A watcher's reply is the client's reply too, named by who sent it, and goes on to the contact the same way.
+- The people in its To line who weren't on the client's reply get it by email too, with its files, so the CCs hear what the client said as they hear your replies. So does a reply in the client portal or by text. By email, it has to be a reply to one of the ticket's emails - one that only has the number in its subject isn't passed on, as anyone can type a number. Your admin can switch this off.
+- Anyone else the client wrote to or copied in on their reply becomes a CC, and the ticket's history says so. Your own team and addresses at your own domain never do.
+- A CC's reply is the client's reply too, named by who sent it, and goes on to the contact the same way.
 - What isn't the client talking shows as an internal note, and doesn't reopen the ticket: an out-of-office reply, a bounce saying an email couldn't reach someone, and a reply after the ticket was closed.
 
 How the support mailbox sorts what comes in is in [Mail](/admin/mail#receiving).
@@ -221,15 +221,15 @@ The ticket can't be resolved until its tasks are done.
 
 The **Linked** card shows what the ticket is about and who's on it:
 
-![The Linked card: assets, the vendor with their ticket number and support details, the project, services and watchers](sd-ticket-linked.webp "Linked: the asset, the vendor's case, the project, the services it affects and the watchers")
+![The Linked card: assets, the vendor with their ticket number and support details, the project, services and CCs](sd-ticket-linked.webp "Linked: the asset, the vendor's case, the project, the services it affects and the watchers")
 
 - **Assets** - the devices the ticket is about.
 - **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email and site, each with a copy button.
 - **Project** - the project it's part of, with its progress.
 - **Services** - the client services it affects, directly or through its asset.
-- **Watchers** - extra people copied in on every email about the ticket, such as the client's IT contact. People the client emails or copies in on the ticket are added as watchers for you.
+- **CC** - extra people copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client emails or copies in on the ticket are added for you.
 
-Use the **+** on the card to **Change assets**, **Change vendor**, **Change project**, **Link a service** or **Add Watcher**.
+Use the **+** on the card to **Change assets**, **Change vendor**, **Change project**, **Link a service** or **Add CC**.
 
 ## Fill-ins
 
@@ -245,7 +245,7 @@ Click **Scheduled** in the Details card, pick the **Date and time**, **How long*
 
 If you've set **My time zone** in [your preferences](/getting-started/account#preferences), the time you pick, and the booking on the ticket, are on your own clock - ITFlow keeps it in the company's time for the client and everyone else.
 
-The contact, the watchers and the assigned technician are emailed the start and end, with a calendar invite, and the ticket shows on the [calendar](/service-desk/calendar) for that long. Changing or cancelling it tells them the same way. A contact who agreed to texts is texted the time too, and reminded before it - see [Texts to clients](/admin/text-messaging#texts-to-clients).
+The contact, the CCs and the assigned technician are emailed the start and end, with a calendar invite, and the ticket shows on the [calendar](/service-desk/calendar) for that long. Changing or cancelling it tells them the same way. A contact who agreed to texts is texted the time too, and reminded before it - see [Texts to clients](/admin/text-messaging#texts-to-clients).
 
 ## Get help from another technician {#helpers}
 
@@ -277,7 +277,7 @@ Click **Close** to close it straight away. Closing is final: a closed ticket can
 
 For a client who hasn't replied after several tries, use the arrow beside **Resolve** and pick **Resolve - No Response**. The window has your admin's message for this, filled in for the ticket - change it if you like, then click **Send and resolve**.
 
-- The message goes on the ticket as a public note, and to the contact and watchers in place of the usual "resolved" email, when client emails are on.
+- The message goes on the ticket as a public note, and to the contact and CCs in place of the usual "resolved" email, when client emails are on.
 - The ticket is resolved, and closes on its own as usual - without asking the client how you did.
 - If they reply before it closes, it reopens like any resolved ticket.
 
@@ -311,7 +311,7 @@ The [tickets list](/service-desk/tickets) shows a link and a count on related ti
 ## Merge, move and delete
 
 - **Merge into Another Ticket** - when two tickets are about the same thing. Pick the ticket to keep and give a reason; this ticket is closed and can move its replies across, with their attachments.
-- **Move to Another Client** - for a ticket raised under the wrong client. Watchers who aren't on your team or contacts at the new client come off it, and its [To line](#email-to) starts again. The links to the ticket, and to its task approvals, already emailed to the old client stop working - the new client gets a working link with the next email.
+- **Move to Another Client** - for a ticket raised under the wrong client. CCs who aren't on your team or contacts at the new client come off it, and its [To line](#email-to) starts again. The links to the ticket, and to its task approvals, already emailed to the old client stop working - the new client gets a working link with the next email.
 - **Delete Ticket** - only for tickets raised by mistake. Normally resolve or close them instead.
 
 ## Billing a ticket
