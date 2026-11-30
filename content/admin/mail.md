@@ -43,7 +43,9 @@ Saved passwords and secrets are never shown again. Leave a field empty to keep w
 
 Under **Read mail from**, pick an IMAP server, Google Workspace or Microsoft 365, and the mailbox to read - usually your support address. Then switch on **Turn emails into tickets** in [ticket settings](/admin/tickets#email-to-ticket).
 
-Every minute, the Ticket Email Parser job reads the mailbox: a new email becomes a ticket, and a reply goes onto its ticket, found by the ticket number in its subject.
+Every minute, the Ticket Email Parser job reads the mailbox: a new email becomes a ticket, and a reply goes onto its ticket. Every email ITFlow sends about a ticket carries headers naming the emails before it, and a reply names them back, so the reply is found by those first - even when its subject was changed, or it's a reply to all on the client's first email, sent before anyone had the ticket's number. Otherwise it's found by the ticket number in its subject, like `[TCK-123]` - with the prefix that ticket was given, so changing the prefix doesn't lose older tickets.
+
+The same email landing in the mailbox twice - sent to two of your addresses that both go to it - makes one ticket. The second copy is moved to the **ITFlow** folder.
 
 It takes unread email, and email someone opened in the hour before it got to it - Outlook marks an email read as soon as it shows it. Email read before that - what was already in the mailbox when you connected it, say - is left where it is. What it takes is moved to the mailbox's **ITFlow** folder.
 
@@ -53,10 +55,12 @@ Emails about a ticket start with **##- Please type your reply above this line -#
 
 Who a reply is from decides what it does:
 
-- **The client's contact** - a client reply, which reopens the ticket.
+- **The client's contact** - a client reply, which reopens the ticket. When it answers one of the ticket's emails, it's passed on to the people following the ticket who weren't on it (see [Emails about a ticket](/admin/tickets#emails-about-a-ticket)).
 - **A watcher** - an internal note, and the ticket reopens.
 - **One of your agents** - their own internal note. The ticket stays as it is.
 - **Anyone else** - an internal note marked as from someone who isn't a contact, watcher or agent. The ticket stays as it is, and the email's attachments aren't added - they stay with the email in the mailbox's **ITFlow** folder. Anyone can put a ticket's number in a subject, so a stranger can't reopen your tickets or add files to them.
+
+Anyone else in **To** or **Cc** on the email that raises a ticket, or on a reply from the client or a watcher, becomes one of its watchers - so the rest of the conversation reaches them as it would by email. Never ITFlow's own addresses, other addresses at your own domain, or your agents.
 
 ## From addresses
 

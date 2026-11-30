@@ -12,6 +12,7 @@ access: Admins
 ![Ticket settings](adm-ticket-settings.webp "Ticket settings: numbering, email to ticket, who hears about new tickets, billing and closing")
 
 - **Numbering** - the **Prefix**, such as `TCK-`, and the **Next number**.
+- **Emails about a ticket** - see [below](#emails-about-a-ticket).
 - **New tickets** - **Email new tickets to** a team mailbox or list, so someone always sees them come in. It can't be the mailbox ITFlow reads tickets from - each notice would come back as an email and raise another ticket. **Triage new tickets with AI** gives tickets from email, the portal and the API a category and priority as they arrive - see [AI](/admin/ai).
 - **Assigning** - **Assign an unassigned ticket to the first agent to reply**: on, a technician who replies to a ticket nobody has - with a public note, an email reply or a text reply - is assigned it, just as **Assign to Me** would. An internal note doesn't assign it, and a ticket that's already assigned keeps its technician. Switch it off if, say, someone answers new tickets before handing them on.
 - **Time and billing** - **Start the timer on opening a ticket**, and whether **New tickets are billable**. How the time is billed is in [Invoices and billing](/admin/billing#billing-time).
@@ -32,7 +33,8 @@ To see what an email would become before anyone sends one, click **Try an Email*
 
 - email from one of ITFlow's own addresses is skipped - it's ITFlow's own email come back
 - an automatic reply is skipped
-- a ticket number in the subject - a reply on that ticket: the client's reply from its contact or another of the client's contacts, a technician's own note, a watcher's note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened, and the sender is told.
+- a reply to one of a ticket's emails, by its headers - a reply on that ticket, whatever its subject. An email typed in here has no headers, so this step only says so
+- a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact or another of the client's contacts, a technician's own note, a watcher's note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened, and the sender is told.
 - the same subject as an open ticket of theirs from the last week - a reply on that ticket
 - a contact's address - a new ticket for their client
 - an address at a client's domain - a new contact, and their ticket
@@ -41,6 +43,13 @@ To see what an email would become before anyone sends one, click **Try an Email*
 ![Trying an email](adm-ticket-mail-try.webp "Try an email: each step the mailbox takes, and where the email ends up")
 
 Nothing is made or sent - it uses your saved settings and the contacts, domains and tickets you have now.
+
+### Emails about a ticket {#emails-about-a-ticket}
+
+Every email to a client about a ticket has the same subject, from the first to the last: its number in brackets, then its subject - `[TCK-123] Printer offline`. Each carries the headers mail programs keep a conversation together by, so the client sees one conversation, and a reply finds its ticket by them even when its subject was changed.
+
+- **One email, with the watchers copied in** - on to start with: an email about a ticket goes to its contact, with the watchers and the colleagues who asked for every update copied in (Cc). Everyone sees who else has it, and a reply to all reaches them all. Off, each gets an email of their own, as before.
+- **Pass a client's reply on to the watchers** - on to start with: when the client replies by email, text or in the portal, the people an agent's reply would go to get it too, with its files - not whoever it was already to or copied to. By email, only a reply to one of the ticket's emails is passed on: anyone can put a ticket number in a subject, and a forged email would go on to them from your own mailbox.
 
 ### Text to ticket {#text-to-ticket}
 

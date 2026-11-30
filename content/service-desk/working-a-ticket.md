@@ -119,10 +119,20 @@ When the phone rings and you don't know yet whether it needs a ticket, open the 
 
 - Click the line to add the technician the ticket is assigned to or another of the client's contacts, or type an email address and press <kbd>Enter</kbd>.
 - Click **×** on anyone who shouldn't get this reply.
-- Everyone in To gets the email, each told why they're getting it.
+- Everyone in To gets the email - one email, to the contact, with everyone else copied in (Cc), so they see who else has it and a reply to all reaches everyone. If your admin has switched that off, each gets an email of their own, told why they're getting it.
 - What you change is kept for the ticket, so its next email reply starts with the same people. Taking a watcher out of To doesn't stop them watching - they still get the ticket's other emails.
+- When the client replies, the people in To who weren't on their reply get it too - see [Replies by email](#replies-by-email).
 
 A reply won't send with nobody in To, or with something in it that isn't an email address - pick **Public note** to post it without an email. A reply sent to several tickets at once with [Reply or add a note](/service-desk/tickets#bulk-reply) still goes to each one's contact and watchers.
+
+### Replies by email {#replies-by-email}
+
+Every email about a ticket - your replies, and the ones ITFlow sends as it moves along - has the same subject: its number in brackets, then its subject, like `[TCK-123] Printer offline`. The client's mail program keeps them together as one conversation. When the client replies, it goes on the ticket - even with a changed subject, as the reply says which of the ticket's emails it answers.
+
+- The people in its To line who weren't on the client's reply get it by email too, with its files, so the watchers hear what the client said as they hear your replies. So does a reply in the client portal or by text. By email, it has to be a reply to one of the ticket's emails - one that only has the number in its subject isn't passed on, as anyone can type a number. Your admin can switch this off.
+- Anyone else the client wrote to or copied in on their reply becomes a watcher, and the ticket's history says so. Your own team and addresses at your own domain never do.
+
+How the support mailbox sorts what comes in is in [Mail](/admin/mail#receiving).
 
 ### Mention someone on your team {#mention}
 
@@ -215,7 +225,7 @@ The **Linked** card shows what the ticket is about and who's on it:
 - **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email and site, each with a copy button.
 - **Project** - the project it's part of, with its progress.
 - **Services** - the client services it affects, directly or through its asset.
-- **Watchers** - extra people copied on every emailed reply, such as the client's IT contact.
+- **Watchers** - extra people copied in on every email about the ticket, such as the client's IT contact. People the client emails or copies in on the ticket are added as watchers for you.
 
 Use the **+** on the card to **Change assets**, **Change vendor**, **Change project**, **Link a service** or **Add Watcher**.
 
