@@ -22,7 +22,7 @@ For a server, type the **Server**, **Port** and **Encryption** (STARTTLS, usuall
 
 For Google or Microsoft, register an app with them and put its details under **The app** - **Client ID**, **Client secret** and, for Microsoft, **Tenant ID** - then connect the mailbox. The page gives you the **Redirect address** to paste into the app registration. Sending and receiving share the same app.
 
-Under **Pace**, **Emails a minute** is the most ITFlow sends in a minute - 30 to start, which is what Microsoft 365 takes from one mailbox. The rest wait their turn in the [mail queue](#the-mail-queue): ticket emails first, and email from the contacts or clients list ([Bulk actions](/clients/contacts#bulk-actions)) last. Raise it only if your mail host takes more - past its limit, a host turns email away.
+Under **Pace**, **Emails a minute** is the most ITFlow sends in a minute - 30 to start, which is what Microsoft 365 takes from one mailbox. The rest wait their turn in the [mail queue](#the-mail-queue): password links and invites first, as someone is waiting for them, and email from the contacts or clients list ([Bulk actions](/clients/contacts#bulk-actions)) last. Raise it only if your mail host takes more - past its limit, a host turns email away.
 
 ### Microsoft 365 through Microsoft Graph {#microsoft-graph}
 
@@ -112,13 +112,13 @@ Everything ITFlow sends goes through **Admin > Mail Queue**. The Mail Queue job 
 
 The tabs are **Waiting**, **Sending**, **Retrying**, **Failed**, **Sent** and **Cancelled**. A failed email is tried again over about eight hours - 5 minutes later, then 10, 20, 40 and on to 4 hours apart - before it's marked **Failed**. Its row says why. That includes a domain with no mail server: it's looked up again on each try, as a lookup can fail for a moment.
 
-- An address the mail server turns away for good - one that doesn't exist - isn't tried again, and its contact shows [Email bounced](/clients/contacts#bounced). When it's someone copied in, the email still goes to everyone else, once, and its row names who was turned away.
-- When the mail server turns two emails in a row away for now - past its limit, say - the rest wait for the next minute rather than use up their tries.
+- An address the mail server says doesn't exist isn't tried again, and its contact shows [Email bounced](/clients/contacts#bounced). Turned away for any other reason - the server's own rules, a full mailbox - an email is tried again. When it's someone copied in who's turned away, the email still goes to everyone else, once, and its row names who was turned away.
+- When the mail server turns two emails in a row away - past its limit, say, or a relay that won't send for ITFlow - the rest wait for the next minute rather than use up their tries, and admins are told.
 - When ITFlow can't reach the mail server or sign in to it, nothing is tried: email waits as it is and goes once the server takes it. The Mail Queue job says why in **Maintenance > Cron**.
 
 Admins get a notice when an email is given up on, an address is turned away for good, or the mail server can't be reached - once an hour at most.
 
-Tick emails to **Retry Now**, **Cancel** or **Delete** them. Sent, failed and cancelled email is kept for 90 days.
+An email whose last try was more than a day ago isn't picked up again by itself - **Retry Now** sends it. Tick emails to **Retry Now**, **Cancel** or **Delete** them. Sent, failed and cancelled email is kept for 90 days.
 
 Click an email to see it as it went. A sent email keeps what it said, its attachments and its calendar file. One with a link or code that opens something - a shared login and its code, a client portal or agent invite, a password link, a contract to sign or a task to approve - is cleared once it's sent, so the link isn't kept where others can see it, and a day after it was queued if it failed or was cancelled. One cleared like that can't be retried: send a new one from where it came from.
 
