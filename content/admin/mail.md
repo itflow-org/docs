@@ -22,6 +22,8 @@ For a server, type the **Server**, **Port** and **Encryption** (STARTTLS, usuall
 
 For Google or Microsoft, register an app with them and put its details under **The app** - **Client ID**, **Client secret** and, for Microsoft, **Tenant ID** - then connect the mailbox. The page gives you the **Redirect address** to paste into the app registration. Sending and receiving share the same app.
 
+Under **Pace**, **Emails a minute** is the most ITFlow sends in a minute - 30 to start, which is what Microsoft 365 takes from one mailbox. The rest wait their turn in the [mail queue](#the-mail-queue): ticket emails first, and email from the contacts or clients list ([Bulk actions](/clients/contacts#bulk-actions)) last. Raise it only if your mail host takes more - past its limit, a host turns email away.
+
 ### Microsoft 365 through Microsoft Graph {#microsoft-graph}
 
 Microsoft 365 can send email and read your support mailbox through Microsoft Graph instead of SMTP and IMAP. The mailbox then doesn't need SMTP AUTH, which Microsoft switches off by default.
@@ -89,11 +91,19 @@ The address and name each kind of email comes from - **System emails** (alerts, 
 
 ## The mail queue
 
-Everything ITFlow sends goes through **Admin > Mail Queue**. The Mail Queue job sends what's waiting every minute.
+Everything ITFlow sends goes through **Admin > Mail Queue**. The Mail Queue job sends what's waiting every minute, up to the [pace](#sending) set for sending, over one connection to the mail server.
 
 ![The mail queue](adm-mail-queue.webp "The mail queue: what's been sent, what's waiting and what failed")
 
-The tabs are **Waiting**, **Sending**, **Retrying**, **Failed**, **Sent** and **Cancelled**. A failed email is tried again a few times before it's marked **Failed** - its row says why, such as an address that doesn't exist. That includes a domain with no mail server: it's looked up again on each try, as a lookup can fail for a moment. Tick emails to **Retry Now**, **Cancel** or **Delete** them. Sent, failed and cancelled email is kept for 90 days.
+The tabs are **Waiting**, **Sending**, **Retrying**, **Failed**, **Sent** and **Cancelled**. A failed email is tried again over about eight hours - 5 minutes later, then 10, 20, 40 and on to 4 hours apart - before it's marked **Failed**. Its row says why. That includes a domain with no mail server: it's looked up again on each try, as a lookup can fail for a moment.
+
+- An address the mail server turns away for good - one that doesn't exist - isn't tried again, and its contact shows [Email bounced](/clients/contacts#bounced). When it's someone copied in, the email still goes to everyone else, once, and its row names who was turned away.
+- When the mail server turns two emails in a row away for now - past its limit, say - the rest wait for the next minute rather than use up their tries.
+- When ITFlow can't reach the mail server or sign in to it, nothing is tried: email waits as it is and goes once the server takes it. The Mail Queue job says why in **Maintenance > Cron**.
+
+Admins get a notice when an email is given up on, an address is turned away for good, or the mail server can't be reached - once an hour at most.
+
+Tick emails to **Retry Now**, **Cancel** or **Delete** them. Sent, failed and cancelled email is kept for 90 days.
 
 Click an email to see it as it went. A sent email keeps what it said, its attachments and its calendar file. One with a link or code that opens something - a shared login and its code, a client portal or agent invite, a password link, a contract to sign or a task to approve - is cleared once it's sent, so the link isn't kept where others can see it, and a day after it was queued if it failed or was cancelled. One cleared like that can't be retried: send a new one from where it came from.
 
