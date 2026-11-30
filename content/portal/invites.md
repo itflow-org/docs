@@ -25,6 +25,8 @@ Each gets an email from you with a link to join. The link works once, for 7 days
 
 The link opens a page in the portal's look. They put in their name, **Job title**, **Phone** and a password - or, when an [identity provider](/admin/identity-providers) signs in their address, choose that account instead - and click **Join**.
 
+There's no password to choose when their email domain signs in some other way. Where an IMAP provider checks passwords, they sign in with their email password. Where a provider is [required](/admin/identity-providers#required), they sign in with its button.
+
 ![Joining from an invite](portal-join.webp "Joining: their name, job title, phone and a password")
 
 They're a contact from then on, with the roles you gave them, and signed in straight away. You're notified in ITFlow, and the contact's page says whose invite they joined from.

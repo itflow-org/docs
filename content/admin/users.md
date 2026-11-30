@@ -138,7 +138,7 @@ From a row's menu:
 
 - **Open Contact** goes to their contact page, and **View the Portal as Them** opens the portal as they see it, read only.
 - **Audit Log** shows their sign-ins and what they did.
-- **Email a Password Link** sends them a link to choose a new password, good for an hour. Their password stays as it is until they use it. For someone who has never signed in, **Send the Invite Again** sends their invite.
+- **Email a Password Link** sends them a link to choose a new password, good for an hour. Their password stays as it is until they use it. For someone who has never signed in, **Send the Invite Again** sends their invite. No link goes to someone whose password isn't kept in ITFlow - their mail server checks it, or an [identity provider](/admin/identity-providers#required) is required for their domain - and you're told how they sign in instead.
 - **Turn Off Two-step Sign-in** is for a lost or replaced phone. They sign in with their password alone until they set it up again, and are emailed that it was turned off. Their passkeys are removed too.
 - **Forget Remembered Browsers** makes every browser ask for their code again.
 - **Turn Off Portal Access** signs them out on their next click, and they can't sign in. Their contact stays as it is.
