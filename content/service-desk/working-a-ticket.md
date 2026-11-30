@@ -20,9 +20,25 @@ On the right is the one action for where the ticket is:
 - **Reopen** and **Close** once it's resolved.
 - **Invoice** once a billable ticket is done.
 
-The **⋮** menu has the rest: **Log a Trip**, **Merge into Another Ticket**, **[Link related tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
+The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Log a Trip**, **Merge into Another Ticket**, **[Link related tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
 
 ![The ticket's menu](sd-ticket-menu.webp "The ticket's ⋮ menu")
+
+## Print a work order {#work-order}
+
+**Print Work Order** in the **⋮** menu - or your browser's own print - prints the ticket as a work order to take on site or hand to the client, not the page as it looks on screen:
+
+- your company's name and address, the ticket number and when it was opened
+- who it's for and how to reach them, the site with its access notes, and the job's status, priority, category, who it's assigned to and when it's booked
+- its assets, with their model, serial number and IP address
+- the description, and the [fill-ins](#fill-ins) the client can see
+- the tasks, as boxes to tick
+- the replies the client saw, oldest first
+- a sign-off: the date, arrival and departure times, lines for the work done, and signatures for the technician and the client
+
+![A printed work order](sd-work-order.webp "A work order: who and where, the job, its assets, tasks to tick and the conversation, ending with a sign-off")
+
+Internal notes and fill-ins for your team only never print, so a work order is safe to leave with the client.
 
 ## Details
 

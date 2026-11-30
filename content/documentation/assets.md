@@ -93,6 +93,7 @@ Along the top are the asset's photo or type icon, name, status, type, model and 
 - **New** - a ticket, recurring ticket, credential, interface, license, document, file or note for it
 - **Link** - link a service, file or other record that already exists
 - **Copy Details** - copies what a vendor's support case asks for as text, ready to paste: make and model, serial number, operating system, its details, IP and MAC address, warranty, when it was bought and installed, the site's address and its rack position. It's in the asset's quick look too.
+- **Print** (the printer) - prints a [spec sheet](#spec-sheet)
 - **Edit**, and **⋮** for **Copy** and **Archive**
 
 The cards show its **Network** details, its **Hardware** - model, serial, operating system or firmware, its details, warranty, when it was bought and installed, the vendor and order reference - and **Where & who**: its location, rack position and who has it. In a [rack holder](/documentation/racks#holders) it shows its slot and the holder; a holder that's an asset, such as a [multi-node server's chassis](/documentation/racks#chassis), has **Devices in it** too. **Quick notes** save as you click away.
@@ -108,6 +109,14 @@ A server or NAS lists the virtual machines that run on it, under **Runs**, and a
 ![A UPS's page, with its capacity, runtime and the battery due for replacing in 24 days](doc-asset-ups.webp "A UPS: its capacity, output, runtime and outlets, and when the battery went in and is due out")
 
 The tabs list its **Interfaces**, **Credentials**, **Tickets**, **Recurring** tickets, **Licenses**, **Documents**, **Files**, **Services**, **Notes** and **History**.
+
+### Print a spec sheet {#spec-sheet}
+
+The printer button beside **Copy Details** - or your browser's own print - prints the asset as a one-page spec sheet, not the page as it looks on screen: its hardware, network, where it is and who has it, its interfaces, the devices in it, its licenses and services and its quick notes. Tape it inside the rack or keep it with the device.
+
+![A printed spec sheet](doc-asset-spec-sheet.webp "A firewall's spec sheet, with the QR code that opens it in ITFlow")
+
+The QR code in the corner opens the asset in ITFlow - scanning it still needs signing in. Credentials and license keys never print.
 
 ## Network interfaces
 
