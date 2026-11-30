@@ -131,6 +131,8 @@ Every email about a ticket - your replies, and the ones ITFlow sends as it moves
 
 - The people in its To line who weren't on the client's reply get it by email too, with its files, so the watchers hear what the client said as they hear your replies. So does a reply in the client portal or by text. By email, it has to be a reply to one of the ticket's emails - one that only has the number in its subject isn't passed on, as anyone can type a number. Your admin can switch this off.
 - Anyone else the client wrote to or copied in on their reply becomes a watcher, and the ticket's history says so. Your own team and addresses at your own domain never do.
+- A watcher's reply is the client's reply too, named by who sent it, and goes on to the contact the same way.
+- What isn't the client talking shows as an internal note, and doesn't reopen the ticket: an out-of-office reply, a bounce saying an email couldn't reach someone, and a reply after the ticket was closed.
 
 How the support mailbox sorts what comes in is in [Mail](/admin/mail#receiving).
 

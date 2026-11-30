@@ -25,17 +25,18 @@ access: Admins
 
 Switch on **Turn emails into tickets**, and an email to your support mailbox becomes a ticket, and a reply goes onto its ticket. The mailbox is set up in [Mail](/admin/mail#receiving).
 
-Email from someone who isn't a contact, at a domain no client has, is left in the mailbox, flagged and unread - unless you switch on **From unknown senders too**.
+Email from someone who isn't a contact, at a domain no client has, is left in the mailbox, flagged and unread - unless you switch on **From unknown senders too**. Bounces, out-of-office replies and email from systems and lists are handled as [Mail](/admin/mail#automatic-email) says, whichever it is.
 
 #### Try an email {#try-an-email}
 
 To see what an email would become before anyone sends one, click **Try an Email**. Type who it's **From** and its **Subject** - a reply to one of your emails has the ticket number in brackets, like `[TCK-123]` - and switch on **It's an automatic reply** for an out-of-office answer. **Try It** goes through what the mailbox asks, in order, and says where it ends up:
 
 - email from one of ITFlow's own addresses is skipped - it's ITFlow's own email come back
-- an automatic reply is skipped
+- a bounce from a mail server - such as `MAILER-DAEMON@` - is read as one: never a ticket, whatever the settings
+- an automatic reply is a note on the ticket it answers, or set aside when it answers none
 - a reply to one of a ticket's emails, by its headers - a reply on that ticket, whatever its subject. An email typed in here has no headers, so this step only says so
-- a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact or another of the client's contacts, a technician's own note, a watcher's note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened, and the sender is told.
-- the same subject as an open ticket of theirs from the last week - a reply on that ticket
+- a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact, another of the client's contacts or a watcher, a technician's own note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened - the email is kept on it as a note, and a contact or watcher is told.
+- the same subject as an open ticket of theirs from the last week - a reply on that ticket from its contact or a watcher, and from anyone else at the client a ticket of its own, linked to it as related
 - a contact's address - a new ticket for their client
 - an address at a client's domain - a new contact, and their ticket
 - anyone else - a ticket with no client, when unknown senders are let in, or left in the mailbox

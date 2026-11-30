@@ -70,7 +70,7 @@ Click a contact's name to open their page.
 
 ### Email bounced {#bounced}
 
-When an email to a contact bounces back to your ticket mailbox, every contact with that address shows **Email bounced** - on the contacts list, their page and their quick look. Point at it to see when, and what the mail server said: the mailbox doesn't exist any more, say, or it's full. It goes when an email comes in from the address, when you change the address, or with **Clear** on their page once it's been fixed at their end.
+When an email to a contact bounces back to your ticket mailbox, every contact with that address shows **Email bounced** - on the contacts list, their page and their quick look - and the ticket the email was about gets a note saying so. Point at it to see when, and what the mail server said: the mailbox doesn't exist any more, say, or it's full. It goes when an email comes in from the address, when you change the address, or with **Clear** on their page once it's been fixed at their end.
 
 ## Archive a contact
 

@@ -55,10 +55,21 @@ Emails about a ticket start with **##- Please type your reply above this line -#
 
 Who a reply is from decides what it does:
 
-- **The client's contact** - a client reply, which reopens the ticket. When it answers one of the ticket's emails, it's passed on to the people following the ticket who weren't on it (see [Emails about a ticket](/admin/tickets#emails-about-a-ticket)).
-- **A watcher** - an internal note, and the ticket reopens.
+- **The client's contact, another of the client's contacts, or a watcher** - a client reply, which reopens the ticket. A watcher's reply is named on the ticket by the name and address it came from. So is a reply from the person whose email raised a ticket with no client - they're its watcher. When it answers one of the ticket's emails, it's passed on to the people following the ticket who weren't on it (see [Emails about a ticket](/admin/tickets#emails-about-a-ticket)).
 - **One of your agents** - their own internal note. The ticket stays as it is.
 - **Anyone else** - an internal note marked as from someone who isn't a contact, watcher or agent. The ticket stays as it is, and the email's attachments aren't added - they stay with the email in the mailbox's **ITFlow** folder. Anyone can put a ticket's number in a subject, so a stranger can't reopen your tickets or add files to them.
+
+A reply to a **closed** ticket is kept on it as an internal note, and agents get a notice - the ticket isn't reopened. A contact or watcher is emailed that it's closed and how to raise a new ticket. Anyone else isn't told anything.
+
+An email from someone at a client, with almost the same subject as an open ticket of the client's from the last week, is a reply on that ticket when it's from its contact or a watcher. From anyone else, it's a ticket of its own, linked to the other as [related](/service-desk/working-a-ticket#related) - two people with "Printer not working" in a week may not mean the same printer.
+
+### Email no one wrote {#automatic-email}
+
+- **A bounce** - a mail server saying an email couldn't be delivered - is read whatever your settings. The contacts it failed for are marked [Email bounced](/clients/contacts#bounced), the ticket the email was about gets a note saying who it couldn't reach and what their mail server said, and agents get a notice. It never makes a ticket. A notice that an email is only delayed is set aside.
+- **An out-of-office reply** goes on the ticket it answers as an internal note, to read. It doesn't reopen the ticket, and agents don't get a notice. One that answers no ticket is set aside.
+- **Email from a system, a mailing list or a newsletter** still makes a ticket, so alerts you have emailed in keep working - but it's never answered, so no "we have your email" goes back to it.
+
+ITFlow's own automatic emails - "we have your email", "that ticket is closed", a client's reply passed on - say they're automatic, so out-of-office replies don't answer them, and no one address gets more than five of them an hour. Two systems can't keep answering each other.
 
 Anyone else in **To** or **Cc** on the email that raises a ticket, or on a reply from the client or a watcher, becomes one of its watchers - so the rest of the conversation reaches them as it would by email. Never ITFlow's own addresses, other addresses at your own domain, or your agents.
 
