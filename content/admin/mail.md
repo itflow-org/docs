@@ -58,10 +58,12 @@ Emails about a ticket start with **##- Please type your reply above this line -#
 Who a reply is from decides what it does:
 
 - **The client's contact, another of the client's contacts, or a CC** - a client reply, which reopens the ticket. A CC's reply is named on the ticket by the name and address it came from. So is a reply from the person whose email raised a ticket with no client - they're its CC. When it answers one of the ticket's emails, it's passed on to the people following the ticket who weren't on it (see [Emails about a ticket](/admin/tickets#emails-about-a-ticket)).
-- **One of your agents** - their own internal note. The ticket stays as it is.
-- **Anyone else** - an internal note marked as from someone who isn't a contact, CC or agent. The ticket stays as it is, and the email's attachments aren't added - they stay with the email in the mailbox's **ITFlow** folder. Anyone can put a ticket's number in a subject, so a stranger can't reopen your tickets or add files to them.
+- **One of your agents** - their own internal note. The ticket stays as it is. When it went to the client too - they answered the client's email from their own mailbox with reply to all, the support address copied in - it's their reply instead: the client has it, so it shows as emailed to them and counts as the first response, and the ticket becomes theirs when nobody has it. Nothing more is sent.
+- **Anyone else, or no sender address at all** - an internal note marked as from someone who isn't a contact, CC or agent. The ticket stays as it is, and the email's attachments aren't added - they stay with the email in the mailbox's **ITFlow** folder. Anyone can put a ticket's number in a subject, so a stranger can't reopen your tickets or add files to them.
 
-A reply to a **closed** ticket is kept on it as an internal note, and agents get a notice - the ticket isn't reopened. A contact or CC is emailed that it's closed and how to raise a new ticket. Anyone else isn't told anything.
+A reply to a **closed** ticket is kept on it as an internal note, and the agent it was assigned to gets a notice - the admins, when nobody had it. The ticket isn't reopened. A contact or CC is emailed that it's closed and how to raise a new ticket. Anyone else isn't told anything.
+
+A client's reply on a ticket nobody is assigned goes to the new-ticket address in [ticket settings](/admin/tickets) - or to the admins in the bell, when there isn't one - so someone sees it.
 
 An email from someone at a client, with almost the same subject as an open ticket of the client's from the last week, is a reply on that ticket when it's from its contact or a CC. From anyone else, it's a ticket of its own, linked to the other as [related](/service-desk/working-a-ticket#related) - two people with "Printer not working" in a week may not mean the same printer.
 
@@ -75,18 +77,30 @@ The From line of an email can say anyone. Most mail servers check who really sen
 A failed email is treated as from a stranger, whoever it says it's from:
 
 - A reply on a ticket is kept as an internal note saying which check failed. It doesn't reopen the ticket, add anyone it copied in, or go on to anyone - and an email that says it's from one of your agents isn't taken as their note.
-- A new email still makes a ticket, so nothing is lost, with an internal note saying so first. Nobody it copied in is added, and it gets no "we have your email".
-- It never makes a new contact at a client's domain.
+- A new email still makes a ticket, so nothing is lost, with an internal note saying so first. Nobody it copied in is added, it gets no "we have your email", and the client's contacts who hear about new tickets aren't emailed it.
+- It never makes a new contact at a client's domain, and it doesn't clear an address's [Email bounced](/clients/contacts#bounced).
 
 A domain that asks for nothing (DMARC `p=none`) is taken as before - many such domains' own email fails these checks. So is an email your mail server vouched for anyway (ARC, or Microsoft 365's composite authentication), and one with no Authentication-Results at all.
 
 ### Email no one wrote {#automatic-email}
 
-- **A bounce** - a mail server saying an email couldn't be delivered - is read whatever your settings. The contacts it failed for are marked [Email bounced](/clients/contacts#bounced), the ticket the email was about gets a note saying who it couldn't reach and what their mail server said, and agents get a notice. It never makes a ticket. A notice that an email is only delayed is set aside.
+- **A bounce** - a mail server saying an email couldn't be delivered - is read whatever your settings. The contacts it failed for are marked [Email bounced](/clients/contacts#bounced), the ticket the email was about gets a note saying who it couldn't reach and what their mail server said, and the agent it's assigned to gets a notice - the admins, when nobody has it or it's about no ticket. It never makes a ticket. A notice that an email is only delayed is set aside.
 - **An out-of-office reply** goes on the ticket it answers as an internal note, to read. It doesn't reopen the ticket, and agents don't get a notice. One that answers no ticket is set aside.
 - **Email from a system, a mailing list or a newsletter** still makes a ticket, so alerts you have emailed in keep working - but it's never answered, so no "we have your email" goes back to it.
 
 ITFlow's own automatic emails - "we have your email", "that ticket is closed", a client's reply passed on - say they're automatic, so out-of-office replies don't answer them, and no one address gets more than five of them an hour. Two systems can't keep answering each other.
+
+### Website forms and Reply-To {#reply-to}
+
+A contact form on a website sends its email from the website - `wordpress@`, a no-reply address - with the visitor in **Reply-To**. The visitor is the one answered, and becomes the ticket's CC, so your replies reach them. It's the ticket of the client whose domain the website is on, or a ticket with no client when unknown senders are let in. The website is never made a contact, and neither is the visitor: anyone can write any Reply-To.
+
+An email whose Reply-To is someone else at the domain it's from - an alert sent for someone, say - is taken as from them, and the ticket says which address sent it. Anyone else's email is from them, whatever its Reply-To says.
+
+### Contacts at more than one client {#contact-at-two-clients}
+
+An address can be a contact at more than one client - someone who works for two, or a shared mailbox. Their email goes to the client whose domain it's at, else the one they last raised a ticket at, and an internal note on the ticket names the others. If it's for one of those, use **Change Client** on the ticket.
+
+### People copied in, and files {#copied-in}
 
 Anyone else in **To** or **Cc** on the email that raises a ticket, or on a reply from the client or a CC that answers one of the ticket's emails, becomes one of its CCs - so the rest of the conversation reaches them as it would by email. A reply found only by the number in its subject adds nobody: anyone can put a ticket's number in a subject, and a From line can be made up. Never ITFlow's own addresses, other addresses at your own domain, or your agents.
 

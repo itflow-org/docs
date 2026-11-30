@@ -13,7 +13,7 @@ access: Admins
 
 - **Numbering** - the **Prefix**, such as `TCK-`, and the **Next number**.
 - **Emails about a ticket** - see [below](#emails-about-a-ticket).
-- **New tickets** - **Email new tickets to** a team mailbox or list, so someone always sees them come in. It can't be the mailbox ITFlow reads tickets from - each notice would come back as an email and raise another ticket. **Triage new tickets with AI** gives tickets from email, the portal and the API a category and priority as they arrive - see [AI](/admin/ai).
+- **New tickets** - **Email new tickets to** a team mailbox or list, so someone always sees them come in. It gets a client's reply on a ticket nobody is assigned too - with none set, the admins get those in the bell. It can't be the mailbox ITFlow reads tickets from - each notice would come back as an email and raise another ticket. **Triage new tickets with AI** gives tickets from email, the portal and the API a category and priority as they arrive - see [AI](/admin/ai).
 - **Assigning** - **Assign an unassigned ticket to the first agent to reply**: on, a technician who replies to a ticket nobody has - with a public note, an email reply or a text reply - is assigned it, just as **Assign to Me** would. An internal note doesn't assign it, and a ticket that's already assigned keeps its technician. Switch it off if, say, someone answers new tickets before handing them on.
 - **Time and billing** - **Start the timer on opening a ticket**, and whether **New tickets are billable**. How the time is billed is in [Invoices and billing](/admin/billing#billing-time).
 - **Quick tickets** - what a ticket raised with the **+** in the top bar starts with - see [Quick tickets](#quick-tickets) below.
@@ -25,7 +25,7 @@ access: Admins
 
 Switch on **Turn emails into tickets**, and an email to your support mailbox becomes a ticket, and a reply goes onto its ticket. The mailbox is set up in [Mail](/admin/mail#receiving).
 
-Email from someone who isn't a contact, at a domain no client has, is left in the mailbox, flagged and unread - unless you switch on **From unknown senders too**. Their "we have your email" goes without their own subject - "[TCK-123] We have your email" - as anyone can send an email that says it's from someone else, and the answer carried their words to that person. An email whose [sender checks](/admin/mail#sender-checks) failed gets no answer at all. Bounces, out-of-office replies and email from systems and lists are handled as [Mail](/admin/mail#automatic-email) says, whichever it is.
+Email from someone who isn't a contact, at a domain no client has, is left in the mailbox, flagged and unread - unless you switch on **From unknown senders too**. Their "we have your email" goes without their own subject or a link to the ticket - "[TCK-123] We have your email" - as anyone can send an email that says it's from someone else, and the answer carried their words to that person. A website form's visitor is answered, not the website - see [Website forms](/admin/mail#reply-to). An email with no sender address at all is a ticket with no client too, saying so, with nobody answered or copied in. An email whose [sender checks](/admin/mail#sender-checks) failed gets no answer at all. Bounces, out-of-office replies and email from systems and lists are handled as [Mail](/admin/mail#automatic-email) says, whichever it is.
 
 #### Try an email {#try-an-email}
 
@@ -37,7 +37,7 @@ To see what an email would become before anyone sends one, click **Try an Email*
 - a reply to one of a ticket's emails, by its headers - a reply on that ticket, whatever its subject. An email typed in here has no headers, so this step only says so
 - a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact, another of the client's contacts or a CC, a technician's own note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened - the email is kept on it as a note, and a contact or CC is told.
 - the same subject as an open ticket of theirs from the last week - a reply on that ticket from its contact or a CC, and from anyone else at the client a ticket of its own, linked to it as related
-- a contact's address - a new ticket for their client
+- a contact's address - a new ticket for their client; at more than one client, it says which it goes to and why
 - an address at a client's domain - a new contact, and their ticket
 - anyone else - a ticket with no client, when unknown senders are let in, or left in the mailbox
 

@@ -133,6 +133,7 @@ Every email about a ticket - your replies, and the ones ITFlow sends as it moves
 - Anyone else the client wrote to or copied in on their reply becomes a CC, and the ticket's history says so. Your own team and addresses at your own domain never do.
 - A CC's reply is the client's reply too, named by who sent it, and goes on to the contact the same way.
 - What isn't the client talking shows as an internal note, and doesn't reopen the ticket: an out-of-office reply, a bounce saying an email couldn't reach someone, and a reply after the ticket was closed.
+- Answered the client from your own mailbox? Reply to all with the support address copied in, and it's on the ticket as your reply, emailed to them - nothing more is sent.
 
 How the support mailbox sorts what comes in is in [Mail](/admin/mail#receiving).
 
