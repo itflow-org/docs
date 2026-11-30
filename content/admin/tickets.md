@@ -12,7 +12,7 @@ access: Admins
 ![Ticket settings](adm-ticket-settings.webp "Ticket settings: numbering, email to ticket, who hears about new tickets, billing and closing")
 
 - **Numbering** - the **Prefix**, such as `TCK-`, and the **Next number**.
-- **New tickets** - **Email new tickets to** a shared mailbox or list, so someone always sees them come in. **Triage new tickets with AI** gives tickets from email, the portal and the API a category and priority as they arrive - see [AI](/admin/ai).
+- **New tickets** - **Email new tickets to** a team mailbox or list, so someone always sees them come in. It can't be the mailbox ITFlow reads tickets from - each notice would come back as an email and raise another ticket. **Triage new tickets with AI** gives tickets from email, the portal and the API a category and priority as they arrive - see [AI](/admin/ai).
 - **Assigning** - **Assign an unassigned ticket to the first agent to reply**: on, a technician who replies to a ticket nobody has - with a public note, an email reply or a text reply - is assigned it, just as **Assign to Me** would. An internal note doesn't assign it, and a ticket that's already assigned keeps its technician. Switch it off if, say, someone answers new tickets before handing them on.
 - **Time and billing** - **Start the timer on opening a ticket**, and whether **New tickets are billable**. How the time is billed is in [Invoices and billing](/admin/billing#billing-time).
 - **Quick tickets** - what a ticket raised with the **+** in the top bar starts with - see [Quick tickets](#quick-tickets) below.
@@ -30,6 +30,7 @@ Email from someone who isn't a contact, at a domain no client has, is left in th
 
 To see what an email would become before anyone sends one, click **Try an Email**. Type who it's **From** and its **Subject** - a reply to one of your emails has the ticket number in brackets, like `[TCK-123]` - and switch on **It's an automatic reply** for an out-of-office answer. **Try It** goes through what the mailbox asks, in order, and says where it ends up:
 
+- email from one of ITFlow's own addresses is skipped - it's ITFlow's own email come back
 - an automatic reply is skipped
 - a ticket number in the subject - a reply on that ticket: the client's reply from its contact or another of the client's contacts, a technician's own note, a watcher's note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened, and the sender is told.
 - the same subject as an open ticket of theirs from the last week - a reply on that ticket

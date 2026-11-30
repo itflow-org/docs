@@ -45,6 +45,10 @@ Under **Read mail from**, pick an IMAP server, Google Workspace or Microsoft 365
 
 Every minute, the Ticket Email Parser job reads the mailbox: a new email becomes a ticket, and a reply goes onto its ticket, found by the ticket number in its subject.
 
+It takes unread email, and email someone opened in the hour before it got to it - Outlook marks an email read as soon as it shows it. Email read before that - what was already in the mailbox when you connected it, say - is left where it is. What it takes is moved to the mailbox's **ITFlow** folder.
+
+Email from ITFlow's own addresses - its [From addresses](#from-addresses) and the mailbox it reads - is ITFlow's own email come back, such as a copy sent to the support mailbox. It's moved to the **ITFlow** folder without a ticket, so it can't reopen a ticket or raise a new one. For the same reason ITFlow's own addresses are never made watchers - not even when a client CCs the support mailbox - and nothing about a ticket is emailed to them.
+
 Emails about a ticket start with **##- Please type your reply above this line -##**. A reply keeps what was written above that line, so the email it quotes doesn't land on the ticket again. Some mail programs put a reply under the email it quotes, and some people type below the line - what they wrote below the quote is kept instead, or as well. When nothing was written above the line and their words can't be told from the quote - typed into the middle of it - the whole email goes on the ticket, with a note saying so, rather than nothing.
 
 Who a reply is from decides what it does:
@@ -72,7 +76,7 @@ Everything ITFlow sends goes through **Admin > Mail Queue**. The Mail Queue job 
 
 ![The mail queue](adm-mail-queue.webp "The mail queue: what's been sent, what's waiting and what failed")
 
-The tabs are **Waiting**, **Sending**, **Retrying**, **Failed**, **Sent** and **Cancelled**. A failed email is tried again a few times before it's marked **Failed** - its row says why, such as an address that doesn't exist. Tick emails to **Retry Now**, **Cancel** or **Delete** them. Sent, failed and cancelled email is kept for 90 days.
+The tabs are **Waiting**, **Sending**, **Retrying**, **Failed**, **Sent** and **Cancelled**. A failed email is tried again a few times before it's marked **Failed** - its row says why, such as an address that doesn't exist. That includes a domain with no mail server: it's looked up again on each try, as a lookup can fail for a moment. Tick emails to **Retry Now**, **Cancel** or **Delete** them. Sent, failed and cancelled email is kept for 90 days.
 
 Click an email to see it as it went. A sent email keeps what it said, its attachments and its calendar file. One with a link or code that opens something - a shared login and its code, a client portal or agent invite, a password link, a contract to sign or a task to approve - is cleared once it's sent, so the link isn't kept where others can see it, and a day after it was queued if it failed or was cancelled. One cleared like that can't be retried: send a new one from where it came from.
 
