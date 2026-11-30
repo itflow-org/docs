@@ -35,7 +35,7 @@ To see what an email would become before anyone sends one, click **Try an Email*
 - a bounce from a mail server - such as `MAILER-DAEMON@` - is read as one: never a ticket, whatever the settings
 - an automatic reply is a note on the ticket it answers, or set aside when it answers none
 - a reply to one of a ticket's emails, by its headers - a reply on that ticket, whatever its subject. An email typed in here has no headers, so this step only says so
-- a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact, another of the client's contacts or a CC, a technician's own note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened - the email is kept on it as a note, and a contact or watcher is told.
+- a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact, another of the client's contacts or a CC, a technician's own note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened - the email is kept on it as a note, and a contact or CC is told.
 - the same subject as an open ticket of theirs from the last week - a reply on that ticket from its contact or a CC, and from anyone else at the client a ticket of its own, linked to it as related
 - a contact's address - a new ticket for their client
 - an address at a client's domain - a new contact, and their ticket

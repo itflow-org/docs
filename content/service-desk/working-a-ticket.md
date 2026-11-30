@@ -123,7 +123,7 @@ When the phone rings and you don't know yet whether it needs a ticket, open the 
 - What you change is kept for the ticket, so its next email reply starts with the same people. Taking a CC out of To doesn't take them off the ticket - they still get its other emails.
 - When the client replies, the people in To who weren't on their reply get it too - see [Replies by email](#replies-by-email).
 
-A reply won't send with nobody in To, or with something in it that isn't an email address - pick **Public note** to post it without an email. A reply sent to several tickets at once with [Reply or add a note](/service-desk/tickets#bulk-reply) still goes to each one's contact and watchers.
+A reply won't send with nobody in To, or with something in it that isn't an email address - pick **Public note** to post it without an email. A reply sent to several tickets at once with [Reply or add a note](/service-desk/tickets#bulk-reply) still goes to each one's contact and CCs.
 
 ### Replies by email {#replies-by-email}
 
@@ -221,7 +221,7 @@ The ticket can't be resolved until its tasks are done.
 
 The **Linked** card shows what the ticket is about and who's on it:
 
-![The Linked card: assets, the vendor with their ticket number and support details, the project, services and CCs](sd-ticket-linked.webp "Linked: the asset, the vendor's case, the project, the services it affects and the watchers")
+![The Linked card: assets, the vendor with their ticket number and support details, the project, services and CCs](sd-ticket-linked.webp "Linked: the asset, the vendor's case, the project, the services it affects and the CCs")
 
 - **Assets** - the devices the ticket is about.
 - **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email and site, each with a copy button.
