@@ -38,7 +38,12 @@ A device's page shows what it is, its serial number and operating system, who us
 
 A document shows here once you switch on **Show in client portal** on it in ITFlow - see [Files and documents](/documentation/files-and-documents#the-documents-page).
 
-Clients can share documents with you too: **New Document** writes one in the editor, and **Upload a File** sends a PDF, Word or text document. They show in the client's documents in ITFlow straight away.
+Clients can share documents with you too, and they show in the client's documents in ITFlow straight away:
+
+- **New Document** writes one in the editor, which shows it as it will read and has headings, lists, quotes, code, tables and lines on its toolbar - or in **Markdown**, with a toolbar and **Preview** of its own, as yours does (see [Write it in Markdown](/documentation/files-and-documents#markdown)). Either way can be switched to the other as they write, and the next one starts in the way they used last.
+- **Upload a File** sends a PDF, Word or text document.
+
+![Writing a document in the portal](portal-document-new.webp "New Document in the portal, written in Markdown")
 
 ## Contacts
 
