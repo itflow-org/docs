@@ -50,7 +50,7 @@ With MFA on, signing in takes your password and a 6-digit code from an app on yo
 
 ![The window for turning on MFA, with a QR code to scan and six boxes for the code](gs-account-mfa.webp "Scan the code with your authenticator app, then type the code it shows")
 
-When you sign in, the code goes in the same six boxes and signs you in as soon as it's complete. Tick **Remember this browser** before you type it, and ITFlow doesn't ask for a code in that browser again for a while (your admin sets how long). **Remembered browsers**, on the same page, lists them. Click **Forget** beside one, or **Forget All**, and the code is asked for again there - do this if you lose a laptop or sign in on a shared computer.
+When you sign in, the code goes in the same six boxes and signs you in as soon as it's complete - type it within five minutes of your password, or you're asked to sign in again. Tick **Remember this browser** before you type it, and ITFlow doesn't ask for a code in that browser again for a while (your admin sets how long). **Remembered browsers**, on the same page, lists them. Click **Forget** beside one, or **Forget All**, and the code is asked for again there - do this if you lose a laptop or sign in on a shared computer.
 
 > [!NOTE]
 > Got a new phone? If you can turn MFA off yourself, turn it off and on again with the new phone. If your administrator requires MFA, ask them to reset it - you set it up again at your next sign in.

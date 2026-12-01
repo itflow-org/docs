@@ -32,6 +32,10 @@ ITFlow can't reach its database. Check MariaDB is running, with `systemctl statu
 
 After 15 failed sign-ins in 10 minutes, ITFlow turns away sign-ins from that address. The block lifts by itself once the failures are more than 10 minutes old. [Security and sign-in](/admin/security#failed-sign-ins) has more.
 
+### "Your MFA session expired" {#mfa-expired}
+
+The two-step code has to go in within five minutes of the password - after that, sign in again, with your authenticator app open first. From 26.12 to 26.12.3, pressing Enter after typing the code - or a password manager sending it too - could also show this straight away and leave you signed out; update to 26.12.4 or later.
+
 ### Email isn't going out, or email isn't becoming tickets
 
 Go to **Admin > Cron**:
