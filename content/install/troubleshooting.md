@@ -42,6 +42,12 @@ Go to **Admin > Cron**:
 
 If cron is running, look at [App Logs](/admin/logs#app-logs) and the [mail queue](/admin/mail#the-mail-queue) for what the mail server said.
 
+### Blocked or banned by a web application firewall {#waf}
+
+A web application firewall in front of ITFlow - CrowdSec's with the OWASP Core Rule Set, ModSecurity, Cloudflare's - reads what is posted for attacks, and to it a rich-text editor's HTML looks like one: a picture, coloured text or an alignment. So what you write in an editor - a ticket reply and its draft, a new ticket, a document, a Knowledge Base article, the client portal's tickets - is sent as a file beside the form, which these firewalls don't read for that, and ITFlow cleans it when it arrives as it always has.
+
+A reply or document too big to go as files - larger than PHP's `upload_max_filesize` allows, in more parts than `max_file_uploads` - still goes the old way, and a firewall may block it. Raise those limits as below, or have the firewall leave ITFlow's address out of its XSS rules. If you were banned before updating, lift it - with CrowdSec, `cscli decisions delete --ip <address>`.
+
 ### An upload fails, or a backup is too large to restore
 
 PHP's limits are too low. Set `upload_max_filesize` and `post_max_size` to `500M`, and restart the web server - see [Install by hand](/install/manual#php-limits). With nginx, `client_max_body_size` must be as large. A backup bigger than that can be [restored from the command line](/install/moving#command-line), which has no limit.
