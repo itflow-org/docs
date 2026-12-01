@@ -1,7 +1,7 @@
 ---
 title: Tickets, statuses and SLAs
-description: How tickets are numbered, made from email and texts, billed and closed; your own ticket statuses; and SLA targets with business hours and holidays.
-where: Admin > Settings > Tickets, Admin > Ticket Statuses, Admin > SLAs
+description: How tickets are numbered, made from email and texts, billed and closed; senders whose email is ignored; your own ticket statuses; and SLA targets with business hours and holidays.
+where: Admin > Settings > Tickets, Admin > Ignored Senders, Admin > Ticket Statuses, Admin > SLAs
 access: Admins
 ---
 
@@ -25,7 +25,24 @@ access: Admins
 
 Switch on **Turn emails into tickets**, and an email to your support mailbox becomes a ticket, and a reply goes onto its ticket. The mailbox is set up in [Mail](/admin/mail#receiving).
 
-Email from someone who isn't a contact, at a domain no client has, waits in [Unprocessed Email](/service-desk/unprocessed-email) for your team to make a ticket, add to one or dismiss - unless you switch on **From unknown senders too**, which makes it a ticket with no client. Their "we have your email" goes without their own subject or a link to the ticket - "[TCK-123] We have your email" - as anyone can send an email that says it's from someone else, and the answer carried their words to that person. A website form's visitor is answered, not the website - see [Website forms](/admin/mail#reply-to). An email with no sender address at all is a ticket with no client too, saying so, with nobody answered or copied in. An email whose [sender checks](/admin/mail#sender-checks) failed gets no answer at all. Bounces, out-of-office replies and email from systems and lists are handled as [Mail](/admin/mail#automatic-email) says, whichever it is.
+Email from someone who isn't a contact, at a domain no client has, waits in [Unprocessed Email](/service-desk/unprocessed-email) for your team to make a ticket, add to one or dismiss - unless you switch on **From unknown senders too**, which makes it a ticket with no client. Their "we have your email" goes without their own subject or a link to the ticket - "[TCK-123] We have your email" - as anyone can send an email that says it's from someone else, and the answer carried their words to that person. A website form's visitor is answered, not the website - see [Website forms](/admin/mail#reply-to). An email with no sender address at all is a ticket with no client too, saying so, with nobody answered or copied in. An email whose [sender checks](/admin/mail#sender-checks) failed gets no answer at all. Bounces, out-of-office replies and email from systems and lists are handled as [Mail](/admin/mail#automatic-email) says, whichever it is. Email from an [ignored sender](#ignored-senders) is set aside.
+
+#### Ignored senders {#ignored-senders}
+
+Some email should never be a ticket: a supplier's newsletter, cold sales email, an old system still sending alerts nobody reads. **Admin > Ignored Senders** - also linked from **Email to ticket** - lists the addresses and domains whose email the mailbox sets aside. There's no ticket, no reply on a ticket, no "we have your email" and nothing waiting in Unprocessed Email. The email is moved to the mailbox's **ITFlow** folder like the rest, so it's still there if you need it.
+
+![Ignored senders](adm-ignored-senders.webp "Ignored Senders: each address or domain, why, how many emails it has set aside and when it last did")
+
+Click **New Ignored Sender** and type an address, or a domain - `brightdeals.example` or `@brightdeals.example`. A domain takes its subdomains too, so `brightdeals.example` covers `mail.brightdeals.example`, but not a different domain that happens to end the same way, such as `notbrightdeals.example`. **Why** is a note for your team. The list shows how many emails each has set aside and when it last did. Search it, or click a heading to sort by it. Each one's **⋮** has **Edit** and **Stop Ignoring**.
+
+You can ignore a contact's address, or a domain a client has - a client's old system, say - but the window warns you, and so does saving it - how many contacts' email it takes, and which client's domain it is. Those contacts' new tickets and replies by email are set aside too.
+
+Two things get through anyway:
+
+- A mail server's bounce is still read, so contacts are still marked [Email bounced](/clients/contacts#bounced).
+- An email your team sorts from [Unprocessed Email](/service-desk/unprocessed-email) with **Make a Ticket** or **Add to a Ticket** goes where they said. **Try Again** takes it as a new email would be, so an ignored sender's is set aside and listed under **Sorted**.
+
+From Unprocessed Email, **Ignore Sender** adds one in a click - see [Ignore a sender](/service-desk/unprocessed-email#ignore-sender). Each email set aside is noted in the [app logs](/admin/logs#app-logs), with who it was from.
 
 #### Try an email {#try-an-email}
 
@@ -33,6 +50,7 @@ To see what an email would become before anyone sends one, click **Try an Email*
 
 - email from one of ITFlow's own addresses is skipped - it's ITFlow's own email come back
 - a bounce from a mail server - such as `MAILER-DAEMON@` - is read as one: never a ticket, whatever the settings
+- an [ignored sender](#ignored-senders) - set aside, saying which address or domain it matched
 - an automatic reply is a note on the ticket it answers, or set aside when it answers none
 - a reply to one of a ticket's emails, by its headers - a reply on that ticket, whatever its subject. An email typed in here has no headers, so this step only says so
 - a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact, another of the client's contacts or a CC, a technician's own note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened - the email is kept on it as a note, and a contact or CC is told.

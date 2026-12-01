@@ -92,7 +92,7 @@ On the left is the invoice as the client will see it. Down the right:
 - **Payments** - each payment taken, with **Add** for another.
 - **Hardware** - products on it that become client assets, with **Add to Assets**. See [Hardware becomes client assets](/billing/products#hardware-becomes-client-assets).
 - **Tickets** and **Expenses** - what's been billed on it, and how many unbilled tickets and expenses could go on it, with **Add**.
-- **History** - when it was made, sent, viewed, reminded and paid.
+- **History** - when it was made, sent, viewed, reminded and paid, and an email about it that bounced, with who it didn't reach and why.
 
 ### Add tickets and expenses
 

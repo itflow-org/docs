@@ -86,7 +86,7 @@ A domain that asks for nothing (DMARC `p=none`) is taken as before - many such d
 
 ### Email no one wrote {#automatic-email}
 
-- **A bounce** - a mail server saying an email couldn't be delivered - is read whatever your settings. The contacts it failed for are marked [Email bounced](/clients/contacts#bounced), the ticket the email was about gets a note saying who it couldn't reach and what their mail server said, and the agent it's assigned to gets a notice - the admins, when nobody has it or it's about no ticket. It never makes a ticket. A notice that an email is only delayed is set aside. Bulk email from another of your mailboxes sends its bounces here too, when it safely can - see [Bulk actions](/clients/contacts#bulk-actions).
+- **A bounce** - a mail server saying an email couldn't be delivered - is read whatever your settings. The contacts it failed for are marked [Email bounced](/clients/contacts#bounced), the ticket the email was about gets a note saying who it couldn't reach and what their mail server said, and the agent it's assigned to gets a notice - the admins, when nobody has it or it's about no ticket. It never makes a ticket. The email it came back about is marked **Bounced** in the [mail queue](#the-mail-queue), with the reason, and so is the reply on the ticket - an invoice or quote email's bounce goes in its **History**. A notice that an email is only delayed is set aside. Bulk email from another of your mailboxes sends its bounces here too, when it safely can - see [Bulk actions](/clients/contacts#bulk-actions).
 - **An out-of-office reply** goes on the ticket it answers as an internal note, to read. It doesn't reopen the ticket, and agents don't get a notice. One that answers no ticket is set aside.
 - **Email from a system, a mailing list or a newsletter** still makes a ticket, so alerts you have emailed in keep working - but it's never answered, so no "we have your email" goes back to it.
 
@@ -136,11 +136,13 @@ Everything ITFlow sends goes through **Admin > Mail Queue**. The Mail Queue job 
 
 ![The mail queue](adm-mail-queue.webp "The mail queue: what's been sent, what's waiting and what failed")
 
-The tabs are **Waiting**, **Sending**, **Retrying**, **Failed**, **Sent** and **Cancelled**. A failed email is tried again over about eight hours - 5 minutes later, then 10, 20, 40 and on to 4 hours apart - before it's marked **Failed**. Its row says why. That includes a domain with no mail server: it's looked up again on each try, as a lookup can fail for a moment.
+The tabs are **Waiting**, **Sending**, **Retrying**, **Failed**, **Sent**, **Bounced** and **Cancelled**. A failed email is tried again over about eight hours - 5 minutes later, then 10, 20, 40 and on to 4 hours apart - before it's marked **Failed**. Its row says why. That includes a domain with no mail server: it's looked up again on each try, as a lookup can fail for a moment.
 
 - An address the mail server says doesn't exist isn't tried again, and its contact shows [Email bounced](/clients/contacts#bounced). Turned away for any other reason - the server's own rules, a full mailbox - an email is tried again. When it's someone copied in who's turned away, the email still goes to everyone else, once, and its row names who was turned away.
 - When the mail server turns two emails in a row away - past its limit, say, or a relay that won't send for ITFlow - the rest wait for the next minute rather than use up their tries, and admins are told.
 - When ITFlow can't reach the mail server or sign in to it, nothing is tried: email waits as it is and goes once the server takes it. The Mail Queue job says why in **Maintenance > Cron**.
+
+An email can go and still come back: the mail server took it, but the server at the other end later said it couldn't deliver it, in a bounce to your ticket mailbox. That email moves from **Sent** to **Bounced**, and its row and its window say who it came back for and what their mail server said - the mailbox doesn't exist any more, say, or it's full. Email to several people is marked for those the bounce names. A bounce is matched to its email by the email's own ID, which ITFlow gives everything it sends - or, for a bounce that doesn't carry it, by the address and subject of one sent in the last week.
 
 Admins get a notice when an email is given up on, an address is turned away for good, or the mail server can't be reached - once an hour at most.
 

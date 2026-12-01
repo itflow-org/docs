@@ -23,6 +23,7 @@ Open its **⋮** menu, or click its subject to read it first.
 - **Add to a Ticket** - pick the ticket: an open one, or one closed in the last 30 days. Tick **Make them a CC on the ticket** and it goes on as their reply, reopening the ticket and letting them hear back. Otherwise it's an internal note from someone who isn't a contact or CC, as a stranger's email to a ticket always is.
 - **Try Again** takes it as a new email would be - after you've made the sender a contact, say, or added their domain to a client.
 - **Dismiss** - spam, or nothing to do.
+- **Ignore Sender** - dismiss it, and set aside the sender's email from now on. See [below](#ignore-sender).
 - **Download .eml** saves the email, to open it in your email program.
 
 A ticket or a reply is made from the email within a minute, by the same job that reads the mailbox - its attachments too, as if it had come in just now. Until then it shows what was asked. One that can't be done waits again, saying why - when the ticket it was to go on was deleted meanwhile, say.
@@ -30,6 +31,19 @@ A ticket or a reply is made from the email within a minute, by the same job that
 To try again or dismiss several at once, tick them and use **Bulk Action**.
 
 You need **Modify** on Support to sort them. With **Read**, you can view and download them.
+
+## Ignore a sender {#ignore-sender}
+
+For someone whose email you'll never want - a newsletter, cold sales email - **Ignore Sender** on its **⋮** menu, or at the bottom of **View**, dismisses it and sets aside their email from now on. No ticket, no answer, and nothing more waiting here.
+
+![Ignoring a sender](sd-unprocessed-ignore.webp "Ignore Sender: just this address or everyone at its domain, why, and whether to dismiss the others waiting from them")
+
+- **This address** - only email from that address.
+- **Everyone at** its domain - anyone there, and at its subdomains. Each says how many more are waiting from it.
+- **Why** - a note for your team. Left empty, it says **From Unprocessed Email**.
+- **Dismiss the others waiting from them too** - on to start. The one you opened is dismissed either way.
+
+The domain can't be picked here for an address anyone can have, such as at `gmail.com` or `outlook.com`, for a domain a client has, or for a domain where you have contacts - it says why. A contact's own address can't be ignored from here either. An admin can still ignore any of those, in [Ignored senders](/admin/tickets#ignored-senders), which lists everyone ignored and has **Stop Ignoring**.
 
 ## How long they're kept
 
