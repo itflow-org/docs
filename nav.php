@@ -45,6 +45,7 @@ return [
         'summary' => 'Tickets from first email to resolved, recurring work, projects, the calendar and dispatch.',
         'pages' => [
             'tickets' => 'The tickets list',
+            'unprocessed-email' => 'Unprocessed email',
             'new-ticket' => 'Raising a ticket',
             'working-a-ticket' => 'Working a ticket',
             'canned-responses' => 'Canned responses',

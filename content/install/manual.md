@@ -109,6 +109,7 @@ server {
     location ^~ /uploads/backups/ { deny all; }
     location ^~ /uploads/canned_responses/ { deny all; }
     location ^~ /uploads/expenses/ { deny all; }
+    location ^~ /uploads/mail_unprocessed/ { deny all; }
     location ^~ /uploads/tmp/ { deny all; }
     location ^~ /uploads/ {
         # Nothing opened from here runs as a page

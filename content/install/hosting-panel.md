@@ -75,7 +75,7 @@ Hestia's nginx hands images, documents and archives - receipts, backups and expo
 ```
 cd /usr/local/hestia/data/templates/web/nginx
 for t in tpl stpl; do
-  sed 's|^\tlocation / {|\tlocation ^~ /uploads/backups/ { deny all; }\n\tlocation ^~ /uploads/canned_responses/ { deny all; }\n\tlocation ^~ /uploads/expenses/ { deny all; }\n\tlocation ^~ /uploads/tmp/ { deny all; }\n\n&|' default.$t > itflow.$t
+  sed 's|^\tlocation / {|\tlocation ^~ /uploads/backups/ { deny all; }\n\tlocation ^~ /uploads/canned_responses/ { deny all; }\n\tlocation ^~ /uploads/expenses/ { deny all; }\n\tlocation ^~ /uploads/mail_unprocessed/ { deny all; }\n\tlocation ^~ /uploads/tmp/ { deny all; }\n\n&|' default.$t > itflow.$t
 done
 ```
 
@@ -85,6 +85,7 @@ That copies Hestia's `default` template as `itflow`, with these lines added befo
 location ^~ /uploads/backups/ { deny all; }
 location ^~ /uploads/canned_responses/ { deny all; }
 location ^~ /uploads/expenses/ { deny all; }
+location ^~ /uploads/mail_unprocessed/ { deny all; }
 location ^~ /uploads/tmp/ { deny all; }
 ```
 
@@ -164,6 +165,7 @@ location ^~ /scripts/ { deny all; }
 location ^~ /uploads/backups/ { deny all; }
 location ^~ /uploads/canned_responses/ { deny all; }
 location ^~ /uploads/expenses/ { deny all; }
+location ^~ /uploads/mail_unprocessed/ { deny all; }
 location ^~ /uploads/tmp/ { deny all; }
 location ^~ /uploads/ {
     location ~ \.(php|phtml|phar|phps|cgi|pl|sh)$ { deny all; }

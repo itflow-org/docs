@@ -51,7 +51,7 @@ Every minute, the Ticket Email Parser job reads the mailbox: a new email becomes
 
 The same email landing in the mailbox twice - sent to two of your addresses that both go to it - makes one ticket. The second copy is moved to the **ITFlow** folder.
 
-It takes unread email, and email someone opened in the hour before it got to it - Outlook marks an email read as soon as it shows it. Email read before that - what was already in the mailbox when you connected it, say - is left where it is. What it takes is moved to the mailbox's **ITFlow** folder.
+It takes unread email, and email someone opened in the hour before it got to it - Outlook marks an email read as soon as it shows it. Email read before that - what was already in the mailbox when you connected it, say - is left where it is. What it takes is moved to the mailbox's **ITFlow** folder - so is email it couldn't make a ticket from by itself, which waits in [Unprocessed Email](/service-desk/unprocessed-email) for your team to sort.
 
 Email from ITFlow's own addresses - its [From addresses](#from-addresses) and the mailbox it reads - is ITFlow's own email come back, such as a copy sent to the support mailbox. It's moved to the **ITFlow** folder without a ticket, so it can't reopen a ticket or raise a new one. For the same reason ITFlow's own addresses are never added as CCs - not even when a client copies in the support mailbox - and nothing about a ticket is emailed to them.
 
