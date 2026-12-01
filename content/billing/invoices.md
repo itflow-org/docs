@@ -139,7 +139,7 @@ The invoices list shows the same under the due date.
 
 ## What the client sees
 
-The link in the email opens the invoice, with **Pay Now** when your admin has set up online payments, **Download PDF**, the payments made on it, and what the client owes you in all. When autopay will pay it, it says so - which card and when - so they don't pay it twice. Clients who use the [client portal](/portal/billing) see their invoices there too.
+The link in the email opens the invoice, with **Pay Now** when your admin has set up online payments, **Download PDF**, the payments made on it, and what the client owes you in all. When autopay will pay it, it says so - which card and when - so they don't pay it twice. Clients who use the [client portal](/portal/billing) see their invoices there too. A while after an invoice is paid - 90 days, to start with - its link stops working, and **Copy Client Link** on the invoice says **Expired** - emailing it again makes it work again. See [Links in emails](/admin/security#links-in-emails).
 
 ![The invoice as the client sees it](bill-guest-invoice.webp "The client's view: what's due, Pay Now, and their other open invoices")
 

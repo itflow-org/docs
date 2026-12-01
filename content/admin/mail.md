@@ -120,6 +120,14 @@ When the **Tickets** address isn't the mailbox ITFlow reads, ticket emails ask f
 
 **Previews** shows every email ITFlow sends, as it goes out - with your logo, your details and your From addresses - and who gets it. Each is made on sample records, so looking sends and saves nothing. **Send Me a Copy** sends one to you, to see it in your own mail app.
 
+### Your own wording {#wording}
+
+The 13 emails about a ticket to clients - under **Tickets - to clients** - have **Edit Wording**. Change its **Subject**, **Heading**, **Opening text** and **Closing text**. Each starts with what it says now. Words in square brackets are filled in as it goes, as in canned responses: `[Ticket]`, `[Subject]`, `[Contact]`, `[First Name]`, `[Client]`, `[Agent]`, `[Company]`, `[Status]`, `[Priority]`, and each email's own - `[By]` who replied, `[When]` work is booked for, and so on, listed in the window. A blank line starts a new paragraph, and an empty opening or closing text leaves it out. The message, the details, the button and the earlier messages are always there.
+
+Save, and the preview shows it - the list marks the ones you changed **Edited**. **Use ITFlow's Wording** puts one back.
+
+The subject always starts with the ticket's number in brackets - `[TCK-123]` - so a reply finds its ticket. Keep `[Subject]` in it, so the client's mail program keeps the ticket's emails together. The answer to someone who isn't a contact keeps its subject - "[TCK-123] We have your email" - and leaves `[Subject]` out, as anyone can send an email that says it's from someone else.
+
 ![Previews of every email ITFlow sends](adm-mail-previews.webp "Previews: every email, who gets it, and how it looks")
 
 ## The mail queue

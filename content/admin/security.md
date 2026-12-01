@@ -53,5 +53,15 @@ The rules for [shared links](/documentation/shared-links) - logins, notes and fi
 - **Longest a shared link can last** - the longest an agent can pick. A link stops working then, or sooner.
 - **Shared passwords need a passphrase or code** - a shared password or secure note then opens only with a passphrase the agent gives, or a code emailed to the person it's for.
 
+## Links in emails {#links-in-emails}
+
+The emails about a ticket, an invoice or a quote have a link that opens it without signing in - see [The ticket link in emails](/portal/tickets#ticket-link). Anyone with the email can use it, forwarded on or kept for years. **Links stop working** says how long after it's done:
+
+- a ticket - after it's closed. Reopened, its link works again.
+- an invoice - after it's paid in full.
+- a quote - after it's accepted, declined or invoiced, or it ran out without an answer.
+
+30, 60, 90 (to start with), 180 days or a year - or **Never**, so they keep working as they always did. Open tickets, unpaid invoices and quotes waiting for an answer always work, and emailing an invoice or quote again counts from then. An expired link says so, and points to the client portal when it's on - signed in, clients see all of them as always.
+
 > [!TIP]
 > Everything sensitive is in the audit log: every time someone looks at or copies a password, shares something, or exports data. See [Logs](/admin/logs).

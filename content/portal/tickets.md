@@ -70,6 +70,8 @@ It also shows:
 - tasks waiting for the client's approval, and who was emailed the link to approve them
 - **Reply by email**, with the ticket number in the subject so the reply lands on the ticket, **Reply in the client portal**, and **Call** for an Urgent or High ticket
 
+Once the ticket has been closed a while - 90 days, to start with - the link stops working and says so, pointing to the client portal. An admin sets how long in [Security](/admin/security#links-in-emails).
+
 Replies come by email or from the portal, where you know who wrote them - the link can also go to people copied in on the ticket. Internal notes and their files never show. Closing, reopening and rating the ticket are buttons on the page, so nothing that follows links in an email can close or reopen a ticket by itself.
 
 > [!TIP]
