@@ -9,6 +9,14 @@ access: Agents with access to Support; Codes for agents who can view credentials
 
 The number beside **Texts** in the menu is the texts in **Unmatched**, plus the codes that came in the last 15 minutes if you can see them.
 
+## Many texts at once {#bulk}
+
+Tick the texts and use **Bulk Action** - in Unmatched to dismiss them or mark them as spam, in Codes to clear them, in Spam to say they aren't spam or delete them. The box at the top ticks the whole page, and Shift-click ticks every text between two.
+
+To clear a whole tab, use the button beside it: **Dismiss All** in Unmatched, **Clear All** in Codes, **Delete All** in Spam. It says how many first. It isn't there while you're searching - tick the texts you found instead.
+
+Ticking texts takes the same as each action does one at a time: working tickets for Unmatched and Spam, and editing credentials for Codes. An agent who works only some clients' texts clears only those.
+
 ## Unmatched {#unmatched}
 
 Texts from numbers that aren't a contact's.
@@ -31,7 +39,7 @@ Verification and MFA codes texted to your number, such as Microsoft, Google or D
 - A code's words are wiped a day after it came.
 - The list comes up to date by itself when a new code lands.
 
-**Name This Sender** puts a name such as "Microsoft" on a short code, so it's clear which code is which. If something here isn't a code, **Not a Code** moves it to Unmatched, where everyone who works tickets can read it.
+**Name This Sender** puts a name such as "Microsoft" on a short code, so it's clear which code is which. If something here isn't a code, **Not a Code** moves it to Unmatched, where everyone who works tickets can read it. **Clear** wipes a code and its words now and takes it off the list - one you can still reveal too. While codes are ticked, the list waits to come up to date, so they stay ticked.
 
 > [!NOTE]
 > Some services won't text codes to a VoIP number like Skyetel's, so a code may never arrive. Skyetel's own advice is not to rely on its numbers for other services' sign-in codes.
