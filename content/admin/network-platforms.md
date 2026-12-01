@@ -189,6 +189,12 @@ From a platform's menu:
 
 ## Syncing {#syncing}
 
-The **RMM Sync** job in [Maintenance > Cron](/admin/maintenance#cron) brings in network platforms' devices too, every 15 minutes. A sync stops after two minutes and picks up where it left off next time. If one site's devices can't be fetched, the rest still come in, and that site's devices aren't marked as gone. A controller that signs ITFlow out is signed in to again.
+The **RMM Sync** job in [Maintenance > Cron](/admin/maintenance#cron) brings in network platforms' devices too, every 15 minutes. A sync stops after two minutes and picks up where it left off next time - the sites brought in longest ago go first, and at least one comes in each sync. If one site's devices can't be fetched, the rest still come in, and that site's devices aren't marked as gone. A controller that signs ITFlow out is signed in to again.
+
+Each sync also looks for new sites, with up to half its time. A platform with hundreds of sites - a Site Manager account with a console at each client, say - may need a few syncs to list them all the first time; the platform's row says how many consoles it has listed so far. After that, Site Manager is asked for its list of sites and their device counts in one go, and a console is only asked for its own sites when it has one ITFlow doesn't know yet. A console asked directly, with more than 50 sites, isn't asked for each unlinked site's device count - a linked site's count is what came in.
+
+UniFi limits how often it can be asked - through Site Manager, 100 requests a minute for each console. When it says to wait a few seconds, ITFlow waits and asks once more; when it says longer, what wasn't asked comes in next sync, and the platform's row says so.
+
+Linking a site, **Sync Now** and **Test** don't hold up your other ITFlow pages while UniFi answers. Linking brings in just that site's devices, so it takes a few seconds however many sites the platform has.
 
 When something doesn't work - UniFi can't be reached, or the password or key is turned away - the platform's row says so, and so do [App logs](/admin/logs#app-logs) and the job in **Maintenance > Cron**.
