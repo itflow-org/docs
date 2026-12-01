@@ -6,7 +6,7 @@ where: Support > Tickets > Unprocessed Email
 
 Most email to your support mailbox finds its own way: a reply goes on its ticket, and a contact's email - or one from a client's domain - becomes a ticket. Once in a while one fails - an email ITFlow couldn't read, or the database was busy as the ticket was being made. Rather than being lost, it waits in **Unprocessed Email** for someone on your team to decide.
 
-Email from someone who isn't a contact, at a domain no client has, isn't ITFlow's unless you let in [unknown senders](/admin/tickets#email-to-ticket). It's left in the mailbox's inbox, flagged, for whoever reads the mailbox - so a mailbox shared with other email keeps it - and doesn't come here.
+Email from someone who isn't a contact, at a domain no client has, isn't ITFlow's unless you let in [unknown senders](/admin/tickets#email-to-ticket). It's left in the mailbox's inbox, flagged, for whoever reads the mailbox - so a mailbox shared with other email keeps it - and doesn't come here. Make the sender a contact and clear the email's flag - marking it unread too, if someone has read it - and ITFlow takes it within a minute.
 
 Open it from the menu beside **New Ticket** on [the tickets list](/service-desk/tickets). When some are waiting, the tickets list says how many, with a link to them.
 

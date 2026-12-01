@@ -173,7 +173,7 @@ An email reply also says who it was emailed to - **Emailed to Priya Raghavan and
 - **Sent** - and when
 - **Waiting** or **Retrying** - still in the [mail queue](/admin/mail#the-mail-queue). Until they've gone, the reply says **Sending to**.
 - **Failed** - with why, such as an address that doesn't exist. The reply says **Couldn't email** when nobody got it, or how many weren't sent.
-- **Bounced** - it went, but came back from their mail server, with why - the mailbox is full, say. The reply says **Email to Priya Raghavan bounced**, or how many bounced, and the ticket gets a note saying so.
+- **Bounced** - it went, but came back from their mail server, with why - the mailbox is full, say. The reply says **Email to Priya Raghavan bounced**, or how many bounced, and the ticket gets a note saying so. When it came back from an address the email wasn't sent to - one of them has their mail sent on - the reply says **a bounce came back**, and from where.
 - **Cancelled** - someone stopped it in the mail queue
 
 Admins also get a link to the ticket's email in the mail queue, to retry one that failed. The mail queue keeps email for 90 days, so after that the reply still says who it went to, but no longer whether each one went.
