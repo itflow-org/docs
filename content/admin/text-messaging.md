@@ -1,6 +1,6 @@
 ---
 title: Text messaging
-description: Text clients from one support number through Skyetel - set it up, have texts come back into ITFlow, text clients about their tickets, visits and invoices, and see who opted out and every text sent and received.
+description: Text clients from one support number through Skyetel, or only take texts in - set it up, have texts come back into ITFlow, text clients about their tickets, visits and invoices, and see who opted out and every text sent and received.
 where: Admin > Text Messaging
 access: Admins
 ---
@@ -12,35 +12,47 @@ ITFlow texts through Skyetel, from one support number. Once it's set up:
 - Texts from anyone else, verification codes and spam wait in **Texts** - see [Texts and verification codes](/service-desk/texts).
 - Contacts who agree to texts hear about their tickets, visits and invoices - see [Texts to clients](#texts-to-clients).
 
+If sending is a hassle to set up - registering a US number for texting, say - start with [Receive only](#receive-only): texts still come in, and nothing is texted out.
+
 ## Before you start
 
 You need, in [Skyetel's portal](https://portal.skyetel.com):
 
 - A number with **SMS** turned on. A number has to be in a good state before Skyetel lets you turn it on.
-- For a US number, its **SMS registration** done. Carriers block texts from a US number that isn't registered. Canadian numbers don't need it.
-- An API key - the gear at the top right, then **API Keys**. It gives you a **SID** and a **Secret**. The secret is shown once, so copy it then.
+- For a US number, its **SMS registration** done. Carriers block texts from a US number that isn't registered. Canadian numbers don't need it. Not needed for [Receive only](#receive-only).
+- An API key - the gear at the top right, then **API Keys**. It gives you a **SID** and a **Secret**. The secret is shown once, so copy it then. Not needed for Receive only.
 
 ## Set it up
 
 1. In **Admin > Text Messaging**, click **New Provider**.
-2. Enter the **Number texts go from**, with its dial code (+1 412 555 0100), and the **SID** and **Secret**.
+2. Under **Texts**, pick **Send and receive**, or **Receive only**. Enter **Your number**, with its dial code (+1 412 555 0100), and - to send - the **SID** and **Secret**.
 3. Click **Create**. If anything is wrong, it says so beside the field, and nothing is saved until it's right.
 4. Copy the address in **Texts come back to** with the copy button.
 5. In Skyetel's portal, open the number, then its **SMS** tab. Send texts to a **Callback URL**, paste the address, and pick **POST**.
-6. On the provider's menu, click **Send a Test Text** and send one to your own mobile.
+6. On the provider's menu, click **Send a Test Text** and send one to your own mobile. For Receive only, skip this one.
 7. Text the number back from your mobile. It shows in **Texts > Unmatched** on the agent side, as your mobile isn't a contact.
 
 > [!NOTE]
 > The address carries a key, so only Skyetel can post texts to it. If it gets out, use **New Inbound Address** on the provider's menu, then paste the new one into Skyetel's portal. The old one stops working at once.
 
+## Receive only {#receive-only}
+
+Set to **Receive only**, ITFlow takes texts in and texts nothing out. Texts to your number still become tickets and replies on them, and verification codes, texts from strangers and spam still wait in **Texts**. But:
+
+- Agents don't get **Text reply** on a ticket. On one that came in by text, the reply box says so, with the number to call - replies go by email or the portal.
+- No ticket number is texted back for a new ticket, and STOP, START and HELP aren't answered - a STOP is still kept.
+- No [texts to clients](#texts-to-clients) go, and the switches to agree to them are hidden on contacts and in the client portal.
+
+It needs no SID or secret, and the number doesn't have to be registered for sending. Set it in the provider's **Edit** window. Setting a provider that sent to Receive only cancels the texts waiting to go - they'd go late otherwise. To start sending, pick **Send and receive** and add the SID and secret.
+
 ## The provider
 
-The list shows the provider, whether it's on, its number, the address texts come back to, and when the last text came in. Above it are the texts sent, failed and received in the last 30 days.
+The list shows the provider, whether it's on, whether it's **Receive only**, its number, the address texts come back to, and when the last text came in. Above it are the texts sent, failed and received in the last 30 days.
 
 From a provider's menu:
 
-- **Edit** - its number, SID and secret. Leave the secret empty to keep the saved one.
-- **Send a Test Text** - to any number, through Skyetel, for real.
+- **Edit** - Send and receive or Receive only, its number, SID and secret. Leave the secret empty to keep the saved one.
+- **Send a Test Text** - to any number, through Skyetel, for real. Not for Receive only.
 - **New Inbound Address** - a new key for the address texts come back to.
 - **Turn Off** - nothing is texted, and texts to the number aren't taken in. Texts waiting to go wait until it's on again.
 - **Delete** - nothing more is texted, and texts to the number stop reaching ITFlow. The texts already sent and received stay in the log and on their tickets.

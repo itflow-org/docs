@@ -80,6 +80,8 @@ Once [text messaging](/admin/text-messaging) is set up, a text from one of your 
 - **From unknown numbers too** - a text from a number that isn't a contact's opens a ticket with no client. Off, those wait in Texts, where an agent opens a ticket from one. Verification codes and spam wait there either way.
 - **Text back the ticket number** - the first text of a new ticket is answered with its number, so they know it landed and that replying adds to it.
 
+With texting set to [Receive only](/admin/text-messaging#receive-only), texts come in just the same, but nothing is texted back - not the ticket number, and no answer to STOP, START or HELP.
+
 ### Quick tickets {#quick-tickets}
 
 The **+** in the top bar opens [Quick ticket](/service-desk/new-ticket#quick-ticket), for a call or a walk-up. Here you set what those tickets start with:

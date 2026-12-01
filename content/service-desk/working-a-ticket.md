@@ -62,7 +62,7 @@ Above the conversation are the reply buttons. Nothing is picked for you, so who 
 | **Internal note** | Only your team. For notes, findings and handovers. |
 | **Public note** | The client, in the client portal. No email is sent. |
 | **Email reply** | The people in its **To** line, by email - the contact and the ticket's CCs to start with - and it shows in the portal. Only there when mail is set up and the contact has an email address. |
-| **Text reply** | The contact, by text to their mobile, and it shows in the portal. Only there when [text messaging](/admin/text-messaging) is set up and the contact has a mobile number - or someone who isn't a contact is texting on the ticket. |
+| **Text reply** | The contact, by text to their mobile, and it shows in the portal. Only there when [text messaging](/admin/text-messaging) is set up to send and the contact has a mobile number - or someone who isn't a contact is texting on the ticket. With texting set to [Receive only](/admin/text-messaging#receive-only), a ticket that came in by text says so under the reply types, with the number to call. |
 
 Pick one and the reply box opens, with a line saying exactly who will see it. An email reply carries the conversation so far, as short excerpts, and a link to the ticket that opens without signing in - see [The ticket link in emails](/portal/tickets#ticket-link).
 
