@@ -61,7 +61,7 @@ Click a contact's name to open their page.
 
 - Along the top: **Call** and **Email**, **New** (a ticket, recurring ticket, meeting, asset, credential, document, file, license or note for them), **Link** (to link a service, file or other record that already exists) and **Edit**.
 - **Reach** - their phone numbers and email.
-- **Details** - their location, their PIN, whether they can sign in to the portal and when they last did, which ticket emails they get, and whether they agreed to texts. **View portal as them** opens the client portal as they see it, read only. **Ask them by text** asks whether texts are all right - a YES turns them on.
+- **Details** - their location, their PIN, whether they can sign in to the portal and when they last did, whether they get [bulk email](#bulk-email), which ticket emails they get, and whether they agreed to texts. **View portal as them** opens the client portal as they see it, read only. **Ask them by text** asks whether texts are all right - a YES turns them on.
 - **Quick notes** - notes that save as you click away.
 - Tabs for their **Assets**, **Credentials**, **Tickets**, **Calls** (once a [phone system](/admin/phone-systems) is set up), **Recurring** tickets, **Licenses**, **Documents**, **Files**, **Services**, **Notes** and **History**.
 
@@ -71,6 +71,12 @@ Click a contact's name to open their page.
 ### Email bounced {#bounced}
 
 When an email to a contact bounces back to your ticket mailbox, every contact with that address shows **Email bounced** - on the contacts list, their page and their quick look - and the ticket the email was about gets a note saying so. Point at it to see when, and what the mail server said: the mailbox doesn't exist any more, say, or it's full. It goes when an email comes in from the address - one that passes its [sender checks](/admin/mail#sender-checks) - when you change the address, or with **Clear** on their page once it's been fixed at their end.
+
+### Bulk email and unsubscribing {#bulk-email}
+
+Every email sent with **Email** on the contacts or clients list - bulk email - has an **Unsubscribe** link at its foot, and mail programs show their own Unsubscribe button for it. The link asks first, so a link checker opening it changes nothing, and offers **Subscribe Again** afterwards. Contacts can also untick **News from us** under **Your account** in the [client portal](/portal/access).
+
+Unsubscribing is about the address: every contact with it - at any client - stops getting bulk email and shows **Unsubscribed** on the contacts list and their quick look. Ticket emails, invoices and quotes still go. When someone asks you, use **Unsubscribe** or **Subscribe again** beside **Bulk email** on their page.
 
 ## Archive a contact
 
@@ -85,3 +91,10 @@ Archived contacts are under **Archived** on the contacts list, each with **Resto
 ## Bulk actions
 
 Tick contacts in the list and use **Bulk Action** to assign them to a location, set their department, phone or roles, tag them, email them, or archive them.
+
+**Email** sends what you write in your email look, from the mailbox you pick, to each address once:
+
+- Contacts marked [Email bounced](#bounced), and those who [unsubscribed](#bulk-email), are left out - the window says how many before you send, and the message after says who was left out and why.
+- Under **From**, it says where bounces go. From the mailbox ITFlow reads tickets from - or another at the same domain, when ITFlow signs in to your mail server as that mailbox or not at all - they come back to ITFlow, which marks those contacts **Email bounced**. Sending through Microsoft Graph, they go to the mailbox it's from.
+- **Send at** is your own time, as set in [Preferences](/getting-started/account#preferences) - the window says which time zone when it isn't the company's. Leave it empty to send now.
+- Bulk email goes after everything else in the [mail queue](/admin/mail#the-mail-queue).

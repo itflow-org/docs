@@ -95,7 +95,7 @@ The same **⋮** menu has:
 Tick the clients in the list and click **Action**. You can:
 
 - **Open Tickets** - raise the same ticket for each of them, such as a quarterly check. Each ticket can go to the client's primary contact, and can start from a ticket template.
-- **Send Email** - email them, with your logo and details around what you write.
+- **Send Email** - email their contacts, or only their primary, important, billing or technical contacts, with your logo and details around what you write. Each address gets it once, and contacts marked Email bounced or unsubscribed are left out - see [Bulk email](/clients/contacts#bulk-email).
 - **Tags**, **Set Industry** and **Set Referral**
 - **Start Contract** - a contract from a template for each of them, active from the day you pick
 - **Archive**

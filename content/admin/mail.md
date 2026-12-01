@@ -84,7 +84,7 @@ A domain that asks for nothing (DMARC `p=none`) is taken as before - many such d
 
 ### Email no one wrote {#automatic-email}
 
-- **A bounce** - a mail server saying an email couldn't be delivered - is read whatever your settings. The contacts it failed for are marked [Email bounced](/clients/contacts#bounced), the ticket the email was about gets a note saying who it couldn't reach and what their mail server said, and the agent it's assigned to gets a notice - the admins, when nobody has it or it's about no ticket. It never makes a ticket. A notice that an email is only delayed is set aside.
+- **A bounce** - a mail server saying an email couldn't be delivered - is read whatever your settings. The contacts it failed for are marked [Email bounced](/clients/contacts#bounced), the ticket the email was about gets a note saying who it couldn't reach and what their mail server said, and the agent it's assigned to gets a notice - the admins, when nobody has it or it's about no ticket. It never makes a ticket. A notice that an email is only delayed is set aside. Bulk email from another of your mailboxes sends its bounces here too, when it safely can - see [Bulk actions](/clients/contacts#bulk-actions).
 - **An out-of-office reply** goes on the ticket it answers as an internal note, to read. It doesn't reopen the ticket, and agents don't get a notice. One that answers no ticket is set aside.
 - **Email from a system, a mailing list or a newsletter** still makes a ticket, so alerts you have emailed in keep working - but it's never answered, so no "we have your email" goes back to it.
 

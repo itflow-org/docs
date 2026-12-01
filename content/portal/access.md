@@ -62,4 +62,4 @@ Each contact also has a **Phone PIN** you can ask for when they call, to check i
 ![The contact's own account page](portal-profile.webp "Your account: their details, their phone numbers, the emails they get, and how they sign in")
 
 > [!TIP]
-> Under **Your Account**, contacts choose which ticket emails they get - every update, or only replies and fixes - and whether to hear about other people's tickets at their company.
+> Under **Your Account**, contacts choose which ticket emails they get - every update, or only replies and fixes - whether to hear about other people's tickets at their company, and whether they get **News from us**, the [bulk email](/clients/contacts#bulk-email) you send to all your clients.
