@@ -51,9 +51,9 @@ Every minute, the Ticket Email Parser job reads the mailbox: a new email becomes
 
 The same email landing in the mailbox twice - sent to two of your addresses that both go to it - makes one ticket. The second copy is moved to the **ITFlow** folder.
 
-It takes unread email, and email someone opened in the hour before it got to it - Outlook marks an email read as soon as it shows it. Email read before that - what was already in the mailbox when you connected it, say - is left where it is. What it takes is moved to the mailbox's **ITFlow** folder - so is email it took but couldn't make a ticket from, which waits in [Unprocessed Email](/service-desk/unprocessed-email) for your team to sort. Email from someone who isn't a contact, at a domain no client has, stays in the inbox, flagged, unless you let in [unknown senders](/admin/tickets#email-to-ticket) - so ITFlow can share a mailbox with other email, and takes only its own.
+It takes unread email, and email someone opened in the hour before it got to it - Outlook marks an email read as soon as it shows it. Email read before that - what was already in the mailbox when you connected it, say - is left where it is. What it takes is moved to the mailbox's **ITFlow** folder - so is email it took but couldn't make a ticket from, which waits in [Unprocessed Email](/service-desk/unprocessed-email) for your team to sort. Email from someone who isn't a contact, at a domain no client has, stays in the inbox, flagged, unless you let in [unknown senders](/admin/tickets#email-to-ticket) - so ITFlow can [share a mailbox with other email](#shared-mailbox), and takes only its own.
 
-Email from ITFlow's own addresses - its [From addresses](#from-addresses) and the mailbox it reads - is ITFlow's own email come back, such as a copy sent to the support mailbox. It's moved to the **ITFlow** folder without a ticket, so it can't reopen a ticket or raise a new one. For the same reason ITFlow's own addresses are never added as CCs - not even when a client copies in the support mailbox - and nothing about a ticket is emailed to them.
+Email from ITFlow's own addresses - its [From addresses](#from-addresses) and the mailbox it reads - is never a ticket. Most of it is ITFlow's own email come back, such as a copy sent to the support mailbox: that's moved to the **ITFlow** folder, so it can't reopen a ticket or raise a new one. Anything else from those addresses - a scanner that emails the mailbox as itself, a note to self - is left in the inbox, flagged, unless you let in unknown senders. For the same reason ITFlow's own addresses are never added as CCs - not even when a client copies in the support mailbox - and nothing about a ticket is emailed to them.
 
 Emails about a ticket start with **##- Please type your reply above this line -##**. A reply keeps what was written above that line, so the email it quotes doesn't land on the ticket again. Some mail programs put a reply under the email it quotes, and some people type below the line - what they wrote below the quote is kept instead, or as well. When nothing was written above the line and their words can't be told from the quote - typed into the middle of it - the whole email goes on the ticket, with a note saying so, rather than nothing.
 
@@ -68,6 +68,21 @@ A reply to a **closed** ticket is kept on it as an internal note, and the agent 
 A client's reply on a ticket nobody is assigned goes to the new-ticket address in [ticket settings](/admin/tickets) - or to the admins in the bell, when there isn't one - so someone sees it.
 
 An email from someone at a client, with almost the same subject as an open ticket of the client's from the last week, is a reply on that ticket when it's from its contact or a CC. From anyone else, it's a ticket of its own, linked to the other as [related](/service-desk/working-a-ticket#related) - two people with "Printer not working" in a week may not mean the same printer.
+
+### A mailbox with other email in it {#shared-mailbox}
+
+ITFlow works best with a mailbox of its own, but it can share one. With **From unknown senders too** off in [Tickets](/admin/tickets#email-to-ticket), it moves out of the inbox only what is its own:
+
+- email from a contact, or from someone at a client's domain - a new ticket, or a reply on one
+- a reply to one of a ticket's emails, from anyone
+- a bounce, a delay notice or an out-of-office reply about a ticket, an email ITFlow sent, or a contact
+- its own email come back, and email from an [ignored sender](/admin/tickets#ignored-senders)
+
+Everything else stays in the inbox, as it came, with a flag so ITFlow doesn't look at it again: email from strangers, newsletters and systems that aren't a contact's, a bounce or an out-of-office for an email someone sent from the mailbox by hand, a scan a copier sends to the mailbox as itself. Nobody is told about those in ITFlow, and none is a ticket.
+
+Two things to know when people read the same mailbox. A contact's email is always ITFlow's, so it leaves the inbox within a minute, whatever it's about. And ITFlow skips flagged email - so flagging a client's email before ITFlow has read it keeps it out of ITFlow, and clearing the flag on one it left lets it be taken, once its sender is a contact.
+
+With **From unknown senders too** on, the mailbox is all ITFlow's: every email in the inbox is taken.
 
 ### Sender checks {#sender-checks}
 
@@ -86,8 +101,8 @@ A domain that asks for nothing (DMARC `p=none`) is taken as before - many such d
 
 ### Email no one wrote {#automatic-email}
 
-- **A bounce** - a mail server saying an email couldn't be delivered - is read whatever your settings. The contacts it failed for are marked [Email bounced](/clients/contacts#bounced), the ticket the email was about gets a note saying who it couldn't reach and what their mail server said, and the agent it's assigned to gets a notice - the admins, when nobody has it or it's about no ticket. It never makes a ticket. The email it came back about is marked **Bounced** in the [mail queue](#the-mail-queue), with the reason, and so is the reply on the ticket - an invoice or quote email's bounce goes in its **History**. A notice that an email is only delayed is set aside. Bulk email from another of your mailboxes sends its bounces here too, when it safely can - see [Bulk actions](/clients/contacts#bulk-actions).
-- **An out-of-office reply** goes on the ticket it answers as an internal note, to read. It doesn't reopen the ticket, and agents don't get a notice. One that answers no ticket is set aside.
+- **A bounce** - a mail server saying an email couldn't be delivered - is read whether or not you let in unknown senders. With them off, that's a bounce about a ticket, an email ITFlow sent or a contact - one for an email someone sent from the mailbox by hand [stays in the inbox](#shared-mailbox). The contacts it failed for are marked [Email bounced](/clients/contacts#bounced), the ticket the email was about gets a note saying who it couldn't reach and what their mail server said, and the agent it's assigned to gets a notice - the admins, when nobody has it or it's about no ticket. It never makes a ticket. The email it came back about is marked **Bounced** in the [mail queue](#the-mail-queue), with the reason, and so is the reply on the ticket - an invoice or quote email's bounce goes in its **History**. A notice that an email is only delayed is set aside. Bulk email from another of your mailboxes sends its bounces here too, when it safely can - see [Bulk actions](/clients/contacts#bulk-actions).
+- **An out-of-office reply** goes on the ticket it answers as an internal note, to read. It doesn't reopen the ticket, and agents don't get a notice. One that answers no ticket is set aside - or, from a stranger with unknown senders off, left in the inbox unless it answers an email ITFlow sent.
 - **Email from a system, a mailing list or a newsletter** still makes a ticket, so alerts you have emailed in keep working - but it's never answered, so no "we have your email" goes back to it.
 
 ITFlow's own automatic emails - "we have your email", "that ticket is closed", a client's reply passed on - say they're automatic, so out-of-office replies don't answer them, and no one address gets more than five of them an hour. Two systems can't keep answering each other.
