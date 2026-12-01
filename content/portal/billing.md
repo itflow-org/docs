@@ -14,6 +14,8 @@ Billing contacts and the primary contact see the client's money side of things u
 
 Each invoice opens in the portal as it prints, with what's due, **Pay**, **Download PDF** and print. **Ask us** raises a ticket about it, with the invoice in the subject.
 
+An invoice from a recurring invoice with no autopay offers it: with a card already saved, they pick it and **Turn on autopay**; without one, **Set up autopay** takes them to add a card. See [Offering autopay to the client](/billing/recurring-invoices#offer-autopay).
+
 ![An invoice in the portal](portal-invoice.webp "An invoice, with what's due and a button to pay it")
 
 ## Paying

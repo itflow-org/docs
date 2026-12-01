@@ -30,7 +30,7 @@ While the keys are test keys, ITFlow says so at the top of Settings - no real mo
 
 - Invoices get a **Pay Now** button, on their link and in the portal. Clients in the portal can pay several invoices in one card payment.
 - Payments are recorded on the invoices straight away, with a receipt to the client and an email to whoever you set in [Invoices and billing](/admin/billing).
-- Clients can save cards in the portal, and turn on autopay for their recurring invoices.
+- Clients can save cards in the portal, and turn on autopay for their recurring invoices - or from an invoice's email, with no sign-in ([Offering autopay to the client](/billing/recurring-invoices#offer-autopay)).
 - Your team can **Charge Saved Card** on an invoice.
 
 See [Taking payments](/billing/payments) for how it looks to your team and clients.

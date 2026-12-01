@@ -19,11 +19,13 @@ access: Admins
 
 Switch on **Late fees** and set **Each late fee** as a percent of what's still owed. It's added to an overdue invoice as a line of its own every 30 days late, by the nightly job, while payment reminders are on. Say so in your invoice footer, so clients know before it comes.
 
-## Paid online
+## Paid online {#paid-online}
 
 When a client pays by card, through a [payment provider](/admin/payment-providers), an email goes to **Email invoices paid online to** - a shared mailbox or list works best. The payment is recorded either way.
 
 **A lead that pays an invoice becomes a client** - on unless you turn it off. However an invoice is paid in full - online, by autopay or a payment you record - a lead it's for becomes a client by itself, and the [tickets waiting on it](/billing/payments#paid-in-full) hear that it's paid.
+
+**Offer autopay on recurring invoices** - on unless you turn it off. An invoice from a recurring invoice with no autopay offers the client a **Set up autopay** button, in its email and on its page, to add a card and turn autopay on without signing in. Switch it off for one recurring invoice on its page. See [Offering autopay to the client](/billing/recurring-invoices#offer-autopay).
 
 ## Reminders and statements {#reminders-and-statements}
 

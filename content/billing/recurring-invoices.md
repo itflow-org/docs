@@ -97,6 +97,18 @@ When part of an invoice has already been paid, autopay charges what's still owed
 
 When the client pays the [card fee](/admin/payment-providers#card-fee), autopay charges it too, and it goes on the invoice as a **Card Fee** line.
 
+### Offering autopay to the client {#offer-autopay}
+
+Many clients never turn autopay on because they don't know they can. So while a recurring invoice has no autopay, each invoice it makes offers it: the invoice email has a **Set up autopay** box under **View and pay invoice**, and the invoice's page has the same button. It opens a page that needs no sign-in:
+
+1. It says what autopay pays - the recurring invoice, how much each month, quarter or year, when the next invoice comes, whether this invoice is charged too, and the [card fee](/admin/payment-providers#card-fee) when the client pays one.
+2. The client enters their name and email, and ticks the box to agree.
+3. Stripe's own form takes the card. Once it's added, autopay is on for that recurring invoice.
+
+From then on autopay charges each invoice on its due date - the one they set it up from too, when it isn't due yet. The card is saved for the client, the recurring invoice's **History** keeps who set it up, from which invoice and what they agreed to, your team gets a notification, and whoever set it up gets a confirmation email. In the [client portal](/portal/billing), a client with a card already saved can turn autopay on right from the invoice, with that card.
+
+The offer needs Stripe set up in [Payment providers](/admin/payment-providers), and isn't made for a recurring invoice that bills more than its **Card limit**. To stop offering it to one client - one who pays by bank transfer, say - switch off **Offer autopay to the client** in the **Autopay** card. **Offer autopay on recurring invoices** in [Invoices and billing](/admin/billing#paid-online) turns it off for everyone.
+
 ## When the invoices are made
 
 ITFlow's nightly job makes each invoice on its day, dated that day:
