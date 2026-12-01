@@ -51,7 +51,7 @@ Every minute, the Ticket Email Parser job reads the mailbox: a new email becomes
 
 The same email landing in the mailbox twice - sent to two of your addresses that both go to it - makes one ticket. The second copy is moved to the **ITFlow** folder.
 
-It takes unread email, and email someone opened in the hour before it got to it - Outlook marks an email read as soon as it shows it. Email read before that - what was already in the mailbox when you connected it, say - is left where it is. What it takes is moved to the mailbox's **ITFlow** folder - so is email it couldn't make a ticket from by itself, which waits in [Unprocessed Email](/service-desk/unprocessed-email) for your team to sort.
+It takes unread email, and email someone opened in the hour before it got to it - Outlook marks an email read as soon as it shows it. Email read before that - what was already in the mailbox when you connected it, say - is left where it is. What it takes is moved to the mailbox's **ITFlow** folder - so is email it took but couldn't make a ticket from, which waits in [Unprocessed Email](/service-desk/unprocessed-email) for your team to sort. Email from someone who isn't a contact, at a domain no client has, stays in the inbox, flagged, unless you let in [unknown senders](/admin/tickets#email-to-ticket) - so ITFlow can share a mailbox with other email, and takes only its own.
 
 Email from ITFlow's own addresses - its [From addresses](#from-addresses) and the mailbox it reads - is ITFlow's own email come back, such as a copy sent to the support mailbox. It's moved to the **ITFlow** folder without a ticket, so it can't reopen a ticket or raise a new one. For the same reason ITFlow's own addresses are never added as CCs - not even when a client copies in the support mailbox - and nothing about a ticket is emailed to them.
 
@@ -80,7 +80,7 @@ A failed email is treated as from a stranger, whoever it says it's from:
 
 - A reply on a ticket is kept as an internal note saying which check failed. It doesn't reopen the ticket, add anyone it copied in, or go on to anyone - and an email that says it's from one of your agents isn't taken as their note.
 - A new email still makes a ticket, so nothing is lost, with an internal note saying so first. Nobody it copied in is added, it gets no "we have your email", and the client's contacts who hear about new tickets aren't emailed it.
-- It never makes a new contact at a client's domain, and it doesn't clear an address's [Email bounced](/clients/contacts#bounced).
+- It never makes a new contact at a client's domain - unless you let in unknown senders, it's left in the inbox, flagged, as a stranger's email is - and it doesn't clear an address's [Email bounced](/clients/contacts#bounced).
 
 A domain that asks for nothing (DMARC `p=none`) is taken as before - many such domains' own email fails these checks. So is an email your mail server vouched for anyway (ARC, or Microsoft 365's composite authentication), and one with no Authentication-Results at all.
 
