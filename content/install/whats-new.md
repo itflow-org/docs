@@ -13,6 +13,7 @@ Most releases need nothing but the update itself. The ones below need something 
 
 | Release | What to do |
 |---|---|
+| [26.12.3](#v26-12-3) | On nginx, add `location ^~ /uploads/mail_unprocessed/ { deny all; }` beside the other private folders - it holds copies of email kept for Unprocessed Email. Apache reads ITFlow's own `.htaccess` and needs nothing. See [Install by hand](/install/manual). |
 | [26.12](#v26-12) | Send API keys in the `X-API-Key` header instead of in the address. A key in the address still works, but ends up in your web server's logs - once a script sends it in the header, give it a new key. |
 | [26.09](#v26-09) | Coming from 26.08 or earlier: update the files as usual, then run the database update [from the command line](/install/updating#command-line) one last time. From then on, **Admin > Update** does both. |
 | [26.08](#v26-08) | Take your old ITFlow lines out of the crontab, update the files, run the database update from the command line, then add the one new cron line. Every API key is deleted, as keys now act as a user - make new ones. |
@@ -24,6 +25,22 @@ Most releases need nothing but the update itself. The ones below need something 
 | [25.03](#v25-03) | Update from the command line, files and then the database. |
 | [25.02](#v25-02) | The cron scripts moved to the `scripts` folder - point your cron lines at them. |
 | [25.01](#v25-01) | The client portal moved from `/portal` to `/client`, and guest links to `/guest`, so links in older emails stop working. Sign-in with Microsoft Entra ID needs its redirect address changed to `/client`. |
+
+## 26.12.3 {#v26-12-3}
+
+- **Passkeys.** Agents and client contacts can sign in with their fingerprint, face or PIN instead of a password, and it counts as two-step sign-in. See [Add a passkey](/getting-started/account#passkeys) and [Passkeys](/admin/security#passkeys).
+- **Identity providers.** Sign in with Microsoft 365, Google Workspace, Nextcloud or a mail password, for agents, client contacts or both - and require it for your domains. The client portal's Microsoft 365 sign-in moves here by itself. See [Identity providers](/admin/identity-providers).
+- **Documents in Markdown.** Write a document in Markdown with its own toolbar and Preview, switch to rich text and back, import .md files and download any document as one. Documents read better on their page, in the client portal, on shared links and as PDFs. See [Write it in Markdown](/documentation/files-and-documents#markdown).
+- **Pictures in tickets are files.** Screenshots pasted into tickets and pictures in clients' emails are kept as the ticket's files, so tickets full of them open quickly. Pictures already in tickets move over in the background after the update. See [Pictures in a ticket](/service-desk/working-a-ticket#pictures).
+- **Ticket email.** A ticket's emails stay together as one conversation in the client's inbox, watchers are called CCs and are copied in on one email, a client's reply goes on to the CCs, and replies come back to the mailbox ITFlow reads. Emailed replies wait a few seconds with Undo. You can change the wording of each email about a ticket. See [Reply to the client or your team](/service-desk/working-a-ticket#reply) and [Your own wording](/admin/mail#wording).
+- **A safer support mailbox.** Email-to-ticket checks who an email is really from, answers the visitor behind a website form, reads bounces and out-of-office replies on the ticket they're about, and can share a mailbox with other email. Email it couldn't take waits in [Unprocessed Email](/service-desk/unprocessed-email), and [Ignored senders](/admin/tickets#ignored-senders) keeps newsletters and noisy systems out. See [A mailbox with other email in it](/admin/mail#shared-mailbox).
+- **Mail queue.** Email goes out at a pace your mail host takes, is tried again for hours rather than lost, and bulk email has an Unsubscribe link. See [The mail queue](/admin/mail#the-mail-queue) and [Bulk email and unsubscribing](/clients/contacts#bulk-email).
+- **Links in emails expire.** A ticket's, invoice's or quote's link stops working 90 days after it's done with - the client portal still shows it. See [Links in emails](/admin/security#links-in-emails).
+- **Printing:** a ticket prints as a [work order](/service-desk/working-a-ticket#work-order) and an asset as a [spec sheet](/documentation/assets#spec-sheet).
+- **Phones and long windows:** tickets, credentials, assets and contacts show as cards on a phone, and long windows are split into tabs.
+- **Text messaging can be receive only**, for a number that can't send yet. See [Receive only](/admin/text-messaging#receive-only).
+- **Autopay offered to clients.** An invoice from a recurring invoice without autopay offers a Set up autopay button, in its email and on its page, that needs no sign-in. See [Offering autopay to the client](/billing/recurring-invoices#offer-autopay).
+- **Fixes:** UniFi Site Manager with hundreds of sites brings in the linked sites' devices, the ticket timer stops when you reply, and pasting a picture no longer gets you banned by a web application firewall such as CrowdSec. See [Blocked or banned by a web application firewall](/install/troubleshooting#waf).
 
 ## 26.12.2 {#v26-12-2}
 
