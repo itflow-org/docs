@@ -112,6 +112,8 @@ Files with an email are added to its ticket - the same kinds you can attach your
 
 The address and name each kind of email comes from - **System emails** (alerts, password resets), **Invoices**, **Quotes** and **Tickets** - such as `billing@` for invoices and `support@` for tickets. Each has to be an address the sending mailbox may send as: itself, an alias, or a shared mailbox it can send as.
 
+When the **Tickets** address isn't the mailbox ITFlow reads, ticket emails ask for replies at that mailbox, so a client's reply comes back to the ticket - see [Replies come to the mailbox ITFlow reads](/admin/tickets#emails-about-a-ticket).
+
 ## Tests and previews
 
 **Tests** sends a test email, checks that the support mailbox can be read, and - with Google or Microsoft - that the sign-in still works, so you see a problem before your clients do.
