@@ -186,6 +186,8 @@ Paste or drop a screenshot straight into a reply, a note or the ticket's details
 - A picture from an internal note, put into a reply the client can see, is copied into that reply, so the client sees it too. Merging a ticket copies its pictures into the ticket it goes into.
 - Take a picture out when you edit a reply or the ticket's details, or redact it, and it's deleted.
 
+Pictures a client's email loads from other sites - a logo, or a tracking pixel that tells the sender when the email was read and from where - are hidden, and a note above the conversation says so. Click **Show pictures** to see them, on the ticket or its quick look. Pictures kept with the ticket always show.
+
 Pictures in tickets from before 26.12.3 move to files by themselves, a batch every minute, with the **Ticket Pictures** job in [Maintenance > Cron](/admin/maintenance#cron).
 
 A reply that came in by email keeps the email as it arrived, as **Original-parsed-email.eml** under it - and so does a ticket raised by email. **Read** beside it shows who it was from and to, when, its headers, and everything it said, including what ITFlow trimmed off below the reply line. **Download .eml** opens it in your email app.

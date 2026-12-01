@@ -41,6 +41,8 @@ Through Graph, **Test IMAP** checks the mailbox through Graph instead. A copy of
 
 Saved passwords and secrets are never shown again. Leave a field empty to keep what's saved.
 
+They're kept encrypted - the passwords, the OAuth client secret, and the tokens ITFlow signs in to Microsoft 365 and Google with - under a key made from the backup key in **config.php**, so a copy of the database alone can't sign in to your mailboxes. Keep that key safe, as [Maintenance > Backup](/admin/maintenance) says: an install restored without it needs the passwords and secret entered again, and a warning at the top of this page says so. If ITFlow can't add a backup key to config.php, they stay as typed and the warning says that instead.
+
 ## Receiving
 
 Under **Read mail from**, pick an IMAP server, Google Workspace or Microsoft 365, and the mailbox to read - usually your support address. Then switch on **Turn emails into tickets** in [ticket settings](/admin/tickets#email-to-ticket).
