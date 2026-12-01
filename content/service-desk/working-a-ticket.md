@@ -76,6 +76,8 @@ Pick one and the reply box opens, with a line saying exactly who will see it. An
 
 On a billable ticket, a reply with no time asks first: **Send without time**, or **Add time** to go back and enter it.
 
+Sending a reply or note puts the time on it and stops the timer. The ticket comes back with the timer stopped - "Stopped with your reply" - and it stays stopped until you click ▶ to time more. When your admin has the timer start on opening a ticket, it starts again the next time you open the ticket from somewhere else. Choosing On Hold, Resolved or Closed under **Status after this** pauses the timer too, as the work is done.
+
 #### Undo send {#undo-send}
 
 An email or text reply waits a few seconds before it goes - "Emailing it in 10 seconds" under the reply box, with **Undo** and **Send now**. **Undo** (or <kbd>Esc</kbd>) leaves it in the reply box, just as it was, to change or send later. Nothing about it has happened yet: no email or text, no new status, no time added, no assigning. Leaving the page while it waits asks first - and what you typed is kept as a draft either way. Notes go at once. An admin sets how long it waits, or turns it off, in [Tickets settings](/admin/tickets#emails-about-a-ticket).
