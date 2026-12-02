@@ -93,11 +93,11 @@ To see what an email would become before anyone sends one, click **Try an Email*
 - email from one of ITFlow's own addresses is never a ticket - ITFlow's own email come back is moved to the ITFlow folder, and anything else from them is left in the inbox unless unknown senders are let in
 - a bounce from a mail server - such as `MAILER-DAEMON@` - is read as one: never a ticket, whatever the settings - and left in the inbox when it isn't about ITFlow's email and unknown senders are off
 - an [ignored sender](#ignored-senders) - set aside, saying which address or domain it matched
-- an automatic reply is a note on the ticket it answers, or set aside when it answers none - a stranger's is left in the inbox, with unknown senders off, unless it answers an email ITFlow sent
 - a reply to one of a ticket's emails, by its headers - a reply on that ticket, whatever its subject. An email typed in here has no headers, so this step only says so
 - a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact, another of the client's contacts or a CC, a technician's own note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened - the email is kept on it as a note, and a contact or CC is told.
 - a technician's address - a client's email they [forward](#forwarded-email) is read as from the client. Only an email can show what was forwarded, so this step just says so and carries on
 - an [email routing rule](#email-routing) - which one, and the client and set-up it gives the ticket. Routed to a client, the ticket is that client's, saying who is emailed about it
+- an out-of-office or other automatic reply - one with a ticket number is a note on that ticket (above); one that answers no ticket is set aside, and a stranger's is left in the inbox, with unknown senders off, unless it answers an email ITFlow sent
 - the same subject as an open ticket of theirs from the last week - a reply on that ticket from its contact or a CC, and from anyone else at the client a ticket of its own, linked to it as related
 - a contact's address - a new ticket for their client; at more than one client, it says which it goes to and why
 - an address at a client's domain - a new contact, and their ticket
@@ -105,7 +105,7 @@ To see what an email would become before anyone sends one, click **Try an Email*
 
 ![Trying an email](adm-ticket-mail-try.webp "Try an email: each step the mailbox takes, and where the email ends up")
 
-Nothing is made or sent - it uses your saved settings and the contacts, domains and tickets you have now.
+Nothing is made or sent - it uses your saved settings and the contacts, domains and tickets you have now. From the reply by headers on, it asks the very questions the mailbox asks, in the same code, so what it shows is what happens.
 
 ### Emails about a ticket {#emails-about-a-ticket}
 
