@@ -66,6 +66,8 @@ Above the conversation are the reply buttons. Nothing is picked for you, so who 
 
 Pick one and the reply box opens, with a line saying exactly who will see it. An email reply carries the conversation so far, as short excerpts, and a link to the ticket that opens without signing in - see [The ticket link in emails](/portal/tickets#ticket-link).
 
+What you type is kept as a draft as you go, with the type you picked. Come back to the ticket - after a call, the next day, on another computer - and the reply box is open on that type with your words in it, to carry on or **discard it**. It's open too when you come back to a ticket whose timer is still running, on the type you picked last there in this browser, or **Internal note**. A timer that only started as you opened the ticket leaves it shut. Either way the page isn't moved down to it.
+
 ![The reply box with Email reply picked](sd-reply.webp "The reply box: who will see it, the To line, the editor, files, the time worked and when, and the status after it")
 
 1. Type your reply. To use a canned response, click **Canned Response** or type <kbd>/</kbd> in the reply. See [Canned responses](/service-desk/canned-responses). To send a how-to, click **Knowledge Base** - see [Knowledge Base](/service-desk/knowledge-base#tickets).
@@ -199,11 +201,13 @@ Pictures in tickets from before 26.12.3 move to files by themselves, a batch eve
 
 A reply that came in by email keeps the email as it arrived, as **Original-parsed-email.eml** under it - and so does a ticket raised by email. **Read** beside it shows who it was from and to, when, its headers, and everything it said, including what ITFlow trimmed off below the reply line. **Download .eml** opens it in your email app.
 
-Each reply's **⋮** has **Edit**, **Redact** (to blank out something that shouldn't be kept, such as a password the client sent) and **Archive**. Editing an email reply changes it on the ticket and in the portal - the people it was emailed to keep the email as it was sent.
+Each reply's **⋮** has **Edit or Change Type**, **Redact** (to blank out something that shouldn't be kept, such as a password the client sent) and **Archive**. Editing an email reply changes it on the ticket and in the portal - the people it was emailed to keep the email as it was sent.
+
+**Edit or Change Type** also changes who sees a note: **Internal note**, **Public note**, or **Email reply**. Email reply makes it public and emails it when you click **Save and Email** - to the people in its **To** line, from whoever wrote it by name, with their signature and the note's files - as the reply box would. It's there while the ticket isn't closed, mail is set up and the contact has an email address, until the note has been emailed. A note the client can see now counts as the ticket's first response, and a ticket nobody had becomes its writer's. The ticket's history says who changed it, and how.
 
 A client's reply also has **Split into a New Ticket** - for when they raise a second problem in a reply. Give it a subject, and pick its priority and who it's assigned to. The new ticket is for the same client and the person who wrote the reply, with what they wrote as its details and their attachments. The reply leaves this ticket, and a note on each ticket points to the other. The client is told about the new ticket as for any other.
 
-**Edit** changes a note's time and when it was worked too: change the times and the time worked follows, or change only the time worked and the start moves. Notes from before this, and from bulk replies and the API, ended when they were posted.
+**Edit or Change Type** changes a note's time and when it was worked too: change the times and the time worked follows, or change only the time worked and the start moves. Notes from before this, and from bulk replies and the API, ended when they were posted.
 
 ## Contact, site and vendor
 
