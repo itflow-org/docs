@@ -17,7 +17,7 @@ Much of ITFlow happens in the background: sending email, reading the support mai
 
 ![Cron and its jobs](adm-cron.webp "Cron: whether it's running, how each job's last run went, and the cron line for your server")
 
-The top of the page says when cron last ran, how many jobs are on, and which runs next. When something needs you, it says that instead:
+The top of the page says when cron last ran, how many jobs are on and how many of them have nothing to do yet, and which runs next. When something needs you, it says that instead:
 
 - **Cron hasn't run yet**, or **Cron has stopped** - the cron entry is missing or failing. The line for your server is there, with a button that copies it, and the page says so by itself once cron runs.
 - **Cron is switched off** - every job stops itself until you click **Turn Cron On**.
@@ -26,7 +26,8 @@ The top of the page says when cron last ran, how many jobs are on, and which run
 **Jobs** lists each job with what it does, its schedule and when it next runs, when it last ran and how long that took, and how it went:
 
 - **Completed** - it ran.
-- **Skipped** - it had nothing to do, or what it works with isn't set up. It says why under its name - texting isn't set up, say.
+- **Skipped** - it stopped early, and says why under its name - in [development mode](#dev-mode), say.
+- **Not in use** - what it works with is switched off or isn't set up here - AI triage, texting, an RMM provider, a mailbox to read. Cron doesn't run it at all, and it says why under its name. It starts by itself once that changes, and **Run Now** still runs it.
 - **Failed** - it stopped with an error, shown under the job - the email parser not reaching your mail server, say, with what the server answered. The error stays until you click **Dismiss**, and once the job has run again it says so. A run cut off part way - by a restart, say - reads **Didn't finish**.
 - **Queued** or **Running** - it's on its way, and the page keeps itself up to date until it's done.
 
@@ -73,7 +74,7 @@ The **Cron Watch** job emails your admins when a job needs looking at: once when
 
 - a job failed on its last run, with its error
 - a job is still running two hours after it started, and may have stopped part way
-- a job has fallen behind - an every-minute job that hasn't run for ten minutes, say, or a nightly one two hours after its time
+- a job has fallen behind - an every-minute job that hasn't run for ten minutes, say, or a nightly one two hours after its time. A job that's **Not in use** isn't expected to run, so it never falls behind.
 
 Cron Watch runs on cron, so it can't email when cron itself has stopped or is switched off. The Cron, Mail Queue and Backup pages say so, and an [uptime monitor](#uptime-monitor) can tell you.
 
