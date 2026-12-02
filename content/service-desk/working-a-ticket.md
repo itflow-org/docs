@@ -72,7 +72,7 @@ Pick one and the reply box opens, with a line saying exactly who will see it. An
 2. Add files under **Attach files** if you need to, or drop them onto the reply box.
 3. Pick the **Status after this** - for example, set it to On Hold while you wait for a part.
 4. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. **+15m**, **+30m** and **+1h** add time in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - or type the date, start and end yourself. See [When the time was worked](#work-times).
-5. Click the button: **Add note** for an internal note, **Post note** for a public note, **Send email** for an email reply. Your signature is added to email replies.
+5. Click the button: **Add note** for an internal note, **Post note** for a public note, **Send email** for an email reply. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
 
 On a billable ticket, a reply with no time asks first: **Send without time**, or **Add time** to go back and enter it.
 

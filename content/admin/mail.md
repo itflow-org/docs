@@ -129,6 +129,8 @@ The address and name each kind of email comes from - **System emails** (alerts, 
 
 When the **Tickets** address isn't the mailbox ITFlow reads, ticket emails ask for replies at that mailbox, so a client's reply comes back to the ticket - see [Replies come to the mailbox ITFlow reads](/admin/tickets#emails-about-a-ticket).
 
+An email a technician writes goes out with their name in front of the **Tickets** name, at the same address - `Tess Tech | PittPC Support <support@pittpc.example>` - so the client sees who wrote, and their reply still comes back to the ticket. That's their email replies, resolving a ticket with a note, closing one for no response, and the note saying who the ticket is with. ITFlow's automatic emails - "we have your email", closed, a booked visit - and emails to your team come from the **Tickets** name alone. With no name, a technician's email comes from their name alone.
+
 ## Tests and previews
 
 **Tests** sends a test email, checks that the support mailbox can be read, and - with Google or Microsoft - that the sign-in still works, so you see a problem before your clients do.
