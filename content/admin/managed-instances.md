@@ -63,7 +63,7 @@ Click an instance for everything it reported:
 ![An instance](adm-managed-instance.webp "An instance: what needs a look, what it's been asked, what you set and what it reported")
 
 - **Health** lists what needs a look: cron switched off or not running, a database update not applied, the last update failed, an update or security update waiting, the last backup failed or none for three days, errors logged today and the categories they were logged under, every seat taken - or **All good**. A problem that has opened a [ticket](#problem-tickets) links to it.
-- **Agents** lists who holds its seats: each active agent's name and email, their role, whether they sign in with MFA, and when they last signed in - then the invites waiting, with the day each runs out. API accounts are marked. Its support user isn't there, as it takes no seat. An instance on an older version shows only how many, until it's updated.
+- **Agents** lists who holds its seats: each active agent's name and email, their role, whether they sign in with MFA, and when they last signed in - then the invites waiting, with the day each runs out. API accounts are marked, and take no seat. Its support user isn't there, as it takes no seat either. An instance on an older version shows only how many, until it's updated.
 - **History** is how it has done day by day - its agents, clients, storage, uptime, errors and backups - and how much it's used. See [History](#history).
 - **Requests** is what you've asked it to do - updates and checks for updates, yours and automatic ones - and how they went.
 - **The instance** has its version, branch and database, when it last checked for updates, its agents and clients, last backup, cron, errors today, storage, PHP, time zone and where it checks in from. Under **Errors today**, the count and each category [sign you in to it as support](#sign-in-as-support) on its **App Logs**, showing just those errors.
@@ -130,7 +130,7 @@ Either way, the instance's own admins can't update it - its Update page says it'
 
 On **Seats & updates**:
 
-- **Seat limit** - how many active agents it can have. Invites waiting count, so a seat is there when they join. Its admins can't add agents past it. Left empty, its own `config.php` decides, as on any ITFlow.
+- **Seat limit** - how many active agents it can have. API / service accounts don't count, as nobody signs in as them, and nor does your support user. Invites waiting count, so a seat is there when they join. Its admins can't add agents past it. Left empty, its own `config.php` decides, as on any ITFlow.
 - **White-label key** - a key from the ITFlow project that takes "Powered by ITFlow" off it. While it's set here, its admins can't change it; take it out and white label is theirs to set again.
 
 ## Read-only and suspended

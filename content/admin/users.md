@@ -71,7 +71,7 @@ From a row's menu:
 
 To change an invite - a different role, say - use **New User** again with the same email. Their invite takes what you set now, and they're sent a new link.
 
-If your installation has a limit on agents, an invite waiting holds a seat until it's accepted, cancelled or runs out, so there's one for them when they join. On an ITFlow [managed by another](/admin/managed-instances#managed-by), the manager may set the limit; its support user, marked **Support**, doesn't take a seat.
+If your installation has a limit on agents, an invite waiting holds a seat until it's accepted, cancelled or runs out, so there's one for them when they join. On an ITFlow [managed by another](/admin/managed-instances#managed-by), the manager may set the limit; its support user, marked **Support**, doesn't take a seat. Nor does an [API / service account](#service-accounts).
 
 Once someone has joined, **Edit** on their **Details** tab also has their **Calendar color** - the colour their booked tickets and the events assigned to them are drawn in on the [calendar](/service-desk/calendar#colours). They can change it themselves under **Account > Preferences**.
 
@@ -115,7 +115,9 @@ It keeps its role, so its API keys work just as before, with the same access. Bu
 - it gets no notifications, and isn't one of the admins that alerts go to
 - it can't sign in to ITFlow in a browser - with a session open already, it's signed out
 
-Service accounts have a tab of their own, **API accounts**, and are left out of the others - except **Archived**, so one can be found and restored. An **API** badge marks them. It still takes a seat if your ITFlow has a limit on agents. Turn the switch off to make it an ordinary agent again.
+Service accounts have a tab of their own, **API accounts**, and are left out of the others - except **Archived**, so one can be found and restored. An **API** badge marks them.
+
+A service account doesn't take a seat if your ITFlow has a limit on agents - nobody signs in as it - so you can add one, enable one or restore one when every seat is taken. Turn the switch off to make it an ordinary agent again; that takes a seat, so there has to be one free.
 
 ![API accounts](adm-users-api-accounts.webp "Users: the API accounts tab")
 
