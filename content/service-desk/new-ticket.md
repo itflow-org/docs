@@ -6,7 +6,7 @@ where: Support > Tickets > New Ticket
 
 Tickets reach ITFlow in several ways:
 
-- **By email** - when your admin has set up email to ticket, an email to your support address becomes a ticket, and replies to ticket emails land on their ticket. See [Mail](/admin/mail).
+- **By email** - when your admin has set up email to ticket, an email to your support address becomes a ticket, and replies to ticket emails land on their ticket. See [Mail](/admin/mail). A client emailed you instead? [Forward it to support](/admin/tickets#forwarded-email) - the ticket is theirs, with what you wrote above it as your note.
 - **From the client portal** - clients raise their own tickets, or fill in a request form. See [Tickets and requests](/portal/tickets).
 - **On a schedule** - recurring tickets raise themselves. See [Recurring tickets](/service-desk/recurring-tickets).
 - **From a project** - a project template raises its tickets. See [Projects](/service-desk/projects).

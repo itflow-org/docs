@@ -27,6 +27,21 @@ Switch on **Turn emails into tickets**, and an email to your support mailbox bec
 
 Email from someone who isn't a contact, at a domain no client has, is left in the mailbox's inbox, flagged, and ITFlow doesn't look at it again - so a mailbox you also use for other email keeps it - [Mail](/admin/mail#shared-mailbox) says what ITFlow takes from one and what it leaves. To have ITFlow take one after all - once you've made its sender a contact, say - clear its flag in the mailbox, and mark it unread if it's been read. Switch on **From unknown senders too** and it's a ticket with no client instead. Email ITFlow takes but can't make a ticket from waits in [Unprocessed Email](/service-desk/unprocessed-email) for your team to sort. Their "we have your email" goes without their own subject or a link to the ticket - "[TCK-123] We have your email" - as anyone can send an email that says it's from someone else, and the answer carried their words to that person. A website form's visitor is answered, not the website - see [Website forms](/admin/mail#reply-to). An email with no sender address at all is a ticket with no client too, saying so, with nobody answered or copied in. An email whose [sender checks](/admin/mail#sender-checks) failed gets no answer at all. Bounces, out-of-office replies and email from systems and lists are handled as [Mail](/admin/mail#automatic-email) says, whichever it is. Email from an [ignored sender](#ignored-senders) is set aside.
 
+#### Forwarding a client's email {#forwarded-email}
+
+A client emailed one of your technicians instead of support? The technician forwards it to the support mailbox, and the ticket is the client's: from the person who sent it, with its own subject and their email as its details. Whatever the technician wrote above it - "She called about this too" - is their internal note on the ticket, and its history says who forwarded it. The client gets the usual "we have your email", and the ticket is assigned as any new ticket is.
+
+The person who sent it is found the way they would be if they had emailed support themselves - a contact, or someone at a client's domain, who is added as a contact saying who forwarded their email. Anyone else - a new client, a supplier, an email that looks like phishing - is a ticket with no client for your team to sort, even with **From unknown senders too** off. They aren't sent anything or copied in until someone gives the ticket a contact.
+
+Forward it as you usually would - from Gmail, Outlook (on the desktop, on the web or the new Outlook), Apple Mail or Thunderbird, in English or the usual European languages, or attached to your email (Outlook's **Forward as Attachment**). A few things are still the technician's own email, as before:
+
+- an email with a ticket number in its subject - their note on that ticket
+- a reply that quotes the client's email, with support copied in - Outlook's replies look like its forwards, so only a subject starting **FW:** or **Fwd:** counts
+- a colleague's email they forward - from your own domain or another technician
+- an email that says it's from a technician but failed its [sender checks](/admin/mail#sender-checks) - anyone can put a technician's address on an email
+
+It used to be a ticket for your own company, or for a client the technician is a contact of, or left in the inbox.
+
 #### Ignored senders {#ignored-senders}
 
 Some email should never be a ticket: a supplier's newsletter, cold sales email, an old system still sending alerts nobody reads. **Admin > Ignored Senders** - also linked from **Email to ticket** - lists the addresses and domains whose email the mailbox sets aside. There's no ticket, no reply on a ticket, no "we have your email" and nothing waiting in Unprocessed Email. The email is moved to the mailbox's **ITFlow** folder like the rest, so it's still there if you need it.
@@ -54,6 +69,7 @@ To see what an email would become before anyone sends one, click **Try an Email*
 - an automatic reply is a note on the ticket it answers, or set aside when it answers none - a stranger's is left in the inbox, with unknown senders off, unless it answers an email ITFlow sent
 - a reply to one of a ticket's emails, by its headers - a reply on that ticket, whatever its subject. An email typed in here has no headers, so this step only says so
 - a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact, another of the client's contacts or a CC, a technician's own note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened - the email is kept on it as a note, and a contact or CC is told.
+- a technician's address - a client's email they [forward](#forwarded-email) is read as from the client. Only an email can show what was forwarded, so this step just says so and carries on
 - the same subject as an open ticket of theirs from the last week - a reply on that ticket from its contact or a CC, and from anyone else at the client a ticket of its own, linked to it as related
 - a contact's address - a new ticket for their client; at more than one client, it says which it goes to and why
 - an address at a client's domain - a new contact, and their ticket
