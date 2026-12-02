@@ -46,6 +46,18 @@ Go to **Admin > Cron**:
 
 If cron is running, look at [App Logs](/admin/logs#app-logs) and the [mail queue](/admin/mail#the-mail-queue) for what the mail server said.
 
+### A cron job's last run doesn't change, but its work gets done {#cron-old-lines}
+
+Email becomes tickets, say, but **Admin > Cron** shows the Ticket Email Parser last running days ago, and Cron Watch emails that it has fallen behind. Something besides `cron.php` runs the job: an old cron line from before 26.08, when each job had a line of its own. The install script wrote them to `/etc/cron.d/itflow`.
+
+From 26.12.5, **Admin > Cron** lists the lines it finds in `/etc/crontab` and `/etc/cron.d`, with the file and line number - take them out, or put `#` in front of them. Keep only the one line that runs `cron/cron.php`. A line in a user's own crontab can't be read from ITFlow, so the job says it was started by something else instead - look with `sudo crontab -l` and `sudo crontab -l -u www-data`.
+
+Until they're gone, they step aside while `cron.php` is running, so nothing runs twice. Before 26.12.5 they took the job's turn, and turning the job off in ITFlow didn't stop them.
+
+### A cron job fails with "Can't open its lock file" {#cron-lock-file}
+
+A run as another user - usually root, with `php cron/cron.php` typed in a root shell - left the job's lock file in `/tmp`, and the web server's user can't open it. Delete the file the error names - it's only a lock - with `sudo rm`, or restart the server. From 26.12.5, cron started as root runs as the user that owns ITFlow's files, so it doesn't happen again. Before 26.12.5, such a file stopped every job after it without a word.
+
 ### Blocked or banned by a web application firewall {#waf}
 
 A web application firewall in front of ITFlow - CrowdSec's with the OWASP Core Rule Set, ModSecurity, Cloudflare's - reads what is posted for attacks, and to it a rich-text editor's HTML looks like one: a picture, coloured text or an alignment. So what you write in an editor - a ticket reply and its draft, a new ticket, a document, a Knowledge Base article, the client portal's tickets - is sent as a file beside the form, which these firewalls don't read for that, and ITFlow cleans it when it arrives as it always has.
