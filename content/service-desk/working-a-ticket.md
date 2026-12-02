@@ -199,6 +199,8 @@ Pictures a client's email loads from other sites - a logo, or a tracking pixel t
 
 Pictures in tickets from before 26.12.3 move to files by themselves, a batch every minute, with the **Ticket Pictures** job in [Maintenance > Cron](/admin/maintenance#cron).
 
+### A reply after it's posted {#edit-reply}
+
 A reply that came in by email keeps the email as it arrived, as **Original-parsed-email.eml** under it - and so does a ticket raised by email. **Read** beside it shows who it was from and to, when, its headers, and everything it said, including what ITFlow trimmed off below the reply line. **Download .eml** opens it in your email app.
 
 Each reply's **⋮** has **Edit or Change Type**, **Redact** (to blank out something that shouldn't be kept, such as a password the client sent) and **Archive**. Editing an email reply changes it on the ticket and in the portal - the people it was emailed to keep the email as it was sent.

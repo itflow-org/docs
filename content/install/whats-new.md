@@ -26,6 +26,18 @@ Most releases need nothing but the update itself. The ones below need something 
 | [25.02](#v25-02) | The cron scripts moved to the `scripts` folder - point your cron lines at them. |
 | [25.01](#v25-01) | The client portal moved from `/portal` to `/client`, and guest links to `/guest`, so links in older emails stop working. Sign-in with Microsoft Entra ID needs its redirect address changed to `/client`. |
 
+## 26.12.4 {#v26-12-4}
+
+- **Email routing rules.** Send the new tickets from an address or a domain - a vendor's monitoring alerts, say - to the client, contact, category, priority, agent and template you pick. See [Email routing](/admin/tickets#email-routing).
+- **Forwarding a client's email to support** makes a ticket for that client, from the person who wrote it, with your words above it as an internal note. See [Forwarding a client's email](/admin/tickets#forwarded-email).
+- **Your name on your emails.** Agents' emails to clients come from them by name - "Tess Tech | Support" - at the support address. See [From addresses](/admin/mail#from-addresses).
+- **An alternate email for contacts.** Email from a contact's other address - a personal one, say - is theirs: new tickets and replies. What ITFlow sends still goes to their email. See [Alternate email](/clients/contacts#alternate-email).
+- **Change who sees a reply after it's posted.** An internal note can become a public note, or be emailed to the client from whoever wrote it. Coming back to a ticket with an unsent reply, or a timer still running, opens the reply box. See [A reply after it's posted](/service-desk/working-a-ticket#edit-reply).
+- **Autopay cards running out.** A client is emailed a link to add their new card a month before their card on autopay runs out, and again in that month, and your team is told - and told when autopay fails. The first night after updating emails every client it applies to, so switch it off in **Admin > Settings > Invoices** straight away if you'd like to look first. See [When the card on autopay runs out](/billing/recurring-invoices#card-expiring).
+- **Texts in bulk:** dismiss, mark as spam, clear codes or delete many texts at once. See [Many texts at once](/service-desk/texts#bulk).
+- **Try an email** asks the very questions the mailbox asks, so what it shows is what happens. See [Try an email](/admin/tickets#try-an-email).
+- **Fixes:** two-step sign-in no longer says "Your MFA session expired" when the code is sent twice, and the code can come up to five minutes after the password. See ["Your MFA session expired"](/install/troubleshooting#mfa-expired).
+
 ## 26.12.3 {#v26-12-3}
 
 - **Passkeys.** Agents and client contacts can sign in with their fingerprint, face or PIN instead of a password, and it counts as two-step sign-in. See [Add a passkey](/getting-started/account#passkeys) and [Passkeys](/admin/security#passkeys).
