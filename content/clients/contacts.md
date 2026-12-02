@@ -13,7 +13,7 @@ A contact is a person at a client: the owner, the office manager, the person who
 The tabs split contacts by role - **Important**, **Billing**, **Technical** and **Portal** (those who can sign in to the client portal) - and **Invites** lists people invited to the portal who haven't joined yet. Each row shows:
 
 - the contact's name, title and department, with role labels such as **Primary** and **Billing**, and their tags
-- **Reach** - phone with extension, mobile and email, each with a copy button when you point at it, and **Email bounced** when mail to them has come back - see [Email bounced](#bounced)
+- **Reach** - phone with extension, mobile, email and [alternate email](#alternate-email), each with a copy button when you point at it, and **Email bounced** when mail to them has come back - see [Email bounced](#bounced)
 - **Location** - click it to change which of the client's sites they're based at
 - **Linked** - how many assets, logins and licenses they have, and their open tickets
 
@@ -24,7 +24,7 @@ To see the contacts of every client together, use **Across Clients > Contacts** 
 ## Add a contact
 
 1. Open the client and go to **Contacts**, then click **New Contact**.
-2. On **Details**, type their **Name**, then their **Title**, **Department / group**, **Location**, phone numbers and **Email**. ITFlow tells you if another contact already has that email - who, and at which client - here and when you change a contact's email.
+2. On **Details**, type their **Name**, then their **Title**, **Department / group**, **Location**, phone numbers and **Email**, and an **Alternate email** if they write from another address too - see [Alternate email](#alternate-email). ITFlow tells you if another contact already has that email - who, and at which client - here and when you change a contact's email.
 3. On **Roles**, switch on what applies:
    - **Primary contact** - the client's main contact. There is one per client, so this takes over from the current one.
    - **Important** - pinned to the top of the contacts list.
@@ -40,6 +40,18 @@ To see the contacts of every client together, use **Across Clients > Contacts** 
 ![The Roles tab with Primary contact, Important, Billing and Technical](cl-contact-roles.webp "Roles decide who gets invoices, who is pinned to the top, and who sees what in the portal")
 
 To add many at once - from a Microsoft 365 user export, say - use **Import**, under the arrow beside **New Contact**, with a CSV spreadsheet. See [Importing from a spreadsheet](/getting-started/importing).
+
+### Alternate email {#alternate-email}
+
+Some people email you from more than one address - a personal one from home, the one they had before a name change, a phone that sends from another account. Put the other address in **Alternate email**, and email from it is theirs:
+
+- A new email from it is a ticket for them, at their client - even with [unknown senders](/admin/tickets#email-to-ticket) left out.
+- A reply from it goes on their ticket, as their reply - by the ticket number in its subject, by its conversation, or by its subject when it's almost the same as one of their open tickets.
+- The ticket says which address it came from, so you can see it wasn't their usual one.
+
+Everything ITFlow sends them still goes to their **Email** only - "we have your email", your replies, the closed email - and neither address is copied in on their own ticket. To have email go to the other address, make it their **Email**.
+
+Each contact has one alternate email. ITFlow tells you if another contact has it already, as their email or their alternate, and an alternate the same as **Email** isn't kept. It shows on their page, their quick look and in **Reach** on the contacts list, and searching for it finds them. It's in contact exports as **Alternate Email**, and imports take it from a column called **Alternate Email**, **Personal Email**, **Secondary Email** and the like.
 
 ### Give a contact client portal access
 
@@ -60,7 +72,7 @@ Click a contact's name to open their page.
 ![A contact's page with Reach, Details and tabs for assets, credentials and tickets](cl-contact.webp "A contact's page: how to reach them, their details, and everything linked to them")
 
 - Along the top: **Call** and **Email**, **New** (a ticket, recurring ticket, meeting, asset, credential, document, file, license or note for them), **Link** (to link a service, file or other record that already exists) and **Edit**.
-- **Reach** - their phone numbers and email.
+- **Reach** - their phone numbers, email and alternate email.
 - **Details** - their location, their PIN, whether they can sign in to the portal and when they last did, whether they get [bulk email](#bulk-email), which ticket emails they get, and whether they agreed to texts. **View portal as them** opens the client portal as they see it, read only. **Ask them by text** asks whether texts are all right - a YES turns them on.
 - **Quick notes** - notes that save as you click away.
 - Tabs for their **Assets**, **Credentials**, **Tickets**, **Calls** (once a [phone system](/admin/phone-systems) is set up), **Recurring** tickets, **Licenses**, **Documents**, **Files**, **Services**, **Notes** and **History**.

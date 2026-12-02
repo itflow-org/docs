@@ -73,7 +73,7 @@ An email from someone at a client, with almost the same subject as an open ticke
 
 ITFlow works best with a mailbox of its own, but it can share one. With **From unknown senders too** off in [Tickets](/admin/tickets#email-to-ticket), it moves out of the inbox only what is its own:
 
-- email from a contact, or from someone at a client's domain - a new ticket, or a reply on one
+- email from a contact - from their email or their [alternate email](/clients/contacts#alternate-email) - or from someone at a client's domain: a new ticket, or a reply on one
 - a reply to one of a ticket's emails, from anyone
 - a bounce, a delay notice or an out-of-office reply about a ticket, an email ITFlow sent, or a contact
 - its own email come back, and email from an [ignored sender](/admin/tickets#ignored-senders)

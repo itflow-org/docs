@@ -122,7 +122,7 @@ Send `client_id` and any of the fields under [Create](#clients-create). Only wha
 | Parameter | Does |
 |---|---|
 | `contact_id` | Just this contact |
-| `contact_email` | Contacts with exactly this email address |
+| `contact_email` | Contacts with exactly this email address, as their email or their alternate email |
 | `contact_phone_or_mobile` | The first contact with this phone or mobile number. ITFlow keeps numbers as digits only, so send digits only, such as `4125550101`. |
 | `client_id` | Just this client's contacts |
 | `limit`, `offset` | [Paging](/api/requests#paging) |
@@ -157,7 +157,7 @@ curl -G https://itflow.example.com/api/v1/contacts/read.php \
 }
 ```
 
-**Fields:** `contact_id`, `contact_name`, `contact_title`, `contact_department`, `contact_email`, `contact_phone_country_code`, `contact_phone`, `contact_extension`, `contact_mobile_country_code`, `contact_mobile`, `contact_photo`, `contact_pin`, `contact_notes`, `contact_primary`, `contact_important`, `contact_billing`, `contact_technical`, `contact_ticket_emails`, `contact_company_ticket_emails`, `contact_location_id`, `contact_vendor_id`, `contact_user_id`, `contact_client_id`, `contact_created_at`, `contact_updated_at`, `contact_archived_at`, `contact_accessed_at`, `tags`.
+**Fields:** `contact_id`, `contact_name`, `contact_title`, `contact_department`, `contact_email`, `contact_email_alt`, `contact_phone_country_code`, `contact_phone`, `contact_extension`, `contact_mobile_country_code`, `contact_mobile`, `contact_photo`, `contact_pin`, `contact_notes`, `contact_primary`, `contact_important`, `contact_billing`, `contact_technical`, `contact_ticket_emails`, `contact_company_ticket_emails`, `contact_location_id`, `contact_vendor_id`, `contact_user_id`, `contact_client_id`, `contact_created_at`, `contact_updated_at`, `contact_archived_at`, `contact_accessed_at`, `tags`.
 
 ### Create {#contacts-create}
 
@@ -165,7 +165,8 @@ curl -G https://itflow.example.com/api/v1/contacts/read.php \
 |---|---|
 | `client_id` | Required |
 | `contact_name` | Required |
-| `contact_email` | Required, and unique within the client |
+| `contact_email` | Required, and unique within the client - nobody there has it as their email or alternate email |
+| `contact_email_alt` | Their [alternate email](/clients/contacts#alternate-email): email from it is theirs, and nothing is sent to it. Left out when it isn't an email address or is the same as `contact_email`; send it empty to take it away |
 | `contact_title`, `contact_department` | |
 | `contact_phone`, `contact_extension`, `contact_mobile` | Digits are kept, anything else is taken out |
 | `contact_location_id` | One of the client's [locations](#locations) |
