@@ -27,6 +27,8 @@ When a client pays by card, through a [payment provider](/admin/payment-provider
 
 **Offer autopay on recurring invoices** - on unless you turn it off. An invoice from a recurring invoice with no autopay offers the client a **Set up autopay** button, in its email and on its page, to add a card and turn autopay on without signing in. Switch it off for one recurring invoice on its page. See [Offering autopay to the client](/billing/recurring-invoices#offer-autopay).
 
+**Email clients before their autopay card expires** - on unless you turn it off. A month before a card on autopay runs out, and again in the month it does, the client's primary and billing contacts get a link to add their new card without signing in. Cards are checked with Stripe first, so one the bank already replaced isn't asked about. Your team gets a notification either way. See [When the card on autopay runs out](/billing/recurring-invoices#card-expiring).
+
 ## Reminders and statements {#reminders-and-statements}
 
 Switch on **Email payment reminders** and set the schedule:

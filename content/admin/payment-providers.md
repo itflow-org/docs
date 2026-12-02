@@ -59,9 +59,11 @@ The fee is the percent of everything charged, plus the fixed part. On a $100.00 
 > [!WARNING]
 > Card surcharges have rules where you and your clients are. In the US, for one, the card networks cap them and don't allow them on debit cards, and some states limit them further. ITFlow adds the fee on every card, so check what applies to you before switching it on.
 
-## Saved cards
+## Saved cards {#saved-cards}
 
 **Saved Cards** lists every card clients have saved, with the client, the card and which recurring invoices it pays by autopay. Switching the provider off stops card payments and skips autopay, but keeps the cards.
+
+A card expiring this month or next says **Soon**, and one that has run out says **Expired**. Under the date, **Notified** says your team was told it's running out - a month before, or in its month - and its client emailed a link to add their new card when they could be (the recurring invoice's **History** says whether they were), and **Checked** says when ITFlow last read it back from Stripe - each night for cards expiring soon or lately, since Stripe updates a card when the bank replaces it. See [When the card on autopay runs out](/billing/recurring-invoices#card-expiring).
 
 > [!NOTE]
 > Card details never reach ITFlow. Clients type them on Stripe's own page; ITFlow keeps only Stripe's reference to the card and a description such as "Visa ending 4242".

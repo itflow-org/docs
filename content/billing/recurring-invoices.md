@@ -109,6 +109,22 @@ From then on autopay charges each invoice on its due date - the one they set it 
 
 The offer needs Stripe set up in [Payment providers](/admin/payment-providers), and isn't made for a recurring invoice that bills more than its **Card limit**. To stop offering it to one client - one who pays by bank transfer, say - switch off **Offer autopay to the client** in the **Autopay** card. **Offer autopay on recurring invoices** in [Invoices and billing](/admin/billing#paid-online) turns it off for everyone.
 
+### When the card on autopay runs out {#card-expiring}
+
+A card that pays by autopay stops working at the end of the month it expires. ITFlow watches for it each night:
+
+- **Stripe is checked first.** When a bank sends a new card, Stripe often updates the saved card by itself - a new expiry date, sometimes new last four digits. ITFlow reads the card back from Stripe and keeps what Stripe has, so a card the bank replaced isn't asked about.
+- **A month before** the month it expires, the client's primary and billing contacts get an email: which card, what it pays, and an **Add your new card** button.
+- **In the month it expires**, they get it once more. A card that has already run out, without a word, gets one email saying so, as long as it was in the last 60 days.
+- **Your team gets a notification each time**, saying what the card pays and whether the client was emailed.
+
+The button opens a page that needs no sign-in, like the autopay offer: the client sees the card and what it pays, enters their name and email, ticks the box to agree, and adds the new card through Stripe's form. The new card takes the old one's place on every recurring invoice it paid, and each one's **History** keeps who changed it and what they agreed to. Your team gets a notification, and whoever changed it gets a confirmation email. The link stops working once it's used.
+
+The client isn't emailed when they're left out of reminders on the **Billing** tab of their Edit window, or when **Email clients before their autopay card expires** is off in [Invoices and billing](/admin/billing#paid-online) - your team still gets the notification, so you can call them. [Saved cards](/admin/payment-providers#saved-cards) shows which cards your team was told about, and when each was last checked with Stripe.
+
+> [!TIP]
+> When autopay doesn't go through - a declined card, an expired one - your team gets an **Autopay Failed** notification with Stripe's reason. The invoice is still owed, and its reminders carry on as usual.
+
 ## When the invoices are made
 
 ITFlow's nightly job makes each invoice on its day, dated that day:
