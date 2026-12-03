@@ -14,7 +14,7 @@ Each kind of record belongs to an area of the role:
 | Records | Role area |
 |---|---|
 | Clients, contacts and their notes, locations, vendors, client portal invites | Clients |
-| Tickets, ticket replies, tasks, recurring tickets, projects, technicians, assets and their interfaces and notes, networks and their IP addresses, racks, licenses and their keys, domains, certificates, services, documents, files and folders | Support |
+| Tickets, ticket replies, tasks, recurring tickets, projects, technicians, Knowledge Base articles, assets and their interfaces and notes, networks and their IP addresses, racks, licenses and their keys, domains, certificates, services, documents, files and folders | Support |
 | Credentials | Credentials |
 | Invoices, quotes, recurring invoices and their lines, products, taxes, contracts and their prepaid hours | Sales |
 | Expenses, accounts, other income, transfers, recurring expenses, and payments - with Read on Sales too | Financial |
@@ -43,7 +43,7 @@ An admin role can do everything. When the agent doesn't have the level, the call
 An agent can be limited to some clients, in **Admin > Users** under **Client access**. Their key is limited the same way:
 
 - **Reads** return only records of the clients they can see, and records that belong to no client. Asking for another client's record finds nothing.
-- **Writes** have to name, in `client_id`, a client they can see. A key limited to some clients can't create or change records that belong to no client.
+- **Writes** have to name, in `client_id`, a client they can see. A key limited to some clients can't create or change records that belong to no client - apart from [Knowledge Base articles](/api/tickets#knowledge-base), which are no client's and take no `client_id`, as on their pages.
 
 A write for a client outside the agent's access is turned away:
 

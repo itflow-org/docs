@@ -123,6 +123,7 @@ The categories in [Admin > Categories](/admin/categories-and-tags) are read only
 | `network_interface` | Network interface types | Support |
 | `rack_type` | Rack types | Support |
 | `contact_note_type` | Contact note types | Clients |
+| `kb` | [Knowledge Base](/api/tickets#knowledge-base) categories | Support |
 | `asset_note_type` | Asset note types | Support |
 
 `kind` can also be the name Admin > Categories shows, such as `Asset Status`, and capitals don't matter. With no `kind`, the list has every kind the key's agent can read.

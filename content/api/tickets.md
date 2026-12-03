@@ -1,6 +1,6 @@
 ---
 title: Tickets
-description: API reference for tickets, ticket replies, CCs, tasks, recurring tickets and technicians - raising, updating, replying to, resolving and closing tickets, who they copy in, their tasks and approvals, scheduled tickets, and the time worked on them.
+description: API reference for tickets, ticket replies, CCs, tasks, recurring tickets, technicians and Knowledge Base articles - raising, updating, replying to, resolving and closing tickets, who they copy in, their tasks and approvals, scheduled tickets, the time worked on them, and the articles written for every client.
 ---
 
 These endpoints need the **Support** area of the key's role. See [Keys and permissions](/api/permissions).
@@ -491,3 +491,82 @@ curl -G https://itflow.example.com/api/v1/technicians/time.php \
   ]
 }
 ```
+
+## Knowledge Base {#knowledge-base}
+
+The [Knowledge Base](/service-desk/knowledge-base)'s articles - written once for every client. Articles are no client's, so these endpoints take no `client_id`, and an agent limited to some clients can write them too, as on their pages. They need the Knowledge Base switched on in **Admin > Settings > Modules**.
+
+| Endpoint | Does |
+|---|---|
+| GET `kb_articles/read.php` | Lists articles, or gets one with its versions |
+| POST `kb_articles/create.php` | Writes an article |
+| POST `kb_articles/update.php` | Changes an article, keeping the version before |
+| POST `kb_articles/archive.php` | Archives an article |
+| POST `kb_articles/unarchive.php` | Brings an archived article back |
+| POST `kb_articles/delete.php` | Deletes an article for good |
+
+### Read {#kb-read}
+
+| Parameter | Does |
+|---|---|
+| `kb_article_id` | Just this article, archived or not, with its earlier versions |
+| `q` | Articles with these words in the title, the summary or the text |
+| `category_id` | Articles in this Knowledge Base category - `0` for none |
+| `visibility` | `agents`, `clients` or `public` - who can read them |
+| `published` | `1` for published articles only, `0` for drafts only |
+| `client_id` | The articles this client's portal shows - published, and shared with them |
+| `archived` | `1` to include archived articles |
+| `limit`, `offset` | [Paging](/api/requests#paging) |
+
+Newest change first. `kb_article_content` is the article as HTML. `kb_article_markdown` is what an article written in Markdown says, as written, and `null` for one written in the editor - `kb_article_format` says which (`markdown` or `html`).
+
+```
+curl -G https://itflow.example.com/api/v1/kb_articles/read.php \
+  -H "X-API-Key: YOUR_API_KEY" --data-urlencode "q=shared mailbox" --data-urlencode "published=1"
+```
+
+```json
+{
+  "success": "True",
+  "count": 1,
+  "data": [
+    { "kb_article_id": 12, "kb_article_title": "Add a shared mailbox in Outlook", "kb_article_summary": "When someone needs a team mailbox", "kb_article_content": "<div class=\"itflow-markdown\"><h2>Steps</h2>...</div>", "kb_article_markdown": "## Steps\n\n1. Open **Outlook**\n...", "kb_article_format": "markdown", "kb_article_category_id": 3, "kb_article_category_name": "Email", "kb_article_published_at": "2026-12-02 14:10:00", "kb_article_visibility": "clients", "kb_article_all_clients": false, "kb_article_client_tag_ids": [4], "kb_article_client_ids": [], "kb_article_review_months": 12, "kb_article_next_review": "2027-12-02 14:10:00", "kb_article_review_due": false, "kb_article_views": 31, "kb_article_public_url": null, "tags": [] }
+  ]
+}
+```
+
+`kb_article_client_ids` lists the clients it's shared with by name that the key's agent can see. `kb_article_public_url` is its address on the [public help center](/service-desk/knowledge-base#help-center), when it's on it - shared with anyone, published, and the help center switched on - and `null` otherwise. `kb_article_views` counts reads in the client portal and on the help center.
+
+**Fields:** `kb_article_id`, `kb_article_title`, `kb_article_summary`, `kb_article_content`, `kb_article_markdown`, `kb_article_format`, `kb_article_category_id`, `kb_article_category_name`, `kb_article_published_at`, `kb_article_visibility`, `kb_article_all_clients`, `kb_article_client_tag_ids`, `kb_article_client_ids`, `kb_article_review_months`, `kb_article_reviewed_at`, `kb_article_next_review`, `kb_article_review_due`, `kb_article_views`, `kb_article_created_at`, `kb_article_created_by`, `kb_article_created_by_name`, `kb_article_updated_at`, `kb_article_updated_by`, `kb_article_updated_by_name`, `kb_article_archived_at`, `kb_article_public_url`, `tags` - and, for one article, `kb_article_versions`: each with `kb_article_version_id`, `kb_article_version_title`, `kb_article_version_created_at`, `kb_article_version_created_by`, `kb_article_version_created_by_name` and `kb_article_version_format`.
+
+### Create {#kb-create}
+
+| Field | Notes |
+|---|---|
+| `kb_article_title` | Required - up to 200 characters |
+| `kb_article_content` | The article, as HTML. Images in it as `data:` URLs are saved as files. |
+| `kb_article_markdown` | The article in Markdown, instead of `kb_article_content` - it's written in Markdown, and `kb_article_content` is made from it. Images in it as `data:` URLs are saved as files. |
+| `kb_article_summary` | One line on what it helps with - up to 255 characters |
+| `kb_article_category_id` | A Knowledge Base category - `categories/read.php?kind=kb` lists them ([categories](/api/lookups#categories)) |
+| `kb_article_review_months` | How often it's reviewed: `0` (never), `3`, `6`, `12` or `24`. `12` if you leave it out. |
+| `kb_article_published` | `1` to publish it. A draft if you leave it out. |
+| `kb_article_visibility` | `agents`, `clients` or `public`. `agents` if you leave it out. |
+| `kb_article_all_clients` | `1` for every client, with `clients` |
+| `kb_article_client_tag_ids` | With `clients`: the clients with these [client tags](/api/lookups#tags) |
+| `kb_article_client_ids` | With `clients`: these clients |
+| `tags` | Its tags - ids or names, as an array or comma-separated. A name that isn't a tag yet is made when the key's agent is an admin. |
+
+Shared with `clients`, it needs `kb_article_all_clients`, `kb_article_client_tag_ids` or `kb_article_client_ids`. Anything that isn't right is turned away with a 400 that says what - an unknown category, a review that isn't on the list, a client the agent can't see.
+
+```
+curl -X POST https://itflow.example.com/api/v1/kb_articles/create.php \
+  -H "X-API-Key: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"kb_article_title": "Add a shared mailbox in Outlook", "kb_article_summary": "When someone needs a team mailbox", "kb_article_markdown": "## Steps\n\n1. Open **Outlook**\n2. Go to **File > Account Settings**\n3. Add the mailbox under **More Settings > Advanced**\n", "kb_article_visibility": "clients", "kb_article_all_clients": 1, "kb_article_published": 1, "tags": ["Email"]}'
+```
+
+### Update, archive, unarchive and delete {#kb-update}
+
+Each takes `kb_article_id`. `update.php` also takes any of the fields under [Create](#kb-create), and changes only what you send. Sending `kb_article_content` makes it an article written in the editor, and `kb_article_markdown` one written in Markdown; sending neither leaves what it says as it is. When its words change, the article as it was is kept in its versions, as when it's edited in ITFlow. Sending `tags` sets its tags to those, and `kb_article_client_ids` sets the clients it's shared with - apart from any the agent can't see, which stay. An archived article has to be brought back with `unarchive.php` before it's changed.
+
+`delete.php` needs **Full** on Support. The article goes for good, with its versions, tags, files, pictures and readers' feedback.
