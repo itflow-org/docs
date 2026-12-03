@@ -67,7 +67,11 @@ A passkey signs you in with your fingerprint, face or PIN instead of your passwo
 
 To sign in with it, click **Sign in with a passkey** on the sign-in page, or click in the email box and pick it from what your browser offers.
 
-**Passkeys**, on the same page, lists yours: when each was added and last used, whether it's synced between your devices, and whether it **opens your credentials**. A passkey that can opens the credential vault, just as your password does. One that can't still signs you in, but usernames, passwords and 2FA codes show as **Locked** - the first one you open asks for your password, once, and they stay open until you sign out.
+**Passkeys**, on the same page, lists yours: when each was added and last used, whether it's synced between your devices, and whether it **opens your credentials**. A passkey that can opens the credential vault, just as your password does. One that can't still signs you in, but usernames, passwords and 2FA codes show as **Locked** - the first one you open asks you to unlock them, and they stay open until you sign out.
+
+Some browsers don't let a passkey open your credentials when it's added, though they do every time you sign in with it after - Windows Hello in Chrome before version 147, for one, and some password managers. The first time you sign in with such a passkey, the **Unlock** window says it will open them from then on: type your password once, and from your next sign-in it opens them by itself.
+
+A sign-in can also leave them locked although your passkey opens them - signing in by scanning a QR code with your phone, or from some password managers' autofill. Then **Unlock** offers **Unlock with a Passkey** before your password, with any passkey of yours that opens them.
 
 Click **Remove** beside a passkey you no longer use. You're emailed whenever one is added or removed. If you lose the device a passkey is on, remove it - or ask your administrator, whose MFA reset removes your passkeys too.
 
