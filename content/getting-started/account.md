@@ -73,6 +73,8 @@ Some browsers don't let a passkey open your credentials when it's added, though 
 
 A sign-in can also leave them locked although your passkey opens them - signing in by scanning a QR code with your phone, or from some password managers' autofill. Then **Unlock** offers **Unlock with a Passkey** before your password, with any passkey of yours that opens them.
 
+Passkeys kept in some password managers, Bitwarden among them, never open your credentials - they don't give what it takes. Your password manager fills your ITFlow password in the **Unlock** window, though, just as it does when you sign in, so unlocking is a click.
+
 Click **Remove** beside a passkey you no longer use. You're emailed whenever one is added or removed. If you lose the device a passkey is on, remove it - or ask your administrator, whose MFA reset removes your passkeys too.
 
 > [!NOTE]
