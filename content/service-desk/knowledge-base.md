@@ -16,13 +16,27 @@ A client's own documentation still goes in their [Files and documents](/document
 2. Give it a **Title**, and a **Summary** - one line on what it helps with. The summary shows under the title in the list and in search.
 3. Pick a **Category**, add **Tags** if you like, and choose how often it's reviewed under **Review**.
 4. Under **Who can read it**, choose who it's for - see [Share an article](#share). New articles start at **Agents only**.
-5. Write the article in the editor. Headings, lists, tables, links and pictures all work - paste a screenshot straight in.
+5. Write the article in the editor. Headings, lists, tables, links and pictures all work - paste a screenshot straight in. To write it in Markdown instead, see [Write it in Markdown](#markdown).
 6. Leave **Published** on if it's finished, or turn it off to keep it as a draft.
 7. Click **Create**.
 
 A draft is marked **Draft** until it's published. Publish one from its page, or from its **⋮** menu in the list.
 
 ![Writing an article](sd-kb-edit.webp "Editing an article: its title, summary, category, tags and review, with the editor below")
+
+### Write it in Markdown {#markdown}
+
+An article can be written in Markdown, the plain-text formatting used on GitHub and in many notes apps, just as a document can. Pick **Markdown** above the editor in **New Article** or **Edit**. It has the same toolbar, **Write** and **Preview**, and switching between **Rich text** and **Markdown** brings what's written across either way - see [Write it in Markdown](/documentation/files-and-documents#markdown) for documents, which works the same. **New Article** starts in whichever of the two you picked last.
+
+A Markdown article shows the same as any other everywhere it's read: its page, the client portal, the public help center, a ticket reply and its PDF. The line under its title says **Markdown**. Its versions keep the Markdown, so restoring one brings back the way it was written then.
+
+### Import Markdown files {#import-markdown}
+
+1. Use the arrow beside **New Article** and pick **Import Markdown Files**.
+2. Choose the `.md` files - up to 50 at a time - and the **Category** they go in.
+3. Click **Import**.
+
+Each file becomes an article written in Markdown, as a draft for **Agents only** - read it through and choose who can read it before you publish it. It's named by the heading the file starts with (or the `title` in its front matter), and that heading is taken off the top, as the title shows above it. A file with neither is named by its file name. Pictures the file points to on your computer aren't brought in. One file opens on its new article, several on **Drafts**.
 
 ## Find an article
 
@@ -43,7 +57,7 @@ Tick articles in the list to change several at once: **Set Category**, **Publish
 
 ## Read an article
 
-Click an article's title to open it. Along the top are **Edit**, **Publish** for a draft, **Review with AI** when AI is set up, print, **PDF**, and the **⋮** menu with **Make Draft**, **Mark Reviewed**, **Copy**, **Archive** and **Delete**. Its files are under it. **PDF** puts your logo and company details at the top and page numbers at the foot, with the article's headings as bookmarks. The column on the right shows its category, who can read it, whether it's published, when it's next reviewed and its earlier versions. A long article - three headings or more - also has its **Contents** there, to jump to a section.
+Click an article's title to open it. Along the top are **Edit**, **Publish** for a draft, **Review with AI** when AI is set up, **Export**, and the **⋮** menu with **Make Draft**, **Mark Reviewed**, **Copy**, **Archive** and **Delete**. Its files are under it. **Export** has **PDF**, **Markdown (.md)** and **Print**. The PDF puts your logo and company details at the top and page numbers at the foot, with the article's headings as bookmarks. The Markdown file has the article's title on top, then what it says - as written for a Markdown article, made Markdown for one in rich text. The column on the right shows its category, who can read it, whether it's published, when it's next reviewed and its earlier versions. A long article - three headings or more - also has its **Contents** there, to jump to a section.
 
 ![An article](sd-kb-article.webp "An article: the content, with its category, review and versions beside it")
 
@@ -144,6 +158,8 @@ A solved ticket often makes a good article. In the ticket's **⋮** menu, click 
 - With AI set up, AI writes it from the ticket as a how-to for any client - symptoms, cause and the steps that put it right - leaving out the client, its people, and the names and addresses of its systems. Passwords and keys are always left out. See [Using AI](/getting-started/ai).
 - Without AI, it starts with the ticket's subject and what was asked, for you to write the steps.
 
+When you last wrote an article in Markdown, the write-up opens in Markdown too, and AI's draft comes in as Markdown.
+
 Read it through, change what you like, and click **Create Article**. The ticket's history says it was written up. Share it once you're happy with it.
 
 > [!TIP]
@@ -194,7 +210,7 @@ They arrive as drafts only your team can see, each ending with how to reach you,
 
 ## Start from a client's document
 
-A how-to written for one client can often help everyone. On the document's page, open the **⋮** menu and click **Copy to Knowledge Base**. It becomes a draft article, pictures and all. Take out anything that's only about that client - names, addresses, passwords - before you publish it.
+A how-to written for one client can often help everyone. On the document's page, open the **⋮** menu and click **Copy to Knowledge Base**. It becomes a draft article, pictures and all - in Markdown when the document is written in Markdown. Take out anything that's only about that client - names, addresses, passwords - before you publish it.
 
 ## Categories and tags
 
