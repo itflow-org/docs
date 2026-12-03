@@ -26,6 +26,15 @@ Most releases need nothing but the update itself. The ones below need something 
 | [25.02](#v25-02) | The cron scripts moved to the `scripts` folder - point your cron lines at them. |
 | [25.01](#v25-01) | The client portal moved from `/portal` to `/client`, and guest links to `/guest`, so links in older emails stop working. Sign-in with Microsoft Entra ID needs its redirect address changed to `/client`. |
 
+## 26.12.5 {#v26-12-5}
+
+- **Knowledge Base articles in Markdown.** Write an article in Markdown, as a document can be, with the same toolbar and Preview, and switch either way. **Import Markdown Files** makes .md files into draft articles, and **Export** downloads one as Markdown or a PDF. See [Write it in Markdown](/service-desk/knowledge-base#markdown).
+- **The Knowledge Base in the API.** Find, write, change, archive and delete articles from a script or another system, in rich text or Markdown. See [Knowledge Base](/api/tickets#knowledge-base) in the API reference.
+- **Passkeys open your credentials after one unlock.** A passkey that couldn't open your credentials when it was added - Windows Hello in Chrome before version 147, for one - opens them after you type your password once. And when a sign-in leaves them locked although your passkey opens them, **Unlock** offers **Unlock with a Passkey**. See [Add a passkey](/getting-started/account#passkeys).
+- **Password managers fill the Unlock window** - Bitwarden and the like offer your ITFlow password there, as on the sign-in page.
+- **API accounts take no seat.** An [API / service account](/admin/users#service-accounts) no longer counts against your agent seats.
+- **Cron leaves alone the jobs with nothing to do** - AI Triage with no AI model, texting with no provider and the like show **Not in use** instead of running every minute. Old lines in `/etc/cron.d/itflow` from before 26.08 are listed on [Maintenance > Cron](/admin/maintenance#cron), and a job's lock file made by a run as root no longer stops cron. See [A cron job's last run doesn't change](/install/troubleshooting#cron-old-lines).
+
 ## 26.12.4 {#v26-12-4}
 
 - **Email routing rules.** Send the new tickets from an address or a domain - a vendor's monitoring alerts, say - to the client, contact, category, priority, agent and template you pick. See [Email routing](/admin/tickets#email-routing).
