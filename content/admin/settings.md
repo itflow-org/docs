@@ -68,15 +68,23 @@ What forms start with - each can still be changed on the form:
 
 ## Modules
 
-Switch off the parts of ITFlow you don't use and they're hidden from everyone - from the menus, the dashboard, search, the reports and the API. Their pages and windows say they're switched off. Nothing is deleted: switch a module back on and everything is still there.
+Switch off the parts of ITFlow you don't use and they're hidden from everyone - from the menus, the dashboard, search, the reports, the client portal and the API, and from every other page too: a contact has no Tickets tab with ticketing off, and no Assets tab with IT documentation off. Nothing is deleted: switch a module back on and everything is still there.
+
+A page or window of a module that is off says so, whatever leads there - a bookmark, a link in an old email or notification, an address typed in - and takes you back where you came from, or to the dashboard. An admin page goes to Modules. A link someone was sent - to a ticket, invoice, quote or contract, or a shared login or file - of a module that is off says it isn't available, without saying why. Shared links work again when IT documentation is back on, if they haven't run out. API calls for it get a 403 that says which module is off. Audit logs and old notifications still name its records, without linking them.
 
 - **IT documentation**, **Ticketing**, **Invoicing and accounting**, **Calendar**, **Knowledge Base** and **Client portal** stand on their own. Switching off **Client portal** also signs out every contact signed in to it.
 - **Dispatch** comes with **Ticketing**, and **Bookkeeping**, **Purchasing** and **Trips** come with **Invoicing and accounting**. Each is listed under the module it comes with, and is off while that module is - it fades when you switch that one off.
 
 Everything starts on except **Purchasing**, which is off until you switch it on.
 
+While a module is off the nightly run leaves its work alone, and [Maintenance > Cron](/admin/maintenance#cron) shows its jobs as **Not in use**. Switch it back on and the next run picks up what is due. Settings you save while a module is off keep what that module had.
+
 What each one takes away:
 
+- **IT documentation** - assets, credentials, networks, racks, certificates, domains, licenses, services, documents, files and shared links, with their templates, [Network Platforms](/admin/network-platforms), and the domain, certificate, warranty and service review notifications. Contacts, locations, vendors and tickets show no assets or documentation, and the client portal has no **Your IT** or devices.
+- **Ticketing** - tickets, recurring tickets and projects, with their settings, statuses, templates, SLAs, canned responses and email routing. Contacts, locations, assets, vendors and services have no tickets, the calendar no booked tickets or projects, and the client portal no tickets or request forms. Email to ticket stops reading the mailbox, recurring tickets aren't raised and resolved tickets aren't closed.
+- **Invoicing and accounting** - quotes, invoices, recurring invoices, payments, income, expenses, products, contracts and Unbilled Time, with their settings, taxes and payment methods, and the client portal's billing. Recurring invoices and expenses aren't made, autopay isn't charged and no payment reminders go out. **Bookkeeping**, **Purchasing** and **Trips** go with it.
+- **Client portal** - contacts can't sign in, and its announcements and settings go.
 - **Dispatch** - the [Dispatch](/service-desk/dispatch) board. Tickets are still booked from the ticket, and show on the calendar.
 - **Bookkeeping** - [Accounts](/finance/accounts), Transactions, Transfers, [Reconcile](/finance/reconciling) and [Importing statements](/finance/importing-statements). Switch it off when your books are kept somewhere else: nobody picks an account any more. Payments and income go into the account set as **Payments go into** in [Defaults](#defaults), and expenses come out of the one set as **Expenses come out of** - or the first account, when there's no default. An expense is paid by **The business** or **Paid personally**.
 - **Purchasing** - To Order, [Purchase orders](/billing/purchase-orders) and Receiving.

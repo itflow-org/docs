@@ -36,6 +36,15 @@ An admin role can do everything. When the agent doesn't have the level, the call
 }
 ```
 
+A call for something of a module switched off in [Admin > Settings > Modules](/admin/settings#modules) - tickets with ticketing off, assets or credentials with IT documentation off, invoices with invoicing off, or a tag or category kind of one - is turned away with a 403 whatever the role:
+
+```json
+{
+  "success": "False",
+  "message": "Ticketing is switched off - an admin switches it on in Admin > Settings > Modules."
+}
+```
+
 [Calendar events](/api/calendar#events) and [trips](/api/calendar#trips) have their own rules, as on their pages: an event with no client is anyone's, and anyone logs their own trips. [Tags](/api/lookups#tags) and [categories](/api/lookups#categories) follow the kind of record they're for. An asset's tags need Support, and expense categories need Financial. Only admins can make and delete tags. Anyone can read [roles](/api/lookups#roles), but an agent who isn't an admin sees only their own role.
 
 ## Which clients a key sees {#clients}

@@ -29,7 +29,7 @@ The top of the page says when cron last ran, how many jobs are on and how many o
 
 - **Completed** - it ran.
 - **Skipped** - it stopped early, and says why under its name - in [development mode](#dev-mode), say.
-- **Not in use** - what it works with is switched off or isn't set up here - AI triage, texting, an RMM provider, a mailbox to read. Cron doesn't run it at all, and it says why under its name. It starts by itself once that changes, and **Run Now** still runs it.
+- **Not in use** - what it works with is switched off or isn't set up here - AI triage, texting, an RMM provider, a mailbox to read, or its [module](/admin/settings#modules), as the ticket jobs with ticketing off. Cron doesn't run it at all, and it says why under its name. It starts by itself once that changes, and **Run Now** still runs it.
 - **Failed** - it stopped with an error, shown under the job - the email parser not reaching your mail server, say, with what the server answered. The error stays until you click **Dismiss**, and once the job has run again it says so. A run cut off part way - by a restart, say - reads **Didn't finish**.
 - **Queued** or **Running** - it's on its way, and the page keeps itself up to date until it's done.
 
