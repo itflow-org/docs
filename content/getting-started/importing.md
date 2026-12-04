@@ -10,7 +10,7 @@ Clients, contacts, locations, vendors, credentials, networks, assets, domains, c
 
 ## Import a file
 
-1. Save the spreadsheet as a CSV file, with the headings in its first row. In Excel, that's **File > Save As** and **CSV UTF-8**.
+1. Save the spreadsheet as a CSV file, with the headings in its first row. In Excel, that's **File > Save As** and **CSV UTF-8** - though any of Excel's CSV types, on Windows or a Mac, keeps accented letters such as ü, é and ñ. Commas, semicolons or tabs can separate the columns.
 2. Open the list and use **Import**, under the arrow beside **New**.
 3. Choose the file. ITFlow reads it straight away - nothing is imported yet.
 4. Check what each column **Imports as**. ITFlow matches the columns to its fields by their headings, in any order. A column it doesn't recognise is set to **Don't import** - pick a field for it if it should go in. Picking a field another column has takes it off that column.
