@@ -53,11 +53,13 @@ Each move goes in the audit log, and the message after it has [Undo](/getting-st
 
 ![The Upload window](doc-upload.webp "Upload: drop files in, pick the folder, and upload")
 
+A `.md` file you upload becomes a document you can edit, with the pictures you upload with it - see [Markdown files](#import-markdown).
+
 ### Upload a folder {#upload-folder}
 
 To upload a whole folder with the folders inside it, click **Choose a folder** in the **Upload** window, or drop the folder onto the box or onto the list. The folders are made inside the folder you pick, each file goes into its own, and files go into folders that are already there when the names match. Files your computer keeps beside your own, such as `.DS_Store` and `Thumbs.db`, are left out.
 
-A folder goes up 20 files at a time, so it can be bigger than an upload of files - up to 1,000 files and 2 GB. The window counts them as they go, and says at the end how many went up and which were skipped.
+A folder goes up 20 files at a time, so it can be bigger than an upload of files - up to 1,000 files and 2 GB. The window counts them as they go, and says at the end how many went up and which were skipped. The `.md` files in it become documents, in their folders, with the pictures in the folder that they use.
 
 Click a file to open its quick look: a preview, its folder, who uploaded it and when, whether it's shared, and what it's linked to.
 
@@ -92,15 +94,19 @@ The document shows the same way everywhere a document does: its page, its quick 
 
 Markdown copied from somewhere else - GitHub, VS Code, Obsidian, an AI chat - and pasted into the editor goes in as formatting. To paste it as it is, use **Ctrl+Shift+V**. A few lines that only start with a dash, or a script with `#` comments, go in as they are.
 
-### Import Markdown files {#import-markdown}
+### Markdown files {#import-markdown}
 
-1. In **Files**, use the arrow beside **Upload** and pick **Import Markdown Files**.
-2. Choose the `.md` files - up to 50 at a time - and pick the folder they go in.
-3. Click **Import**.
+A `.md` file you upload becomes a document written in Markdown, in the folder it goes into, that you can edit. Upload it as any file - with **Upload**, or by dropping it onto the list. The **Upload** window says which files become documents.
 
-![The Import Markdown Files window](doc-markdown-import.webp "Import Markdown Files: pick the .md files and the folder")
+![The Upload window with Markdown files](doc-markdown-upload.webp "Upload: a .md file and a zip of Markdown pages become documents, with their pictures")
 
-Each file becomes a document written in Markdown. It's named by the heading the file starts with (or the `title` in its front matter), and that heading is taken off the top, as the document's name shows above it. A file with neither is named by its file name. Pictures the file points to on your computer aren't brought in. One file opens on its new document, several on the folder.
+- It's named by the heading the file starts with (or the `title` in its front matter), and that heading is taken off the top, as the document's name shows above it. A file with neither is named by its file name.
+- **Its pictures come too**, when you upload them with it - pick them together, or upload the folder they're in. Each one goes into the document, as a pasted picture does. They're found where the file's links say, such as `images/rack.png`, or by their name. A picture no file uses uploads as a file, and pictures on the web stay where they are.
+- **A zip of Markdown pages** - an export from Notion, Obsidian, Confluence or a wiki - is opened in the **Upload** window and brought in as the folder in it: each page a document in its folder, with its pictures, and its other files, such as PDFs, uploaded into those folders. A zip whose pages aren't in one folder goes into a folder named after it. Notion's exports add a long ID to each page and folder name, which is taken off. A zip with no Markdown in it uploads as a zip.
+- When it's done, ITFlow says which pictures a file uses that weren't uploaded with it, to paste into the document in the editor. One file on its own opens on its new document.
+- To upload `.md` files as they are, turn on **Keep them as files** - a zip then uploads as a zip too.
+
+A `.md` uploaded before this, or kept as a file, shows as it reads in its preview and quick look. To make it a document, pick **Make it a document** in its **⋮** menu or its quick look. The pictures it uses that are in the client's files are copied into it and also stay where they are. The file is replaced by the document, which takes over what it was linked to - **Export > Markdown (.md)** on the document downloads a `.md` again.
 
 ### Start from a template
 
@@ -119,7 +125,7 @@ When a template is required for the client - every managed client should have a 
 
 ![A document's page with its contents and the records linked to it](doc-document.webp "A document: what it says, and what it's linked to")
 
-Along the top: **Edit**, **Share**, **PDF**, **Markdown** and print, and the **⋮** menu with **Rename**, **Move**, **Copy**, **Link**, **Favorite**, **Show in client portal** (or **Hide from client portal**), **Copy to Knowledge Base**, **Archive** and **Delete**. **Copy to Knowledge Base** makes a draft [Knowledge Base](/service-desk/knowledge-base) article from it, for every client. **Markdown** downloads it as a `.md` file, with its name as the heading on top - a document written in the editor is turned into Markdown for it. **PDF** puts your logo and company details at the top, the client and the document's name at the top of each later page and page numbers at the foot, with its headings as bookmarks beside it.
+Along the top: **Edit**, **Share**, **Export** - **PDF**, **Markdown (.md)** and **Print** - and the **⋮** menu with **Rename**, **Move**, **Copy**, **Link**, **Favorite**, **Show in client portal** (or **Hide from client portal**), **Copy to Knowledge Base**, **Archive** and **Delete**. **Copy to Knowledge Base** makes a draft [Knowledge Base](/service-desk/knowledge-base) article from it, for every client. **Markdown** downloads it as a `.md` file, with its name as the heading on top - a document written in the editor is turned into Markdown for it. **PDF** puts your logo and company details at the top, the client and the document's name at the top of each later page and page numbers at the foot, with its headings as bookmarks beside it.
 
 - **Contents** - a document with three headings or more has a list of them beside it. Click one to jump to it. It has the same list in the client portal and on a shared link.
 - **Linked** lists the assets, contacts, locations, licenses, vendors, services and files the document is about. Use **Link** to add more. A document linked to an asset shows on the asset's page, and so on.
