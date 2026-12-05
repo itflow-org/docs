@@ -57,7 +57,7 @@ Tick articles in the list to change several at once: **Set Category**, **Publish
 
 ## Read an article
 
-Click an article's title to open it. Along the top are **Edit**, **Publish** for a draft, **Review with AI** when AI is set up, **Export**, and the **⋮** menu with **Make Draft**, **Mark Reviewed**, **Copy**, **Archive** and **Delete**. Its files are under it. **Export** has **PDF**, **Markdown (.md)** and **Print**. The PDF puts your logo and company details at the top and page numbers at the foot, with the article's headings as bookmarks. The Markdown file has the article's title on top, then what it says - as written for a Markdown article, made Markdown for one in rich text. The column on the right shows its category, who can read it, whether it's published, when it's next reviewed and its earlier versions. A long article - three headings or more - also has its **Contents** there, to jump to a section.
+Click an article's title to open it. Along the top are **Edit**, **Publish** for a draft, **Review with AI** when AI is set up, **Export**, and the **⋮** menu with the article's links to copy - see [Copy an article's link](#copy-link) - then **Make Draft**, **Mark Reviewed**, **Copy**, **Archive** and **Delete**. Its files are under it. **Export** has **PDF**, **Markdown (.md)** and **Print**. The PDF puts your logo and company details at the top and page numbers at the foot, with the article's headings as bookmarks. The Markdown file has the article's title on top, then what it says - as written for a Markdown article, made Markdown for one in rich text. The column on the right shows its category, who can read it, whether it's published, when it's next reviewed and its earlier versions. A long article - three headings or more - also has its **Contents** there, to jump to a section.
 
 ![An article](sd-kb-article.webp "An article: the content, with its category, review and versions beside it")
 
@@ -115,6 +115,16 @@ The list's **Who can read it** column shows each article's, and **Any audience**
 > [!WARNING]
 > Keep anything about one client - names, addresses, passwords - out of an article you share.
 
+### Copy an article's link {#copy-link}
+
+To send an article to someone, or link to it from another article, use the **⋮** menu on its page or beside it in the list. It has the links that suit who can read it:
+
+- **Copy Public Link** - for an article for **Anyone**: its page on the [public help center](#help-center), which anyone can open without signing in.
+- **Copy Portal Link** - for an article for **Clients** or **Anyone**: its page in the client portal, where a contact signs in to read it.
+- **Copy Link** - for an article for **Agents only**: its page here, for your team.
+
+A link that won't open yet stays in the menu, greyed out, with the reason under it - **Publish it first** for a draft, or **The public help center is off**. An archived article has none. Anyone on your team who can read articles has these, including those who can't edit them.
+
 ### What clients see {#portal}
 
 Once a client has an article to read, their contacts see **Help** in the client portal's top bar. It lists the articles shared with their company, by category, with a search box. Each article reads as it does here, with its **Contents** beside a long one, and has **Print**, **Still Stuck? Ask Us**, which starts a ticket about it, its files to download, and **Was this helpful?** under it - see [What readers think](#readers). Every contact with portal access can read them, whatever their roles.
@@ -132,7 +142,7 @@ Articles for **Anyone** can also go on a public help center: a page of its own, 
 It's off to start with. An admin switches it on in **Admin > Settings > Knowledge Base**, which also has its link to copy. While it's on:
 
 - the client portal's sign-in page links to it, as **Help center**
-- an article for anyone shows its own public link on its page, to copy and send
+- an article for anyone shows its own public link on its page, and **Copy Public Link** in its **⋮** menu, to copy and send
 
 Search engines are asked not to list it. While it's off, its link says there's nothing there, and articles for anyone are only in your clients' portals.
 
