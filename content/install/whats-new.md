@@ -13,6 +13,7 @@ Most releases need nothing but the update itself. The ones below need something 
 
 | Release | What to do |
 |---|---|
+| [26.12.6](#v26-12-6) | Before you update, check **Admin > Settings > Modules**: a module switched off now leaves ITFlow completely, its nightly work included. With **Invoicing and accounting** off, no recurring invoices are made, no autopay is charged and no payment reminders go out; with **Ticketing** off, no recurring tickets are raised. Switch on any you still use. See [Modules](/admin/settings#modules). |
 | [26.12.3](#v26-12-3) | On nginx, add `location ^~ /uploads/mail_unprocessed/ { deny all; }` beside the other private folders - it holds copies of email kept for Unprocessed Email. Apache reads ITFlow's own `.htaccess` and needs nothing. See [Install by hand](/install/manual). |
 | [26.12](#v26-12) | Send API keys in the `X-API-Key` header instead of in the address. A key in the address still works, but ends up in your web server's logs - once a script sends it in the header, give it a new key. |
 | [26.09](#v26-09) | Coming from 26.08 or earlier: update the files as usual, then run the database update [from the command line](/install/updating#command-line) one last time. From then on, **Admin > Update** does both. |
@@ -25,6 +26,18 @@ Most releases need nothing but the update itself. The ones below need something 
 | [25.03](#v25-03) | Update from the command line, files and then the database. |
 | [25.02](#v25-02) | The cron scripts moved to the `scripts` folder - point your cron lines at them. |
 | [25.01](#v25-01) | The client portal moved from `/portal` to `/client`, and guest links to `/guest`, so links in older emails stop working. Sign-in with Microsoft Entra ID needs its redirect address changed to `/client`. |
+
+## 26.12.6 {#v26-12-6}
+
+- **Switching a module off takes it out completely.** A module switched off in **Admin > Settings > Modules** leaves every page, window and menu, the client portal, the nightly run and the API, and a bookmark or an old link to it says it's off. See [Modules](/admin/settings#modules).
+- **Warranty lookup.** Look up an asset's warranty by its serial number with Dell, HP or Lenovo - one asset from its form, or many at once from the assets list. Only empty dates are filled in. See [Warranty lookup](/admin/warranty-lookup).
+- **Markdown files become documents.** Upload a `.md` file with its pictures, or a zip from Notion, Obsidian or Confluence, and each page becomes a document you can edit. See [Markdown files](/documentation/files-and-documents#import-markdown).
+- **Linked assets.** Link an asset to the parts that go with it - a label printer and its cutter, a server and its disk shelf - each shown on the other, with swaps in both histories. See [Linked assets](/documentation/assets#linked).
+- **One Assets field on tickets.** Pick one asset or several in New Ticket, Edit and recurring tickets, in place of **Asset** and **Other assets**. See [Raise a ticket](/service-desk/new-ticket#raise-a-ticket).
+- **A Vendors permission** keeps a role's agents out of your own suppliers' accounts and numbers. See [Who sees them](/clients/vendors#who-sees-them).
+- **Copy a Knowledge Base article's link** - public, portal or for agents - from its **⋮** menu. See [Copy a link](/service-desk/knowledge-base#copy-link).
+- **Microsoft 365 mail with only Microsoft Graph's permissions**, and where your users can't approve apps. See [Microsoft Graph](/admin/mail#microsoft-graph).
+- **Fixes:** CSV imports keep accented letters, UniFi gateways come in as **Firewall/Router** (see [Which UniFi devices](/admin/network-platforms#which-unifi)), a card is saved once per client however often it's entered (see [Saved cards](/admin/payment-providers#saved-cards)), email and phone links work in Knowledge Base articles and documents, and CrowdSec no longer blocks new tickets and recurring tickets (see [Blocked by a web application firewall](/install/troubleshooting#waf)).
 
 ## 26.12.5 {#v26-12-5}
 
