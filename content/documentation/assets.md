@@ -25,7 +25,7 @@ To see every client's devices together, use **Across Clients > Assets** in the t
 2. On **Details**, pick the **Type** (desktop, laptop, server, NAS, virtual machine, firewall, switch, access point, modem, UPS, PDU, printer and so on, and any of your own), give it a **Name** and **Status**, and fill in the **Make**, **Model**, **Serial number** and **Operating system** or **Firmware** - ITFlow says if the serial number is already on another asset, and which, and the type's own details (see [Details by type](#details-by-type)). Click the star to make it a favorite, which puts it on the client's overview.
 3. On **Assignment**, pick its **Location**, **Where in the building** it is (a room, a cupboard), and who it's **Assigned to**. The **+** beside **Location** or **Assigned to** opens **New Location** or **New Contact** over the form for one the client doesn't have yet, and picks it once it's saved.
 4. On **Network**, enter its **IPv4 address** (or switch on **DHCP**), **MAC address** - ITFlow says if another asset already has it, however it's written - and any NAT or IPv6 address. **Link** is the address you open it at, such as its management page. A **Client link** shows in the client portal.
-5. On **Purchase**, pick the **Vendor**, the **Order / invoice reference**, and when it was **Purchased** and **Installed**, and when its **Warranty expires**.
+5. On **Purchase**, pick the **Vendor**, the **Order / invoice reference**, and when it was **Purchased** and **Installed**, and when its **Warranty expires**. For a Dell, HP or Lenovo, the search button beside **Warranty expires** asks its maker and fills in the empty dates - see [Warranty lookup](/admin/warranty-lookup).
 6. On **Login**, add a username and password for it, which become a credential linked to it.
 7. On **Notes**, add notes, and click **Add a photo** for a photo of it (see [Change a picture](/getting-started/account#picture)).
 8. Click **Create**.
@@ -144,6 +144,8 @@ To set up a whole switch at once, give it its **Ports** and **SFP ports** on the
 An asset's **Status** - Ready to Deploy, Deployed, Out for Repair, Lost, Stolen, Retired, and any others your admin adds - says where it is in its life. Lost, stolen and retired devices are left out of counts such as per-device billing.
 
 Warranties coming up for renewal show on the client's overview, the dashboard and in [Reports](/finance/reports) (Asset Lifecycle and Renewals & Expirations).
+
+To fill in the warranty and purchase dates of many Dells, HPs and Lenovos at once, tick them and choose **Bulk Action > Look Up Warranty** - ITFlow asks each one's maker by its serial number and fills in the dates that are empty. An admin sets it up first; see [Warranty lookup](/admin/warranty-lookup).
 
 A UPS's **Replace battery by** date is watched the same way: its page says how long is left, the list shows a badge by its model as the date nears or passes, and agents are notified 45, 7 and 1 days before. So is any date one of your own [asset types](/admin/asset-types#details) flags as it nears.
 

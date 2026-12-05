@@ -138,6 +138,7 @@ return [
             'rmm' => 'RMM providers',
             'network-platforms' => 'Network platforms with UniFi',
             'phone-systems' => 'Phone systems with FusionPBX',
+            'warranty-lookup' => 'Warranty lookup',
             'taxes' => 'Taxes',
             'labor-costs' => 'Labor costs',
             'categories-and-tags' => 'Categories and tags',
