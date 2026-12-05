@@ -64,6 +64,10 @@ A web application firewall in front of ITFlow - CrowdSec's with the OWASP Core R
 
 A reply or document too big to go as files - larger than PHP's `upload_max_filesize` allows, in more parts than `max_file_uploads` - still goes the old way, and a firewall may block it. Raise those limits as below, or have the firewall leave ITFlow's address out of its XSS rules. If you were banned before updating, lift it - with CrowdSec, `cscli decisions delete --ip <address>`.
 
+Before 26.12.6, CrowdSec also blocked creating a ticket or a recurring ticket, whatever was written in it: its copy of the rules took the names of the fields that book the work, which began with "sched", for a Linux command. They have new names now, so if you switched rule 932260 off for ITFlow because of it, you can switch it back on.
+
+To see what CrowdSec blocked and why, run `sudo cscli alerts list`, then `sudo cscli alerts inspect <id> -d` with the alert's ID. In the event, `matched_zones` names the field and `data` the words it took for an attack - worth including when you report it.
+
 ### An upload fails, or a backup is too large to restore
 
 PHP's limits are too low. Set `upload_max_filesize` and `post_max_size` to `500M`, and restart the web server - see [Install by hand](/install/manual#php-limits). With nginx, `client_max_body_size` must be as large. A backup bigger than that can be [restored from the command line](/install/moving#command-line), which has no limit.
