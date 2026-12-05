@@ -89,6 +89,8 @@ Each adopted device on a linked site becomes one of its client's assets. When th
 
 A matched asset keeps what it has - only what it's missing is filled in. Otherwise a new asset is made, with its name, type, make, model, serial number, firmware, IP address and MAC address - the last two on its primary interface. Its type is the one the platform's **Asset types** has for a gateway, a switch, an access point or anything else.
 
+Its model is the one Ubiquiti sells it as - UCG-Fiber, USW-Pro-HD-24-PoE, U7-Pro, UAP-AC-Pro - however UniFi calls it, looked up in Ubiquiti's public list of its devices. ITFlow fetches that list from `static.ui.com` once a week; if your server can only reach the addresses you allow, allow that one too. Without it, the most common models are still named, and the rest come in as UniFi's own code.
+
 After that, each detail follows UniFi - a device renamed in UniFi is renamed here - until you change it in ITFlow. The asset's **History** tab says what UniFi changed. A device that's still waiting to be adopted doesn't come in.
 
 > [!NOTE]

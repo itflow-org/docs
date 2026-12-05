@@ -37,7 +37,7 @@ Most releases need nothing but the update itself. The ones below need something 
 - **A Vendors permission** keeps a role's agents out of your own suppliers' accounts and numbers. See [Who sees them](/clients/vendors#who-sees-them).
 - **Copy a Knowledge Base article's link** - public, portal or for agents - from its **⋮** menu. See [Copy a link](/service-desk/knowledge-base#copy-link).
 - **Microsoft 365 mail with only Microsoft Graph's permissions**, and where your users can't approve apps. See [Microsoft Graph](/admin/mail#microsoft-graph).
-- **Fixes:** CSV imports keep accented letters, UniFi gateways come in as **Firewall/Router** (see [Which UniFi devices](/admin/network-platforms#which-unifi)), a card is saved once per client however often it's entered (see [Saved cards](/admin/payment-providers#saved-cards)), email and phone links work in Knowledge Base articles and documents, and CrowdSec no longer blocks new tickets and recurring tickets (see [Blocked by a web application firewall](/install/troubleshooting#waf)).
+- **Fixes:** CSV imports keep accented letters, UniFi gateways come in as **Firewall/Router** (see [Which UniFi devices](/admin/network-platforms#which-unifi)) and UniFi devices with their model as Ubiquiti sells it, such as UCG-Fiber (see [What comes in](/admin/network-platforms#what-comes-in)), a card is saved once per client however often it's entered (see [Saved cards](/admin/payment-providers#saved-cards)), email and phone links work in Knowledge Base articles and documents, and CrowdSec no longer blocks new tickets and recurring tickets (see [Blocked by a web application firewall](/install/troubleshooting#waf)).
 
 ## 26.12.5 {#v26-12-5}
 
