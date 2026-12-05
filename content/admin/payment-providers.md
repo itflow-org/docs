@@ -63,6 +63,8 @@ The fee is the percent of everything charged, plus the fixed part. On a $100.00 
 
 **Saved Cards** lists every card clients have saved, with the client, the card and which recurring invoices it pays by autopay. Switching the provider off stops card payments and skips autopay, but keeps the cards.
 
+A card is saved once per client, however often they enter it - setting autopay up on two recurring invoices with the same card, adding it again in the portal, or adding it with a new expiry from the reminder's link. ITFlow keeps the one saved card up to date and every recurring invoice it pays carries on with it. A card that was saved twice before this is merged into one overnight, keeping the copy that runs out last and moving the autopay to it.
+
 A card expiring this month or next says **Soon**, and one that has run out says **Expired**. Under the date, **Notified** says your team was told it's running out - a month before, or in its month - and its client emailed a link to add their new card when they could be (the recurring invoice's **History** says whether they were), and **Checked** says when ITFlow last read it back from Stripe - each night for cards expiring soon or lately, since Stripe updates a card when the bank replaces it. See [When the card on autopay runs out](/billing/recurring-invoices#card-expiring).
 
 > [!NOTE]
