@@ -110,6 +110,18 @@ A server or NAS lists the virtual machines that run on it, under **Runs**, and a
 
 The tabs list its **Interfaces**, **Credentials**, **Tickets**, **Recurring** tickets, **Licenses**, **Documents**, **Files**, **Services**, **Notes** and **History**.
 
+### Linked assets {#linked}
+
+Some devices are made of parts you look after on their own - a label printer and its cutter, a server and its disk shelf, a desk phone and its sidecar. Make each part its own asset, with its own serial number, warranty and history, so it can be swapped out or sent off for repair by itself, and link them.
+
+**Link**, on the asset's **Linked assets** card, picks from the client's other assets, of any type. A link goes both ways - each asset shows the other - and an asset can be linked to as many as you need. Linking and unlinking go in both assets' **History**, so you can see later which cutter was on which printer, and when it was swapped.
+
+Each linked asset shows its make and model, its status and, when it isn't at the same site, where it is. Its **⋮** menu moves one of them to the other's site - an asset never moves on its own - and **Unlink** takes the link off.
+
+![The Linked assets card of a label printer, with a cutter at another site and its menu open](doc-asset-linked.webp "A printer's linked cutters: the spare is at the warehouse, so the menu offers to move either one")
+
+The assets list shows what each asset is linked to under its name, and so does its quick look. An archived asset drops out of the links until it's restored. Linking needs permission to change assets; anyone who can see them sees the links.
+
 ### Print a spec sheet {#spec-sheet}
 
 The printer button beside **Copy Details** - or your browser's own print - prints the asset as a one-page spec sheet, not the page as it looks on screen: its hardware, network, where it is and who has it, its interfaces, the devices in it, its licenses and services and its quick notes. Tape it inside the rack or keep it with the device.
@@ -151,4 +163,4 @@ A UPS's **Replace battery by** date is watched the same way: its page says how l
 
 ## Archive and move
 
-**Archive** (in the asset's menu, or **Bulk Action**) takes a device you no longer look after out of the lists, keeping its history. **Transfer to Client**, in Bulk Action, moves assets to another client - when a device moves between companies you both look after. Their interfaces and details go with them, apart from a virtual machine's host, which stays with the old client.
+**Archive** (in the asset's menu, or **Bulk Action**) takes a device you no longer look after out of the lists, keeping its history. **Transfer to Client**, in Bulk Action, moves assets to another client - when a device moves between companies you both look after. Their interfaces and details go with them, apart from a virtual machine's host, which stays with the old client, and assets moved together stay [linked](#linked) to each other.
