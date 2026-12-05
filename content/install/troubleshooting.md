@@ -46,6 +46,12 @@ Go to **Admin > Cron**:
 
 If cron is running, look at [App Logs](/admin/logs#app-logs) and the [mail queue](/admin/mail#the-mail-queue) for what the mail server said.
 
+### The email parser fails with "Server closed the connection (EOF)" {#email-parser-eof}
+
+Some mail servers close a connection now and then, between one step and the next. Before 26.12.6 the Ticket Email Parser stopped there, with **Cron job ticket_email_parser failed: Server closed the connection (EOF)** in App Logs. Its email waited in the inbox for the next run a minute later, so none was lost - but email after it in that run could land in [Unprocessed Email](/service-desk/unprocessed-email) as one that couldn't be taken.
+
+From 26.12.6 it connects again and carries on, and App Logs notes **The mail server closed the connection while ... - ITFlow connected again and carried on**, saying at which step. Now and then is nothing to act on. If the job shows **Failed** because the mail server closed the connection again once ITFlow had connected again, it left the inbox as it was for the next run - if that keeps happening, ask your mail provider whether they limit how often a mailbox signs in, or how many connections it can have.
+
 ### A cron job's last run doesn't change, but its work gets done {#cron-old-lines}
 
 Email becomes tickets, say, but **Admin > Cron** shows the Ticket Email Parser last running days ago, and Cron Watch emails that it has fallen behind. Something besides `cron.php` runs the job: an old cron line from before 26.08, when each job had a line of its own. The install script wrote them to `/etc/cron.d/itflow`.
