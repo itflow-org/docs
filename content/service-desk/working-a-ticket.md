@@ -239,7 +239,7 @@ The **Linked** card shows what the ticket is about and who's on it:
 
 ![The Linked card: assets, the vendor with their ticket number and support details, the project, services and CCs](sd-ticket-linked.webp "Linked: the asset, the vendor's case, the project, the services it affects and the CCs")
 
-- **Assets** - the devices the ticket is about.
+- **Assets** - the devices the ticket is about. The **×** beside one takes it off the ticket.
 - **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email and site, each with a copy button.
 - **Project** - the project it's part of, with its progress.
 - **Services** - the client services it affects, directly or through its asset.

@@ -25,9 +25,11 @@ Tickets reach ITFlow in several ways:
    - The **Status** it starts in, if not the usual - it's New, or Open once it's assigned.
    - To book the work now, the **Schedule** date and time, how long it takes, and **Remote** or **Onsite**. Leave it empty to book it later from the ticket.
    - **Tags**, and **Mark Billable** if the client pays for this work.
-4. On **Related**, link the **Asset** it's about (and **Other assets**), the **Site**, a **Project**, and a **Vendor** with **Their reference** if a vendor is involved. Add anyone else to **CC** - people copied in on every email about the ticket.
+4. On **Related**, pick the **Assets** it's about - one or several - the **Site**, a **Project**, and a **Vendor** with **Their reference** if a vendor is involved. Add anyone else to **CC** - people copied in on every email about the ticket.
 5. On **Tasks**, add the steps to work through.
 6. Click **Create**.
+
+The first asset you pick fills in the person it's assigned to and its site, unless you've picked those yourself. Opened from an asset's page, **New Ticket** starts with that asset.
 
 ![The New Ticket window](sd-new-ticket.webp "New Ticket: who it's for, what it's about and who's on it. Open tickets for the contact show at the top.")
 
