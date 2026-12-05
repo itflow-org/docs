@@ -60,9 +60,11 @@ A run as another user - usually root, with `php cron/cron.php` typed in a root s
 
 ### Blocked or banned by a web application firewall {#waf}
 
-A web application firewall in front of ITFlow - CrowdSec's with the OWASP Core Rule Set, ModSecurity, Cloudflare's - reads what is posted for attacks, and to it a rich-text editor's HTML looks like one: a picture, coloured text or an alignment. So what you write in an editor - a ticket reply and its draft, a new ticket, a document, a Knowledge Base article, the client portal's tickets - is sent as a file beside the form, which these firewalls don't read for that, and ITFlow cleans it when it arrives as it always has.
+A web application firewall in front of ITFlow - CrowdSec's with the OWASP Core Rule Set, ModSecurity, Cloudflare's - reads what is posted for attacks, and takes what people write for one: a rich-text editor's picture, coloured text or alignment, a ticket subject that starts with "schedule" (a Linux command, to it), or SQL pasted into a subject, a task or a note. So everything ITFlow's pages post - new tickets and their subjects, replies and drafts, tasks, documents, Knowledge Base articles, the client portal's tickets, and every other form - is sent as a file beside the form, which these firewalls don't read for that. ITFlow puts it back as it arrives, and checks and cleans it as it always has.
 
-A reply or document too big to go as files - larger than PHP's `upload_max_filesize` allows, in more parts than `max_file_uploads` - still goes the old way, and a firewall may block it. Raise those limits as below, or have the firewall leave ITFlow's address out of its XSS rules. If you were banned before updating, lift it - with CrowdSec, `cscli decisions delete --ip <address>`.
+A post too big to go as files - larger than PHP's `upload_max_filesize` allows, in more parts than `max_file_uploads` - still goes the old way, and a firewall may block it. Raise those limits as below, or have the firewall leave ITFlow's address out of its XSS rules. If you were banned before updating, lift it - with CrowdSec, `cscli decisions delete --ip <address>`.
+
+Searches are the one thing a firewall still reads: what you search for is in the page's address. With CrowdSec, a search that starts with "schedule" or is a piece of SQL can still be blocked.
 
 Before 26.12.6, CrowdSec also blocked creating a ticket or a recurring ticket, whatever was written in it: its copy of the rules took the names of the fields that book the work, which began with "sched", for a Linux command. They have new names now, so if you switched rule 932260 off for ITFlow because of it, you can switch it back on.
 
