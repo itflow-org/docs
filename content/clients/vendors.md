@@ -11,6 +11,17 @@ ITFlow keeps two kinds of vendor:
 
 **Vendors** in the main menu shows your own vendors, with **Ours** and **Clients'** to switch between them. A client's **Vendors** shows just that client's.
 
+### Who sees your own vendors {#who-sees-them}
+
+Your own vendors take the **Vendors** permission in [Admin > Roles](/admin/roles): **Read** to see them, **Modify** to add, edit, import and archive them, **Full** to delete them. A client's vendors go with **Clients**, as the rest of that client does. The **Technician** role starts at **Read**, and **Accountant** at **Full**.
+
+To keep technicians out of your suppliers' numbers, accounts and contacts, set the role's **Vendors** to **None**. Then:
+
+- **Vendors** in the main menu opens your clients' vendors, without the **Ours** tab - or isn't there for a role without **Clients** either - and your own vendors' pages can't be opened.
+- Where a client's license, network, ticket or service names one of your vendors, they see its name - not its number, account, PIN or contacts - and it doesn't open.
+- Search doesn't find your vendors, and their export can't be made.
+- Expenses, products and purchase orders still show which of your vendors each is from.
+
 ![Your own vendors with their support line, account and spend](cl-vendors-ours.webp "Your own vendors: support line, hours, account number and PIN, and what you've spent with them this year")
 
 Each row shows the vendor's support line with its extension, their hours and SLA, their support email and site, your account number with the PIN hidden until you click the eye, your account manager, and - for your own vendors - what you've spent with them this year. Starred vendors come first.

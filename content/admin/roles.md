@@ -1,6 +1,6 @@
 ---
 title: Roles and permissions
-description: What each role lets its agents see and change - clients, support, credentials, sales, financial, purchasing, reports and AI - and making your own roles.
+description: What each role lets its agents see and change - clients, support, credentials, sales, financial, your vendors, purchasing, reports and AI - and making your own roles.
 where: Admin > Roles
 access: Admins
 ---
@@ -19,11 +19,12 @@ Open a role with **Edit**. Its name, description and the **Admin** switch are on
 
 | Part | Covers |
 |---|---|
-| **Clients** | Clients, contacts, locations and vendors |
+| **Clients** | Clients, contacts, locations and their vendors |
 | **Support** | Tickets, projects, assets, documentation and the Knowledge Base |
 | **Credentials** | Client usernames, passwords and 2FA codes, and the verification codes texted to your number ([Texts > Codes](/service-desk/texts#codes)) |
 | **Sales** | Quotes, invoices, recurring invoices and products |
 | **Financial** | Payments, income, expenses, accounts, budgets and trips |
+| **Vendors** | Your own vendors - suppliers, distributors, the colo - with their numbers, accounts and contacts. See [Who sees your own vendors](/clients/vendors#who-sees-them) |
 | **Purchasing** | Items to order, purchase orders to vendors and receiving - with invoicing on. See [Purchase orders](/billing/purchase-orders) |
 | **Reports** | The reports - each needs access to what it reports on too |
 | **AI** | Rewording, summaries and drafts - see [Using AI](/getting-started/ai) |
