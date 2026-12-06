@@ -94,6 +94,7 @@ Click **Remove** beside a passkey you no longer use. You're emailed whenever one
 - **Start a ticket's timer when I open it** - the timer runs from opening a ticket, rather than from pressing start. A reply or note puts the time on the ticket and stops it; press start to time more.
 - **Email me tickets assigned to me** - an email when someone else assigns you a ticket, or one listing them when they assign you several at once. Off, you still get the bell notice.
 - **Email me client replies on tickets I help on** - a copy of a client's reply on a ticket you're [helping](/service-desk/working-a-ticket#helpers) on. On a ticket that's yours, you always get them.
+- **Email me the weekly summary** - for admins: how the last week went, early each Monday. **Send me one now** shows you one. See [Weekly summary](/admin/mail#weekly-summary).
 - **My time zone** - for when you work somewhere other than the company. The [calendar](/service-desk/calendar), [Dispatch](/service-desk/dispatch), a ticket's booking, the **Schedule** and event windows, and your booking emails are then on your own clock - the emails give the company's time beside yours. Leave it on **The company's** otherwise. Bookings are still kept in the company's time, so nobody else's view changes.
 - **Remind me before work booked for me** - a [reminder](/service-desk/calendar#reminders) this long before each ticket booked with you, or **No reminder**.
 - **Email me reminders too** - reminders by email as well as on the bell, for your tickets and for events.

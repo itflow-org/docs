@@ -1,7 +1,7 @@
 ---
 title: RMM providers
 description: Bring your RMM's devices into ITFlow as assets and keep them up to date, see whether each is online, have its alerts open tickets, and bill per managed device - with Tactical RMM.
-where: Admin > RMM Providers
+where: Admin > Integrations > RMM Providers
 access: Admins
 ---
 
@@ -26,7 +26,7 @@ You also need the address of Tactical's API. Tactical's install puts it at an ad
 
 ## Add Tactical RMM
 
-1. In **Admin > RMM Providers**, click **New Provider**.
+1. In **Admin > Integrations > RMM Providers**, click **New Provider**.
 2. **RMM** is **Tactical RMM**. Leave the **Name** as it is, unless you have more than one Tactical - see [More than one](#more-than-one).
 3. On **Connection**, enter the **API address** and the **API key**. The **Dashboard address** can stay empty when it's the API's address with `rmm.` for `api.`.
 4. On **Asset types**, pick what **Desktops**, **Laptops**, **Servers** and **Virtual machines** come in as - ITFlow's own types, or one of [your own](/admin/asset-types) such as a Workstation. Leave them as they are to keep ITFlow's.

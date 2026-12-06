@@ -163,4 +163,4 @@ Neither copies the **Card Fee** line of an invoice paid by card - that [card fee
 > [!WARNING]
 > Cancel an invoice that went to the client rather than deleting it, so your records still show it. Delete is for a draft made by mistake.
 
-Your admin sets invoice numbering, the footer printed on every invoice, and late fees in **Admin > Settings > Invoices and Billing**.
+Your admin sets invoice numbering, the footer printed on every invoice, and late fees in **Admin > Settings > Billing**.

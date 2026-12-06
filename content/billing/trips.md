@@ -63,4 +63,4 @@ Trips in an agent's own vehicle add up under **To pay back**, at your mileage ra
 The trips become a mileage expense the agent paid personally, under the client each was for, so each client's costs include the driving. If you didn't pay it back straight away, pay it later from the expense with **Reimburse** - see [Expenses](/finance/expenses).
 
 > [!TIP]
-> **Mileage Report**, in the menu beside **New Trip**, totals the miles for a period by driver and by client, with what they come to at a rate you can change - your tax-deduction rate, say. **Mileage Rates** takes your admin to where the rates are set, in **Admin > Settings > Invoices and Billing**.
+> **Mileage Report**, in the menu beside **New Trip**, totals the miles for a period by driver and by client, with what they come to at a rate you can change - your tax-deduction rate, say. **Mileage Rates** takes your admin to where the rates are set, in **Admin > Settings > Billing**.

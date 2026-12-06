@@ -1,11 +1,11 @@
 ---
 title: Invoices and billing
 description: Invoice and quote numbering and footers, the rates and terms a client is billed on, late fees, who hears of a payment or a quote answered, payment reminders and statements, how ticket time, expenses and trips are billed, the accounts money starts in, and payment methods.
-where: Admin > Settings > Invoices and billing, Admin > Lists > Payment Methods
+where: Admin > Settings > Billing, Admin > Lists > Payment Methods
 access: Admins
 ---
 
-**Admin > Settings > Invoices and Billing** decides how billing works for everyone. Quotes have a smaller page of their own, **Admin > Settings > Quotes**.
+**Admin > Settings > Billing** decides how billing works for everyone. Its tabs are **Invoices and Billing**, **Quotes** and, with purchasing on, **Purchase Orders**.
 
 ![Invoice and billing settings](adm-invoice-settings.webp "Invoices and billing: numbering, rates and terms, the footer, late fees, reminders, how time, expenses and trips are billed, and the accounts")
 
@@ -63,7 +63,7 @@ See [Reminders and statements](/billing/reminders-and-statements) for what your 
 
 How ticket time becomes hours on an invoice:
 
-- **Round to** - such as 15 minutes, and the **Rounding**: to the nearest, or always up
+- **Round time** - to the nearest step, or always up to the next, for a step of 6, 12, 15 or 30 minutes or an hour - "To the nearest 15 minutes", "Up to the next 6 minutes"
 - **Least a ticket bills** - such as 30 minutes, once a ticket has any time logged
 - **Invoice line** - the name of the line, such as "Support [Hourly]". The ticket number, subject and date go in its description.
 
@@ -82,7 +82,7 @@ The payment method a payment or an expense starts with is set in [Payment method
 
 ## Quotes
 
-**Admin > Settings > Quotes** has the quote **Prefix** and **Next number**, and the **Quote footer** printed on every quote. Who's told when a client accepts or declines a quote online is the [billing notices](#billing-notices) address.
+**Admin > Settings > Billing > Quotes** has the quote **Prefix** and **Next number**, and the **Quote footer** printed on every quote. Who's told when a client accepts or declines a quote online is the [billing notices](#billing-notices) address.
 
 Under **Pricing**, set how a quote line's price comes from [its cost](/billing/quotes#cost):
 

@@ -180,27 +180,23 @@ If something is stopping email going out - sending switched off, or cron not run
 
 A ticket's conversation shows the same for each email reply: who it was emailed to and whether each one was sent, is waiting, or failed. See [The conversation](/service-desk/working-a-ticket#the-conversation).
 
-## Notifications
+## What ITFlow sends by itself {#notifications}
 
-**Admin > Settings > Notifications** decides which emails ITFlow sends clients by itself, and the weekly summary. Your team is alerted in the bell 45, 7 and 1 days before a domain expires, and a technician someone else assigns a ticket or recurring ticket to is told in the bell.
+Each email ITFlow sends without anyone pressing Send is set where the thing it's about is:
 
-Whether a technician is emailed a ticket assigned to them, and a client's reply on a ticket they're [helping](/service-desk/working-a-ticket#helpers) on, is their own choice, in their [preferences](/getting-started/account#preferences). The technician a ticket is assigned to is always emailed the client's replies.
-- **Email clients about their tickets** - the contact and CCs hear when a ticket is raised, scheduled, resolved and closed. Off, they still get the replies your agents send.
-- **Email a summary of the week** - for the owners, see [Weekly summary](#weekly-summary) below
-
-Payment reminders and statements have their own schedule, in [Invoices and billing](/admin/billing#reminders-and-statements), and each recurring invoice says whether the invoices it makes are emailed or left as drafts - see [Recurring invoices](/billing/recurring-invoices).
+- **Email clients about their tickets** - the contact and CCs hear when a ticket is raised, scheduled, resolved and closed. It's in [Admin > Settings > Tickets](/admin/tickets#emails-about-a-ticket), under **Emails about a ticket**.
+- **Texts to clients** - once texting is set up, on [Admin > Integrations > Text Messaging](/admin/text-messaging#texts-to-clients).
+- **Payment reminders and statements** - their own schedule, in [Billing](/admin/billing#reminders-and-statements). Each recurring invoice says whether the invoices it makes are emailed or left as drafts - see [Recurring invoices](/billing/recurring-invoices).
+- **Your team** - each technician decides whether they're emailed a ticket assigned to them, and a client's reply on a ticket they're [helping](/service-desk/working-a-ticket#helpers) on, in their [preferences](/getting-started/account#preferences). The technician a ticket is assigned to is always emailed the client's replies. Your team is alerted in the bell 45, 7 and 1 days before a domain expires, and a technician someone else assigns a ticket or recurring ticket to is told in the bell.
+- **The weekly summary** - each admin's own, below.
 
 ### Weekly summary {#weekly-summary}
 
-Switch on **Email a summary of the week** for an email, early each Monday, on how the last seven days went beside the seven before: tickets opened and resolved, SLAs missed, good and not-good ratings, time logged and how much was billable, new clients and - with invoicing on - what was invoiced and paid, with your busiest clients. Under **Needs a look** it lists open tickets nobody has, overdue invoices, and domains and certificates running out in the next 30 days.
+An admin switches on **Email me the weekly summary**, in their [preferences](/getting-started/account#preferences), for an email early each Monday on how the last seven days went beside the seven before: tickets opened and resolved, SLAs missed, good and not-good ratings, time logged and how much was billable, new clients and - with invoicing on - what was invoiced and paid, with your busiest clients. Under **Needs a look** it lists open tickets nobody has, overdue invoices, and domains and certificates running out in the next 30 days.
 
-- **Send it to** - addresses, separated by commas. Leave it empty and every admin gets it.
-- **Send Me One Now** sends you one for the last seven days, to see what it looks like. It's also under **Previews** in [Tests and previews](#tests-and-previews).
+- **Send me one now**, beside the switch, sends you one for the last seven days, to see what it looks like. It's also under **Previews** in [Tests and previews](#tests-and-previews).
+- It goes to admins only. To send it to someone without an admin's account - an owner, say - forward it from an admin's mailbox.
 
 ![The weekly summary email](adm-weekly-summary.webp "The weekly summary: the week beside the week before, and what needs a look")
 
 It's sent by the nightly job, so cron needs to be running.
-
-Once texting is set up, **Texts to clients** on the same page decides what ITFlow texts clients by itself - see [Text messaging](/admin/text-messaging#texts-to-clients).
-
-![Notification settings](adm-notifications.webp "Notifications: what technicians are told about their tickets, and the weekly summary")

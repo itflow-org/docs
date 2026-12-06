@@ -66,7 +66,7 @@ Either way, its lines appear on **Receiving**. If approval is on (below) and the
 
 ## Approval {#approval}
 
-Approval is off to start with: anyone with Modify can order straight from a draft. To have purchase orders approved first, go to **Admin > Settings > Purchase Orders**:
+Approval is off to start with: anyone with Modify can order straight from a draft. To have purchase orders approved first, go to **Admin > Settings > Billing > Purchase Orders**:
 
 ![Purchase order settings](adm-purchase-orders.webp "Purchase Orders settings: numbering, and when a purchase order needs approving")
 

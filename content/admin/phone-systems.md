@@ -1,7 +1,7 @@
 ---
 title: Phone systems with FusionPBX
 description: Keep every call with the contact it was with, put calls on tickets with their talk time, have desk phones show who's calling and keep them as assets - from FusionPBX, without its API or its database.
-where: Admin > Phone Systems
+where: Admin > Integrations > Phone Systems
 access: Admins
 ---
 
@@ -14,7 +14,7 @@ ITFlow keeps your phone system's calls with the people they were with. FusionPBX
 
 ## Add FusionPBX
 
-1. In **Admin > Phone Systems**, click **New Phone System**.
+1. In **Admin > Integrations > Phone Systems**, click **New Phone System**.
 2. **Phone system** is **FusionPBX**. Leave the **Name** as it is, unless you have more than one.
 3. Enter its **Address** - where you sign in to it, such as `https://pbx.example.com`. It's only for links: to FusionPBX, and to each call's page there with its recording.
 4. Click **Create**. Its **Domains** page opens with the **Setup** window.

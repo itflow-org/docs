@@ -39,7 +39,7 @@ Failed sign-ins are counted over 10 minutes, from one address or against one acc
 
 ## API keys {#api-keys}
 
-An [API key](/admin/api-keys) goes in the `X-API-Key` header, which web servers don't write to their access logs. A call with its key in the address, as `?api_key=`, is turned away, with a message to send the key in the header, and logged in the audit log. [Admin > API Keys](/admin/api-keys#address) flags each key sent that way in the last 30 days.
+An [API key](/admin/api-keys) goes in the `X-API-Key` header, which web servers don't write to their access logs. A call with its key in the address, as `?api_key=`, is turned away, with a message to send the key in the header, and logged in the audit log. [Admin > Users > API Keys](/admin/api-keys#address) flags each key sent that way in the last 30 days.
 
 ## Shared links
 

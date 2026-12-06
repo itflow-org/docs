@@ -133,6 +133,7 @@ return [
             'mail' => 'Mail',
             'tickets' => 'Tickets, statuses and SLAs',
             'billing' => 'Invoices and billing settings',
+            'integrations' => 'Integrations',
             'payment-providers' => 'Card payments with Stripe',
             'text-messaging' => 'Text messaging with Skyetel',
             'rmm' => 'RMM providers',

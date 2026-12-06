@@ -113,6 +113,7 @@ Nothing is made or sent - it uses your saved settings and the contacts, domains 
 
 Every email to a client about a ticket has the same subject, from the first to the last: its number in brackets, then its subject - `[TCK-123] Printer offline`. Each carries the headers mail programs keep a conversation together by, so the client sees one conversation, and a reply finds its ticket by them even when its subject was changed.
 
+- **Email clients about their tickets** - the contact and CCs hear when a ticket is raised, scheduled, resolved and closed, and colleagues when one is raised at their company. Off, they still get the replies your agents send.
 - **One email, with the CCs copied in** - on to start with: an email about a ticket goes to its contact, with the CCs and the colleagues who asked for every update copied in. Everyone sees who else has it, and a reply to all reaches them all. Off, each gets an email of their own, as before.
 - **Pass a client's reply on to the CCs** - on to start with: when the client replies by email, text or in the portal, the people an agent's reply would go to get it too, with its files - not whoever it was already to or copied to. By email, only a reply to one of the ticket's emails is passed on: anyone can put a ticket number in a subject, and a forged email would go on to them from your own mailbox.
 

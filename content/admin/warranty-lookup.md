@@ -1,15 +1,15 @@
 ---
 title: Warranty lookup
 description: Fill in an asset's warranty and purchase dates from its serial number - asked of Dell, HP or Lenovo, for one asset on its form or many at once from the Assets list.
-where: Admin > Warranty Lookup
+where: Admin > Integrations > Warranty Lookup
 access: Admins set it up; agents who can edit assets look up
 ---
 
-ITFlow can ask an asset's manufacturer when its warranty runs out, by its serial number, and fill in its **Warranty expires** and **Purchased** dates. Dell, HP and Lenovo are the makers it knows. An admin sets up the ones you use in **Admin > Warranty Lookup**, and then any agent who can edit assets can look one up on its form, or many at once from the Assets list.
+ITFlow can ask an asset's manufacturer when its warranty runs out, by its serial number, and fill in its **Warranty expires** and **Purchased** dates. Dell, HP and Lenovo are the makers it knows. An admin sets up the ones you use in **Admin > Integrations > Warranty Lookup**, and then any agent who can edit assets can look one up on its form, or many at once from the Assets list.
 
 Only empty dates are filled in. A warranty or purchase date already on an asset is never changed by a lookup.
 
-![Admin > Warranty Lookup](adm-warranty.webp "Warranty Lookup: a key for Dell and HP, none for Lenovo, and a Save and test for each")
+![Admin > Integrations > Warranty Lookup](adm-warranty.webp "Warranty Lookup: a key for Dell and HP, none for Lenovo, and a Save and test for each")
 
 ## Which assets {#which}
 
@@ -19,14 +19,14 @@ It needs its **Serial number** - a Dell's service tag.
 
 ## Set it up {#setup}
 
-In **Admin > Warranty Lookup**, under Integrations, set up each maker you have assets from. Each has a box for a serial number to try and **Save and test**, which saves what you've put in and looks that serial number up straight away, so you can see the key works. The page shows **On** beside each maker that's ready.
+In **Admin > Integrations > Warranty Lookup**, under Integrations, set up each maker you have assets from. Each has a box for a serial number to try and **Save and test**, which saves what you've put in and looks that serial number up straight away, so you can see the key works. The page shows **On** beside each maker that's ready.
 
 ### Dell {#dell}
 
 Dell answers through its TechDirect Warranty API, which needs a key.
 
 1. Sign in to [TechDirect](https://techdirect.dell.com) with your company's account and, under **Services > APIs**, ask for the **Warranty** API. Dell approves it by hand, usually within a few days, and gives you a **Client ID** and a **Client secret**.
-2. In **Admin > Warranty Lookup**, enter them under **Dell**.
+2. In **Admin > Integrations > Warranty Lookup**, enter them under **Dell**.
 3. Type a service tag of one of your Dells in the box below and click **Save and test**.
 
 ### Lenovo {#lenovo}
@@ -80,10 +80,10 @@ Each date a lookup fills in is noted in the asset's **History**, with who looked
 | **... has no warranty for it** | The maker knows the device but has no coverage for it - often one bought second-hand or very old. |
 | **Lenovo doesn't know serial number ...** | Check the serial number - it's on the label underneath, beside **S/N**. |
 | **HP doesn't know serial number ... - it may need the product number** | HP knows some serial numbers only with the product number beside them, which ITFlow doesn't send. Look that one up on [support.hp.com](https://support.hp.com). |
-| **Dell answered HTTP 401 ... check its key** | The key is wrong or Dell has withdrawn it - enter it again in Admin > Warranty Lookup. |
+| **Dell answered HTTP 401 ... check its key** | The key is wrong or Dell has withdrawn it - enter it again in Admin > Integrations > Warranty Lookup. |
 | **Lenovo's warranty page has changed - ITFlow can't read it** | Lenovo changed its site. Look it up on [pcsupport.lenovo.com](https://pcsupport.lenovo.com) for now. |
 | **HP is taking too long - try again later** | HP's job didn't finish within 15 minutes. Try again later. |
-| **... lookups aren't set up** | An admin hasn't set that maker up in Admin > Warranty Lookup. |
+| **... lookups aren't set up** | An admin hasn't set that maker up in Admin > Integrations > Warranty Lookup. |
 
 Only the serial number is sent to the maker. The lookup runs from your ITFlow server, so it needs to be able to reach `apigtwb2c.us.dell.com`, `warranty.api.hp.com` and `pcsupport.lenovo.com`.
 

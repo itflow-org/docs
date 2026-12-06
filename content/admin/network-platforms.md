@@ -1,7 +1,7 @@
 ---
 title: Network platforms with UniFi
 description: Bring your clients' UniFi gateways, switches and access points into ITFlow as assets, with their networks and VLANs, where each device plugs in, and a ticket when one goes offline - from a controller you host, a UniFi console, or UniFi's Site Manager.
-where: Admin > Network Platforms
+where: Admin > Integrations > Network Platforms
 access: Admins
 ---
 
@@ -55,7 +55,7 @@ Site Manager reaches each console through UniFi's cloud, so ITFlow needs no addr
 
 ## Add UniFi {#add}
 
-1. In **Admin > Network Platforms**, click **New Platform**.
+1. In **Admin > Integrations > Network Platforms**, click **New Platform**.
 2. Pick the **Platform** - see [Which UniFi](#which-unifi). Give it a **Name** of its own, such as the controller's or the client's.
 3. Fill in what that platform asks for: its address, and the user name and password or the API key.
 4. On **Asset types**, pick what **Gateways**, **Switches**, **Access points** and **Other UniFi devices** come in as - ITFlow's own types, or one of [your own](/admin/asset-types). Leave them as they are to keep ITFlow's. Gateways are the Dream Machines, Dream Routers and Dream Wall, the Cloud Gateways, the UXG Gateways, the Enterprise Fortress Gateway and the older Security Gateways. A UniFi Express comes in as an access point unless UniFi says it's the gateway - change its type on the asset if it runs the site.

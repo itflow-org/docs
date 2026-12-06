@@ -14,7 +14,7 @@ Each API key acts as one of your agents. It can do what that agent's role allows
 
 ## Make a key
 
-In ITFlow, go to [Admin > API Keys](/admin/api-keys) and click **New API Key**. Give it a name that says what uses it, a date it expires, and the agent it acts as. Copy the **API key** before you close the window, because it isn't shown again.
+In ITFlow, go to [Admin > Users > API Keys](/admin/api-keys) and click **New API Key**. Give it a name that says what uses it, a date it expires, and the agent it acts as. Copy the **API key** before you close the window, because it isn't shown again.
 
 Give each system that uses the API an agent of its own, with only the access it needs. Then its calls are easy to pick out, and you can switch one off without breaking the others.
 

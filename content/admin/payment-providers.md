@@ -1,7 +1,7 @@
 ---
 title: Payment providers
 description: Let clients pay invoices by card - connect Stripe, choose where the money goes, record its fees, have clients pay the card fee, and manage saved cards and autopay.
-where: Admin > Payment Providers
+where: Admin > Integrations > Payment Providers
 access: Admins
 ---
 

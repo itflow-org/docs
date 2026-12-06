@@ -32,7 +32,7 @@ In PowerShell, give `Invoke-RestMethod` the header with `-Headers @{ 'X-API-Key'
 > [!WARNING]
 > Don't put the key in the address, as `?api_key=` - it's turned away with a 401. Your web server writes the address of every request to its access log, and a proxy in front of it may too, so the key would end up there in plain text. Headers aren't logged. A key in a JSON body as `api_key` still works.
 >
-> If a key has been sent in the address, move the script to the header, then give it a new key and revoke the old one in [Admin > API Keys](/admin/api-keys) - the old logs still have it. Admin > API Keys flags the keys sent that way.
+> If a key has been sent in the address, move the script to the header, then give it a new key and revoke the old one in [Admin > Users > API Keys](/admin/api-keys) - the old logs still have it. Admin > Users > API Keys flags the keys sent that way.
 
 ## Reading {#reading}
 
@@ -155,5 +155,5 @@ ITFlow writes each failed call to [Admin > Logs > App Logs](/admin/logs#app-logs
 ## What ITFlow records {#logging}
 
 - Every change made through the API is in [Admin > Logs > Audit Logs](/admin/logs) under the key's agent, marked "via API" with the key's name. Ticket changes are also in the ticket's history.
-- [Admin > API Keys](/admin/api-keys) shows when each key was last used and from where, and its calls by day and endpoint.
+- [Admin > Users > API Keys](/admin/api-keys) shows when each key was last used and from where, and its calls by day and endpoint.
 - Calls with a wrong or expired key are logged too. When 10 come from one address in 10 minutes, ITFlow alerts your admins - see [Security and sign-in](/admin/security#failed-sign-ins).

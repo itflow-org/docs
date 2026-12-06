@@ -1,7 +1,7 @@
 ---
 title: API keys
 description: Let other systems - your RMM, a PSA sync, a script - read and write ITFlow through its API, as one of your agents, until the key expires.
-where: Admin > API Keys
+where: Admin > Users > API Keys
 access: Admins
 ---
 
@@ -11,7 +11,7 @@ A key acts as one of your agents. It can do what that agent's role allows, for t
 
 ## Make a key
 
-1. Go to **Admin > API Keys** and click **New API Key**.
+1. Go to **Admin > Users > API Keys** and click **New API Key**.
 2. On **Details**, give it a **Name** that says what uses it - "RMM alerts", "Asset sync".
 3. Set when it **Expires**. It works until the start of that day.
 4. Pick the agent it **Acts as**.

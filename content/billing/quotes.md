@@ -66,7 +66,7 @@ While the quote can still be changed, each line with a cost shows it under its n
 > [!NOTE]
 > Only agents see costs. They're never on the PDF, the guest link, the client portal or the invoice made from the quote.
 
-The markup or margin a new line starts with, and the buttons offered, are set in [Admin > Settings > Quotes](/admin/billing#quotes).
+The markup or margin a new line starts with, and the buttons offered, are set in [Admin > Settings > Billing > Quotes](/admin/billing#quotes).
 
 ### Pictures {#pictures}
 
@@ -139,4 +139,4 @@ The **⋮** menu on a quote has:
 - **Mark Invoiced** - for a quote billed some other way. It's marked invoiced without making an invoice.
 - **Delete** - it goes for good, with its lines and history
 
-Your admin sets the quote numbering, the footer printed on every quote and where answers are emailed, in **Admin > Settings > Quotes**.
+Your admin sets the quote numbering, the footer printed on every quote and where answers are emailed, in **Admin > Settings > Billing > Quotes**.

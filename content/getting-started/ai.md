@@ -64,4 +64,4 @@ When you bill a ticket with **Create Invoice**, **Write It** describes the work 
 - Passwords, PINs, API keys and similar secrets are taken out before anything is sent, and put back in the answer - unless your admin has turned that off for a provider on your own network.
 - Every request is recorded - who asked, about which client, and when - in **Admin > AI Usage**.
 
-Your admin sets up providers and models in **Admin > AI Providers** - see [AI](/admin/ai).
+Your admin sets up providers and models in **Admin > Integrations > AI Providers** - see [AI](/admin/ai).

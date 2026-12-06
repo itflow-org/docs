@@ -63,7 +63,7 @@ Updating a client changes its primary location and contact, or adds them when it
 
 ![The Billing tab of the New Client window](cl-new-client-billing.webp "Billing: where the rates, terms and SLAs come from, tax and reminders")
 
-A client has no hourly rate, payment terms or SLAs of its own - they come from its [contract](/billing/contracts#in-force), and your defaults cover the rest, from [Admin > Settings > Invoices and Billing](/admin/billing#rates) and [Admin > Ticket Workflow > SLAs](/admin/tickets#slas). The Billing tab says what the client is billed on and where it comes from, with a link to its contracts. A new client is billed on your defaults until it has a contract.
+A client has no hourly rate, payment terms or SLAs of its own - they come from its [contract](/billing/contracts#in-force), and your defaults cover the rest, from [Admin > Settings > Billing](/admin/billing#rates) and [Admin > Ticket Workflow > SLAs](/admin/tickets#slas). The Billing tab says what the client is billed on and where it comes from, with a link to its contracts. A new client is billed on your defaults until it has a contract.
 
 - **Contract** - a [contract template](/admin/contract-templates) to start the client's contract from, and the day it's in force **From** - today, to start with. The contract is made active when the client is created, with the template's type, term, rates, net terms, SLAs and terms, the primary contact, and you to look after it. Leave it on **None** to bill on your defaults. You need **Sales** at **Modify** to see it.
 

@@ -8,7 +8,7 @@ access: Admins
 > [!ACCESS]
 > Everything under **Admin** is for admins - agents whose role has the **Admin** switch on. Your own preferences, such as dark mode and your signature, are under your name instead - see [Your account](/getting-started/account).
 
-**Admin > Settings** shows every settings page at a glance, grouped into **Your company**, **Work**, **Email and notifications**, **Sign-in and access** and **System**, each with how it's set now. Anything that needs looking at - such as card payments still in test mode - is at the top.
+**Admin > Settings** shows every settings page at a glance, grouped into **Your company**, **Work**, **Email**, **Sign-in and access** and **System**, each with how it's set now. **Billing** is one: Invoices and Billing, Quotes and Purchase Orders are its tabs. Anything that needs looking at - such as card payments still in test mode - is at the top.
 
 ![The settings overview](adm-settings.webp "Settings: every settings page with how it's set now, and anything that needs a look at the top")
 

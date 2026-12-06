@@ -1,7 +1,7 @@
 ---
 title: Identity providers
 description: Agents and client contacts signing in with their Microsoft 365, Google Workspace or Nextcloud account, or with their mail password through an IMAP server - by the domain of their email address.
-where: Admin > Identity Providers
+where: Admin > Integrations > Identity Providers
 access: Admins
 ---
 
@@ -51,7 +51,7 @@ With IMAP, an administrator's ITFlow password works too, for when the mail serve
 
 ## Add Microsoft 365 {#microsoft-365}
 
-1. In **Admin > Identity Providers**, click **New Identity Provider** and pick **Microsoft 365**. Copy the redirect address on its **Setup** tab.
+1. In **Admin > Integrations > Identity Providers**, click **New Identity Provider** and pick **Microsoft 365**. Copy the redirect address on its **Setup** tab.
 2. In the Microsoft Entra admin centre, under **App registrations**, click **New registration**. Choose **Accounts in any organizational directory** - or in yours only - and add the redirect address under **Redirect URI**, as a **Web** platform.
 3. Copy the app's **Application (client) ID** from its **Overview** into **Application (client) ID**, on **The app**.
 4. Under **Certificates & secrets**, make a **New client secret** and copy its **Value** - not its ID - into **Client secret**. The **User.Read** permission the app starts with is all it needs.
@@ -70,7 +70,7 @@ Client secrets are kept encrypted with your ITFlow's own key, the [backup key](/
 
 ## Add Google Workspace {#google-workspace}
 
-1. In **Admin > Identity Providers**, click **New Identity Provider** and pick **Google Workspace**. Copy the redirect address on its **Setup** tab.
+1. In **Admin > Integrations > Identity Providers**, click **New Identity Provider** and pick **Google Workspace**. Copy the redirect address on its **Setup** tab.
 2. In the Google Cloud console, under **APIs & Services > Credentials**, create an **OAuth client ID** for a **Web application**, with the redirect address under **Authorized redirect URIs**.
 3. Copy its **Client ID** and **Client secret** into **The app**.
 4. Make the app's **OAuth consent screen** **Internal**, to keep it to your own Google Workspace.
@@ -81,7 +81,7 @@ With one domain listed, Google's account chooser offers only accounts on it. Onl
 ## Add Nextcloud {#nextcloud}
 
 1. Install the **OIDC Identity Provider** app (oidc) on your Nextcloud.
-2. In **Admin > Identity Providers**, click **New Identity Provider** and pick **Nextcloud**. Copy the redirect address on its **Setup** tab.
+2. In **Admin > Integrations > Identity Providers**, click **New Identity Provider** and pick **Nextcloud**. Copy the redirect address on its **Setup** tab.
 3. In Nextcloud's administration settings, under **OpenID Connect**, add a client with that redirect address, of the **Confidential** type. Copy its client identifier and secret into **The app**.
 4. Enter your Nextcloud's **Address** there too, such as `https://cloud.example.com`, and the email domains on **Who it signs in**, then click **Create**. ITFlow checks it can read the app's settings there.
 
@@ -92,7 +92,7 @@ Nextcloud has to say the address is verified. Its OIDC app does this when it giv
 
 ## Add IMAP {#imap}
 
-1. In **Admin > Identity Providers**, click **New Identity Provider** and pick **IMAP**.
+1. In **Admin > Integrations > Identity Providers**, click **New Identity Provider** and pick **IMAP**.
 2. On **The mail server**, enter the mail **Server**, such as `mail.example.com`, its **Port** and **Security** - **SSL/TLS** on port 993 or **STARTTLS** on 143. Its certificate has to be a valid one.
 3. Pick what it's signed in to with - **The whole email address**, or **The part before the @**.
 4. On **Who it signs in**, list the email domains whose mailboxes are all on this server, and click **Create**.

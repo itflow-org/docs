@@ -21,7 +21,7 @@ They prove their address with an emailed link, and join as a plain contact who s
 
 ## Signing in with an identity provider {#identity-providers}
 
-Contacts can sign in to the portal with their Microsoft 365, Google Workspace or Nextcloud account, or with their mail password, instead of a password of their own. Set it up in **Admin > Identity Providers**, with **Client contacts** switched on - see [Identity providers](/admin/identity-providers).
+Contacts can sign in to the portal with their Microsoft 365, Google Workspace or Nextcloud account, or with their mail password, instead of a password of their own. Set it up in **Admin > Integrations > Identity Providers**, with **Client contacts** switched on - see [Identity providers](/admin/identity-providers).
 
 To have a contact sign in only that way, with no password here, set their **Login** to **Only with** the provider.
 

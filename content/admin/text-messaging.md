@@ -1,7 +1,7 @@
 ---
 title: Text messaging
 description: Text clients from one support number through Skyetel, or only take texts in - set it up, have texts come back into ITFlow, text clients about their tickets, visits and invoices, and see who opted out and every text sent and received.
-where: Admin > Text Messaging
+where: Admin > Integrations > Text Messaging
 access: Admins
 ---
 
@@ -24,7 +24,7 @@ You need, in [Skyetel's portal](https://portal.skyetel.com):
 
 ## Set it up
 
-1. In **Admin > Text Messaging**, click **New Provider**.
+1. In **Admin > Integrations > Text Messaging**, click **New Provider**.
 2. Under **Texts**, pick **Send and receive**, or **Receive only**. Enter **Your number**, with its dial code (+1 412 555 0100), and - to send - the **SID** and **Secret**.
 3. Click **Create**. If anything is wrong, it says so beside the field, and nothing is saved until it's right.
 4. Copy the address in **Texts come back to** with the copy button.
@@ -61,7 +61,9 @@ From a provider's menu:
 
 ITFlow can text your clients about their work, as it emails them. Nobody gets these texts until they agree - see [Who gets them](#who-gets-them).
 
-Choose what's texted in **Admin > Settings > Notifications > Texts to clients**:
+Choose what's texted under **Texts to clients**, below the list of providers on this page, and **Save**:
+
+![Texts to clients](adm-texts-to-clients.webp "Texts to clients: what ITFlow texts clients by itself")
 
 | Setting | What's texted |
 |---|---|
@@ -99,7 +101,7 @@ Each is noted on the ticket they're texting on.
 
 ## Every text sent and received {#log}
 
-**Admin > Text Messaging > Messages** lists every text, newest first. Use the tabs for **Waiting**, **Failed**, **Sent** and **Received**, and search by number, words, contact, client or ticket.
+**Admin > Integrations > Text Messaging > Messages** lists every text, newest first. Use the tabs for **Waiting**, **Failed**, **Sent** and **Received**, and search by number, words, contact, client or ticket.
 
 Each text shows where it stands:
 

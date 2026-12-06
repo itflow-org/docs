@@ -86,6 +86,6 @@ Without it, a read finds nothing. With the wrong one, the username and password 
 ## Keeping keys safe {#safety}
 
 - Give each system its own key and its own agent, with only the role and clients it needs. A key for an RMM that raises tickets doesn't need Credentials or Financial.
-- Set an expiry date, and revoke the key in [Admin > API Keys](/admin/api-keys) when the system using it is retired.
+- Set an expiry date, and revoke the key in [Admin > Users > API Keys](/admin/api-keys) when the system using it is retired.
 - Keep keys and decryption passwords in your RMM's or password manager's secret store, not written into scripts.
 - Only call the API over HTTPS. A key and decryption password together can read every password their agent can see.
