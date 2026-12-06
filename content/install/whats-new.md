@@ -13,7 +13,7 @@ Most releases need nothing but the update itself. The ones below need something 
 
 | Release | What to do |
 |---|---|
-| [26.12.6](#v26-12-6) | Before you update, check **Admin > Settings > Modules**: a module switched off now leaves ITFlow completely, its nightly work included. With **Invoicing and accounting** off, no recurring invoices are made, no autopay is charged and no payment reminders go out; with **Ticketing** off, no recurring tickets are raised. Switch on any you still use. See [Modules](/admin/settings#modules). Some settings are gone too - if you had changed one, see [Fewer settings](#v26-12-6-settings) for what it does now. |
+| [26.12.6](#v26-12-6) | Before you update, check **Admin > Settings > Modules**: a module switched off now leaves ITFlow completely, its nightly work included. With **Invoicing and accounting** off, no recurring invoices are made, no autopay is charged and no payment reminders go out; with **Ticketing** off, no recurring tickets are raised. Switch on any you still use. See [Modules](/admin/settings#modules). Some settings are gone too - if you had changed one, see [Fewer settings](#v26-12-6-settings) for what it does now. The login key is gone: agents sign in at `/login.php`. |
 | [26.12.3](#v26-12-3) | On nginx, add `location ^~ /uploads/mail_unprocessed/ { deny all; }` beside the other private folders - it holds copies of email kept for Unprocessed Email. Apache reads ITFlow's own `.htaccess` and needs nothing. See [Install by hand](/install/manual). |
 | [26.12](#v26-12) | Send API keys in the `X-API-Key` header instead of in the address. A key in the address still works, but ends up in your web server's logs - once a script sends it in the header, give it a new key. |
 | [26.09](#v26-09) | Coming from 26.08 or earlier: update the files as usual, then run the database update [from the command line](/install/updating#command-line) one last time. From then on, **Admin > Update** does both. |
@@ -37,7 +37,7 @@ Most releases need nothing but the update itself. The ones below need something 
 - **A Vendors permission** keeps a role's agents out of your own suppliers' accounts and numbers. See [Who sees them](/clients/vendors#who-sees-them).
 - **Copy a Knowledge Base article's link** - public, portal or for agents - from its **⋮** menu. See [Copy a link](/service-desk/knowledge-base#copy-link).
 - **Microsoft 365 mail with only Microsoft Graph's permissions**, and where your users can't approve apps. See [Microsoft Graph](/admin/mail#microsoft-graph).
-- **Fewer settings.** 38 settings nearly everyone left alone are gone, each now working the way most had it, and five switches are gone into the setting they switched on - a late fee of 0% is none, say. See [Fewer settings](#v26-12-6-settings) below.
+- **Fewer settings.** 38 settings nearly everyone left alone are gone, each now working the way most had it, and four switches are gone into the setting they switched on - a late fee of 0% is none, say. See [Fewer settings](#v26-12-6-settings) below.
 - **Fixes:** CSV imports keep accented letters, UniFi gateways come in as **Firewall/Router** (see [Which UniFi devices](/admin/network-platforms#which-unifi)) and UniFi devices with their model as Ubiquiti sells it, such as UCG-Fiber (see [What comes in](/admin/network-platforms#what-comes-in)), a card is saved once per client however often it's entered (see [Saved cards](/admin/payment-providers#saved-cards)), email and phone links work in Knowledge Base articles and documents, the Ticket Email Parser connects again when the mail server closes the connection (see [Server closed the connection](/install/troubleshooting#email-parser-eof)), and CrowdSec and other web application firewalls no longer block a post for what's typed in it - a subject that starts with "schedule", or SQL in a subject or a task (see [Blocked by a web application firewall](/install/troubleshooting#waf)).
 
 ### Fewer settings {#v26-12-6-settings}
@@ -60,9 +60,10 @@ And the switches folded into what they switched - the update clears what an off 
 - **Late fees** - **Each late fee** of 0% is none.
 - **Payment reminders** - no days set is no reminders.
 - **Purchase order approval** - **Approve purchase orders over** empty is no approval, and 0 is every purchase order.
-- **Login key** - a key set is needed; empty is none.
 - **Sending logs on** - a server set is sent to; empty is none.
 - **Quotes' From address** is now the **Billing** one in [From addresses](/admin/mail#from-addresses), for invoices and quotes alike. Where invoices had none, the quotes' is kept.
+
+The **login key** is gone too: agents sign in at `/login.php` like everyone else, and an address with `?key=` still opens the sign-in page. If you used it to keep the agents' way in out of sight, make sure every agent has two-step sign-in - you can [require it](/admin/users#two-step-sign-in).
 
 ## 26.12.5 {#v26-12-5}
 

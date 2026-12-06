@@ -1,6 +1,6 @@
 ---
 title: Security
-description: The sign-in page, a login key for agents, how long two-step sign-in remembers a browser, passkeys, alerts for failed sign-ins, API keys in the address, and the rules for shared links.
+description: The sign-in page, how long two-step sign-in remembers a browser, passkeys, alerts for failed sign-ins, API keys in the address, and the rules for shared links.
 where: Admin > Settings > Security
 access: Admins
 ---
@@ -11,10 +11,9 @@ access: Admins
 
 ## The sign-in page
 
-Agents and client contacts sign in on the same page.
+Agents and client contacts sign in on the same page, at your ITFlow's address with `/login.php`.
 
 - **Sign-in page message** - shown above the sign-in form, such as "Authorised users only".
-- **Login key** - set one and agents can sign in only from the address with it in, such as `https://itflow.example.com/login.php?key=SUMMIT`. Without the key, the page is for client contacts only, which keeps the agents' sign-in out of sight. Pick a key that's easy for your team to remember. Leave it empty for no key.
 
 To let people sign in with their Microsoft 365, Google Workspace or Nextcloud account, or their mail password, see [Identity providers](/admin/identity-providers).
 
