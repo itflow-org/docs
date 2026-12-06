@@ -91,7 +91,7 @@ Products set up as **Per user**, **Per device** or **Per managed device** in the
 
 ## Autopay {#autopay}
 
-When the client has saved a card in the client portal, the **Autopay** card can charge it on the due date of each invoice this makes. Pick the card - it's saved as you pick it - or **Off** for the client to pay each invoice themselves. Invoices autopay will charge aren't sent payment reminders before their due date, and each says so on its page - see [When autopay pays it](/billing/invoices#autopay).
+When the client has saved a card in the client portal, the **Autopay** card can charge it on the due date of each invoice this makes. Pick the card - it's saved as you pick it - or **Off** for the client to pay each invoice themselves. Invoices autopay will charge aren't sent payment reminders before their due date. Each one's email tells the client which card is charged and when, with the card fee when they pay one, and says there's nothing for them to do - as the invoice's page and the client portal do. See [When autopay pays it](/billing/invoices#autopay) and [What the client sees](/billing/invoices#what-the-client-sees).
 
 When part of an invoice has already been paid, autopay charges what's still owed.
 
