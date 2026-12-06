@@ -108,7 +108,7 @@ A ticket's timer keeps counting when you go to another page. The stopwatch in th
 - Click a ticket to go back to it and log the time.
 - **Pause** or **Resume** a timer from here.
 - The bin throws a timer's time away, after you confirm - for time that shouldn't go on the ticket.
-- At the bottom, the time you've logged on tickets today and this week. The week starts on the day your [calendar does](/getting-started/account#preferences).
+- At the bottom, the time you've logged on tickets today and this week. The week starts on the day your [calendar does](/getting-started/account#preferences) - the day your company's language starts it.
 
 Timers are kept in your browser, so the list shows the ones in this browser on this computer.
 

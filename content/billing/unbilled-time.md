@@ -1,10 +1,10 @@
 ---
 title: Unbilled time
 description: Everything you've done for clients that hasn't been billed yet - ticket time, expenses and trips - and turning it into invoices in a few clicks.
-where: Billing > Unbilled Time
+where: Billing > Invoices > Unbilled Time
 ---
 
-**Unbilled Time** gathers the work you haven't billed yet, client by client:
+**Unbilled Time**, a tab of **Invoices**, gathers the work you haven't billed yet, client by client:
 
 - **tickets** - billable tickets that are resolved or closed and aren't on an invoice, with the time logged on them
 - **expenses** - billable expenses you paid on a client's behalf, at their cost plus markup
@@ -33,7 +33,7 @@ Expenses and trips go on with a line each, at their price. Each client's time is
 
 ## One client {#one-client}
 
-Click **Review** on a client, or open **Unbilled Time** from the client's own menu, to see everything item by item.
+Click **Review** on a client, or open the **Unbilled Time** tab of the client's **Invoices**, to see everything item by item.
 
 ![One client's unbilled time](bill-unbilled-client.webp "One client: the expenses and tickets to bill, with the hours and prices you can change")
 
@@ -64,5 +64,3 @@ Each ticket's billed hours start as the time logged on it, rounded the way your 
 A ticket with no time logged goes on with no charge unless you type the hours. A client whose contract sets no hourly rate - or that has no contract in force - uses your default rate from [Admin > Settings > Billing](/admin/billing#rates), and a ticket opened out of hours your default after-hours rate, when you have one.
 
 While a [contract](/billing/contracts#in-force) is in force, its rates apply - a rate of 0 too, for time it covers: each ticket bills at its own rate, an after-hours ticket says so, and the rate is left empty when a client's tickets don't all bill at one rate - type one to bill them all at it. Time covered by a contract's [prepaid hours](/billing/prepaid-hours) never shows here. **Draw Now** takes what's waiting from the hours straight away, and a ticket says how much its hours were cut by.
-
-**Report** opens the **Unbilled Work** report: what invoicing it all would come to, per client and then ticket by ticket, longest waiting first.

@@ -1,6 +1,6 @@
 ---
 title: Reports
-description: Profit and loss, receivables, recurring revenue, client profitability, ticket and SLA performance, renewals, where your clients are and more - for any period, printable, and exportable as a PDF or CSV.
+description: Profit and loss, receivables, recurring revenue, client profitability, ticket and SLA performance, renewals, template usage and more - for any period, printable, and exportable as a PDF or CSV.
 where: Tools > Reports
 ---
 
@@ -10,17 +10,18 @@ where: Tools > Reports
 
 Every report works the same way: pick a period, narrow it to one client where that makes sense, then **Print** it, or **Export** it as a PDF or its tables as CSV. Each shows only what your role can see.
 
-**Export > PDF** is the report as you see it - the figures, charts, map and tables with their colours - on Letter or A4 paper, in light colours even if you use dark mode. Tables come out with every row, not just the first few. It's the one to send to a client or your accountant.
+Some reports have tabs across the top - **Income** has **By Client**, **Ticket Overview** has **By Client** and **Open Ticket Aging**. A tab keeps the period and client you picked.
+
+**Export > PDF** is the report as you see it - the figures, charts and tables with their colours - on Letter or A4 paper, in light colours even if you use dark mode. Tables come out with every row, not just the first few. It's the one to send to a client or your accountant.
 
 ## Finance
 
 | Report | What it shows |
 |---|---|
 | **Profit & Loss** | Income against spending by month or quarter, with the margin and last year beside it |
-| **Income** | Money received by category and month - invoice payments and other income |
-| **Expenses** | Spending by category and month |
+| **Income** | Money received by category and month - invoice payments and other income. **By Client**: what each client paid in the period, against the period before |
+| **Expenses** | Spending by category and month. **By Vendor**: who you pay the most - and the vendors paid 600 or more, for 1099 forms |
 | **Budget vs Actual** | Plan what you'll spend each month by category, and see how the real spending compares |
-| **Spend by Vendor** | Who you pay the most - and the vendors paid 600 or more, for 1099 forms |
 | **Tax Collected** | Tax on sales by rate, invoiced or paid, with taxable, exempt and non-taxable sales and the tax paid on purchases |
 | **Mileage** | Distance driven by agent and client, and what it comes to at your mileage rate |
 | **Tax Package** | Everything your accountant asks for at year end, in one download - see [Tax package](/finance/tax-package) |
@@ -34,12 +35,10 @@ Every report works the same way: pick a period, narrow it to one client where th
 | Report | What it shows |
 |---|---|
 | **Receivables Aging** | What each client owes, split by how late it is |
-| **Income by Client** | What each client paid in the period, against the period before |
 | **Client Profitability** | Each client's income against the hours spent on them - your effective hourly rate |
 | **Recurring Revenue** | Monthly and yearly recurring revenue by client and category |
 | **Quotes Pipeline** | Open quotes, your win rate, and the value won and lost |
 | **Inventory** | Stock on the shelf and what it's worth, what came in and went out, and what to reorder |
-| **Unbilled Work** | Billable tickets that are done but not invoiced yet, with the time and value on them |
 | **Time Detail by Client** | Every reply with time on it, by client and ticket, rounded to your billing increment |
 
 ### Client Profitability {#client-profitability}
@@ -63,15 +62,10 @@ Along the top, the totals: labour, parts, profit and margin, how many clients ar
 
 | Report | What it shows |
 |---|---|
-| **Ticket Overview** | Tickets opened and resolved, how fast, where they came from and when |
-| **Open Ticket Aging** | Every open ticket by age, agent and client - the backlog, oldest first |
-| **Tickets by Client** | Ticket volume, time worked and response times for each client |
+| **Ticket Overview** | Tickets opened and resolved, how fast, where they came from and when. **By Client**: ticket volume, time worked and response times for each client. **Open Ticket Aging**: every open ticket by age, agent and client - the backlog, oldest first |
 | **Technician Performance** | Hours logged, billable share, utilization and tickets for each agent |
-| **SLA Performance** | Response and resolution targets met, by month, priority and agent |
-| **SLA by Client** | Response and resolution targets met for each client |
+| **SLA Performance** | Response and resolution targets met, by month, priority and agent. **By Client**: the same for each client |
 | **Customer Satisfaction** | How clients rated their closed tickets, by agent and client |
-| **Ticket Templates** | How often each template is used, and the ones that aren't |
-| **Canned Responses** | How often each canned response is used, by whom, and the ones that aren't |
 
 ## Clients and documentation
 
@@ -81,15 +75,8 @@ Along the top, the totals: labour, parts, profit and margin, how many clients ar
 | **Renewals & Expirations** | Domains, certificates, licenses and warranties coming up for renewal, or already lapsed |
 | **Asset Lifecycle** | How old the hardware is, its warranty and operating system support, and what's due for replacement |
 | **Documentation Coverage** | What's documented for each client, and what's missing |
-| **Geography** | Where your clients and their locations are, on a map - by country, then state or province and city |
-| **Document Templates**, **License Templates**, **Vendor Templates** | How much each template is used, and which clients that should have one don't |
+| **Template Usage** | How each kind of template is used, with a tab for each: **Tickets** (ticket templates), **Canned Responses**, **Documents**, **Licenses** and **Vendors** - how often, by whom, which clients that should have one don't, and the ones not used |
 | **Credential Rotation** | Passwords that haven't changed in a while, oldest first |
-
-**Geography** opens on your own country, shaded by how many clients - or locations - are in each place: the US state by state, Canada province by province, and any other country as a chart of its regions. Pick **All countries** for the world map. Click a state, or pick it at the top, to list its cities and every location in it. A client with locations in two states counts in both.
-
-![The Geography report](fin-report-geography.webp "Geography: clients by state, darker for more")
-
-**Incomplete addresses** counts the locations it couldn't place - no city, or a country, state or province it doesn't recognise - so you can fix them. A location with no country is counted in yours. The maps are part of ITFlow, so nothing is sent anywhere to draw them.
 
 ## Activity
 

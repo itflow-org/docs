@@ -27,14 +27,14 @@ The main menu is grouped by the kind of work:
 | Group | What's in it |
 |---|---|
 | (top) | **Dashboard**, **Clients**, **Vendors**, **Calendar** and **Knowledge Base** |
-| **Support** | **Tickets**, **Dispatch**, **Recurring Tickets** and **Projects** |
-| **Billing** | **Quotes**, **Invoices**, **Unbilled Time**, **Recurring Invoices**, **Contracts**, **Products** and **Purchasing** |
-| **Finance** | **Income**, **Expenses**, **Trips**, **Accounts** and **Transactions** |
+| **Support** | **Tickets**, **Dispatch** and **Projects** |
+| **Billing** | **Quotes**, **Invoices**, **Contracts**, **Products** and **Purchasing** |
+| **Finance** | **Income**, **Expenses**, **Trips** and **Accounts** |
 | **Tools** | **Reports**, [**Archived**](/getting-started/lists#archived) - everything archived lately, to restore - and any links your admin has added |
 
 The numbers beside an item tell you how many are waiting there: open tickets, unpaid invoices, tickets waiting to be billed and so on.
 
-Some items open a few pages, with tabs across the top to move between them: **Expenses** has **Recurring**, **Transactions** has **Transfers**, and **Purchasing** has **To Order**, **Purchase Orders** and **Receiving**.
+Some items open a few pages, with tabs across the top to move between them: **Tickets** has **Recurring**, **Invoices** has **Recurring** and **Unbilled Time**, **Expenses** has **Recurring**, **Accounts** has **Transactions**, and **Purchasing** has **To Order**, **Purchase Orders** and **Receiving**.
 
 > [!NOTE]
 > You only see the parts of ITFlow your role can open. A technician who doesn't handle billing won't see Billing or Finance at all. Your admin sets this up in [Roles and permissions](/admin/roles). Whole parts of ITFlow can also be switched off in **Admin > Settings > Modules**.
@@ -48,14 +48,16 @@ Open a client from **Clients**, from search, or by clicking its name anywhere it
 The client menu has:
 
 - **Overview** - the client at a glance. See [The client overview](/clients/overview).
-- **Contacts**, **Locations**, **Vendors**, **Calendar** and the client's **Audit Log**
-- **Support** - the client's **Tickets**, **Recurring Tickets** and **Projects**
+- **Contacts**, **Locations**, **Vendors** and **Calendar**
+- **Support** - the client's **Tickets**, with their **Recurring** tab, and **Projects**
 - **Infrastructure** - **Assets**, **Networks** and **Racks**
-- **Web & Security** - **Credentials**, **Certificates**, **Domains** and **Shared Links**
+- **Web & Security** - **Credentials**, **Domains**, with their **Certificates** tab, and **Shared Links**
 - **Documentation** - **Licenses**, **Services** and **Files**
-- **Billing** - the client's **Quotes**, **Invoices**, **Unbilled Time**, **Recurring Invoices**, **Contracts**, **Income** and **Trips**
+- **Billing** - the client's **Quotes**, **Invoices**, with their **Recurring** and **Unbilled Time** tabs, **Contracts**, **Income** and **Trips**
 
-**Calendar**, **Racks**, **Certificates**, **Shared Links**, **Services** and **Trips** stay out of the menu while the client has none of them, to keep it short - when at least two are empty. **More**, at the bottom of the menu, shows them, such as to add a client's first rack. Each one shows as soon as the client has something there.
+The client's audit log opens from their **Overview** - **Audit log**, on the **Recent activity** card.
+
+**Calendar**, **Racks**, **Shared Links**, **Services** and **Trips** stay out of the menu while the client has none of them, to keep it short - when at least two are empty. **More**, at the bottom of the menu, shows them, such as to add a client's first rack. Each one shows as soon as the client has something there.
 
 Every page inside a client starts with the client's header: their initials, name, industry and tags, with their primary location, open tickets and balance. Click the arrow at the left of the header to see more about them. The **⋮** button on the right has **New Ticket**, **New Project**, **Edit Client**, **Export Data**, **Client Review** and **Archive Client**.
 

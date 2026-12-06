@@ -60,7 +60,7 @@ Last is the **White-label key** - a key from the ITFlow project that takes "Powe
 
 ### Language, currency and timezone {#localization}
 
-Under **Language, currency and timezone** on the Company details page: the **Language** dates and numbers are written in, the **Currency** you bill in - new clients, invoices and quotes start in it, and nothing already entered is converted - and the **Timezone** ITFlow keeps time in. It shows how money and the time now will look as you pick them.
+Under **Language, currency and timezone** on the Company details page: the **Language** dates and numbers are written in, the **Currency** you bill in - new clients, invoices and quotes start in it, and nothing already entered is converted - and the **Timezone** ITFlow keeps time in. It shows how money and the time now will look as you pick them. The language also sets the day weeks start on - on the calendar, Dispatch and project timelines.
 
 ## Modules
 

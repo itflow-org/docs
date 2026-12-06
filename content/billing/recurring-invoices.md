@@ -1,7 +1,7 @@
 ---
 title: Recurring invoices
 description: Bill managed services, licenses and hosting automatically every month, quarter or year - per user, per device, per managed device or per license seat, counted fresh each time.
-where: Billing > Recurring Invoices
+where: Billing > Invoices > Recurring
 ---
 
 A recurring invoice is a client's agreement: the lines you bill them again and again. ITFlow makes the invoice for you on the day - monthly, quarterly or yearly - and emails it, or leaves it as a draft for you to check first. Per-user and per-device lines count the client's users and devices each time, so the bill keeps up with the client.
@@ -25,7 +25,7 @@ There are three ways to start one:
 - from scratch, as below
 - copied from another client's - see [Copy to another client](#copy)
 
-1. Go to **Billing > Recurring Invoices** (or the client's) and click **New Recurring Invoice**.
+1. Go to **Billing > Invoices**, open the **Recurring** tab (or the client's) and click **New Recurring Invoice**.
 2. Type the **Scope**. Put `{month}`, `{quarter}`, `{year}` or `{period}` in it and each invoice says the period it covers: "Managed services - {month}" reads "Managed services - November 2026".
 3. Pick a **Category**, how often it's **Billed** - **Monthly**, **Quarterly** or **Yearly** - and the date of the **First invoice**.
 4. Add a **Discount** if there is one.

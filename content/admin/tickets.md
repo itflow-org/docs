@@ -186,7 +186,7 @@ Each SLA shows its **Response** and **Resolution** targets, the priorities it's 
 
 Targets are business time: a clock only runs in your business hours. So the list says what each target comes to. With a 9 to 5 day, a 4-hour target given at 4 PM runs out at noon on the next business day, and a 48-hour target is **6 business days** - shown with the 48 hours under it. With no business days picked, the clocks run around the clock and 48 hours is two days.
 
-**On tickets now**, under the list, counts the open tickets with an SLA, those close to a target and those that have missed one. Click either of the last two to see the tickets. The **SLA Performance** and **SLA by Client** [reports](/finance/reports), on the menu beside **New SLA**, show how often targets were met.
+**On tickets now**, under the list, counts the open tickets with an SLA, those close to a target and those that have missed one. Click either of the last two to see the tickets. The **SLA Performance** [report](/finance/reports) and its **By Client** tab, on the menu beside **New SLA**, show how often targets were met.
 
 On a ticket, the SLA shows how long is left to respond and to resolve. See [Working a ticket](/service-desk/working-a-ticket#slas).
 

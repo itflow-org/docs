@@ -1,7 +1,7 @@
 ---
 title: Recurring tickets
 description: Tickets that raise themselves on a schedule - monthly maintenance, backup checks, quarterly reviews - so routine work is never forgotten.
-where: Support > Recurring Tickets
+where: Support > Tickets > Recurring
 ---
 
 A recurring ticket is a ticket ITFlow raises for you on a schedule: every week, every month, every quarter. Use them for routine work you never want to forget - patching, backup restore tests, checking a client's firewall, the quarterly business review.
@@ -12,7 +12,7 @@ The list shows each one's client, **How often**, **Next run**, **Last ticket** a
 
 ## Set one up
 
-1. Go to **Support > Recurring Tickets** (or a client's **Recurring Tickets**) and click **New Recurring Ticket**.
+1. Go to **Support > Tickets**, open the **Recurring** tab (or a client's) and click **New Recurring Ticket**.
 2. On **Details**, pick the **Client** and **Contact**, and a **Template** if one fits. Type the **Subject** and details, and pick who to **Assign to**.
 3. On **Planning**, pick **How often** - every three days, weekly, biweekly, monthly, quarterly, twice a year or yearly - and the **First run**. For a monthly to yearly one, **Repeats on** picks the same date or the same weekday each time - see [Repeat on a weekday](#weekday). The schedule is written out in plain words, with when it will next run. To book the work, and to raise the tickets ahead of the day, see [Book the work and make it ahead](#ahead). Under **The tickets it raises**, set their **Priority** and **Category**, and whether **The tickets it raises are billable**.
 4. On **Related**, pick the **Assets** it's for - one or several. On **Tasks**, add the steps.

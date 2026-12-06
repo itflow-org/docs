@@ -59,4 +59,4 @@ An expense **Paid personally** is owed to whoever paid it, and waits under **To 
 Mileage works the same way - see [Trips and mileage](/billing/trips#pay-drivers-back).
 
 > [!TIP]
-> **Expenses Report**, in the menu beside **New Expense**, shows spending by category and month. **Spend by Vendor** in [Reports](/finance/reports) shows who you pay the most - and the vendors to send 1099 forms to.
+> **Expenses Report**, in the menu beside **New Expense**, shows spending by category and month. Its **By Vendor** tab shows who you pay the most - and the vendors to send 1099 forms to.
