@@ -1,11 +1,11 @@
 ---
 title: Taxes
 description: The sales tax rates on invoice and quote lines - single rates or rates in parts, the default, tax-exempt clients, and changing a rate safely.
-where: Admin > Lists > Taxes
+where: Admin > Settings > Billing > Taxes
 access: Admins
 ---
 
-**Admin > Lists > Taxes** holds the tax rates you charge on invoice and quote lines, and how new lines get one.
+**Admin > Settings > Billing > Taxes** holds the tax rates you charge on invoice and quote lines, and how new lines get one.
 
 ![Taxes](adm-taxes.webp "Taxes: each rate, its parts, and what uses it - with how lines are taxed alongside")
 

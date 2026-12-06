@@ -25,7 +25,7 @@ These endpoints need the **Support** area of the key's role. See [Keys and permi
 | `client_id` | Just this client's tickets |
 | `limit`, `offset` | [Paging](/api/requests#paging) |
 
-The list has every ticket - new, open, resolved and closed. `ticket_status` is the status's number: 1 New, 2 Open, 3 On Hold, 4 Resolved and 5 Closed, then any you've added in [Admin > Ticket Workflow > Statuses](/admin/tickets#ticket-statuses).
+The list has every ticket - new, open, resolved and closed. `ticket_status` is the status's number: 1 New, 2 Open, 3 On Hold, 4 Resolved and 5 Closed, then any you've added in [Admin > Settings > Tickets > Statuses](/admin/tickets#ticket-statuses).
 
 ```
 curl -G https://itflow.example.com/api/v1/tickets/read.php \

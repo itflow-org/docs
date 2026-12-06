@@ -1,22 +1,23 @@
 ---
 title: Tickets, statuses and SLAs
 description: How tickets and projects are numbered, how tickets are made from email and texts, billed and closed; email rules that route or set aside an address's email; your own ticket statuses; and SLA targets with business hours and holidays.
-where: Admin > Settings > Tickets, Admin > Ticket Workflow > Email Rules, Admin > Ticket Workflow > Statuses, Admin > Ticket Workflow > SLAs
+where: Admin > Settings > Tickets, Admin > Settings > Tickets > Email Rules, Admin > Settings > Tickets > Statuses, Admin > Settings > Tickets > SLAs
 access: Admins
 ---
 
 ## Ticket settings
 
-**Admin > Settings > Tickets** sets how tickets work for everyone.
+**Admin > Settings > Tickets** sets how tickets work for everyone. Its tabs are **Tickets**, **Statuses**, **SLAs** and **Email Rules** - each below.
 
-![Ticket settings](adm-ticket-settings.webp "Ticket settings: numbering, email to ticket, who hears about new tickets, billing, closing and projects")
+![Ticket settings](adm-ticket-settings.webp "Ticket settings: numbering, email to ticket, who hears about new tickets, how a ticket is worked, and projects")
 
 - **Numbering** - the **Prefix**, such as `TCK-`, and the **Next number**.
 - **Emails about a ticket** - see [below](#emails-about-a-ticket).
 - **New tickets** - **Email new tickets to** a team mailbox or list, so someone always sees them come in. It gets a client's reply on a ticket nobody is assigned too - with none set, the admins get those in the bell. It can't be the mailbox ITFlow reads tickets from - each notice would come back as an email and raise another ticket. **Triage new tickets with AI** gives tickets from email, the portal and the API a category and priority as they arrive - see [AI](/admin/ai).
-- **Assigning** - **Assign an unassigned ticket to the first agent to reply**: on, a technician who replies to a ticket nobody has - with a public note, an email reply or a text reply - is assigned it, just as **Assign to Me** would. An internal note doesn't assign it, and a ticket that's already assigned keeps its technician. Switch it off if, say, someone answers new tickets before handing them on.
-- **Billing** - whether **New tickets are billable**, with invoicing on. How the time is billed is in [Invoices and billing](/admin/billing#billing-time). Whether a ticket's timer runs from opening it is each agent's own, in their [preferences](/getting-started/account#preferences).
-- **Closing** - **Close resolved tickets after** so many hours. A resolved ticket waits for the client to say it isn't fixed, then closes itself overnight. 72 hours is three days.
+- **Working a ticket**:
+  - **Assign an unassigned ticket to the first agent to reply** - on, a technician who replies to a ticket nobody has - with a public note, an email reply or a text reply - is assigned it, just as **Assign to Me** would. An internal note doesn't assign it, and a ticket that's already assigned keeps its technician. Switch it off if, say, someone answers new tickets before handing them on.
+  - **New tickets are billable** - with invoicing on. How the time is billed is in [Invoices and billing](/admin/billing#billing-time). Whether a ticket's timer runs from opening it is each agent's own, in their [preferences](/getting-started/account#preferences).
+  - **Close resolved tickets after** so many hours. A resolved ticket waits for the client to say it isn't fixed, then closes itself overnight. 72 hours is three days.
 - **Projects** - the project **Prefix**, such as `PRJ-`, and **Next number**, and **Keep project tickets apart** - see [Projects](/service-desk/projects#apart).
 
 What the emails about a ticket say - among them the **Ticket assigned** message, sent when a ticket moves into a status that [counts as the first response](#first-response), and **Resolved - no response**, for a client who never answered - is in [Mail > Previews](/admin/mail#wording), with **Edit Wording** on each.
@@ -44,7 +45,7 @@ It used to be a ticket for your own company, or for a client the technician is a
 
 #### Email rules {#email-rules}
 
-**Admin > Ticket Workflow > Email Rules** - also linked from **Email to ticket** - lists what the mailbox does with email from an address or a domain: a rule that **sets its email aside**, or one that **routes** its new tickets to a client. **All** lists them together, and **Route** and **Set aside** one kind. Each shows its sender, what happens to its email, how many emails or tickets it has matched and when it last did, and who added it. Search finds a rule by any part of it, and the headings sort the list. **New Rule** makes a routing rule, and the arrow beside it either kind.
+**Admin > Settings > Tickets > Email Rules** - also linked from **Email to ticket** - lists what the mailbox does with email from an address or a domain: a rule that **sets its email aside**, or one that **routes** its new tickets to a client. **All** lists them together, and **Route** and **Set aside** one kind. Each shows its sender, what happens to its email, how many emails or tickets it has matched and when it last did, and who added it. Search finds a rule by any part of it, and the headings sort the list. **New Rule** makes a routing rule, and the arrow beside it either kind.
 
 ![Email rules](adm-email-rules.webp "Email Rules: each address or domain, whether its email is routed or set aside, and how often it has matched")
 
@@ -136,7 +137,7 @@ A quick ticket starts as one from New Ticket does: assigned to whoever makes it,
 
 ## Ticket statuses
 
-Tickets move through **New**, **Open**, **On Hold**, **Resolved** and **Closed**. Under **Admin > Ticket Workflow > Statuses** you can add your own between them - "Waiting on Vendor", "Scheduled", "Parts on Order".
+Tickets move through **New**, **Open**, **On Hold**, **Resolved** and **Closed**. Under **Admin > Settings > Tickets > Statuses** you can add your own between them - "Waiting on Vendor", "Scheduled", "Parts on Order".
 
 ![Ticket statuses](adm-statuses.webp "Ticket statuses: the built-in ones and your own, with their tickets, SLA clock and what a client's reply does")
 
@@ -177,7 +178,7 @@ It counts once, for a ticket nobody has answered yet, when an agent moves it int
 
 ## SLAs
 
-An SLA sets how long there is to first reply to a ticket and, if you like, how long to resolve it. SLAs are optional: with none, tickets have no targets and nothing else about them changes. **Admin > Ticket Workflow > SLAs** lists your SLAs, with the default for each priority and your business hours beside them.
+An SLA sets how long there is to first reply to a ticket and, if you like, how long to resolve it. SLAs are optional: with none, tickets have no targets and nothing else about them changes. **Admin > Settings > Tickets > SLAs** lists your SLAs, with the default for each priority and your business hours beside them.
 
 ![SLAs](adm-sla.webp "SLAs: each SLA's targets and what uses it, with the default for each priority and your business hours beside the list")
 
@@ -210,7 +211,7 @@ Pick the SLA for **Low**, **Medium**, **High** and **Urgent** tickets - or **No 
 ### Business hours and alerts {#business-hours}
 
 - **Business days** and **Business hours** - the days you work, and when the day starts and ends, in your company's time zone. SLA clocks only run then. Pick no days for cover around the clock.
-- **Also email** - a shared address that gets every warning and missed target as well. A ticket's agent is warned when 75% of a target is gone, and told again if it's missed, in ITFlow and by email.
+- **Also email warnings to** - a shared address that gets every warning and missed target as well. A ticket's agent is warned when 75% of a target is gone, and told again if it's missed, in ITFlow and by email.
 
 Saving works the targets out again on tickets that aren't closed yet. The warnings are sent by [cron](/admin/maintenance#cron), and the card says so if it isn't running. These are also the hours a contract's [after-hours rate](/billing/contracts#in-force) goes by.
 

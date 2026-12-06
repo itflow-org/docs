@@ -8,11 +8,11 @@ access: Admins
 > [!ACCESS]
 > Everything under **Admin** is for admins - agents whose role has the **Admin** switch on. Your own preferences, such as dark mode and your signature, are under your name instead - see [Your account](/getting-started/account).
 
-**Admin > Settings** shows every settings page at a glance, grouped into **Your company**, **Work**, **Email**, **Sign-in and access** and **System**, each with how it's set now. **Billing** is one: Invoices and Billing, Quotes and Purchase Orders are its tabs. Anything that needs looking at - such as card payments still in test mode - is at the top.
+**Admin > Settings** shows every settings page at a glance, grouped into **Your company**, **Work**, **Email**, **Sign-in and access** and **System**, each with how it's set now. **Tickets** has Ticket Statuses, SLAs and Email Rules as tabs beside its own settings, and **Billing** has Invoices and Billing, Quotes, Purchase Orders, Taxes and Payment Methods. Anything that needs looking at - such as card payments still in test mode - is at the top.
 
 ![The settings overview](adm-settings.webp "Settings: every settings page with how it's set now, and anything that needs a look at the top")
 
-Don't know where something lives? Type in **Find a setting** - "late fee", "logo", "two-step", "timezone" - and pick it to go straight there.
+Don't know where something lives? Type in **Find a setting** - "late fee", "logo", "two-step", "timezone" - and pick it to go straight there. It finds the settings kept on their own admin pages too - business hours on SLAs, tax rules, cron alerts, the backup schedule, the default labor cost - and says where each is. The search in the top bar finds them as well.
 
 Each settings page saves on its own. **Undo changes** puts back what was there before you started.
 
@@ -54,7 +54,9 @@ Under **Branding** on the Company details page, pick the colour of the top bar, 
 
 Below the colours is the icon on ITFlow's browser tabs and bookmarks - ITFlow's paper plane, or an `.ico` file of your own, up to 1 MB. **Back to ITFlow's Icon** puts the paper plane back.
 
-![Branding, and language, currency and timezone](adm-branding.webp "Company details: the colour ITFlow is shown in, the browser tab's icon, and how money and dates are written")
+Last is the **White-label key** - a key from the ITFlow project that takes "Powered by ITFlow" off the sign-in page, the client portal, shared links and client exports. Left empty, it shows. Above it, ITFlow says whether the key is in force and until when, and a week before it stops once it has run out. On an ITFlow that's [managed](/admin/managed-instances) by someone who sets the key, it's theirs to change.
+
+![Branding, and language, currency and timezone](adm-branding.webp "Company details: the colour ITFlow is shown in, the browser tab's icon, the white-label key, and how money and dates are written")
 
 ### Language, currency and timezone {#localization}
 
@@ -90,8 +92,6 @@ Two modules have a switch of their own under them:
 
 - **Public help center**, under **Knowledge Base** - the articles set for anyone to read, on a page of their own with no sign-in. Its link is under it, to copy or open. See [The public help center](/service-desk/knowledge-base#help-center).
 - **Let people sign up**, under **Client portal** - people at a client can make their own portal account, for the clients that let them. The clients that do are listed under it. See [Signing up](/admin/client-portal#signing-up).
-
-**White-label key** takes "Powered by ITFlow" off the client portal. Left empty, it shows.
 
 ![Modules](adm-modules.webp "Modules: the parts of ITFlow in use, with the parts that come with each under it")
 

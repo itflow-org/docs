@@ -1,13 +1,13 @@
 ---
 title: Invoices and billing
 description: Invoice and quote numbering and footers, the rates and terms a client is billed on, late fees, who hears of a payment or a quote answered, payment reminders and statements, how ticket time, expenses and trips are billed, the accounts money starts in, and payment methods.
-where: Admin > Settings > Billing, Admin > Lists > Payment Methods
+where: Admin > Settings > Billing, Admin > Settings > Billing > Payment Methods
 access: Admins
 ---
 
-**Admin > Settings > Billing** decides how billing works for everyone. Its tabs are **Invoices and Billing**, **Quotes** and, with purchasing on, **Purchase Orders**.
+**Admin > Settings > Billing** decides how billing works for everyone. Its tabs are **Invoices and Billing**, **Quotes**, **Purchase Orders** (with purchasing on), [**Taxes**](/admin/taxes) and [**Payment Methods**](#payment-methods).
 
-![Invoice and billing settings](adm-invoice-settings.webp "Invoices and billing: numbering, rates and terms, the footer, late fees, reminders, how time, expenses and trips are billed, and the accounts")
+![Invoice and billing settings](adm-invoice-settings.webp "Invoices and billing: numbering, rates and terms, the footer, payments, reminders and late fees, time and expenses, trips, and the accounts")
 
 ## Numbering and the invoice
 
@@ -21,15 +21,11 @@ What a client is billed on when no [contract](/billing/contracts#in-force) in fo
 
 - **Net terms** - when an invoice is due.
 - **Hourly rate** - what time bills at.
-- **After-hours rate** - what time bills at on a ticket opened outside the business days and hours in [Admin > Ticket Workflow > SLAs](/admin/tickets#slas). Leave it empty and that time bills at the hourly rate.
+- **After-hours rate** - what time bills at on a ticket opened outside the business days and hours in [Admin > Settings > Tickets > SLAs](/admin/tickets#slas). Leave it empty and that time bills at the hourly rate.
 
 ![Rates and terms](adm-rates-terms.webp "Rates and terms: net terms, the hourly rate and the after-hours rate a client is billed on without a contract")
 
-## Late fees
-
-Set **Each late fee** as a percent of what's still owed - 0 for none. It's added to an overdue invoice as a line of its own every 30 days late, by the nightly job, while there are payment reminders. Say so in your invoice footer, so clients know before it comes.
-
-## Paid online {#paid-online}
+## Payments and answers {#paid-online}
 
 When a client pays by card, through a [payment provider](/admin/payment-providers), an email goes to the [billing notices](#billing-notices) address. The payment is recorded either way.
 
@@ -39,11 +35,11 @@ However an invoice is paid in full - online, by autopay or a payment you record 
 
 A month before a card on autopay runs out, and again in the month it does, the client's primary and billing contacts get a link to add their new card without signing in. Cards are checked with Stripe first, so one the bank already replaced isn't asked about. Your team gets a notification either way. See [When the card on autopay runs out](/billing/recurring-invoices#card-expiring).
 
-## Billing notices {#billing-notices}
+### Billing notices {#billing-notices}
 
 **Email billing notices to** tells your team when a client pays an invoice online, or accepts or declines a quote - in the client portal or from the link in its email. A shared mailbox or list works best. Empty, nobody is emailed: the payment is still recorded, and the quote still shows the answer.
 
-## Reminders and statements {#reminders-and-statements}
+## Reminders, late fees and statements {#reminders-and-statements}
 
 Set the days payment reminders go on:
 
@@ -53,23 +49,31 @@ Set the days payment reminders go on:
 
 After the last of them, a reminder goes every 30 days until it's paid. Leave them all empty for no reminders. The page writes the schedule out in plain words as you set it. Reminders go to each client's primary and billing contacts, with a button to view and pay, and the invoice's PDF. A client can be left out on the **Billing** tab of their Edit window. A client with more than one invoice late gets one reminder listing all they owe, on the days of the oldest - see [A client with several late invoices](/billing/reminders-and-statements#several-late).
 
+### Late fees {#late-fees}
+
+Set **Each late fee** as a percent of what's still owed - 0 for none. It's added to an overdue invoice as a line of its own every 30 days late, by the nightly job, while there are payment reminders. Say so in your invoice footer, so clients know before it comes.
+
+### Statements {#statements}
+
 **Email a statement on the 1st of each month to every client with a balance** sends each one their statement, as a PDF too.
 
 Invoice, quote, reminder and statement emails carry their PDF. The **Send** window has **Attach the PDF** ticked, to leave it off one.
 
 See [Reminders and statements](/billing/reminders-and-statements) for what your team and clients see.
 
-## Billing time {#billing-time}
+## Time and expenses {#billing-time}
 
 How ticket time becomes hours on an invoice:
 
 - **Round time** - to the nearest step, or always up to the next, for a step of 6, 12, 15 or 30 minutes or an hour - "To the nearest 15 minutes", "Up to the next 6 minutes"
 - **Least a ticket bills** - such as 30 minutes, once a ticket has any time logged
 - **Invoice line** - the name of the line, such as "Support [Hourly]". The ticket number, subject and date go in its description.
+- **Expense markup to start with** - the markup a billable expense starts with. 0 bills it at cost. With ticketing off, it's alone under **Billable expenses**.
 
-## Billable expenses and trips
+## Trips and mileage {#trips}
 
-- **Markup to start with** - the markup a billable expense starts with. 0 bills it at cost.
+With trips on:
+
 - **Distance in** - miles or kilometers
 - **Paid back a mile** - your reimbursement rate for driving their own vehicle. The expenses go under the category Mileage, to the vendor Mileage - made the first time if you have neither
 - **Trip charge**, **Billed a mile** and **The charge covers the first** so many miles - what a billable trip bills
@@ -91,7 +95,7 @@ Under **Pricing**, set how a quote line's price comes from [its cost](/billing/q
 
 ## Payment methods {#payment-methods}
 
-**Admin > Lists > Payment Methods** lists the ways money comes in and goes out - Cash, Check, Bank Transfer, Credit Card, and your own, such as ACH or the company card. Each shows what it's for, what it has been used on - "138 payments · 38 income", each a link to them in Transactions - and when it was last used.
+**Admin > Settings > Billing > Payment Methods** lists the ways money comes in and goes out - Cash, Check, Bank Transfer, Credit Card, and your own, such as ACH or the company card. Each shows what it's for, what it has been used on - "138 payments · 38 income", each a link to them in Transactions - and when it was last used.
 
 ![Payment methods](adm-payment-methods.webp "Payment methods: what each is offered for, what it was used on, and when")
 
