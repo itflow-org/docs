@@ -48,7 +48,7 @@ Every report works the same way: pick a period, narrow it to one client where th
 
 **Paid** and **Invoiced** decide what counts as income. **Paid**, the default, is money received in the period - payments and revenue, tax included. **Invoiced** is sales before tax, less discounts, on invoices dated in the period, plus revenue.
 
-Once you've set what an hour of each agent costs, in [Labor costs](/admin/labor-costs), the report goes further:
+Once you've set what an hour of each agent costs, in [Admin > Users](/admin/users#labor-costs), the report goes further:
 
 ![Client Profitability with labour costs](fin-report-profitability.webp "Client Profitability: income and hours, then labour, parts, profit and break-even")
 

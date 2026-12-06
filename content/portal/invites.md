@@ -51,7 +51,7 @@ A client's [primary contact](/portal/access#the-primary-contact-manages-their-ow
 You can let the people at a client make their own account, instead of being invited. It needs the client's email domain under its [Domains](/documentation/domains).
 
 1. On the client's **Contacts**, open the **Invites** tab and click **Let them sign up**.
-2. Signing up also has to be on for the portal as a whole, in [Admin > Settings > Client portal](/admin/client-portal#signing-up). That page also lists the clients that let people sign up, and their domains.
+2. Signing up also has to be on for the portal as a whole, with **Let people sign up** under the client portal in [Admin > Settings > Modules](/admin/client-portal#signing-up). It also lists the clients that let people sign up, and their domains.
 
 The sign-in page then shows **Create an account** - while signing up is on, at least one client lets people, and outgoing mail is set up.
 

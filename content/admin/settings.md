@@ -1,6 +1,6 @@
 ---
 title: Settings
-description: Where ITFlow is set up for everyone - your company details and offices, language and currency, theme, defaults, which parts of ITFlow are in use, and custom links.
+description: Where ITFlow is set up for everyone - your company details and offices, its colour, language, currency and timezone, defaults, which parts of ITFlow are in use, and custom links.
 where: Admin > Settings
 access: Admins
 ---
@@ -20,13 +20,15 @@ Each settings page saves on its own. **Undo changes** puts back what was there b
 
 ### Company details
 
-Your company as it appears on invoices, quotes, statements, emails and the client portal: its **Company name** and **Tax ID**, address, **Phone** (with its country code), **Email**, **Website** and **Logo**.
+Your company as it appears on invoices, quotes, statements, emails and the client portal: its **Company name** and **Tax ID**, address, **Phone** (with its country code), **Email**, **Website** and **Logo**. The tax ID is under your address on invoices, quotes and statements whenever there's one - leave it empty to show none.
 
 ![Company details](adm-company.webp "Company details: your name, address, contact details and logo, as clients see them")
 
 Click the logo box to add or change it - a PNG or JPG. Drag the corners and edges in to just the logo, or click **Trim the Edges** to cut away the empty space round it. A wide logo prints best, and a PNG keeps a see-through background. See [Change a picture](/getting-started/account#picture).
 
 **Your own client record** links your company to a client in ITFlow, so your own internal tickets, assets and documentation have a home.
+
+The Company details page also has your [branding](#branding) and your [language, currency and timezone](#localization).
 
 ### Offices {#offices}
 
@@ -46,25 +48,28 @@ Each agent works from one office - anyone not put in another works from the main
 
 Invoices, quotes and contracts always show the main office. To change an office, click **Edit**; **Remove** puts those who worked there back in the main office.
 
-### Localization
+### Branding {#branding}
 
-The **Language** dates and numbers are written in, the **Currency** you bill in, and the **Timezone** ITFlow keeps time in. The page shows how money and the time now will look as you pick them.
+Under **Branding** on the Company details page, pick the colour of the top bar, links, buttons and highlights, for everyone. The page takes on the colour as you pick it, and **Save** keeps it.
 
-### Theme
+Below the colours is the icon on ITFlow's browser tabs and bookmarks - ITFlow's paper plane, or an `.ico` file of your own, up to 1 MB. **Back to ITFlow's Icon** puts the paper plane back.
 
-The colour of the top bar, links, buttons and highlights, and the icon on the browser tab - ITFlow's own, or your own.
+![Branding, and language, currency and timezone](adm-branding.webp "Company details: the colour ITFlow is shown in, the browser tab's icon, and how money and dates are written")
 
-![Theme](adm-theme.webp "Theme: the colour ITFlow is shown in, and the browser tab's icon")
+### Language, currency and timezone {#localization}
+
+Under **Language, currency and timezone** on the Company details page: the **Language** dates and numbers are written in, the **Currency** you bill in - new clients, invoices and quotes start in it, and nothing already entered is converted - and the **Timezone** ITFlow keeps time in. It shows how money and the time now will look as you pick them.
 
 ## Defaults
 
 What forms start with - each can still be changed on the form:
 
-- **Start page** - the page ITFlow opens on after signing in, and the **Calendar** new events go on
 - **Rates and terms** - the **Net terms**, **Hourly rate** and **After-hours rate** a client is billed on when no [contract](/billing/contracts#in-force) in force sets them. A client has none of its own. The after-hours rate is for tickets opened outside the business days and hours in Admin > SLAs; leave it empty and that time bills at the hourly rate. The SLAs are in [Admin > SLAs](/admin/tickets#slas).
-- **Accounts** - the account **Payments go into**, the one **Expenses come out of**, the usual payment methods, and where transfers start from and go to
+- **Accounts** - the account **Payments go into**, the one **Expenses come out of**, and the usual payment methods
 
-![Defaults](adm-defaults.webp "Defaults: where ITFlow opens, the rates and terms a client is billed on without a contract, and the usual accounts")
+A new calendar event goes on your first calendar, and a new transfer starts with the accounts of the last one. The page ITFlow opens on is each agent's own - see [Your account](/getting-started/account#preferences).
+
+![Defaults](adm-defaults.webp "Defaults: the rates and terms a client is billed on without a contract, and the usual accounts")
 
 ## Modules
 
@@ -84,13 +89,18 @@ What each one takes away:
 - **IT documentation** - assets, credentials, networks, racks, certificates, domains, licenses, services, documents, files and shared links, with their templates, [Network Platforms](/admin/network-platforms), [Warranty Lookup](/admin/warranty-lookup), and the domain, certificate, warranty and service review notifications. Contacts, locations, vendors and tickets show no assets or documentation, and the client portal has no **Your IT** or devices.
 - **Ticketing** - tickets, recurring tickets and projects, with their settings, statuses, templates, SLAs, canned responses and email routing. Contacts, locations, assets, vendors and services have no tickets, the calendar no booked tickets or projects, and the client portal no tickets or request forms. Email to ticket stops reading the mailbox, recurring tickets aren't raised and resolved tickets aren't closed.
 - **Invoicing and accounting** - quotes, invoices, recurring invoices, payments, income, expenses, products, contracts and Unbilled Time, with their settings, taxes and payment methods, and the client portal's billing. Recurring invoices and expenses aren't made, autopay isn't charged and no payment reminders go out. **Bookkeeping**, **Purchasing** and **Trips** go with it.
-- **Client portal** - contacts can't sign in, and its announcements and settings go.
+- **Client portal** - contacts can't sign in, and its announcements no longer show there.
 - **Dispatch** - the [Dispatch](/service-desk/dispatch) board. Tickets are still booked from the ticket, and show on the calendar.
 - **Bookkeeping** - [Accounts](/finance/accounts), Transactions, Transfers, [Reconcile](/finance/reconciling) and [Importing statements](/finance/importing-statements). Switch it off when your books are kept somewhere else: nobody picks an account any more. Payments and income go into the account set as **Payments go into** in [Defaults](#defaults), and expenses come out of the one set as **Expenses come out of** - or the first account, when there's no default. An expense is paid by **The business** or **Paid personally**.
 - **Purchasing** - To Order, [Purchase orders](/billing/purchase-orders) and Receiving.
 - **Trips** - [Trips and mileage](/billing/trips), with the **Mileage** report and the trips in the [Tax package](/finance/tax-package).
 - **Calendar** - the [Calendar](/service-desk/calendar), its events and the calendar feeds: a calendar subscribed to a feed stops getting it. Tickets are still booked, and booked work shows on [Dispatch](/service-desk/dispatch) and the dashboard.
 - **Knowledge Base** - the [Knowledge Base](/service-desk/knowledge-base) and its articles.
+
+Two modules have a switch of their own under them:
+
+- **Public help center**, under **Knowledge Base** - the articles set for anyone to read, on a page of their own with no sign-in. Its link is under it, to copy or open. See [The public help center](/service-desk/knowledge-base#help-center).
+- **Let people sign up**, under **Client portal** - people at a client can make their own portal account, for the clients that let them. The clients that do are listed under it. See [Signing up](/admin/client-portal#signing-up).
 
 **White-label key** takes "Powered by ITFlow" off the client portal. Left empty, it shows.
 
@@ -117,10 +127,8 @@ On a menu's tab, drag the links into the order the menu shows them in, or use **
 
 ## Numbering
 
-Tickets, projects, quotes, invoices and recurring invoices each have a **Prefix** and a **Next number**, on their own settings pages. Each page shows what the next one will be called, and the last one made, so you don't reuse a number by mistake.
+Tickets, projects, quotes, invoices and recurring invoices each have a **Prefix** and a **Next number** - projects under **Projects** on the Tickets settings page, the others on their own pages. Each shows what the next one will be called, and the last one made, so you don't reuse a number by mistake.
 
-**Admin > Settings > Projects** also has **Project tickets** - see [Keep project tickets apart](/service-desk/projects#apart).
+The Tickets settings page's **Projects** section also has **Keep project tickets apart** - see [Keep project tickets apart](/service-desk/projects#apart).
 
-## Telemetry
-
-**Send the ITFlow project a nightly report** shares how your install is used - how many of each thing, and which features are switched on - to help the project decide what to work on. It holds no names of clients or contacts, no email addresses and nothing anyone wrote, and the page shows exactly what goes.
+The nightly report to the ITFlow project is on [Maintenance > Update](/admin/maintenance#telemetry).

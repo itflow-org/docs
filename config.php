@@ -44,7 +44,9 @@ $redirects = [
     'config_php' => 'install/config-php',
     'gathering_logs' => 'install/troubleshooting#error-logs',
     'backups' => 'admin/maintenance#backup',
-    'telemetry' => 'admin/settings#telemetry',
+    'telemetry' => 'admin/maintenance#telemetry',
+    // Pages folded into others
+    'admin/labor-costs' => 'admin/users#labor-costs',
     'ticket_email_parse' => 'admin/tickets#email-to-ticket',
     // The old wiki's pages, which people may have bookmarked
     'installation_script' => 'install/install-script',

@@ -31,7 +31,7 @@ Home puts what matters first:
 - **Ask for something** shows your request forms - "Ask for a new computer", "Someone is leaving" - see [Tickets and requests](/portal/tickets).
 - **Need us fast?** gives your phone number and email.
 
-Announcements you post - planned maintenance, a holiday closure - show at the top of every client's home, or one client's. Your admin adds them in **Admin > Settings > Client Portal**.
+Announcements you post - planned maintenance, a holiday closure - show at the top of every client's home, or one client's. Your admin adds them in **Admin > Announcements**.
 
 ## Finding their way around
 

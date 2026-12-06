@@ -32,7 +32,7 @@ A key stops working when it expires, or when its agent is disabled, archived or 
 
 ### Keys sent in the address {#address}
 
-A key sent in a call's address, as `?api_key=`, is in your web server's access log. The list flags it under **Last used** - **In the address** and when - and a note at the top counts the keys sent that way in the last 30 days. Move each of those scripts to the `X-API-Key` header, give it a new key and revoke the old one, as the old logs still have it. Then turn off **Take API keys in the address** in [Security](/admin/security#api-keys), so a key in the address is turned away from then on.
+A key sent in a call's address, as `?api_key=`, is in your web server's access log. The list flags it under **Last used** - **In the address** and when - and a note at the top counts the keys sent that way in the last 30 days. A call with its key in the address is turned away, so a script sending it that way has stopped working: move it to the `X-API-Key` header, give it a new key and revoke the old one, as the old logs still have it.
 
 ## Using the API
 
@@ -43,7 +43,7 @@ curl "https://itflow.example.com/api/v1/tickets/read.php?client_id=12" \
   -H "X-API-Key: YOUR_API_KEY"
 ```
 
-Don't put the key in the address as `?api_key=`. It still works for older scripts, but your web server's access log keeps the address of every request, key and all. See [Your key](/api/requests#key).
+Don't put the key in the address as `?api_key=` - your web server's access log keeps the address of every request, key and all, so ITFlow turns it away. See [Your key](/api/requests#key).
 
 [The API section](/api/overview) has everything else: how to call it, what a key can see, examples, and every endpoint.
 

@@ -115,7 +115,7 @@ Cron makes it within a minute, so cron needs to be running. The page keeps itsel
 
 **Backups** lists those kept, newest first: who made each one or that the schedule did, its size, and when it was last downloaded. A failed one says why. **Download** saves one. Each backup's menu copies its path on the server, which restoring from the command line asks for, and its SHA-256 checksum, to check a copy kept somewhere else. The same menu deletes a backup, or takes one still waiting to be made off the queue.
 
-**Schedule and retention** says whether a backup is made every night, and at what time. **Change the Time** is beside it, and **Turn On** when the schedule is off - the same as the Backup job's menu in [Cron](#cron). Below that are the type made each night, how many days to keep backups, and the most to keep of each type. Old backups are removed by the nightly job, never by a backup itself, so one that fails never costs you the one before it.
+**Schedule and retention** says whether a backup is made every night, and at what time. **Change the Time** is beside it, and **Turn On** when the schedule is off - the same as the Backup job's menu in [Cron](#cron). Below that are the type made each night and how many to keep of each type - the newest, however old. Older ones are removed by the nightly job, never by a backup itself, so one that fails never costs you the one before it.
 
 **At a glance** has the last Full Backup and Database Only, how many backups are on the server and the room they take, the space left there, whether cron is running, and the folder they're kept in - inside ITFlow's own folder unless `$config_backup_path` in [config.php](/install/config-php) puts them somewhere else.
 
@@ -185,6 +185,10 @@ The Update Check job looks for updates once a day; **Check Now** looks straight 
 **From the command line** has the command to run the same update in a shell, with this server's folder and user filled in. See [Updating ITFlow](/install/updating).
 
 An ITFlow [managed by another](/admin/managed-instances#managed-by) is updated from there, so it has no **Update ITFlow** button - the page says who updates it, and whether automatically.
+
+### Nightly report {#telemetry}
+
+**Send the ITFlow project a nightly report**, on the Update page, shares how your install is used - how many of each thing, and which features are switched on - to help the project decide what to work on. It goes once a night, when cron runs the nightly jobs. It holds no names of clients or contacts, no email addresses and nothing anyone wrote, and **What the report holds** shows exactly what goes. Switch it off and **Save** to send nothing.
 
 > [!WARNING]
 > Take a backup before updating - a snapshot of the server is safest - and read the changelog first: some releases need steps of their own.

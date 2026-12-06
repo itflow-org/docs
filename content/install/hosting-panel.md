@@ -150,7 +150,7 @@ Jabali installs ITFlow for you, from **Applications**. It clones ITFlow with git
 1. Add `itflow.example.com` as a domain, with PHP 8.2 or later and SSL on. ITFlow goes at the root of a domain or subdomain.
 2. In **Applications**, install **ITFlow** on that domain, with your company's name, and your name, email address and a password.
 3. Open `https://itflow.example.com` and sign in with the email address.
-4. Jabali sets ITFlow up for the United States, in US dollars, on UTC. If that's not you, change them in [Localization](/admin/settings#localization) under **Admin > Settings**.
+4. Jabali sets ITFlow up for the United States, in US dollars, on UTC. If that's not you, change them under [Language, currency and timezone](/admin/settings#localization) in **Admin > Settings > Company Details**.
 
 Jabali's PHP settings start at 512 MB for uploads and 5 minutes for a page, so its limits need no change - unless your hosting package sets them lower.
 

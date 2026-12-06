@@ -21,7 +21,9 @@ To let people sign in with their Microsoft 365, Google Workspace or Nextcloud ac
 
 Each agent sets up two-step sign-in - a code from an authenticator app - from their own account. **Remember a browser for** so many days lets them skip the code on a browser they've used before. Each agent can see and forget their remembered browsers in their own security settings.
 
-To make it compulsory, require it for each user, or several at once - see [Users](/admin/users#two-step-sign-in). For portal contacts, see [Client portal settings](/admin/client-portal).
+To make it compulsory, require it for each user, or several at once - see [Users](/admin/users#two-step-sign-in).
+
+**Client contacts must use it**, with the client portal on, asks contacts who sign in to the portal with a password for a code from an authenticator app too. Anyone who hasn't set it up is taken to set it up before anything else. See [Client portal settings](/admin/client-portal#two-step-sign-in).
 
 ## Passkeys {#passkeys}
 
@@ -37,11 +39,7 @@ Failed sign-ins are counted over 10 minutes, from one address or against one acc
 
 ## API keys {#api-keys}
 
-Older scripts send their [API key](/admin/api-keys) in the address, as `?api_key=`. Your web server's access log keeps the address of every request, so the key ends up there in plain text. A key in the `X-API-Key` header isn't logged.
-
-**Take API keys in the address** - with it off, a call with its key in the address is turned away, with a message to send the key in the header, and logged in the audit log. ITFlow updated from an earlier release keeps it on if it had API keys that still worked, so nothing using them stopped. A new ITFlow starts with it off.
-
-Before you turn it off, check [Admin > API Keys](/admin/api-keys#address): it flags each key sent in the address in the last 30 days. Move those scripts to the header and give each a new key, then turn it off.
+An [API key](/admin/api-keys) goes in the `X-API-Key` header, which web servers don't write to their access logs. A call with its key in the address, as `?api_key=`, is turned away, with a message to send the key in the header, and logged in the audit log. [Admin > API Keys](/admin/api-keys#address) flags each key sent that way in the last 30 days.
 
 ## Shared links
 

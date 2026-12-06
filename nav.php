@@ -140,7 +140,6 @@ return [
             'phone-systems' => 'Phone systems with FusionPBX',
             'warranty-lookup' => 'Warranty lookup',
             'taxes' => 'Taxes',
-            'labor-costs' => 'Labor costs',
             'categories-and-tags' => 'Categories and tags',
             'asset-types' => 'Asset types',
             'ticket-templates' => 'Ticket and project templates',

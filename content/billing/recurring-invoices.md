@@ -145,6 +145,3 @@ Some clients want their invoice before the month starts. **Make it ahead** makes
 The date stays the period it bills for, and the next one is made the same number of days before its own date. Days ahead stop short of a whole period. With 0, it's made on its date, as before.
 
 A recurring invoice that bills a [contract](/billing/contracts#recurring) shows the contract, on its page and in the list. It's paused while the contract is a draft, starts when the contract is made active or renewed, and is paused once the contract ends.
-
-> [!NOTE]
-> Your admin can turn off emailing recurring invoices for everyone in **Admin > Settings > Notifications** - then they're all made as drafts.

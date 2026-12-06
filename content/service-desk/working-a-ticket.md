@@ -291,7 +291,7 @@ Click **Close** to close it straight away. Closing is final: a closed ticket can
 
 ### When the client never answers {#no-response}
 
-For a client who hasn't replied after several tries, use the arrow beside **Resolve** and pick **Resolve - No Response**. The window has your admin's message for this, filled in for the ticket - change it if you like, then click **Send and resolve**.
+For a client who hasn't replied after several tries, use the arrow beside **Resolve** and pick **Resolve - No Response**. The window has your admin's message for this - set in [Mail > Previews](/admin/mail#wording) - filled in for the ticket - change it if you like, then click **Send and resolve**.
 
 - The message goes on the ticket as a public note, and to the contact and CCs in place of the usual "resolved" email, when client emails are on.
 - The ticket is resolved, and closes on its own as usual - without asking the client how you did.

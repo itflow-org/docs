@@ -1,6 +1,6 @@
 ---
 title: Invoices and billing
-description: Invoice and quote numbering and footers, late fees, payment reminders and statements, how ticket time, expenses and trips are billed, and payment methods.
+description: Invoice and quote numbering and footers, late fees, who hears of a payment or a quote answered, payment reminders and statements, how ticket time, expenses and trips are billed, and payment methods.
 where: Admin > Settings > Invoices and billing
 access: Admins
 ---
@@ -13,7 +13,7 @@ access: Admins
 
 - **Numbering** - the **Prefix** and **Next number** for invoices, and separately for recurring invoices.
 - **Invoice footer** - printed at the foot of every invoice, on the page, the PDF and in the portal: payment terms, bank details, the late fee. Each new line is kept.
-- **Show your tax ID** - prints the tax ID from [Company details](/admin/settings#company-details) under your address.
+- Your **Tax ID**, from [Company details](/admin/settings#company-details), is printed under your address whenever there's one - change it or take it off there.
 
 ## Late fees
 
@@ -21,13 +21,17 @@ Set **Each late fee** as a percent of what's still owed - 0 for none. It's added
 
 ## Paid online {#paid-online}
 
-When a client pays by card, through a [payment provider](/admin/payment-providers), an email goes to **Email invoices paid online to** - a shared mailbox or list works best. The payment is recorded either way.
+When a client pays by card, through a [payment provider](/admin/payment-providers), an email goes to the [billing notices](#billing-notices) address. The payment is recorded either way.
 
 However an invoice is paid in full - online, by autopay or a payment you record - a lead it's for becomes a client by itself, and the [tickets waiting on it](/billing/payments#paid-in-full) hear that it's paid.
 
 **Offer autopay on recurring invoices** - on unless you turn it off. An invoice from a recurring invoice with no autopay offers the client a **Set up autopay** button, in its email and on its page, to add a card and turn autopay on without signing in. Switch it off for one recurring invoice on its page. See [Offering autopay to the client](/billing/recurring-invoices#offer-autopay).
 
 A month before a card on autopay runs out, and again in the month it does, the client's primary and billing contacts get a link to add their new card without signing in. Cards are checked with Stripe first, so one the bank already replaced isn't asked about. Your team gets a notification either way. See [When the card on autopay runs out](/billing/recurring-invoices#card-expiring).
+
+## Billing notices {#billing-notices}
+
+**Email billing notices to** tells your team when a client pays an invoice online, or accepts or declines a quote - in the client portal or from the link in its email. A shared mailbox or list works best. Empty, nobody is emailed: the payment is still recorded, and the quote still shows the answer.
 
 ## Reminders and statements {#reminders-and-statements}
 
@@ -62,7 +66,7 @@ How ticket time becomes hours on an invoice:
 
 ## Quotes
 
-**Admin > Settings > Quotes** has the quote **Prefix** and **Next number**, the **Quote footer** printed on every quote, and **Email quote answers to** - who's told when a client accepts or declines a quote online.
+**Admin > Settings > Quotes** has the quote **Prefix** and **Next number**, and the **Quote footer** printed on every quote. Who's told when a client accepts or declines a quote online is the [billing notices](#billing-notices) address.
 
 Under **Pricing**, set how a quote line's price comes from [its cost](/billing/quotes#cost):
 

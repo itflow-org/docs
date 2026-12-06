@@ -1,7 +1,7 @@
 ---
 title: Tickets, statuses and SLAs
-description: How tickets are numbered, made from email and texts, billed and closed; senders whose email is ignored; your own ticket statuses; and SLA targets with business hours and holidays.
-where: Admin > Settings > Tickets, Admin > Ignored Senders, Admin > Ticket Statuses, Admin > SLAs
+description: How tickets and projects are numbered, how tickets are made from email and texts, billed and closed; email rules that route or set aside an address's email; your own ticket statuses; and SLA targets with business hours and holidays.
+where: Admin > Settings > Tickets, Admin > Email Rules, Admin > Ticket Statuses, Admin > SLAs
 access: Admins
 ---
 
@@ -9,23 +9,24 @@ access: Admins
 
 **Admin > Settings > Tickets** sets how tickets work for everyone.
 
-![Ticket settings](adm-ticket-settings.webp "Ticket settings: numbering, email to ticket, who hears about new tickets, billing and closing")
+![Ticket settings](adm-ticket-settings.webp "Ticket settings: numbering, email to ticket, who hears about new tickets, billing, closing and projects")
 
 - **Numbering** - the **Prefix**, such as `TCK-`, and the **Next number**.
 - **Emails about a ticket** - see [below](#emails-about-a-ticket).
 - **New tickets** - **Email new tickets to** a team mailbox or list, so someone always sees them come in. It gets a client's reply on a ticket nobody is assigned too - with none set, the admins get those in the bell. It can't be the mailbox ITFlow reads tickets from - each notice would come back as an email and raise another ticket. **Triage new tickets with AI** gives tickets from email, the portal and the API a category and priority as they arrive - see [AI](/admin/ai).
 - **Assigning** - **Assign an unassigned ticket to the first agent to reply**: on, a technician who replies to a ticket nobody has - with a public note, an email reply or a text reply - is assigned it, just as **Assign to Me** would. An internal note doesn't assign it, and a ticket that's already assigned keeps its technician. Switch it off if, say, someone answers new tickets before handing them on.
-- **Time and billing** - **Start the timer on opening a ticket** (it stops when a reply or note goes on it, and starts again the next time the ticket is opened), and whether **New tickets are billable**. How the time is billed is in [Invoices and billing](/admin/billing#billing-time).
-- **Quick tickets** - whether there's a **+** in the top bar for raising a ticket on a call - see [Quick tickets](#quick-tickets) below.
-- **Messages to clients** - the **"Ticket assigned" message**, sent when a ticket moves into a status that [counts as the first response](#first-response) by emailing the client, and the **"Resolve - no response" message**, for a client who never answered - see [Working a ticket](/service-desk/working-a-ticket#no-response). Agents can change that one for each ticket before it goes. Words in square brackets are filled in from the ticket, as in canned responses - `[Ticket]`, `[Subject]`, `[First Name]`, `[Agent]` (who it's assigned to - or, for no response, who sends it) and the rest. The email greets each person by name, so the message needn't. Empty, the built-in wording is used.
+- **Billing** - whether **New tickets are billable**, with invoicing on. How the time is billed is in [Invoices and billing](/admin/billing#billing-time). Whether a ticket's timer runs from opening it is each agent's own, in their [preferences](/getting-started/account#preferences).
 - **Closing** - **Close resolved tickets after** so many hours. A resolved ticket waits for the client to say it isn't fixed, then closes itself overnight. 72 hours is three days.
 - **The tickets page** - whether agents can order tickets by hand on the board. The page opens as each agent last left it - the list, or the board - and anyone who can change tickets can drag the board's columns into another order.
+- **Projects** - the project **Prefix**, such as `PRJ-`, and **Next number**, and **Keep project tickets apart** - see [Projects](/service-desk/projects#apart).
+
+What the emails about a ticket say - among them the **Ticket assigned** message, sent when a ticket moves into a status that [counts as the first response](#first-response), and **Resolved - no response**, for a client who never answered - is in [Mail > Previews](/admin/mail#wording), with **Edit Wording** on each.
 
 ### Email to ticket {#email-to-ticket}
 
 Switch on **Turn emails into tickets**, and an email to your support mailbox becomes a ticket, and a reply goes onto its ticket. The mailbox is set up in [Mail](/admin/mail#receiving).
 
-Email from a contact is theirs whichever of their addresses it comes from - their **Email** or their [alternate email](/clients/contacts#alternate-email). Email from someone who isn't a contact, at a domain no client has, is left in the mailbox's inbox, flagged, and ITFlow doesn't look at it again - so a mailbox you also use for other email keeps it - [Mail](/admin/mail#shared-mailbox) says what ITFlow takes from one and what it leaves. To have ITFlow take one after all - once you've made its sender a contact, say - clear its flag in the mailbox, and mark it unread if it's been read. Switch on **From unknown senders too** and it's a ticket with no client instead. Email ITFlow takes but can't make a ticket from waits in [Unprocessed Email](/service-desk/unprocessed-email) for your team to sort. Their "we have your email" goes without their own subject or a link to the ticket - "[TCK-123] We have your email" - as anyone can send an email that says it's from someone else, and the answer carried their words to that person. A website form's visitor is answered, not the website - see [Website forms](/admin/mail#reply-to). An email with no sender address at all is a ticket with no client too, saying so, with nobody answered or copied in. An email whose [sender checks](/admin/mail#sender-checks) failed gets no answer at all. Bounces, out-of-office replies and email from systems and lists are handled as [Mail](/admin/mail#automatic-email) says, whichever it is. Email from an [ignored sender](#ignored-senders) is set aside, and a [routing rule](#email-routing) can send an address's or a domain's new tickets to the client you pick, set up as you say.
+Email from a contact is theirs whichever of their addresses it comes from - their **Email** or their [alternate email](/clients/contacts#alternate-email). Email from someone who isn't a contact, at a domain no client has, is left in the mailbox's inbox, flagged, and ITFlow doesn't look at it again - so a mailbox you also use for other email keeps it - [Mail](/admin/mail#shared-mailbox) says what ITFlow takes from one and what it leaves. To have ITFlow take one after all - once you've made its sender a contact, say - clear its flag in the mailbox, and mark it unread if it's been read. Switch on **From unknown senders too** and it's a ticket with no client instead. Email ITFlow takes but can't make a ticket from waits in [Unprocessed Email](/service-desk/unprocessed-email) for your team to sort. Their "we have your email" goes without their own subject or a link to the ticket - "[TCK-123] We have your email" - as anyone can send an email that says it's from someone else, and the answer carried their words to that person. A website form's visitor is answered, not the website - see [Website forms](/admin/mail#reply-to). An email with no sender address at all is a ticket with no client too, saying so, with nobody answered or copied in. An email whose [sender checks](/admin/mail#sender-checks) failed gets no answer at all. Bounces, out-of-office replies and email from systems and lists are handled as [Mail](/admin/mail#automatic-email) says, whichever it is. [Email rules](#email-rules) can set an address's or a domain's email aside, or send its new tickets to the client you pick, set up as you say.
 
 #### Forwarding a client's email {#forwarded-email}
 
@@ -42,13 +43,17 @@ Forward it as you usually would - from Gmail, Outlook (on the desktop, on the we
 
 It used to be a ticket for your own company, or for a client the technician is a contact of, or left in the inbox.
 
-#### Ignored senders {#ignored-senders}
+#### Email rules {#email-rules}
 
-Some email should never be a ticket: a supplier's newsletter, cold sales email, an old system still sending alerts nobody reads. **Admin > Ignored Senders** - also linked from **Email to ticket** - lists the addresses and domains whose email the mailbox sets aside. There's no ticket, no reply on a ticket, no "we have your email" and nothing waiting in Unprocessed Email. The email is moved to the mailbox's **ITFlow** folder like the rest, so it's still there if you need it.
+**Admin > Email Rules** - also linked from **Email to ticket** - lists what the mailbox does with email from an address or a domain: a rule that **sets its email aside**, or one that **routes** its new tickets to a client. **All** lists them together, and **Route** and **Set aside** one kind. Each shows its sender, what happens to its email, how many emails or tickets it has matched and when it last did, and who added it. Search finds a rule by any part of it, and the headings sort the list. **New Rule** makes a routing rule, and the arrow beside it either kind.
 
-![Ignored senders](adm-ignored-senders.webp "Ignored Senders: each address or domain, why, how many emails it has set aside and when it last did")
+![Email rules](adm-email-rules.webp "Email Rules: each address or domain, whether its email is routed or set aside, and how often it has matched")
 
-Click **New Ignored Sender** and type an address, or a domain - `brightdeals.example` or `@brightdeals.example`. A domain takes its subdomains too, so `brightdeals.example` covers `mail.brightdeals.example`, but not a different domain that happens to end the same way, such as `notbrightdeals.example`. **Why** is a note for your team. The list shows how many emails each has set aside and when it last did. Search it, or click a heading to sort by it. Each one's **⋮** has **Edit** and **Stop Ignoring**.
+#### Set an address's email aside {#ignored-senders}
+
+Some email should never be a ticket: a supplier's newsletter, cold sales email, an old system still sending alerts nobody reads. A rule that sets email aside takes it away entirely. There's no ticket, no reply on a ticket, no "we have your email" and nothing waiting in Unprocessed Email. The email is moved to the mailbox's **ITFlow** folder like the rest, so it's still there if you need it.
+
+Pick **Set Their Email Aside** under the arrow beside **New Rule**, and type an address, or a domain - `brightdeals.example` or `@brightdeals.example`. A domain takes its subdomains too, so `brightdeals.example` covers `mail.brightdeals.example`, but not a different domain that happens to end the same way, such as `notbrightdeals.example`. **Why** is a note for your team. Each one's **⋮** has **Edit** and **Stop Ignoring**.
 
 You can ignore a contact's address, or a domain a client has - a client's old system, say - but the window warns you, and so does saving it - how many contacts' email it takes, and which client's domain it is. Those contacts' new tickets and replies by email are set aside too.
 
@@ -59,13 +64,11 @@ Two things get through anyway:
 
 Each email set aside is noted in the [app logs](/admin/logs#app-logs), with who it was from.
 
-#### Email routing {#email-routing}
+#### Route an address's tickets {#email-routing}
 
-Some email is about a client but doesn't come from one: a backup service's reports, a monitoring system's alerts, a firewall emailing from its own address. **Admin > Email Routing** - also linked from **Email to ticket** - lists the addresses and domains whose new tickets go where you say.
+Some email is about a client but doesn't come from one: a backup service's reports, a monitoring system's alerts, a firewall emailing from its own address. A routing rule sends the new tickets from an address or a domain where you say.
 
-![Email routing](adm-email-routing.webp "Email Routing: each rule's sender and subject words, the client it goes to, what it sets, and how many tickets it has routed")
-
-Click **New Routing Rule** and type an address - `noreply@backupvault.example` - or a domain, which takes its subdomains too. To route only some of its email, add words its subject has under **Subject has**: `Backup failed`, in any case. Then pick what the ticket gets:
+Click **New Rule** and type an address - `noreply@backupvault.example` - or a domain, which takes its subdomains too. To route only some of its email, add words its subject has under **Subject has**: `Backup failed`, in any case. Then pick what the ticket gets:
 
 - **Client** - the ticket is theirs, even when the sender is another client's contact or at another client's domain. Leave it as it is to find the client from the sender, as for any email.
 - **Contact** - the client's contact for the ticket. Left as it is, it's the sender when they're one of that client's contacts, and nobody otherwise.
@@ -81,10 +84,10 @@ A rule takes its email even with **From unknown senders too** off. The sender is
 When more than one rule takes an email, the most exact one routes it: an address before a domain, a subdomain before its domain, and a rule with subject words before one without - so `Backup failed` from the backup service can go to an agent at High priority while its other reports come in at Low. A few things come first, as before:
 
 - a reply to one of a ticket's emails, or an email with a ticket number in its subject, goes on that ticket
-- an [ignored sender](#ignored-senders) is set aside - saving a rule for one says so
+- email a rule [sets aside](#ignored-senders) is set aside - saving a routing rule for it says so
 - an out-of-office reply is never routed
 
-Saving a rule warns you when it takes the email of other clients' contacts, or another client's domain - their new tickets by email will go to the rule's client instead. A rule whose client, contact, category, agent or template is archived says so in the list and skips that part until you fix it - the ticket is still made, and the [app logs](/admin/logs#app-logs) say why. Each rule shows how many tickets it has routed and when the last was. Search the list, or click a heading to sort by it. Each one's **⋮** has **Edit** and **Delete**. A forwarded email is routed by who first sent it - see [Forwarding a client's email](#forwarded-email).
+Saving a rule warns you when it takes the email of other clients' contacts, or another client's domain - their new tickets by email will go to the rule's client instead. A rule whose client, contact, category, agent or template is archived says so in the list and skips that part until you fix it - the ticket is still made, and the [app logs](/admin/logs#app-logs) say why. Each one's **⋮** has **Edit** and **Delete**. A forwarded email is routed by who first sent it - see [Forwarding a client's email](#forwarded-email).
 
 #### Try an email {#try-an-email}
 
@@ -92,11 +95,11 @@ To see what an email would become before anyone sends one, click **Try an Email*
 
 - email from one of ITFlow's own addresses is never a ticket - ITFlow's own email come back is moved to the ITFlow folder, and anything else from them is left in the inbox unless unknown senders are let in
 - a bounce from a mail server - such as `MAILER-DAEMON@` - is read as one: never a ticket, whatever the settings - and left in the inbox when it isn't about ITFlow's email and unknown senders are off
-- an [ignored sender](#ignored-senders) - set aside, saying which address or domain it matched
+- a rule that [sets email aside](#ignored-senders) - set aside, saying which address or domain it matched
 - a reply to one of a ticket's emails, by its headers - a reply on that ticket, whatever its subject. An email typed in here has no headers, so this step only says so
 - a ticket number in the subject, with the prefix that ticket was given - a reply on that ticket: the client's reply from its contact, another of the client's contacts or a CC, a technician's own note, or a note with a warning from a stranger, which doesn't reopen it. A closed ticket isn't reopened - the email is kept on it as a note, and a contact or CC is told.
 - a technician's address - a client's email they [forward](#forwarded-email) is read as from the client. Only an email can show what was forwarded, so this step just says so and carries on
-- an [email routing rule](#email-routing) - which one, and the client and set-up it gives the ticket. Routed to a client, the ticket is that client's, saying who is emailed about it
+- a [routing rule](#email-routing) - which one, and the client and set-up it gives the ticket. Routed to a client, the ticket is that client's, saying who is emailed about it
 - an out-of-office or other automatic reply - one with a ticket number is a note on that ticket (above); one that answers no ticket is set aside, and a stranger's is left in the inbox, with unknown senders off, unless it answers an email ITFlow sent
 - the same subject as an open ticket of theirs from the last week - a reply on that ticket from its contact or a CC, and from anyone else at the client a ticket of its own, linked to it as related
 - a contact's address - a new ticket for their client; at more than one client, it says which it goes to and why
@@ -127,7 +130,7 @@ The first text of a new ticket is answered with its number, so they know it land
 
 ### Quick tickets {#quick-tickets}
 
-The **+** in the top bar opens [Quick ticket](/service-desk/new-ticket#quick-ticket), for a call or a walk-up. **Show the Quick ticket button** - for everyone who can make tickets - switches it on and off.
+The **+** in the top bar opens [Quick ticket](/service-desk/new-ticket#quick-ticket), for a call or a walk-up - for everyone who can make tickets.
 
 A quick ticket starts as one from New Ticket does: assigned to whoever makes it, New, Medium priority, no category, billable as **New tickets are billable** says, on the client's primary contact, and the contact is emailed that it was opened when emails to clients are on. The window shows the contact's open tickets, so the same problem isn't raised twice, and can change who has it and the priority. Its timer runs from when the agent clicks **Create**.
 
@@ -162,7 +165,7 @@ On **What it does**:
 Usually only a reply the client sees answers a ticket and meets the SLA's [response target](#slas). A status can count too - an "Assigned" status, say, that your team moves a ticket into as they pick it up:
 
 - **Yes - without an email** - moving a ticket into it counts as the first response, and nothing is sent.
-- **Yes - after emailing the client that it is assigned** - the contact and CCs are emailed the **"Ticket assigned" message** from [ticket settings](#ticket-settings) first, and it's kept on the ticket as a public note. If nobody could be emailed - no address, no mail set up, or client emails off - it doesn't count, and the ticket's history says so.
+- **Yes - after emailing the client that it is assigned** - the contact and CCs are emailed the **Ticket assigned** message from [Mail > Previews](/admin/mail#wording) first, and it's kept on the ticket as a public note. If nobody could be emailed - no address, no mail set up, or client emails off - it doesn't count, and the ticket's history says so.
 
 It counts once, for a ticket nobody has answered yet, when an agent moves it into the status: setting the status by hand or in a reply, or assigning a new ticket, which moves it to Open. A client's own reply moving a ticket never counts.
 

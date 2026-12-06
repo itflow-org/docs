@@ -139,7 +139,7 @@ Articles for **Anyone** can also go on a public help center: a page of its own, 
 
 ![The public help center](sd-kb-help-center.webp "The public help center: the articles anyone can read")
 
-It's off to start with. An admin switches it on in **Admin > Settings > Knowledge Base**, which also has its link to copy. While it's on:
+It's off to start with. An admin switches it on with **Public help center**, under the Knowledge Base in [Admin > Settings > Modules](/admin/settings#modules), which also has its link to copy. While it's on:
 
 - the client portal's sign-in page links to it, as **Help center**
 - an article for anyone shows its own public link on its page, and **Copy Public Link** in its **⋮** menu, to copy and send

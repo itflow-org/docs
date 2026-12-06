@@ -105,7 +105,7 @@ The link opens the quote with **Accept** and **Decline** buttons, how long it's 
 
 ![The quote as the client sees it](bill-quote-guest.webp "The client's view: the quote, how long it's good for, and Accept or Decline")
 
-When they answer, you get a notification, and an email goes to the address your admin set for quote answers. The quote's **History** shows who answered, by name, and any note they left - a PO number, when to start. In the portal, a client can also send you a signed copy or a purchase order - it shows on the quote under **From the client**.
+When they answer, you get a notification, and an email goes to the address your admin set for [billing notices](/admin/billing#billing-notices). The quote's **History** shows who answered, by name, and any note they left - a PO number, when to start. In the portal, a client can also send you a signed copy or a purchase order - it shows on the quote under **From the client**.
 
 If they say yes by phone or email instead, use **Accepted** or **Declined** at the top of the quote yourself. Either way, its lines are locked.
 

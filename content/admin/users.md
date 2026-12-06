@@ -1,6 +1,6 @@
 ---
 title: Users
-description: The agents who sign in to ITFlow - inviting them, their role and the clients they see, two-step sign-in, and what to do when someone leaves - and every client's portal logins in one list.
+description: The agents who sign in to ITFlow - inviting them, their role and the clients they see, two-step sign-in, what each costs an hour, and what to do when someone leaves - and every client's portal logins in one list.
 where: Admin > Users
 access: Admins
 ---
@@ -91,6 +91,24 @@ The **No MFA** tab shows who isn't using two-step sign-in. Tick users and use **
 If someone loses their phone, open them with **Edit** and use **Reset it** under **Multi-factor authentication**, or **Reset MFA** from their row's menu. Their authenticator app, their [passkeys](/getting-started/account#passkeys) and their remembered browsers are forgotten, and they set it up again. **Reset MFA** shows for an agent with only passkeys, too.
 
 **Forget Remembered Browsers**, in the bulk menu, makes them enter a code again everywhere.
+
+## Labor costs {#labor-costs}
+
+With invoicing and accounting on, the list shows what an hour of each agent costs the company - their wage, plus payroll taxes and benefits - under **Cost an hour**. [Client Profitability](/finance/reports#client-profitability) costs the hours on each client's tickets at these rates, so it can show what each client really earns you. Each shows their own rate now, **Default** and the company default's amount, or **Not set**.
+
+Only admins see it. The audit log records that an agent's rate was set, but never the amount.
+
+### Set an agent's rate {#rate}
+
+Click their cost an hour, or **Labor Cost** in their menu. Their window lists their rates, newest first. Under **A new rate**, enter the **Cost per hour** and the date it **Counts from**, then click **Save the Rate**.
+
+![An agent's rates](adm-labor-cost-rates.webp "An agent's rates: what they cost from each date, and a new one")
+
+A new rate applies from its date, so a raise doesn't change what last year cost. Time before an agent's first rate is costed at that first rate. A rate on a date that already has one replaces it. The red cross takes a rate away, and their time is then costed at the rate before it. An agent who leaves keeps their rates under **Archived**, so their time in earlier periods is still costed.
+
+### The company default {#labor-default}
+
+**Default Labor Cost**, in the menu beside **New User**, is the cost per hour of any agent with no rate of their own - a blended figure for your team, say. Leave it empty and their time costs nothing in Client Profitability, which then says how many hours weren't costed.
 
 ## When someone leaves
 

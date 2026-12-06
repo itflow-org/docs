@@ -51,7 +51,7 @@ They can't change their own record or another primary contact's. What they chang
 
 ## Signing in safely
 
-Each contact sets their own password, and can turn on **Two-step sign-in** with an authenticator app under **Your Account**. Your admin can require it for everyone who signs in with a password, in **Admin > Settings > Client portal**.
+Each contact sets their own password, and can turn on **Two-step sign-in** with an authenticator app under **Your Account**. Your admin can require it for everyone who signs in with a password, with **Client contacts must use it** in **Admin > Settings > Security**.
 
 Under **Your Account** they can also **Add** a passkey, with their password, and then sign in with their fingerprint, face or PIN instead - **Sign in with a passkey** on the sign-in page. A passkey counts as two-step sign-in, so it meets the requirement too. They're emailed when one is added or removed, and can **Remove** one they no longer use.
 

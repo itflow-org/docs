@@ -13,7 +13,7 @@ Demo mode makes an ITFlow a demo for anyone to try, like [demo.itflow.org](https
 
 1. Install ITFlow as usual on its own server or hosting account, with its own database. See [Install with the script](/install/install-script) or [Install by hand](/install/manual).
 2. Add its [cron job](/install/after-install), so it runs every minute.
-3. Set the company's name, address and logo in [Company details](/admin/settings#company-details), and the timezone in [Localization](/admin/settings#localization). They stay as they are through every reset, and visitors can't change them.
+3. Set the company's name, address and logo in [Company details](/admin/settings#company-details), and the timezone under [Language, currency and timezone](/admin/settings#localization) on the same page. They stay as they are through every reset, and visitors can't change them.
 4. Add this line to the end of its [config.php](/install/config-php#demo):
 
    ```php
