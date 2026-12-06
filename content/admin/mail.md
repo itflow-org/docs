@@ -5,7 +5,7 @@ where: Admin > Settings > Mail
 access: Admins
 ---
 
-ITFlow sends a lot of email - ticket replies, invoices, quotes, reminders, alerts - and can read your support mailbox to turn incoming email into tickets. Both are set up in **Admin > Settings > Mail**, on its tabs: **Sending**, **Receiving**, **From Addresses**, **Tests** and **Previews**. A green dot on **Sending** and **Receiving** means each is set up.
+ITFlow sends a lot of email - ticket replies, invoices, quotes, reminders, alerts - and can read your support mailbox to turn incoming email into tickets. Both are set up in **Admin > Settings > Mail**, on its tabs: **Sending**, **Receiving**, **OAuth** (with Google Workspace or Microsoft 365) and **Previews**. A green dot on **Sending** and **Receiving** means each is set up. Each has a test under it, of what's saved - see [Testing](#tests).
 
 ## Sending
 
@@ -18,7 +18,7 @@ Under **Send through**, pick how email goes out:
 
 For a server, type the **Server**, **Port** and **Encryption** (STARTTLS, usually port 587, or SSL/TLS, usually 465), and the **Username** and **Password** it signs in with. Many hosts want an app password rather than the account's own.
 
-![Mail settings, sending through an SMTP server](adm-mail.webp "Sending: how email goes out")
+![Mail settings, sending through an SMTP server](adm-mail.webp "Sending: how email goes out, who it comes from, and a test")
 
 For Google or Microsoft, register an app with them and put its details under **The app** - **Client ID**, **Client secret** and, for Microsoft, **Tenant ID** - then connect the mailbox. The page gives you the **Redirect address** to paste into the app registration. Sending and receiving share the same app.
 
@@ -125,17 +125,25 @@ Anyone else in **To** or **Cc** on the email that raises a ticket, or on a reply
 
 Files with an email are added to its ticket - the same kinds you can attach yourself, up to 15 MB each. One that isn't - another kind, or bigger - is named in an internal note on the ticket. It's still in the email as it came, **Original-parsed-email.eml** on the ticket, and in the mailbox's **ITFlow** folder.
 
-## From addresses
+## Who email comes from {#from-addresses}
 
-The address and name each kind of email comes from - **System emails** (alerts, password resets), **Billing** (invoices, quotes, receipts, reminders and statements) and **Tickets** - such as `billing@` for billing and `support@` for tickets. Each has to be an address the sending mailbox may send as: itself, an alias, or a shared mailbox it can send as.
+Under **Sent from**, on **Sending**, is the address and name each kind of email comes from - **System emails** (alerts, password resets), **Billing** (invoices, quotes, receipts, reminders and statements) and **Tickets** - such as `billing@` for billing and `support@` for tickets. Each has to be an address the sending mailbox may send as: itself, an alias, or a shared mailbox it can send as. They save with the mailbox, with **Save** on Sending.
 
 When the **Tickets** address isn't the mailbox ITFlow reads, ticket emails ask for replies at that mailbox, so a client's reply comes back to the ticket - see [Emails about a ticket](/admin/tickets#emails-about-a-ticket).
 
 An email a technician writes goes out with their name in front of the **Tickets** name, at the same address - `Tess Tech | PittPC Support <support@pittpc.example>` - so the client sees who wrote, and their reply still comes back to the ticket. That's their email replies, resolving a ticket with a note, closing one for no response, and the note saying who the ticket is with. ITFlow's automatic emails - "we have your email", closed, a booked visit - and emails to your team come from the **Tickets** name alone. With no name, a technician's email comes from their name alone.
 
-## Tests and previews
+## Testing {#tests}
 
-**Tests** sends a test email, checks that the support mailbox can be read, and - with Google or Microsoft - that the sign-in still works, so you see a problem before your clients do.
+Each tab has a test under it, of what's saved - save first:
+
+- **Send a test**, on **Sending** - an email from one of the **Sent from** addresses, to any address.
+- **Test the Mailbox**, on **Receiving** - signs in to the support mailbox and says how many emails are waiting.
+- **Test OAuth Token Refresh**, on **OAuth** - with Google or Microsoft, checks that the sign-in still works.
+
+So you see a problem before your clients do. The **Mail Queue** line at the top of Sending says when email last went, and how many are waiting or failed.
+
+## Previews {#previews}
 
 **Previews** shows every email ITFlow sends, as it goes out - with your logo, your details and your From addresses - and who gets it. Each is made on sample records, so looking sends and saves nothing. **Send Me a Copy** sends one to you, to see it in your own mail app.
 
@@ -194,7 +202,7 @@ Each email ITFlow sends without anyone pressing Send is set where the thing it's
 
 An admin switches on **Email me the weekly summary**, in their [preferences](/getting-started/account#preferences), for an email early each Monday on how the last seven days went beside the seven before: tickets opened and resolved, SLAs missed, good and not-good ratings, time logged and how much was billable, new clients and - with invoicing on - what was invoiced and paid, with your busiest clients. Under **Needs a look** it lists open tickets nobody has, overdue invoices, and domains and certificates running out in the next 30 days.
 
-- **Send me one now**, beside the switch, sends you one for the last seven days, to see what it looks like. It's also under **Previews** in [Tests and previews](#tests-and-previews).
+- **Send me one now**, beside the switch, sends you one for the last seven days, to see what it looks like. It's also under [Previews](#previews).
 - It goes to admins only. To send it to someone without an admin's account - an owner, say - forward it from an admin's mailbox.
 
 ![The weekly summary email](adm-weekly-summary.webp "The weekly summary: the week beside the week before, and what needs a look")

@@ -41,16 +41,16 @@ Failed sign-ins are counted over 10 minutes, from one address or against one acc
 
 An [API key](/admin/api-keys) goes in the `X-API-Key` header, which web servers don't write to their access logs. A call with its key in the address, as `?api_key=`, is turned away, with a message to send the key in the header, and logged in the audit log. [Admin > Users > API Keys](/admin/api-keys#address) flags each key sent that way in the last 30 days.
 
-## Shared links
+## Links {#shared-links}
 
-The rules for [shared links](/documentation/shared-links) - logins, notes and files sent outside ITFlow:
+How long a link outside ITFlow keeps working. For [shared links](/documentation/shared-links) - logins, notes and files sent outside ITFlow:
 
 - **Longest a shared link can last** - the longest an agent can pick. A link stops working then, or sooner.
 - **Shared passwords need a passphrase or code** - a shared password or secure note then opens only with a passphrase the agent gives, or a code emailed to the person it's for.
 
-## Links in emails {#links-in-emails}
+### Links in emails {#links-in-emails}
 
-The emails about a ticket, an invoice or a quote have a link that opens it without signing in - see [The ticket link in emails](/portal/tickets#ticket-link). Anyone with the email can use it, forwarded on or kept for years. **Links stop working** says how long after it's done:
+The emails about a ticket, an invoice or a quote have a link that opens it without signing in - see [The ticket link in emails](/portal/tickets#ticket-link). Anyone with the email can use it, forwarded on or kept for years. **Links in emails stop working** says how long after it's done:
 
 - a ticket - after it's closed. Reopened, its link works again.
 - an invoice - after it's paid in full.

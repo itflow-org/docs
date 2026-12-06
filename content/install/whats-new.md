@@ -41,7 +41,8 @@ Most releases need nothing but the update itself. The ones below need something 
 - **Your own start page, ticket timer, ticket emails and board order.** Each agent picks the page ITFlow opens on, whether a ticket's timer runs from opening it, whether they're emailed tickets assigned to them and clients' replies on tickets they help on, and whether the board is sorted by priority or by hand - and each admin whether they get the weekly summary. See [Preferences](/getting-started/account#preferences) and [Sort the board](/service-desk/tickets#sort-the-board).
 - **Integrations** - one page for everything ITFlow connects to, each saying whether it's set up and with what. See [Integrations](/admin/integrations).
 - **Round time** is one list - to the nearest 15 minutes, up to the next 6 minutes and so on - in place of **Round to** and **Rounding**. See [Time and expenses](/admin/billing#billing-time).
-- **Fewer headings** on two long pages: Tickets' **Working a ticket** has who gets a ticket, whether it bills and when it closes, and Invoices and Billing has **Payments and answers**, **Reminders, late fees and statements** and **Time and expenses**. See [Tickets](/admin/tickets) and [Invoices and billing](/admin/billing).
+- **Fewer headings and tabs.** Tickets' **Working a ticket** has who gets a ticket, whether it bills and when it closes; Invoices and Billing has **Payments and answers**, **Reminders, late fees and statements** and **Time and expenses**; Company details has **Logo and branding**, and Security one **Links** section. Mail has four tabs - who email comes from is on **Sending**, as **Sent from**, and each test is under what it tests. The Settings overview is one set of tiles. See [Mail](/admin/mail) and [Settings](/admin/settings).
+- **The admin menu**: **Settings** is a heading like Setup, its entries always showing, and **Maintenance** comes last.
 - **Find a setting finds them all** - business hours, tax rules, cron alerts, the backup schedule, the default labor cost and the rest kept on their own admin pages - and so does the search in the top bar. See [Settings](/admin/settings).
 - **Delete archived records for good** - contacts, logins, locations, domains, networks and the rest - with **Full** access to them, as for assets and tickets. See [Deleting for good](/getting-started/lists#delete).
 - **Announcements to agents, the portal or both**, from one list in **Admin > Announcements**. See [Announcements](/admin/client-portal#announcements).
@@ -68,7 +69,7 @@ And the switches folded into what they switched - the update clears what an off 
 - **Payment reminders** - no days set is no reminders.
 - **Purchase order approval** - **Approve purchase orders over** empty is no approval, and 0 is every purchase order.
 - **Sending logs on** - a server set is sent to; empty is none.
-- **Quotes' From address** is now the **Billing** one in [From addresses](/admin/mail#from-addresses), for invoices and quotes alike. Where invoices had none, the quotes' is kept.
+- **Quotes' From address** is now the **Billing** one under [Sent from](/admin/mail#from-addresses), for invoices and quotes alike. Where invoices had none, the quotes' is kept.
 
 The **login key** is gone too: agents sign in at `/login.php` like everyone else, and an address with `?key=` still opens the sign-in page. If you used it to keep the agents' way in out of sight, make sure every agent has two-step sign-in - you can [require it](/admin/users#two-step-sign-in).
 

@@ -8,7 +8,7 @@ access: Admins
 > [!ACCESS]
 > Everything under **Admin** is for admins - agents whose role has the **Admin** switch on. Your own preferences, such as dark mode and your signature, are under your name instead - see [Your account](/getting-started/account).
 
-**Admin > Settings** shows every settings page at a glance, grouped into **Your company**, **Work**, **Email**, **Sign-in and access** and **System**, each with how it's set now. **Tickets** has Ticket Statuses, SLAs and Email Rules as tabs beside its own settings, and **Billing** has Invoices and Billing, Quotes, Purchase Orders, Taxes and Payment Methods. Anything that needs looking at - such as card payments still in test mode - is at the top.
+**Admin > Settings** shows every settings page at a glance, in the menu's order, each with how it's set now. **Tickets** has Ticket Statuses, SLAs and Email Rules as tabs beside its own settings, and **Billing** has Invoices and Billing, Quotes, Purchase Orders, Taxes and Payment Methods. Anything that needs looking at - such as card payments still in test mode - is at the top.
 
 ![The settings overview](adm-settings.webp "Settings: every settings page with how it's set now, and anything that needs a look at the top")
 
@@ -22,11 +22,11 @@ Each settings page saves on its own. **Undo changes** puts back what was there b
 
 Your company as it appears on invoices, quotes, statements, emails and the client portal: its **Company name** and **Tax ID**, address, **Phone** (with its country code), **Email**, **Website** and **Logo**. The tax ID is under your address on invoices, quotes and statements whenever there's one - leave it empty to show none.
 
-![Company details](adm-company.webp "Company details: your name, address, contact details and logo, as clients see them")
+![Company details](adm-company.webp "Company details: your name, your own client record, your address and contact details, as clients see them")
 
-Click the logo box to add or change it - a PNG or JPG. Drag the corners and edges in to just the logo, or click **Trim the Edges** to cut away the empty space round it. A wide logo prints best, and a PNG keeps a see-through background. See [Change a picture](/getting-started/account#picture).
+The logo is at the top of **Logo and branding** - click its box to add or change it - a PNG or JPG. Drag the corners and edges in to just the logo, or click **Trim the Edges** to cut away the empty space round it. A wide logo prints best, and a PNG keeps a see-through background. See [Change a picture](/getting-started/account#picture).
 
-**Your own client record** links your company to a client in ITFlow, so your own internal tickets, assets and documentation have a home.
+**Your own client record**, under **Your company**, links your company to a client in ITFlow, so your own internal tickets, assets and documentation have a home.
 
 The Company details page also has your [branding](#branding) and your [language, currency and timezone](#localization).
 
@@ -48,15 +48,15 @@ Each agent works from one office - anyone not put in another works from the main
 
 Invoices, quotes and contracts always show the main office. To change an office, click **Edit**; **Remove** puts those who worked there back in the main office.
 
-### Branding {#branding}
+### Logo and branding {#branding}
 
-Under **Branding** on the Company details page, pick the colour of the top bar, links, buttons and highlights, for everyone. The page takes on the colour as you pick it, and **Save** keeps it.
+Under **Logo and branding** on the Company details page, below the logo, pick the colour of the top bar, links, buttons and highlights, for everyone. The page takes on the colour as you pick it, and **Save** keeps it.
 
 Below the colours is the icon on ITFlow's browser tabs and bookmarks - ITFlow's paper plane, or an `.ico` file of your own, up to 1 MB. **Back to ITFlow's Icon** puts the paper plane back.
 
 Last is the **White-label key** - a key from the ITFlow project that takes "Powered by ITFlow" off the sign-in page, the client portal, shared links and client exports. Left empty, it shows. Above it, ITFlow says whether the key is in force and until when, and a week before it stops once it has run out. On an ITFlow that's [managed](/admin/managed-instances) by someone who sets the key, it's theirs to change.
 
-![Branding, and language, currency and timezone](adm-branding.webp "Company details: the colour ITFlow is shown in, the browser tab's icon, the white-label key, and how money and dates are written")
+![Logo and branding, and language, currency and timezone](adm-branding.webp "Company details: your logo, the colour ITFlow is shown in, the browser tab's icon, the white-label key, and how money and dates are written")
 
 ### Language, currency and timezone {#localization}
 

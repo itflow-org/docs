@@ -86,7 +86,7 @@ On a new install, admins also see **Finish setting up** at the top, until every 
 
 ## Administration
 
-Admins have an **Administration** item under their name in the top bar. It has its own menu - **Get started**, then Setup, Maintenance and Settings - and **Back** to return. An entry that holds several pages, such as **Lists**, **Integrations** or Settings' **Billing**, has a tab for each across the top of them. See [Settings](/admin/settings) for where to start.
+Admins have an **Administration** item under their name in the top bar. It has its own menu - **Get started**, then Setup, Settings and Maintenance, each a heading with its entries under it - and **Back** to return. An entry that holds several pages, such as **Lists**, **Integrations** or Settings' **Billing**, has a tab for each across the top of them. See [Settings](/admin/settings) for where to start.
 
 ## Light or dark
 

@@ -66,4 +66,4 @@ A verified address is all it takes: they join as a plain contact, who sees the t
 > [!NOTE]
 > The page says the same whatever address is put in - it never says whether someone has an account, or which client a domain belongs to. Someone who signs in already is emailed that they have an account, with a link to set a new password. Nothing is sent for an address at no client that lets people, one whose portal access was turned off, or a domain two such clients share. One email per address every 5 minutes, at most 20 sign-ups from one internet address in 10 minutes, and every ask is in the audit log under sign-ins.
 
-The emails - Invite to join, Invite accepted, Finish signing up, Signing up with an account already and Someone signed up - are in [Admin > Mail > Previews](/admin/mail#tests-and-previews).
+The emails - Invite to join, Invite accepted, Finish signing up, Signing up with an account already and Someone signed up - are in [Admin > Mail > Previews](/admin/mail#previews).
