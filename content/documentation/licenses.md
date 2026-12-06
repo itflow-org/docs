@@ -16,7 +16,7 @@ Tick licenses and use **Bulk Action** to **Renew** several at once, tag them or 
 
 ## Add a license
 
-1. Open the client, go to **Licenses** and click **New License**. To start from one your admin set up, pick it under **Start from a template** (or **New from Template** in the button's menu) - see [License and vendor templates](/admin/license-and-vendor-templates).
+1. Open the client, go to **Licenses** and click **New License**. To start from one your admin set up, pick it under **Start from a template** - see [License and vendor templates](/admin/license-and-vendor-templates).
 2. On **Details**, type the **Name** and **Version**, pick its **Type** (Software as a Service, Desktop Application, Security Software and so on) and **Vendor**, and add a description.
 3. On **License**, set the **License type** (Subscription, Device, User, Site, Concurrent, Perpetual and so on), the **Seats bought**, the **License key** - or **Individual keys**, one per line, to hand out one at a time - the **Order / invoice reference**, and when it was **Purchased** and when it **Renews / expires**.
 4. On **Seats**, pick the **Devices** and **Users** that have it.

@@ -14,6 +14,8 @@ Tabs split the list by type - LAN, Guest, Servers, WAN and so on - plus **Starre
 
 Search finds the network an IP address belongs to: type `192.168.10.57` and the office LAN comes up.
 
+Tick networks and use **Bulk Action** to **Edit** their type and site - each left as it is unless you pick one, and the site only in one client's networks, as sites are theirs - or to tag, star or archive them.
+
 ## Add a network
 
 1. Open the client, go to **Networks** and click **New Network**.

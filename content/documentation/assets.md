@@ -14,7 +14,7 @@ An asset is a device: a laptop, a server, a NAS, a switch, a firewall, a UPS, a 
 - **Filters**: location, status, tags and warranty. **More columns** adds columns to the list - **Details** shows each device's own details, such as a switch's ports or an access point's Wi-Fi.
 - Each row shows the device's type icon, name and description, its tags, type and operating system, make, model and serial number, IP address, who it's assigned to, its location and its status. A UPS whose battery is due for replacing soon, or overdue, has a badge by its model, and so does a date one of your own [asset types](/admin/asset-types#details) flags, such as a badge reader's last test.
 - **Web**, **SSH** and **RDP** buttons beside an IP address open a connection to the device - the browser for Web, your SSH or remote desktop app for the others.
-- The location, assigned contact and status can be changed right in the row.
+- The location, assigned contact and status can be changed right in the row. For several at once, tick them and use **Bulk Action > Edit**: their contact, location, physical location and status in one window, each left as it is unless you pick something for it. The contact and location are there in one client's assets, as they're the client's.
 - With an [RMM](/admin/rmm) or a [network platform](/admin/network-platforms) set up, a dot after a device's name says whether it's online, offline or overdue there, and a filter shows the ones in each state, the ones that need a reboot, have patches waiting or have checks failing, or the assets that aren't in it. **Bulk Action > Assign Signed-in Users** assigns each one with nobody assigned to the contact signed in to it - see [Who it's assigned to](/admin/rmm#assign).
 
 To see every client's devices together, use **Across Clients > Assets** in the top bar.
@@ -148,6 +148,8 @@ To add one, open the asset and click **New > Interface** (or **New Interface** o
 Switches, firewalls, access points, modems, NAS units and NVRs show their interfaces as a **port map**: a grid of ports, coloured by whether each is connected, has an address, or is free, with the SFP cages on a row of their own. Click a port to see or change it. The list view beside it shows the same ports as a table.
 
 ![A switch's page with its port map](doc-switch.webp "A 24-port switch with two SFP cages: which ports are connected and which are free")
+
+Tick interfaces on the **Interfaces** tab and use **Bulk Action** to **Edit** their network, VLANs and type at once, set them to DHCP, disconnect them or delete them.
 
 To set up a whole switch at once, give it its **Ports** and **SFP ports** on the asset form (see [Details by type](#details-by-type)), or use **Add a Run of Ports** in the New Interface menu - ports 1 to 48, say. Interfaces can also be imported and exported with their VLANs and connections, and the bulk actions on the Interfaces tab set the network, VLANs or type for many ports, set them to DHCP, or disconnect them.
 

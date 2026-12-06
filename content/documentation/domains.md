@@ -15,7 +15,7 @@ A domain is one of the client's web addresses, such as `ravenwooddental.example`
 - **Email** shows **SPF**, **DMARC** and **DKIM** pills - green when they're set up.
 - Tabs: **Starred**, **Expiring in 45 days**, **Expired**, **No auto-renew** and **Email gaps** (domains missing one of the email checks).
 
-Tick domains and use **Bulk Action** to **Look Up Now**, **Set Registrar or Host**, tag, star or archive them.
+Tick domains and use **Bulk Action** to **Look Up Now**, **Edit** who their registrar, DNS, website or email host is, tag, star or archive them.
 
 ## Add domains
 

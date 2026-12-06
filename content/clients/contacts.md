@@ -102,7 +102,7 @@ Archived contacts are under **Archived** on the contacts list, each with **Resto
 
 ## Bulk actions
 
-Tick contacts in the list and use **Bulk Action** to assign them to a location, set their department, phone or roles, tag them, email them, or archive them.
+Tick contacts in the list and use **Bulk Action** to **Edit** them - their location, phone number, department and roles, in one window - or to tag them, email them, or archive them. In **Edit**, each is left as it is unless you fill it in or pick something for it, and **Clear** beside the phone number or department empties it. The location is there when you're in one client's contacts, as locations are theirs.
 
 **Email** sends what you write in your email look, from the mailbox you pick, to each address once:
 

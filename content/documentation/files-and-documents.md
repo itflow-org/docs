@@ -110,14 +110,16 @@ A `.md` uploaded before this, or kept as a file, shows as it reads in its previe
 
 ### Start from a template
 
-Your admin can keep **document templates** - a network overview, a backup runbook, a new starter checklist - that fill themselves in from the client. Use **Document from Template** in the same menu:
+Your admin can keep **document templates** - a network overview, a backup runbook, a new starter checklist - that fill themselves in from the client. Click **New Document** and pick one under **Start from a template**:
 
-1. Pick the **Template**.
+1. Pick the template. The editor steps aside - the template brings what the document says.
 2. ITFlow shows what it fills in from the client - their name, sites, contacts, and tables of their networks, servers, domains, licenses and the rest, as they are now - and the **Site** to use.
 3. Answer what it **asks for**, such as the internet provider or the firewall model. Leave one blank to fill in later.
-4. Change the **Name** or **Summary** if you like, pick the folder, and click **Create**.
+4. Change the **Name** or **Summary** if you like - they're the template's otherwise - pick the folder and tags, and click **Create**.
 
-![New document from a template, with what it fills in and what it asks for](doc-from-template.webp "A document from a template fills in the client's records and asks for the rest")
+![New Document started from a template, with what it fills in and what it asks for](doc-from-template.webp "New Document from a template: it fills in the client's records and asks for the rest")
+
+Pick **- None - write it yourself -** to go back to writing it.
 
 When a template is required for the client - every managed client should have a network overview, say - Files lists the documents it should have across the top, each a click from making it. See [Document templates](/admin/document-templates).
 

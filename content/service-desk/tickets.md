@@ -79,8 +79,7 @@ Anyone who can change tickets can also drag a column by its heading to put the s
 
 Tick tickets and use **Bulk Action** to:
 
-- **Assign** them to a technician - they get one email listing them all
-- **Set Priority** or **Set Category**
+- **Edit** their technician, priority and category in one window - each is left as it is unless you pick something for it. A technician gets one email listing them all, and closed tickets keep who closed them
 - add or remove **Tags**
 - **Add to a Project**
 - **Mark as Read**, to take the bold off them without opening each one

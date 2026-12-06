@@ -14,7 +14,7 @@ The tabs are the views you'll want: **Active**, **Mine** (the ones you manage), 
 
 Each row shows the project's progress on its tickets and tasks, the time logged against its budget (and how much of it isn't billed yet), when it's due, its manager and the latest activity. Change the manager right in the row.
 
-**Bulk Action** sets the manager or due date, marks projects complete, reopens, archives, restores or deletes them. **Export** in the New Project menu downloads the list as a CSV or PDF.
+**Bulk Action** has **Edit**, for the manager and due date of the open ones in one window, and marks projects complete, reopens, archives, restores or deletes them. **Export** in the New Project menu downloads the list as a CSV or PDF.
 
 ## Start a project
 
@@ -55,7 +55,7 @@ The **Timeline** tab shows its booked tickets in time, each as a bar from its bo
 - Click a bar to open its ticket. Point at it for when it's booked.
 - **Open and not booked** lists its open tickets with no booking yet. **Book** sets one up.
 
-On the Tickets tab, tick tickets and use **Bulk Action** to assign them, set their priority or category, reply to them, resolve them, or **Take Off the Project**.
+On the Tickets tab, tick tickets and use **Bulk Action** to **Edit** their technician, priority and category, reply to them, resolve them, or **Take Off the Project**.
 
 ## Keep project tickets apart {#apart}
 

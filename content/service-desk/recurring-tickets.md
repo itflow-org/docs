@@ -35,7 +35,7 @@ Some work follows the week, not the date: patch night on the third Wednesday, th
 
 ![Repeats on, on the Planning tab](sd-recurring-schedule.webp "Repeats on: the same date each time, or the same weekday of the month")
 
-The list shows it under **How often** - "on the third Wednesday". When you move its next run, from **Edit** or **Set Next Run**, it keeps to the same kind of weekday: move a third-Wednesday one to the second Wednesday and it runs on second Wednesdays from then on. A last-Friday one stays on the last Friday whenever the new day allows it.
+The list shows it under **How often** - "on the third Wednesday". When you move its next run, from **Edit** on it or in Bulk Action, it keeps to the same kind of weekday: move a third-Wednesday one to the second Wednesday and it runs on second Wednesdays from then on. A last-Friday one stays on the last Friday whenever the new day allows it.
 
 ## Book the work and make it ahead {#ahead}
 
@@ -53,7 +53,7 @@ From a recurring ticket's **⋮** menu, or **Bulk Action** for several:
 
 - **Raise Now** - raise the next ticket straight away, without waiting for its day.
 - **Pause** and **Resume** - stop it for a while, such as while a client is between contracts.
-- **Assign**, **Set Priority**, **Set Category**, **Set Billing** and **Set Next Run**.
-- **Edit** and **Delete**.
+- **Edit** - one recurring ticket's whole form from its **⋮** menu. In **Bulk Action** it's one window for the technician, priority, category, billing and next run of all of them - each is left as it is unless you pick something for it.
+- **Delete**.
 
 The technician a recurring ticket goes to can be changed right in the list. Each ticket it raises is marked with the recurring arrows in the tickets list.

@@ -14,7 +14,7 @@ ITFlow watches what a service depends on and tells you when something needs atte
 
 The tabs are **Active**, **Needs attention**, **Review due**, **High importance**, **No review set**, **Starred**, **Archived** and **All**. Each row shows the service's importance, what it depends on, anything needing attention, and its next review.
 
-Tick services and use **Bulk Action** to set their importance, category or review schedule, mark them reviewed, tag, star or archive them.
+Tick services and use **Bulk Action** to **Edit** their importance, category and review schedule, mark them reviewed, tag, star or archive them.
 
 ## Add a service
 

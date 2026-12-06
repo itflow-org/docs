@@ -92,11 +92,19 @@ To do the same thing to several records at once:
 
 1. Tick the box at the start of each row. The box in the column heading ticks every row on the page. To tick a run of rows, tick the first, then hold <kbd>Shift</kbd> and tick the last - every row between them is ticked too. It unticks a run the same way.
 2. Click **Bulk Action** at the top of the list. It shows how many rows are ticked.
-3. Pick what to do. Some actions ask for more first - which contact to assign, which status to set - in a window.
+3. Pick what to do. Some actions ask for more first, in a window.
 
 ![The Bulk Action menu on the assets list with three assets ticked](gs-bulk.webp "Bulk Action shows how many rows are ticked and what you can do to them")
 
-What's in the Bulk Action menu depends on the list and on your role: assigning, tagging, setting a status, archiving and so on. A bulk action only changes records you're allowed to change.
+What's in the Bulk Action menu depends on the list and on your role: editing, tagging, archiving and so on. A bulk action only changes records you're allowed to change.
+
+### Edit several at once {#bulk-edit}
+
+**Edit** in the Bulk Action menu opens one window for the things you can set on all the rows ticked - an asset's contact, location, physical location and status, say, or a ticket's technician, priority and category. Every field starts on **No change**: only the ones you pick or fill in are changed, and the rest stay as each record has them. A text or date field has **Clear** beside it, to empty it on all of them.
+
+![The Edit window for three assets, with the location, physical location and status set](gs-bulk-edit.webp "Edit 3 assets: the contact stays as it is on each, the rest are set on all three")
+
+Each field keeps its own rules - a closed ticket keeps who closed it, an expense on an invoice keeps its client - and the message says what was changed, and what was left as it was and why.
 
 ## Undo {#undo}
 
@@ -106,7 +114,7 @@ Archiving doesn't ask "Are you sure?" first. Instead, the message that says it's
 
 - **Archiving** - one record or several, of every kind on [Archived](#archived). Undo brings back what archiving took with it too: a contact's roles, a document's links, a client's recurring invoices. Archiving a client still asks first - and has no Undo if it withdrew a contract out for signing, as that can't be put back.
 - **Moves** - files, documents and folders moved to another folder, by dragging or with **Move**, and kit dragged to another place on a [rack](/documentation/racks#move).
-- **Bulk changes** that set a field: a ticket's priority, category or project; an asset's location, physical location, contact or status; a contact's location, department, phone number or roles; a client's industry or referral; a project's manager or due date; an invoice's or product's category; and an IP address's type.
+- **Bulk changes** that set a field: from **Edit**, a ticket's priority and category, an asset's location, physical location, contact and status, a contact's location, department, phone number and roles, a client's industry and referral, and a project's manager and due date - whatever the window changed goes back together; and a ticket's project, an invoice's or product's category, and an IP address's type.
 - **In Admin** - archiving tags and categories, one or several; canned responses; ticket, project, document, vendor, license and contract templates; roles; payment methods, with any default the method was; SLAs; custom links; portal announcements and banners. Archiving a tax and switching off a ticket status have Undo too, when nothing was moved to another.
 
 The message stays up for ten seconds, and for as long as the pointer is on it. Only the x at its right closes it - a click on the message itself does nothing, so one that just misses **Undo** doesn't lose it. Undo works once, and only for you. Anything changed again in the meantime - by you or anyone else - is left as it is, and the message after Undo says how many were.

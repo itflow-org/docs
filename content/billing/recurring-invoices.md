@@ -14,7 +14,7 @@ Along the top: your **Monthly recurring** revenue (quarterly ones count as a thi
 
 The tabs are **Active**, **Next 7 days**, **Late**, **Paused** and **All**. Each row shows the amount, what that is **A month**, and the **Next** and **Last** invoice dates. A paused one says until when, if it has a day to run again.
 
-Tick some and **Bulk Action** can **Pause** them, **Resume** them, or change their **Next Date** or how often they're **Billed**. A new next date sets the day of the month they bill on from then. A new **Billed** keeps their lines as they are, so a monthly one made yearly bills the same amount once a year - change its lines to match.
+Tick some and **Bulk Action** can **Pause** them, **Resume** them, or **Edit** them: their **Next date** and how often they're **Billed**, in one window - each left as it is unless you set it. A new next date sets the day of the month they bill on from then. A new **Billed** keeps their lines as they are, so a monthly one made yearly bills the same amount once a year - change its lines to match.
 
 ## Set one up
 
