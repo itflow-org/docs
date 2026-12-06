@@ -64,7 +64,16 @@ Click **Board** at the top right to see the same tickets as cards in columns by 
 
 ![The tickets board with columns for each status](sd-board.webp "The board: one column per status, with each ticket's priority, client, SLA, tasks and technician")
 
-Click **List** to go back.
+### Sort the board {#sort-the-board}
+
+The sort button beside **Board** picks how each column is in order, for you alone:
+
+- **By priority, then newest** - Urgent first, then High, Medium and Low, the newest first within each.
+- **By hand** - drag a card up or down a column and it stays where you drop it. The order is the same for everyone who sorts by hand, so a dispatcher can line up the work.
+
+![The board's sort menu](sd-board-sort.webp "Sort each column by priority, or by hand")
+
+Anyone who can change tickets can also drag a column by its heading to put the statuses in another order. Click **List** to go back.
 
 ## Do the same to many tickets {#bulk}
 

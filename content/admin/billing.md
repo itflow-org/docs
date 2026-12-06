@@ -1,19 +1,29 @@
 ---
 title: Invoices and billing
-description: Invoice and quote numbering and footers, late fees, who hears of a payment or a quote answered, payment reminders and statements, how ticket time, expenses and trips are billed, and payment methods.
-where: Admin > Settings > Invoices and billing
+description: Invoice and quote numbering and footers, the rates and terms a client is billed on, late fees, who hears of a payment or a quote answered, payment reminders and statements, how ticket time, expenses and trips are billed, the accounts money starts in, and payment methods.
+where: Admin > Settings > Invoices and billing, Admin > Lists > Payment Methods
 access: Admins
 ---
 
 **Admin > Settings > Invoices and Billing** decides how billing works for everyone. Quotes have a smaller page of their own, **Admin > Settings > Quotes**.
 
-![Invoice and billing settings](adm-invoice-settings.webp "Invoices and billing: numbering, the footer, late fees, reminders, and how time, expenses and trips are billed")
+![Invoice and billing settings](adm-invoice-settings.webp "Invoices and billing: numbering, rates and terms, the footer, late fees, reminders, how time, expenses and trips are billed, and the accounts")
 
 ## Numbering and the invoice
 
 - **Numbering** - the **Prefix** and **Next number** for invoices, and separately for recurring invoices.
 - **Invoice footer** - printed at the foot of every invoice, on the page, the PDF and in the portal: payment terms, bank details, the late fee. Each new line is kept.
 - Your **Tax ID**, from [Company details](/admin/settings#company-details), is printed under your address whenever there's one - change it or take it off there.
+
+## Rates and terms {#rates}
+
+What a client is billed on when no [contract](/billing/contracts#in-force) in force sets it - a client has none of its own:
+
+- **Net terms** - when an invoice is due.
+- **Hourly rate** - what time bills at.
+- **After-hours rate** - what time bills at on a ticket opened outside the business days and hours in [Admin > Ticket Workflow > SLAs](/admin/tickets#slas). Leave it empty and that time bills at the hourly rate.
+
+![Rates and terms](adm-rates-terms.webp "Rates and terms: net terms, the hourly rate and the after-hours rate a client is billed on without a contract")
 
 ## Late fees
 
@@ -64,6 +74,12 @@ How ticket time becomes hours on an invoice:
 - **Paid back a mile** - your reimbursement rate for driving their own vehicle. The expenses go under the category Mileage, to the vendor Mileage - made the first time if you have neither
 - **Trip charge**, **Billed a mile** and **The charge covers the first** so many miles - what a billable trip bills
 
+## Accounts {#accounts}
+
+The account **Payments go into** and the one **Expenses come out of**, to start with - each can be changed as a payment or expense is entered. With Bookkeeping switched off, they're where all payments go and all expenses come from. A new transfer starts with the accounts of the last one.
+
+The payment method a payment or an expense starts with is set in [Payment methods](#payment-methods), with **Make the default for** - the line under the accounts says which they are.
+
 ## Quotes
 
 **Admin > Settings > Quotes** has the quote **Prefix** and **Next number**, and the **Quote footer** printed on every quote. Who's told when a client accepts or declines a quote online is the [billing notices](#billing-notices) address.
@@ -73,9 +89,9 @@ Under **Pricing**, set how a quote line's price comes from [its cost](/billing/q
 - **Price lines by** - **Markup** (a % added to the cost) or **Margin** (a % of the price), for a line whose cost you type in.
 - **Markup or margin %** - the % it starts with. A line's **Edit** window has buttons for 15, 20, 25 and 35%.
 
-## Payment methods
+## Payment methods {#payment-methods}
 
-**Admin > Payment Methods** lists the ways money comes in and goes out - Cash, Check, Bank Transfer, Credit Card, and your own, such as ACH or the company card. Each shows what it's for, what it has been used on - "138 payments · 38 income", each a link to them in Transactions - and when it was last used.
+**Admin > Lists > Payment Methods** lists the ways money comes in and goes out - Cash, Check, Bank Transfer, Credit Card, and your own, such as ACH or the company card. Each shows what it's for, what it has been used on - "138 payments · 38 income", each a link to them in Transactions - and when it was last used.
 
 ![Payment methods](adm-payment-methods.webp "Payment methods: what each is offered for, what it was used on, and when")
 
@@ -88,7 +104,7 @@ Click **New Method**, or **Edit** on a method's menu, for its **Name**, a descri
 Each picker only offers the methods that fit, so the company card isn't offered on a client's payment. Transfers between accounts offer every method.
 
 - **Renaming** a method renames it on every payment, income, expense, transfer and autopay that used it, and in the defaults.
-- **Defaults** - the default for payments and the default for expenses are marked on the list. **Make the default for payments** (or expenses) on a method's menu sets one - the same settings as [Admin > Settings > Defaults](/admin/settings#defaults).
+- **Defaults** - the default for payments and the default for expenses are marked on the list: a new payment, or expense, starts with it. **Make the default for payments** (or expenses) on a method's menu sets one, and **No longer the default for payments** (or expenses) clears it.
 - **Archive** a method you no longer take. It's no longer offered or a default, and the records that used it keep it. **Undo** on the message puts it back as it was, default and all, and **Restore** brings it back later.
 - **Delete** a method nothing used. One that was used is merged into another instead: its records change to the method you pick, which also takes its place as a default. Good for two names for one thing, such as "Card" and "Credit Card".
 

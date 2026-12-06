@@ -231,7 +231,7 @@ Request forms come with the ticket templates, turned off - turn each on in its t
 
 ## Debug
 
-**Admin > Debug** checks the install and the server it runs on. It says first what needs putting right - problems, then warnings - each with what it found, what to do and a link to where to do it. When nothing does, it says everything looks good.
+**Debug**, a tab of **Admin > Update**, checks the install and the server it runs on. It says first what needs putting right - problems, then warnings - each with what it found, what to do and a link to where to do it. When nothing does, it says everything looks good.
 
 ![Debug](adm-debug.webp "Debug: what needs a look first, the essentials along the top, then every check")
 

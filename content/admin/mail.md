@@ -182,10 +182,9 @@ A ticket's conversation shows the same for each email reply: who it was emailed 
 
 ## Notifications
 
-**Admin > Settings > Notifications** decides which emails ITFlow sends clients by itself and what it tells your technicians about their tickets. Your team is alerted in the bell 45, 7 and 1 days before a domain expires, and a technician someone else assigns a ticket or recurring ticket to is told in the bell.
+**Admin > Settings > Notifications** decides which emails ITFlow sends clients by itself, and the weekly summary. Your team is alerted in the bell 45, 7 and 1 days before a domain expires, and a technician someone else assigns a ticket or recurring ticket to is told in the bell.
 
-- **Ticket assigned - by email** - the email a technician gets when someone else assigns them a ticket or recurring ticket. Switch it off if your team doesn't want it - the ticket is still theirs, under **Mine**.
-- **Client replies to agents helping** - the copy of a client's reply that goes to the technicians [helping](/service-desk/working-a-ticket#helpers) on a ticket. The technician it's assigned to is always emailed.
+Whether a technician is emailed a ticket assigned to them, and a client's reply on a ticket they're [helping](/service-desk/working-a-ticket#helpers) on, is their own choice, in their [preferences](/getting-started/account#preferences). The technician a ticket is assigned to is always emailed the client's replies.
 - **Email clients about their tickets** - the contact and CCs hear when a ticket is raised, scheduled, resolved and closed. Off, they still get the replies your agents send.
 - **Email a summary of the week** - for the owners, see [Weekly summary](#weekly-summary) below
 

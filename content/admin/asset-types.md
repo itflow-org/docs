@@ -1,11 +1,11 @@
 ---
 title: Asset types
 description: Every kind of asset ITFlow knows, your own types with details of their own - a badge reader, a vehicle, a hypervisor - and switching off the ones you never use.
-where: Admin > Asset Types
+where: Admin > Lists > Asset Types
 access: Admins
 ---
 
-**Admin > Asset Types** lists every kind of asset: ITFlow's own - laptops, servers, switches, UPSs and the rest - and any you add yourself. It's under Lists, with the IT documentation module on.
+**Admin > Lists > Asset Types** lists every kind of asset: ITFlow's own - laptops, servers, switches, UPSs and the rest - and any you add yourself. It's under Lists, with the IT documentation module on.
 
 ![Asset Types](adm-asset-types.webp "Asset Types: each type with its group, its details and how many assets have it")
 

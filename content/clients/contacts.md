@@ -98,7 +98,7 @@ When someone leaves the client, archive their contact instead of deleting it, so
 
 The primary contact can't be archived. Make someone else the primary contact first.
 
-Archived contacts are under **Archived** on the contacts list, each with **Restore** in its menu.
+Archived contacts are under **Archived** on the contacts list, each with **Restore** in its menu - and **Delete**, to take one away for good, with full access to clients. See [Deleting for good](/getting-started/lists#delete).
 
 ## Bulk actions
 

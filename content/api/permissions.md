@@ -32,7 +32,7 @@ An admin role can do everything. When the agent doesn't have the level, the call
 ```json
 {
   "success": "False",
-  "message": "This needs Full on Support - the key's user, Jordan Lee (Technician), has Modify. An admin can change their role in Admin > Roles."
+  "message": "This needs Full on Support - the key's user, Jordan Lee (Technician), has Modify. An admin can change their role in Admin > Users > Roles."
 }
 ```
 

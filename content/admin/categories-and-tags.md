@@ -1,13 +1,13 @@
 ---
 title: Categories and tags
 description: The lists that sort your records - expense, income and ticket categories, asset statuses and types - and the tags you put on clients, contacts, assets and more.
-where: Admin > Categories, Admin > Tags
+where: Admin > Lists > Categories, Admin > Lists > Tags
 access: Admins
 ---
 
 ## Categories
 
-Categories sort records into kinds. **Admin > Categories** has a list for each:
+Categories sort records into kinds. **Admin > Lists > Categories** has a list for each:
 
 - **Expense** and **Income** - what money is spent on and comes in for, for your books and reports
 - **Referral** - how clients found you
@@ -37,7 +37,7 @@ A tag shows as a soft badge: its icon in the tag's colour, its name in the page'
 
 ![Tags](adm-tags.webp "Tags: the tags for each kind of record, and how many records have each")
 
-**Admin > Tags** has the tags for each kind of record: clients, locations, contacts, credentials, assets, vendors, domains, licenses, services, networks, documents, tickets and Knowledge Base articles. Each shows how it looks and how many records have it - click to see them.
+**Admin > Lists > Tags** has the tags for each kind of record: clients, locations, contacts, credentials, assets, vendors, domains, licenses, services, networks, documents, tickets and Knowledge Base articles. Each shows how it looks and how many records have it - click to see them.
 
 Click **New** to add a tag with a name, a colour, an icon and a description of when to use it. Like categories, a tag can be edited, merged into another, archived (it stays on its records but isn't offered) or deleted.
 

@@ -86,7 +86,7 @@ On a new install, admins also see **Finish setting up** at the top, until every 
 
 ## Administration
 
-Admins have an **Administration** item under their name in the top bar. It has its own menu - **Get started**, then Access, Lists, Integrations, Templates, Maintenance and Settings - and **Back** to return. See [Settings](/admin/settings) for where to start.
+Admins have an **Administration** item under their name in the top bar. It has its own menu - **Get started**, then Access, Lists and templates, Integrations, Maintenance and Settings - and **Back** to return. An entry that holds several pages, such as **Lists** or **Ticket Workflow**, has a tab for each across the top of them. See [Settings](/admin/settings) for where to start.
 
 ## Light or dark
 

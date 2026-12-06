@@ -1,7 +1,7 @@
 ---
 title: Roles and permissions
 description: What each role lets its agents see and change - clients, support, credentials, sales, financial, your vendors, purchasing, reports and AI - and making your own roles.
-where: Admin > Roles
+where: Admin > Users > Roles
 access: Admins
 ---
 

@@ -37,8 +37,9 @@ Most releases need nothing but the update itself. The ones below need something 
 - **A Vendors permission** keeps a role's agents out of your own suppliers' accounts and numbers. See [Who sees them](/clients/vendors#who-sees-them).
 - **Copy a Knowledge Base article's link** - public, portal or for agents - from its **⋮** menu. See [Copy a link](/service-desk/knowledge-base#copy-link).
 - **Microsoft 365 mail with only Microsoft Graph's permissions**, and where your users can't approve apps. See [Microsoft Graph](/admin/mail#microsoft-graph).
-- **Fewer settings, on fewer pages.** 43 settings nearly everyone left alone are gone, each now working the way most had it, and four switches are gone into the setting they switched on - a late fee of 0% is none, say. Six settings pages are in others, Admin > Settings has 10 pages in place of 16, and the admin menu has **Email Rules** and **Announcements** in place of four entries. See [Fewer settings](#v26-12-6-settings) below.
-- **Your own start page and ticket timer.** Each agent picks the page ITFlow opens on, and whether a ticket's timer runs from opening it. See [Preferences](/getting-started/account#preferences).
+- **Fewer settings, on fewer pages.** 43 settings nearly everyone left alone are gone, each now working the way most had it, and four switches are gone into the setting they switched on - a late fee of 0% is none, say. Seven settings pages are in others, Admin > Settings has 9 pages in place of 16, and the admin menu is shorter - **Users**, **Lists**, **Ticket Workflow** and **Update** each hold pages that were entries of their own, as tabs, and **Email Rules** and **Announcements** stand in for four more. See [Fewer settings](#v26-12-6-settings) below.
+- **Your own start page, ticket timer, ticket emails and board order.** Each agent picks the page ITFlow opens on, whether a ticket's timer runs from opening it, whether they're emailed tickets assigned to them and clients' replies on tickets they help on, and whether the board is sorted by priority or by hand. See [Preferences](/getting-started/account#preferences) and [Sort the board](/service-desk/tickets#sort-the-board).
+- **Delete archived records for good** - contacts, logins, locations, domains, networks and the rest - with **Full** access to them, as for assets and tickets. See [Deleting for good](/getting-started/lists#delete).
 - **Announcements to agents, the portal or both**, from one list in **Admin > Announcements**. See [Announcements](/admin/client-portal#announcements).
 - **Fixes:** CSV imports keep accented letters, UniFi gateways come in as **Firewall/Router** (see [Which UniFi devices](/admin/network-platforms#which-unifi)) and UniFi devices with their model as Ubiquiti sells it, such as UCG-Fiber (see [What comes in](/admin/network-platforms#what-comes-in)), a card is saved once per client however often it's entered (see [Saved cards](/admin/payment-providers#saved-cards)), email and phone links work in Knowledge Base articles and documents, the Ticket Email Parser connects again when the mail server closes the connection (see [Server closed the connection](/install/troubleshooting#email-parser-eof)), and CrowdSec and other web application firewalls no longer block a post for what's typed in it - a subject that starts with "schedule", or SQL in a subject or a task (see [Blocked by a web application firewall](/install/troubleshooting#waf)).
 
@@ -74,13 +75,18 @@ These settings pages are now in others - bookmarks to them stop opening:
 - **Knowledge Base** - in [Modules](/admin/settings#modules), as **Public help center**.
 - **Client Portal** - two-step sign-in for contacts in [Security](/admin/security#two-step-sign-in), signing up in [Modules](/admin/settings#modules), and announcements in [Announcements](/admin/client-portal#announcements).
 - **Telemetry** - on [Maintenance > Update](/admin/maintenance#telemetry), as **Nightly report**.
+- **Defaults** - in [Invoices and billing](/admin/billing#rates), as **Rates and terms** and **Accounts**. The payment methods payments and expenses start with are set in [Payment methods](/admin/billing#payment-methods) alone.
 - **Labor Costs** - in [Users](/admin/users#labor-costs). **Email Routing** and **Ignored Senders** - in [Email Rules](/admin/tickets#email-rules). **Agent Banners** - in [Announcements](/clients/banners#admin).
 
-Three settings moved, and the update puts what you had there:
+The admin menu's pages that became tabs keep their addresses, so bookmarks to them still open: **Roles** is under **Users**; **Tags**, **Categories**, **Asset Types**, **Taxes**, **Payment Methods** and **Custom Links** under **Lists**; **Ticket Statuses**, **SLAs** and **Email Rules** under **Ticket Workflow**; and **Debug** under **Update**.
+
+These settings moved, and the update puts what you had there:
 
 - **Start page** and **Start the timer on opening a ticket** - each agent's own, in [Preferences](/getting-started/account#preferences). Everyone gets what the company had.
 - The **"Ticket assigned"** and **"Resolve - no response"** messages - in [Mail > Previews](/admin/mail#wording), with **Edit Wording**.
 - **Email quote answers to** and **Email invoices paid online to** - one [Email billing notices to](/admin/billing#billing-notices). The invoices' address is kept, or the quotes' where invoices had none.
+- **Ticket assigned - by email** and **Client replies to agents helping** - each agent's own, in [Preferences](/getting-started/account#preferences). Everyone gets what the company had.
+- **Order tickets by hand on the board** - each agent's own, from the board's [sort menu](/service-desk/tickets#sort-the-board). Everyone gets what the company had, and the order already dragged is kept.
 
 And five more are gone:
 

@@ -29,6 +29,10 @@ Tickets, assets, invoices, credentials, expenses - every list in ITFlow is laid 
 
 It only lists the kinds of record you can see, for the clients you can reach, and offers **Restore** where you can edit them.
 
+### Deleting for good {#delete}
+
+An archived record can be deleted for good - its **⋮** menu has **Delete**, and so has **Bulk Action** on the archived list - when your role has **Full** access to that part of ITFlow: Clients for contacts, locations and your clients' vendors, Credentials for logins, Support for assets and licenses, and so on (see [Roles](/admin/roles)). ITFlow asks first, and it can't be undone. Archive it first: a record still in use has no **Delete**.
+
 At the foot of the list you can change how many rows show on a page, from 5 to 500, and move between pages. Your choice is remembered for every list. You can also set it in [Your account](/getting-started/account).
 
 When a search or filter leaves nothing, the list says so, with **Clear filters** to go back to the whole list. A tab that only ever shows trouble - Overdue, Expiring soon - shows a tick when it's empty, because nothing there is good news.

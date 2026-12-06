@@ -52,9 +52,9 @@ You can also start one from a template on the client itself: **Contract** on the
 - **Support hours** - as it should read on the contract, such as "Mon-Fri 8am-6pm, emergencies 24/7"
 - **Hours included each month** and **Tell the owner under** - see [Prepaid hours](/billing/prepaid-hours)
 - **Hourly rate**, **After hours** rate and **Net terms**
-- **SLA by ticket priority** - an SLA from [Admin > SLAs](/admin/tickets#slas) for **Low**, **Medium**, **High** and **Urgent**. Each shows its targets in business time, as the SLA clock counts them.
+- **SLA by ticket priority** - an SLA from [Admin > Ticket Workflow > SLAs](/admin/tickets#slas) for **Low**, **Medium**, **High** and **Urgent**. Each shows its targets in business time, as the SLA clock counts them.
 
-Leave a rate, the net terms or an SLA empty and what applies without it does - another contract in force for the client that sets it, else your default from [Admin > Settings > Defaults](/admin/settings) and [Admin > SLAs](/admin/tickets#slas). The empty fields show the default.
+Leave a rate, the net terms or an SLA empty and what applies without it does - another contract in force for the client that sets it, else your default from [Admin > Settings > Invoices and Billing](/admin/billing#rates) and [Admin > Ticket Workflow > SLAs](/admin/tickets#slas). The empty fields show the default.
 
 A rate of **0** is a rate: the time it covers bills at no charge. For a plan that covers business-hours work and bills after hours, give the contract an **Hourly rate** of 0 and an **After hours** rate. The tickets still wait in [Unbilled Time](/billing/unbilled-time) at $0 - put them on an invoice, where the time shows at $0, or mark them **Not billable**.
 
@@ -95,11 +95,11 @@ An archived client's contracts are left as they are - not renewed, ended or remi
 
 A client has no rates, net terms or SLAs of its own - they come from its contract. From its first day to its last - and while one that renews itself waits for the night's renewal - a contract sets the client's terms:
 
-- **SLAs** - a new ticket gets the contract's SLA for its priority, ahead of your default from Admin > SLAs.
-- **Rates** - time bills at the contract's rate, and at its after-hours rate for a ticket opened outside the business days and hours in Admin > SLAs. ITFlow goes by the contract in force on the day the work was done.
+- **SLAs** - a new ticket gets the contract's SLA for its priority, ahead of your default from Admin > Ticket Workflow > SLAs.
+- **Rates** - time bills at the contract's rate, and at its after-hours rate for a ticket opened outside the business days and hours in Admin > Ticket Workflow > SLAs. ITFlow goes by the contract in force on the day the work was done.
 - **Net terms** - new invoices are due on the contract's terms.
 
-When two contracts are in force, the one that started last comes first, and what it leaves empty comes from the other. Whatever no contract in force sets, your defaults apply: the hourly rate, after-hours rate and net terms in [Admin > Settings > Defaults](/admin/settings), and the SLAs in [Admin > SLAs](/admin/tickets#slas). With no after-hours rate anywhere, after-hours time bills at the hourly rate. **What it covers**, on the contract's page, says whether it's in force now, and where each thing it leaves empty comes from - another contract, by name, or the default.
+When two contracts are in force, the one that started last comes first, and what it leaves empty comes from the other. Whatever no contract in force sets, your defaults apply: the hourly rate, after-hours rate and net terms in [Admin > Settings > Invoices and Billing](/admin/billing#rates), and the SLAs in [Admin > Ticket Workflow > SLAs](/admin/tickets#slas). With no after-hours rate anywhere, after-hours time bills at the hourly rate. **What it covers**, on the contract's page, says whether it's in force now, and where each thing it leaves empty comes from - another contract, by name, or the default.
 
 [Unbilled time](/billing/unbilled-time) bills each ticket at its own rate and says when a contract's rate or terms are the ones used - and so do the ticket's **Invoice** window, a quote from a ticket, the New Invoice window's due date and the Unbilled Work report. The client's overview and the Billing tab of its Edit window show the terms it's billed on, and whether they're a contract's or your defaults.
 

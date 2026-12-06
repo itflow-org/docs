@@ -13,7 +13,7 @@ ITFlow keeps two kinds of vendor:
 
 ### Who sees your own vendors {#who-sees-them}
 
-Your own vendors take the **Vendors** permission in [Admin > Roles](/admin/roles): **Read** to see them, **Modify** to add, edit, import and archive them, **Full** to delete them. A client's vendors go with **Clients**, as the rest of that client does. The **Technician** role starts at **Read**, and **Accountant** at **Full**.
+Your own vendors take the **Vendors** permission in [Admin > Users > Roles](/admin/roles): **Read** to see them, **Modify** to add, edit, import and archive them, **Full** to delete them. A client's vendors go with **Clients**, as the rest of that client does. The **Technician** role starts at **Read**, and **Accountant** at **Full**.
 
 To keep technicians out of your suppliers' numbers, accounts and contacts, set the role's **Vendors** to **None**. Then:
 

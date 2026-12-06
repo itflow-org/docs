@@ -45,7 +45,7 @@ With no `kind`, the list has every kind the key's agent can read.
 
 ### Create {#tags-create}
 
-Only a key whose agent is an admin can make tags, as in [Admin > Tags](/admin/categories-and-tags).
+Only a key whose agent is an admin can make tags, as in [Admin > Lists > Tags](/admin/categories-and-tags).
 
 | Field | Notes |
 |---|---|
@@ -94,11 +94,11 @@ curl -X POST https://itflow.example.com/api/v1/tags/update.php \
 
 ### Delete {#tags-delete}
 
-Only a key whose agent is an admin can delete tags. `delete.php` takes `tag_id`, and the tag comes off every record that has it. A tag that [recurring invoice lines](/api/billing#recurring-invoice-items) count users or devices by can't be deleted - archive it, or merge it into another, in [Admin > Tags](/admin/categories-and-tags).
+Only a key whose agent is an admin can delete tags. `delete.php` takes `tag_id`, and the tag comes off every record that has it. A tag that [recurring invoice lines](/api/billing#recurring-invoice-items) count users or devices by can't be deleted - archive it, or merge it into another, in [Admin > Lists > Tags](/admin/categories-and-tags).
 
 ## Categories {#categories}
 
-The categories in [Admin > Categories](/admin/categories-and-tags) are read only through the API.
+The categories in [Admin > Lists > Categories](/admin/categories-and-tags) are read only through the API.
 
 | Endpoint | Does |
 |---|---|
@@ -126,7 +126,7 @@ The categories in [Admin > Categories](/admin/categories-and-tags) are read only
 | `kb` | [Knowledge Base](/api/tickets#knowledge-base) categories | Support |
 | `asset_note_type` | Asset note types | Support |
 
-`kind` can also be the name Admin > Categories shows, such as `Asset Status`, and capitals don't matter. With no `kind`, the list has every kind the key's agent can read.
+`kind` can also be the name Admin > Lists > Categories shows, such as `Asset Status`, and capitals don't matter. With no `kind`, the list has every kind the key's agent can read.
 
 ```json
 {

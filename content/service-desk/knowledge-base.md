@@ -224,7 +224,7 @@ A how-to written for one client can often help everyone. On the document's page,
 
 ## Categories and tags
 
-Admins set up the categories in **Admin > Categories > Knowledge Base**, each with an icon and a colour. An article's icon in the list is its category's. The tags are in **Admin > Tags**, as **Article** tags. Both are also in the menu beside **New Article**. See [Categories and tags](/admin/categories-and-tags).
+Admins set up the categories in **Admin > Lists > Categories > Knowledge Base**, each with an icon and a colour. An article's icon in the list is its category's. The tags are in **Admin > Lists > Tags**, as **Article** tags. Both are also in the menu beside **New Article**. See [Categories and tags](/admin/categories-and-tags).
 
 Admins can also add a category or a tag straight from an article's form.
 

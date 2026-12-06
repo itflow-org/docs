@@ -1,6 +1,6 @@
 ---
 title: Settings
-description: Where ITFlow is set up for everyone - your company details and offices, its colour, language, currency and timezone, defaults, which parts of ITFlow are in use, and custom links.
+description: Where ITFlow is set up for everyone - your company details and offices, its colour, language, currency and timezone, which parts of ITFlow are in use, and custom links.
 where: Admin > Settings
 access: Admins
 ---
@@ -60,17 +60,6 @@ Below the colours is the icon on ITFlow's browser tabs and bookmarks - ITFlow's 
 
 Under **Language, currency and timezone** on the Company details page: the **Language** dates and numbers are written in, the **Currency** you bill in - new clients, invoices and quotes start in it, and nothing already entered is converted - and the **Timezone** ITFlow keeps time in. It shows how money and the time now will look as you pick them.
 
-## Defaults
-
-What forms start with - each can still be changed on the form:
-
-- **Rates and terms** - the **Net terms**, **Hourly rate** and **After-hours rate** a client is billed on when no [contract](/billing/contracts#in-force) in force sets them. A client has none of its own. The after-hours rate is for tickets opened outside the business days and hours in Admin > SLAs; leave it empty and that time bills at the hourly rate. The SLAs are in [Admin > SLAs](/admin/tickets#slas).
-- **Accounts** - the account **Payments go into**, the one **Expenses come out of**, and the usual payment methods
-
-A new calendar event goes on your first calendar, and a new transfer starts with the accounts of the last one. The page ITFlow opens on is each agent's own - see [Your account](/getting-started/account#preferences).
-
-![Defaults](adm-defaults.webp "Defaults: the rates and terms a client is billed on without a contract, and the usual accounts")
-
 ## Modules
 
 Switch off the parts of ITFlow you don't use and they're hidden from everyone - from the menus, the dashboard, search, the reports, the client portal and the API, and from every other page too: a contact has no Tickets tab with ticketing off, and no Assets tab with IT documentation off. Nothing is deleted: switch a module back on and everything is still there.
@@ -108,7 +97,7 @@ Two modules have a switch of their own under them:
 
 ## Custom links
 
-**Admin > Custom Links** adds your own links to ITFlow's menus - your RMM, your team's wiki, a distributor's portal. There's a tab for each menu a link can show in, with how many it holds, plus **All menus** and **Archived**. Each link shows its icon, what it's for, where it shows and where it goes. A link whose address can't work is flagged.
+**Admin > Lists > Custom Links** adds your own links to ITFlow's menus - your RMM, your team's wiki, a distributor's portal. There's a tab for each menu a link can show in, with how many it holds, plus **All menus** and **Archived**. Each link shows its icon, what it's for, where it shows and where it goes. A link whose address can't work is flagged.
 
 ![Custom links](adm-custom-links.webp "Custom links: each link, the menu it shows in and where it goes")
 
