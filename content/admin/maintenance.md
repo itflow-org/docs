@@ -84,7 +84,6 @@ Cron Watch runs on cron, so it can't email when cron itself has stopped or is sw
 
 On the **Alerts** card beside the jobs:
 
-- **Email alerts** - turn it off and nothing is emailed. The uptime monitor address still works.
 - **Send to** - the addresses the emails go to, with commas between. Leave it empty and they go to every active admin, who are listed under it.
 - **Send a Test** - sends a test to the addresses in the box, saved or not. It goes out with the mail queue within a minute, so cron and [mail](/admin/mail) need to be working.
 

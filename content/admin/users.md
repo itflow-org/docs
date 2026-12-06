@@ -162,4 +162,4 @@ You never set a password for a contact here - they choose their own from the ema
 
 ![Sign-ins](adm-sign-ins.webp "Sign-ins: who signs in, from where, and the failures")
 
-Click one to see its sign-ins in the audit log. **Alerts** sets when admins are told about failed sign-ins - see [Security](/admin/security).
+Click one to see its sign-ins in the audit log. Admins are told about a run of failed sign-ins - see [Security](/admin/security#failed-sign-ins).

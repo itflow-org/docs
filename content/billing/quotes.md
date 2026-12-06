@@ -83,8 +83,6 @@ A product can keep a picture of its own, in its **Edit** window, and a line adde
 > [!NOTE]
 > ITFlow only fetches pictures from public websites. A link to something on your own network won't work - save the picture and choose the file instead.
 
-To leave pictures off quotes altogether, switch off **Show pictures on quotes** in [Admin > Settings > Quotes](/admin/billing#quotes).
-
 With AI set up, **Write It with AI** under the lines drafts them from a sentence such as "three new laptops for the new starters, set up and joined to the domain". It uses your catalog's prices and the client's rate, and you check the lines before adding them. See [Using AI](/getting-started/ai).
 
 > [!TIP]

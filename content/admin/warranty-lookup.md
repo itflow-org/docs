@@ -9,7 +9,7 @@ ITFlow can ask an asset's manufacturer when its warranty runs out, by its serial
 
 Only empty dates are filled in. A warranty or purchase date already on an asset is never changed by a lookup.
 
-![Admin > Warranty Lookup](adm-warranty.webp "Warranty Lookup: a key for Dell and HP, Lenovo switched on, and a Save and test for each")
+![Admin > Warranty Lookup](adm-warranty.webp "Warranty Lookup: a key for Dell and HP, none for Lenovo, and a Save and test for each")
 
 ## Which assets {#which}
 
@@ -31,7 +31,7 @@ Dell answers through its TechDirect Warranty API, which needs a key.
 
 ### Lenovo {#lenovo}
 
-Lenovo needs no key: ITFlow asks Lenovo's support site, the way its own pages do. It's switched on from the start, so the lookup button shows on every asset form once ITFlow is updated. Switch off **Look up Lenovo serial numbers on Lenovo's support site** if you'd rather ITFlow didn't ask Lenovo.
+Lenovo needs no key: ITFlow asks Lenovo's support site, the way its own pages do, so the lookup button shows on every asset form once ITFlow is updated. It only asks Lenovo when someone clicks it.
 
 > [!NOTE]
 > This isn't an API Lenovo offers, so it can stop working when Lenovo changes its site. ITFlow then says it can't read Lenovo's warranty page.

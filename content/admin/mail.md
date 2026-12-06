@@ -127,9 +127,9 @@ Files with an email are added to its ticket - the same kinds you can attach your
 
 ## From addresses
 
-The address and name each kind of email comes from - **System emails** (alerts, password resets), **Invoices**, **Quotes** and **Tickets** - such as `billing@` for invoices and `support@` for tickets. Each has to be an address the sending mailbox may send as: itself, an alias, or a shared mailbox it can send as.
+The address and name each kind of email comes from - **System emails** (alerts, password resets), **Billing** (invoices, quotes, receipts, reminders and statements) and **Tickets** - such as `billing@` for billing and `support@` for tickets. Each has to be an address the sending mailbox may send as: itself, an alias, or a shared mailbox it can send as.
 
-When the **Tickets** address isn't the mailbox ITFlow reads, ticket emails ask for replies at that mailbox, so a client's reply comes back to the ticket - see [Replies come to the mailbox ITFlow reads](/admin/tickets#emails-about-a-ticket).
+When the **Tickets** address isn't the mailbox ITFlow reads, ticket emails ask for replies at that mailbox, so a client's reply comes back to the ticket - see [Emails about a ticket](/admin/tickets#emails-about-a-ticket).
 
 An email a technician writes goes out with their name in front of the **Tickets** name, at the same address - `Tess Tech | PittPC Support <support@pittpc.example>` - so the client sees who wrote, and their reply still comes back to the ticket. That's their email replies, resolving a ticket with a note, closing one for no response, and the note saying who the ticket is with. ITFlow's automatic emails - "we have your email", closed, a booked visit - and emails to your team come from the **Tickets** name alone. With no name, a technician's email comes from their name alone.
 
@@ -175,10 +175,9 @@ A ticket's conversation shows the same for each email reply: who it was emailed 
 
 ## Notifications
 
-**Admin > Settings > Notifications** decides which emails ITFlow sends clients by itself, what it tells your technicians about their tickets, and the alerts it raises for your team:
+**Admin > Settings > Notifications** decides which emails ITFlow sends clients by itself and what it tells your technicians about their tickets. Your team is alerted in the bell 45, 7 and 1 days before a domain expires, and a technician someone else assigns a ticket or recurring ticket to is told in the bell.
 
-- **Domains about to expire** - an alert 45, 7 and 1 days before a domain expires
-- **Ticket assigned - in the bell** and **Ticket assigned - by email** - what a technician gets when someone else assigns them a ticket or recurring ticket. Switch either off if your team doesn't want it - the ticket is still theirs, under **Mine**.
+- **Ticket assigned - by email** - the email a technician gets when someone else assigns them a ticket or recurring ticket. Switch it off if your team doesn't want it - the ticket is still theirs, under **Mine**.
 - **Client replies to agents helping** - the copy of a client's reply that goes to the technicians [helping](/service-desk/working-a-ticket#helpers) on a ticket. The technician it's assigned to is always emailed.
 - **Email clients about their tickets** - the contact and CCs hear when a ticket is raised, scheduled, resolved and closed. Off, they still get the replies your agents send.
 - **Email the invoices recurring invoices make** - off, they're made as drafts to check and send
@@ -188,9 +187,8 @@ Payment reminders and statements have their own schedule, in [Invoices and billi
 
 ### Weekly summary {#weekly-summary}
 
-Switch on **Email a summary of the week** for an email, early on the day you pick, on how the last seven days went beside the seven before: tickets opened and resolved, SLAs missed, good and not-good ratings, time logged and how much was billable, new clients and - with invoicing on - what was invoiced and paid, with your busiest clients. Under **Needs a look** it lists open tickets nobody has, overdue invoices, and domains and certificates running out in the next 30 days.
+Switch on **Email a summary of the week** for an email, early each Monday, on how the last seven days went beside the seven before: tickets opened and resolved, SLAs missed, good and not-good ratings, time logged and how much was billable, new clients and - with invoicing on - what was invoiced and paid, with your busiest clients. Under **Needs a look** it lists open tickets nobody has, overdue invoices, and domains and certificates running out in the next 30 days.
 
-- **On** - the day it goes.
 - **Send it to** - addresses, separated by commas. Leave it empty and every admin gets it.
 - **Send Me One Now** sends you one for the last seven days, to see what it looks like. It's also under **Previews** in [Tests and previews](#tests-and-previews).
 
@@ -200,4 +198,4 @@ It's sent by the nightly job, so cron needs to be running.
 
 Once texting is set up, **Texts to clients** on the same page decides what ITFlow texts clients by itself - see [Text messaging](/admin/text-messaging#texts-to-clients).
 
-![Notification settings](adm-notifications.webp "Notifications: the alerts your team gets, what technicians are told about their tickets, and the weekly summary")
+![Notification settings](adm-notifications.webp "Notifications: what technicians are told about their tickets, and the weekly summary")

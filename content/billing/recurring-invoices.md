@@ -120,7 +120,7 @@ A card that pays by autopay stops working at the end of the month it expires. IT
 
 The button opens a page that needs no sign-in, like the autopay offer: the client sees the card and what it pays, enters their name and email, ticks the box to agree, and adds the new card through Stripe's form. The new card takes the old one's place on every recurring invoice it paid, and each one's **History** keeps who changed it and what they agreed to. Your team gets a notification, and whoever changed it gets a confirmation email. The link stops working once it's used.
 
-The client isn't emailed when they're left out of reminders on the **Billing** tab of their Edit window, or when **Email clients before their autopay card expires** is off in [Invoices and billing](/admin/billing#paid-online) - your team still gets the notification, so you can call them. [Saved cards](/admin/payment-providers#saved-cards) shows which cards your team was told about, and when each was last checked with Stripe.
+The client isn't emailed when they're left out of reminders on the **Billing** tab of their Edit window - your team still gets the notification, so you can call them. [Saved cards](/admin/payment-providers#saved-cards) shows which cards your team was told about, and when each was last checked with Stripe.
 
 > [!TIP]
 > When autopay doesn't go through - a declined card, an expired one - your team gets an **Autopay Failed** notification with Stripe's reason. The invoice is still owed, and its reminders carry on as usual.

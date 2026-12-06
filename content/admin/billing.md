@@ -17,32 +17,31 @@ access: Admins
 
 ## Late fees
 
-Switch on **Late fees** and set **Each late fee** as a percent of what's still owed. It's added to an overdue invoice as a line of its own every 30 days late, by the nightly job, while payment reminders are on. Say so in your invoice footer, so clients know before it comes.
+Set **Each late fee** as a percent of what's still owed - 0 for none. It's added to an overdue invoice as a line of its own every 30 days late, by the nightly job, while there are payment reminders. Say so in your invoice footer, so clients know before it comes.
 
 ## Paid online {#paid-online}
 
 When a client pays by card, through a [payment provider](/admin/payment-providers), an email goes to **Email invoices paid online to** - a shared mailbox or list works best. The payment is recorded either way.
 
-**A lead that pays an invoice becomes a client** - on unless you turn it off. However an invoice is paid in full - online, by autopay or a payment you record - a lead it's for becomes a client by itself, and the [tickets waiting on it](/billing/payments#paid-in-full) hear that it's paid.
+However an invoice is paid in full - online, by autopay or a payment you record - a lead it's for becomes a client by itself, and the [tickets waiting on it](/billing/payments#paid-in-full) hear that it's paid.
 
 **Offer autopay on recurring invoices** - on unless you turn it off. An invoice from a recurring invoice with no autopay offers the client a **Set up autopay** button, in its email and on its page, to add a card and turn autopay on without signing in. Switch it off for one recurring invoice on its page. See [Offering autopay to the client](/billing/recurring-invoices#offer-autopay).
 
-**Email clients before their autopay card expires** - on unless you turn it off. A month before a card on autopay runs out, and again in the month it does, the client's primary and billing contacts get a link to add their new card without signing in. Cards are checked with Stripe first, so one the bank already replaced isn't asked about. Your team gets a notification either way. See [When the card on autopay runs out](/billing/recurring-invoices#card-expiring).
+A month before a card on autopay runs out, and again in the month it does, the client's primary and billing contacts get a link to add their new card without signing in. Cards are checked with Stripe first, so one the bank already replaced isn't asked about. Your team gets a notification either way. See [When the card on autopay runs out](/billing/recurring-invoices#card-expiring).
 
 ## Reminders and statements {#reminders-and-statements}
 
-Switch on **Email payment reminders** and set the schedule:
+Set the days payment reminders go on:
 
 - **Before it is due** - such as 3, or 3, 7 (days before)
 - **And on the due date**
 - **After it is due** - such as 7, 14, 30 (days late)
-- **Then every** so many days until it's paid - 0 for no more after the last one
 
-The page writes the schedule out in plain words as you set it. Reminders go to each client's primary and billing contacts, with a button to view and pay. A client can be left out on the **Billing** tab of their Edit window. A client with more than one invoice late gets one reminder listing all they owe, on the days of the oldest - see [A client with several late invoices](/billing/reminders-and-statements#several-late).
+After the last of them, a reminder goes every 30 days until it's paid. Leave them all empty for no reminders. The page writes the schedule out in plain words as you set it. Reminders go to each client's primary and billing contacts, with a button to view and pay, and the invoice's PDF. A client can be left out on the **Billing** tab of their Edit window. A client with more than one invoice late gets one reminder listing all they owe, on the days of the oldest - see [A client with several late invoices](/billing/reminders-and-statements#several-late).
 
-**Email a statement each month to every client with a balance** sends statements on the **Day of the month** you pick.
+**Email a statement on the 1st of each month to every client with a balance** sends each one their statement, as a PDF too.
 
-**Attach the PDF to invoice, quote, reminder and statement emails** - the default in each Send window, and what automatic emails do.
+Invoice, quote, reminder and statement emails carry their PDF. The **Send** window has **Attach the PDF** ticked, to leave it off one.
 
 See [Reminders and statements](/billing/reminders-and-statements) for what your team and clients see.
 
@@ -58,7 +57,7 @@ How ticket time becomes hours on an invoice:
 
 - **Markup to start with** - the markup a billable expense starts with. 0 bills it at cost.
 - **Distance in** - miles or kilometers
-- **Paid back a mile** - your reimbursement rate for driving their own vehicle, and the expense category it goes under
+- **Paid back a mile** - your reimbursement rate for driving their own vehicle. The expenses go under the category Mileage, to the vendor Mileage - made the first time if you have neither
 - **Trip charge**, **Billed a mile** and **The charge covers the first** so many miles - what a billable trip bills
 
 ## Quotes
@@ -68,10 +67,7 @@ How ticket time becomes hours on an invoice:
 Under **Pricing**, set how a quote line's price comes from [its cost](/billing/quotes#cost):
 
 - **Price lines by** - **Markup** (a % added to the cost) or **Margin** (a % of the price), for a line whose cost you type in.
-- **Markup or margin %** - the % it starts with.
-- **Quick picks** - the % buttons in a line's **Edit** window, separated by commas, up to eight.
-
-Under **Pictures**, switch off **Show pictures on quotes** to leave [line pictures](/billing/quotes#pictures) off the quote, the guest link, the client portal and the PDF. They're kept, and come back if you switch it on again.
+- **Markup or margin %** - the % it starts with. A line's **Edit** window has buttons for 15, 20, 25 and 35%.
 
 ## Payment methods
 

@@ -8,12 +8,12 @@ ITFlow can chase payment for you. Your admin sets a reminder schedule once, and 
 
 ## Automatic payment reminders
 
-When your admin switches on payment reminders, ITFlow emails a reminder on the days they choose:
+When your admin sets the days for payment reminders, ITFlow emails a reminder on them:
 
 - a few days **before it is due** - "3, 7" sends two
 - **on the due date**
 - some days **after it is due** - such as 7, 14 and 30 days late
-- **then every** so many days until it's paid
+- **then every 30 days** until it's paid
 
 Reminders go to the client's primary and billing contacts, with the invoice's link so they can pay it there and then. Each invoice's **Payment** card shows the reminders sent and when the next one is due.
 
@@ -34,7 +34,7 @@ A client with just one late invoice gets that invoice's own reminder. Reminders 
 
 ### Late fees
 
-Your admin can also add a late fee: a percent of what's still owed, added to the invoice as a line of its own every 30 days late, while reminders are on. Say so in your invoice footer, so clients know before it comes.
+Your admin can also add a late fee: a percent of what's still owed, added to the invoice as a line of its own every 30 days late, while there are reminders. Say so in your invoice footer, so clients know before it comes.
 
 ## Send a reminder yourself
 
@@ -57,7 +57,7 @@ To send one, open the client's **Invoices**, use the arrow beside **New Invoice*
 
 **Statement PDF** in the same menu downloads it straight away.
 
-Your admin can also have a statement emailed to every client with a balance on a set day each month.
+Your admin can also have a statement emailed to every client with a balance on the 1st of each month.
 
 > [!NOTE]
-> The reminder schedule, late fees and monthly statements are set in **Admin > Settings > Invoices and Billing**, along with whether invoice, reminder and statement emails attach the PDF. Reminders and statements need outgoing mail set up.
+> The reminder schedule, late fees and monthly statements are set in **Admin > Settings > Invoices and Billing**. Reminders and statements need outgoing mail set up.

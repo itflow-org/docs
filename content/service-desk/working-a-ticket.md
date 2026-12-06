@@ -82,7 +82,7 @@ Sending a reply or note puts the time on it and stops the timer. The ticket come
 
 #### Undo send {#undo-send}
 
-An email or text reply waits a few seconds before it goes - "Emailing it in 10 seconds" under the reply box, with **Undo** and **Send now**. **Undo** (or <kbd>Esc</kbd>) leaves it in the reply box, just as it was, to change or send later. Nothing about it has happened yet: no email or text, no new status, no time added, no assigning. Leaving the page while it waits asks first - and what you typed is kept as a draft either way. Notes go at once. An admin sets how long it waits, or turns it off, in [Tickets settings](/admin/tickets#emails-about-a-ticket).
+An email or text reply waits 10 seconds before it goes - "Emailing it in 10 seconds" under the reply box, with **Undo** and **Send now**. **Undo** (or <kbd>Esc</kbd>) leaves it in the reply box, just as it was, to change or send later. Nothing about it has happened yet: no email or text, no new status, no time added, no assigning. Leaving the page while it waits asks first - and what you typed is kept as a draft either way. Notes go at once.
 
 What you type is kept as you write. Leave the page, close the browser or get signed out, and it's still in the reply box next time, with a note saying so - pick who it's for to carry on, or **discard it**. Sending it clears it, and one left untouched for a month goes.
 

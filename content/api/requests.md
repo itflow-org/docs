@@ -158,4 +158,4 @@ ITFlow writes each failed call to [Admin > Logs > App Logs](/admin/logs#app-logs
 
 - Every change made through the API is in [Admin > Logs > Audit Logs](/admin/logs) under the key's agent, marked "via API" with the key's name. Ticket changes are also in the ticket's history.
 - [Admin > API Keys](/admin/api-keys) shows when each key was last used and from where, and its calls by day and endpoint.
-- Calls with a wrong or expired key are logged too. When as many come from one address in 10 minutes as **Tell admins** in [Security and sign-in](/admin/security#failed-sign-ins) allows, ITFlow alerts your admins.
+- Calls with a wrong or expired key are logged too. When 10 come from one address in 10 minutes, ITFlow alerts your admins - see [Security and sign-in](/admin/security#failed-sign-ins).

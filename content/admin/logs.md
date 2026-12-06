@@ -27,11 +27,11 @@ When something isn't working - email not sending, a payment provider refusing - 
 
 ## Keeping and forwarding logs
 
-The **Settings** tab, beside **App Logs**, sets how long each is kept - so many days, or forever - and can send every entry on to a syslog server or SIEM as it's written: Graylog, Splunk, Wazuh, Microsoft Sentinel and the like.
+The **Settings** tab, beside **App Logs**, sets how long the audit log is kept - so many days, or forever - and can send entries on to a syslog server or SIEM as they're written: Graylog, Splunk, Wazuh, Microsoft Sentinel and the like. The app logs are kept 90 days.
 
 ![Log settings](adm-log-settings.webp "Logs > Settings: how long they're kept, and sending them on to a syslog server or SIEM")
 
-For forwarding, set the **Server**, **Port**, whether it goes **Over** UDP, TCP or TLS, and **As** JSON, CEF or plain text. Pick which app logs to send, and whether to send **The audit log - every entry**. **Save and Send a Test** checks it arrives. If the server can't be reached, ITFlow isn't slowed down: it tries again a minute later, and the entries in between stay in ITFlow's own logs.
+For forwarding, set the **Server**, **Port**, whether it goes **Over** UDP, TCP or TLS, and **As** JSON, CEF or plain text. Every audit log entry is sent, and the app logs' warnings and errors. Leave the server empty to send nothing. **Save and Send a Test** checks it arrives. If the server can't be reached, ITFlow isn't slowed down: it tries again a minute later, and the entries in between stay in ITFlow's own logs.
 
 > [!TIP]
 > Keep the audit log as long as your clients or your cyber insurer need you to be able to say who did what. Each entry is small; keeping it for a year or more is reasonable.

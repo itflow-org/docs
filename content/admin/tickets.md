@@ -16,10 +16,10 @@ access: Admins
 - **New tickets** - **Email new tickets to** a team mailbox or list, so someone always sees them come in. It gets a client's reply on a ticket nobody is assigned too - with none set, the admins get those in the bell. It can't be the mailbox ITFlow reads tickets from - each notice would come back as an email and raise another ticket. **Triage new tickets with AI** gives tickets from email, the portal and the API a category and priority as they arrive - see [AI](/admin/ai).
 - **Assigning** - **Assign an unassigned ticket to the first agent to reply**: on, a technician who replies to a ticket nobody has - with a public note, an email reply or a text reply - is assigned it, just as **Assign to Me** would. An internal note doesn't assign it, and a ticket that's already assigned keeps its technician. Switch it off if, say, someone answers new tickets before handing them on.
 - **Time and billing** - **Start the timer on opening a ticket** (it stops when a reply or note goes on it, and starts again the next time the ticket is opened), and whether **New tickets are billable**. How the time is billed is in [Invoices and billing](/admin/billing#billing-time).
-- **Quick tickets** - what a ticket raised with the **+** in the top bar starts with - see [Quick tickets](#quick-tickets) below.
+- **Quick tickets** - whether there's a **+** in the top bar for raising a ticket on a call - see [Quick tickets](#quick-tickets) below.
 - **Messages to clients** - the **"Ticket assigned" message**, sent when a ticket moves into a status that [counts as the first response](#first-response) by emailing the client, and the **"Resolve - no response" message**, for a client who never answered - see [Working a ticket](/service-desk/working-a-ticket#no-response). Agents can change that one for each ticket before it goes. Words in square brackets are filled in from the ticket, as in canned responses - `[Ticket]`, `[Subject]`, `[First Name]`, `[Agent]` (who it's assigned to - or, for no response, who sends it) and the rest. The email greets each person by name, so the message needn't. Empty, the built-in wording is used.
 - **Closing** - **Close resolved tickets after** so many hours. A resolved ticket waits for the client to say it isn't fixed, then closes itself overnight. 72 hours is three days.
-- **The tickets page** - whether **Tickets open as** a list or the board, and whether agents can order tickets by hand on the board and rearrange its columns.
+- **The tickets page** - whether agents can order tickets by hand on the board. The page opens as each agent last left it - the list, or the board - and anyone who can change tickets can drag the board's columns into another order.
 
 ### Email to ticket {#email-to-ticket}
 
@@ -113,8 +113,8 @@ Every email to a client about a ticket has the same subject, from the first to t
 
 - **One email, with the CCs copied in** - on to start with: an email about a ticket goes to its contact, with the CCs and the colleagues who asked for every update copied in. Everyone sees who else has it, and a reply to all reaches them all. Off, each gets an email of their own, as before.
 - **Pass a client's reply on to the CCs** - on to start with: when the client replies by email, text or in the portal, the people an agent's reply would go to get it too, with its files - not whoever it was already to or copied to. By email, only a reply to one of the ticket's emails is passed on: anyone can put a ticket number in a subject, and a forged email would go on to them from your own mailbox.
-- **Undo send** - how long an email or text reply waits under the reply box, with **Undo**, before it goes: 5, 10 (to start with), 20 or 30 seconds, or off. See [Undo send](/service-desk/working-a-ticket#undo-send).
-- **Replies come to the mailbox ITFlow reads** - on to start with. When ticket emails are sent from another address than the mailbox ITFlow reads - a no-reply address, say, or one that isn't delivered to it - they ask for replies at that mailbox (Reply-To), so a client's reply isn't lost on an address nobody reads. Under the switch it says which addresses you have. Turn it off if the From address is an alias of the mailbox and you'd rather clients only saw it. It makes no difference when they're the same address.
+
+An email or text reply waits 10 seconds under the reply box, with **Undo**, before it goes - see [Undo send](/service-desk/working-a-ticket#undo-send). And when ticket emails are sent from another address than the mailbox ITFlow reads - a no-reply address, say, or one that isn't delivered to it - they ask for replies at that mailbox (Reply-To), so a client's reply isn't lost on an address nobody reads.
 
 ### Text to ticket {#text-to-ticket}
 
@@ -122,22 +122,14 @@ Once [text messaging](/admin/text-messaging) is set up, a text from one of your 
 
 - **Turn texts into tickets** - on to start with. Off, every text waits in [Texts](/service-desk/texts) for an agent. STOP, START and HELP are still answered.
 - **From unknown numbers too** - a text from a number that isn't a contact's opens a ticket with no client. Off, those wait in Texts, where an agent opens a ticket from one. Verification codes and spam wait there either way.
-- **Text back the ticket number** - the first text of a new ticket is answered with its number, so they know it landed and that replying adds to it.
 
-With texting set to [Receive only](/admin/text-messaging#receive-only), texts come in just the same, but nothing is texted back - not the ticket number, and no answer to STOP, START or HELP.
+The first text of a new ticket is answered with its number, so they know it landed and that replying adds to it. With texting set to [Receive only](/admin/text-messaging#receive-only), texts come in just the same, but nothing is texted back - not the ticket number, and no answer to STOP, START or HELP.
 
 ### Quick tickets {#quick-tickets}
 
-The **+** in the top bar opens [Quick ticket](/service-desk/new-ticket#quick-ticket), for a call or a walk-up. Here you set what those tickets start with:
+The **+** in the top bar opens [Quick ticket](/service-desk/new-ticket#quick-ticket), for a call or a walk-up. **Show the Quick ticket button** - for everyone who can make tickets - switches it on and off.
 
-- **Show the Quick ticket button** - for everyone who can make tickets.
-- **Quick ticket goes to** - the agent making it, nobody, or one agent. The window has a switch to change it for one ticket.
-- **Quick ticket starts in** - a status, or New (Open once someone has it), as usual.
-- **Quick ticket priority**, **Quick ticket category** and **Quick ticket billing** - billing follows **New tickets are billable** unless you pick one here. The window can change the priority.
-- **Start a quick ticket's timer** - when the agent clicks **Create**, from when they opened the window (the start of the call), or not at all.
-- **Start on the client's primary contact** - off, the contact starts empty.
-- **Show the contact's open tickets** - so the same problem isn't raised twice.
-- **Email the contact that it was opened** - the "ticket created" email, as from New Ticket, when emails to clients are on.
+A quick ticket starts as one from New Ticket does: assigned to whoever makes it, New, Medium priority, no category, billable as **New tickets are billable** says, on the client's primary contact, and the contact is emailed that it was opened when emails to clients are on. The window shows the contact's open tickets, so the same problem isn't raised twice, and can change who has it and the priority. Its timer runs from when the agent clicks **Create**.
 
 ## Ticket statuses
 
@@ -215,8 +207,7 @@ Pick the SLA for **Low**, **Medium**, **High** and **Urgent** tickets - or **No 
 ### Business hours and alerts {#business-hours}
 
 - **Business days** and **Business hours** - the days you work, and when the day starts and ends, in your company's time zone. SLA clocks only run then. Pick no days for cover around the clock.
-- **Warn at** - how far through a target a ticket's agent is warned: 75% to start with. They're told again if the target is missed, in ITFlow and by email.
-- **Also email** - a shared address that gets every warning and missed target as well.
+- **Also email** - a shared address that gets every warning and missed target as well. A ticket's agent is warned when 75% of a target is gone, and told again if it's missed, in ITFlow and by email.
 
 Saving works the targets out again on tickets that aren't closed yet. The warnings are sent by [cron](/admin/maintenance#cron), and the card says so if it isn't running. These are also the hours a contract's [after-hours rate](/billing/contracts#in-force) goes by.
 

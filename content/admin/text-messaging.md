@@ -66,8 +66,7 @@ Choose what's texted in **Admin > Settings > Notifications > Texts to clients**:
 | Setting | What's texted |
 |---|---|
 | **Text them about their tickets** | When a ticket is opened for them and when it's resolved - or those and each reply an agent emails them. Not for a ticket they opened by text, which already got its number. |
-| **Text them when a visit or call is booked** | When a visit or remote work is booked on their ticket, and when it's cancelled. |
-| **Remind them of a visit or call** | An hour, two hours, four hours or a day before. |
+| **Text them when a visit or call is booked** | When a visit or remote work is booked on their ticket, when it's cancelled, and a reminder the day before. |
 | **Text invoices and payment reminders, with a link to pay** | With the email, to the people it's emailed to who agreed to texts - when you send an invoice, when a recurring invoice sends itself, and with the payment reminders. |
 
 Texts about a ticket go to the ticket's contact. Replying to one adds to the ticket, and replying to the resolved text opens the ticket again.

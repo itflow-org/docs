@@ -64,9 +64,9 @@ A big project can fill the service desk with tickets that aren't urgent and aren
 - is left off the usual views of the [tickets list](/service-desk/tickets#views) - **Open**, **Unassigned**, **Needs reply** and the rest - and has a **Projects** view of its own. It's still under **Mine**, **Mentioned me**, **Closed** and **All**, and the **Project** filter shows a project's tickets as always.
 - is left out of the dashboard's unassigned count, the count beside **Tickets** in the menu, and the [Dispatch](/service-desk/dispatch) queue. It still counts in Dispatch's **Workload**.
 - has no SLA. Take a ticket out of its project and it gets its SLA back, counted from that moment, so it isn't overdue straight away.
-- is booked on the calendar and Dispatch in the project's **Calendar color**, with the project named under it - on the calendar, a dot in the technician's own colour sits beside their name.
+- is booked on the calendar and Dispatch in purple, with the project named under it - on the calendar, a dot in the technician's own colour sits beside their name.
 
-![The Project tickets settings](adm-project-tickets.webp "Project tickets: keep them apart from the service desk, and their colour on the calendar")
+![The Project tickets settings](adm-project-tickets.webp "Project tickets: keep them apart from the service desk")
 
 Switching it off puts everything back as it was, and every open project ticket gets its SLA back, counted from then. A ticket that's already resolved or closed keeps the SLA result it had.
 

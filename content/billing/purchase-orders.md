@@ -71,7 +71,7 @@ Approval is off to start with: anyone with Modify can order straight from a draf
 ![Purchase order settings](adm-purchase-orders.webp "Purchase Orders settings: numbering, and when a purchase order needs approving")
 
 - **Prefix** and **Next number** set how they're numbered. The next number can't be one that's already used.
-- Switch on **Purchase orders need approval**, and set **Approve purchase orders over** - its total, shipping included. A purchase order over that amount, or with a line that has no cost yet, needs approving. Leave the amount empty to have every purchase order approved.
+- **Approve purchase orders over** - its total, shipping included. A purchase order over that amount, or with a line that has no cost yet, needs approving. Set it to 0 to have every purchase order approved, and leave it empty for none to need approving.
 
 A draft that needs approving shows **Send for Approval** instead of the ordering buttons. Sending it tells the approvers - the admins and the agents with Full Purchasing who can see every client on it - in their notifications and by email. One of them opens it and clicks:
 

@@ -14,7 +14,7 @@ access: Admins
 Agents and client contacts sign in on the same page.
 
 - **Sign-in page message** - shown above the sign-in form, such as "Authorised users only".
-- **Require a login key** - agents can then sign in only from the address with your **Login key** in it, such as `https://itflow.example.com/login.php?key=SUMMIT`. Without the key, the page is for client contacts only, which keeps the agents' sign-in out of sight. Pick a key that's easy for your team to remember.
+- **Login key** - set one and agents can sign in only from the address with it in, such as `https://itflow.example.com/login.php?key=SUMMIT`. Without the key, the page is for client contacts only, which keeps the agents' sign-in out of sight. Pick a key that's easy for your team to remember. Leave it empty for no key.
 
 To let people sign in with their Microsoft 365, Google Workspace or Nextcloud account, or their mail password, see [Identity providers](/admin/identity-providers).
 
@@ -28,13 +28,11 @@ To make it compulsory, require it for each user, or several at once - see [Users
 
 Agents and client contacts can sign in with a passkey - their fingerprint, face or PIN - instead of their email and password. Each adds their own, with their password: agents under [Account > Security](/getting-started/account#passkeys), and contacts under **Your Account** in the client portal. A passkey counts as two-step sign-in, so it meets the requirement wherever you require it.
 
-**Sign in with passkeys** is on. Switched off, the sign-in page doesn't offer passkeys and they don't sign anyone in, but the ones already added are kept for when you switch it back on.
-
 Passkeys are made for your ITFlow's address - the one shown here - and only work there, over HTTPS. If you move ITFlow to a new address, everyone adds theirs again. Failed passkey sign-ins count towards the same limit as passwords, below.
 
 ## Failed sign-ins
 
-Failed sign-ins are counted over 10 minutes, from one address or against one account, and an address is turned away after 15. **Tell admins** after so many failed sign-ins sends each admin a notification and an email.
+Failed sign-ins are counted over 10 minutes, from one address or against one account. After 10, each admin gets a notification and an email, and an address is turned away after 15.
 
 **Admin > Logs > Sign-ins** shows who signs in from where, and which addresses are being turned away - see [Users](/admin/users#sign-ins).
 
