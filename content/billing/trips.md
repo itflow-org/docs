@@ -1,7 +1,7 @@
 ---
 title: Trips and mileage
 description: Log the driving you do for clients - bill them for it, pay agents back for using their own car, and keep a mileage record for tax time.
-where: Finance > Trips
+where: Finance > Expenses > Trips
 ---
 
 A trip is a drive: to a client's site for a ticket, to the supplier to collect parts, to the bank. Logging trips does three jobs at once:
@@ -15,7 +15,7 @@ A trip is a drive: to a client's site for a ticket, to the supplier to collect p
 
 ## Log a trip
 
-The quickest way is from the ticket: its **⋮** menu has **Log a Trip**, and so does its **Trips** card. A client's location has **Log Trip**. Or go to **Finance > Trips** and click **New Trip**.
+The quickest way is from the ticket: its **⋮** menu has **Log a Trip**, and so does its **Trips** card. A client's location has **Log Trip**. Or go to **Finance > Expenses > Trips** and click **New Trip**.
 
 1. Check the **Date** and the **Driver**. You log your own trips; agents with Financial access can log them for anyone.
 2. Pick the **Client** and **Their site** - or **Our own - not for a client** for your own errands. Pick **For the ticket** to link it to a ticket.

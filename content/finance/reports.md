@@ -10,7 +10,7 @@ where: Tools > Reports
 
 Every report works the same way: pick a period, narrow it to one client where that makes sense, then **Print** it, or **Export** it as a PDF or its tables as CSV. Each shows only what your role can see.
 
-Some reports have tabs across the top - **Income** has **By Client**, **Ticket Overview** has **By Client** and **Open Ticket Aging**. A tab keeps the period and client you picked.
+Some reports have tabs across the top - **Profit & Loss** has **Budget**, **Income** has **By Client**, **Ticket Overview** has **By Client** and **Open Ticket Aging**. A tab keeps the period or year and the client you picked.
 
 **Export > PDF** is the report as you see it - the figures, charts and tables with their colours - on Letter or A4 paper, in light colours even if you use dark mode. Tables come out with every row, not just the first few. It's the one to send to a client or your accountant.
 
@@ -18,13 +18,11 @@ Some reports have tabs across the top - **Income** has **By Client**, **Ticket O
 
 | Report | What it shows |
 |---|---|
-| **Profit & Loss** | Income against spending by month or quarter, with the margin and last year beside it |
+| **Profit & Loss** | Income against spending by month or quarter, with the margin and last year beside it. **Budget**: plan what you'll spend each month by category, and see how the real spending compares |
 | **Income** | Money received by category and month - invoice payments and other income. **By Client**: what each client paid in the period, against the period before |
 | **Expenses** | Spending by category and month. **By Vendor**: who you pay the most - and the vendors paid 600 or more, for 1099 forms |
-| **Budget vs Actual** | Plan what you'll spend each month by category, and see how the real spending compares |
-| **Tax Collected** | Tax on sales by rate, invoiced or paid, with taxable, exempt and non-taxable sales and the tax paid on purchases |
+| **Tax Collected** | Tax on sales by rate, invoiced or paid, with taxable, exempt and non-taxable sales and the tax paid on purchases. **Tax Package**: everything your accountant asks for at year end, in one download - see [Tax package](/finance/tax-package) |
 | **Mileage** | Distance driven by agent and client, and what it comes to at your mileage rate |
-| **Tax Package** | Everything your accountant asks for at year end, in one download - see [Tax package](/finance/tax-package) |
 
 ![The Profit & Loss report](fin-report-pl.webp "Profit & Loss: income, expenses and profit by month, with last year beside it")
 
@@ -76,7 +74,6 @@ Along the top, the totals: labour, parts, profit and margin, how many clients ar
 | **Asset Lifecycle** | How old the hardware is, its warranty and operating system support, and what's due for replacement |
 | **Documentation Coverage** | What's documented for each client, and what's missing |
 | **Template Usage** | How each kind of template is used, with a tab for each: **Tickets** (ticket templates), **Canned Responses**, **Documents**, **Licenses** and **Vendors** - how often, by whom, which clients that should have one don't, and the ones not used |
-| **Credential Rotation** | Passwords that haven't changed in a while, oldest first |
 
 ## Activity
 

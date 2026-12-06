@@ -1,7 +1,7 @@
 ---
 title: Racks
 description: Draw a client's racks to scale, front and rear, with every server, switch, patch panel and UPS in its place, and how much space and power is left.
-where: Clients > a client > Racks
+where: Clients > a client > Assets > Racks
 ---
 
 A rack's page draws it to scale, front and rear, with everything mounted in it. Use it to plan where new kit goes, and so the next person on site knows what's in the cupboard before they open it.
@@ -10,7 +10,7 @@ A rack's page draws it to scale, front and rear, with everything mounted in it. 
 
 ## Add a rack
 
-1. Open the client, go to **Racks** and click **New Rack**.
+1. Open the client, go to **Assets**, open the **Racks** tab and click **New Rack**.
 2. Give it a **Name** and **Type** (2-post or 4-post open frame, 4-post enclosed cabinet, wall-mount open or enclosed), its **Height** in U, and whether U1 is at the bottom or the top (**Unit numbering**).
 3. Add its **Model**, **Depth**, **Location** and **Where in the building** - the server room, the comms cupboard.
 4. Set its **Power budget** in watts, if you want ITFlow to track how much power is used.

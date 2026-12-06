@@ -5,7 +5,7 @@ where: Calls
 access: Agents with access to Support
 ---
 
-**Calls** lists the calls your phone system sends ITFlow. It's under **Support** once an admin has set up a [phone system](/admin/phone-systems), and each client has its own **Calls** once it has had a call. The number beside **Calls** in the menu is the calls missed today that aren't on a ticket.
+**Calls** lists the calls your phone system sends ITFlow. It's under **Support** once an admin has set up a [phone system](/admin/phone-systems), and each client has its own **Calls** once it has had a call. The number beside **Calls** in the menu is the calls missed today that aren't on a ticket, plus the texts waiting. With texting set up too, **Texts** is a tab beside it.
 
 ![The Calls list with inbound, outbound, missed and voicemail calls](doc-calls.webp "Calls: who each one was with, who took it, when and how long")
 

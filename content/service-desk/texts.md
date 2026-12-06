@@ -1,13 +1,13 @@
 ---
 title: Texts and verification codes
 description: The texts to your support number that aren't on a ticket - unknown numbers to open a ticket from, verification and MFA codes, and spam.
-where: Texts
+where: Calls > Texts
 access: Agents with access to Support; Codes for agents who can view credentials
 ---
 
-**Texts** holds what comes to your texting number that isn't on a ticket. A text from one of your contacts, or about a ticket that's being texted on, goes on its ticket and never waits here. It's under **Support** once an admin has set up [text messaging](/admin/text-messaging).
+**Texts** holds what comes to your texting number that isn't on a ticket. A text from one of your contacts, or about a ticket that's being texted on, goes on its ticket and never waits here. It's a tab of **Calls**, under **Support**, once an admin has set up [text messaging](/admin/text-messaging) - or the menu entry itself, without a phone system.
 
-The number beside **Texts** in the menu is the texts in **Unmatched**, plus the codes that came in the last 15 minutes if you can see them.
+The number on the **Texts** tab is the texts in **Unmatched**, plus the codes that came in the last 15 minutes if you can see them. The menu entry counts them too, with the calls missed today.
 
 ## Many texts at once {#bulk}
 

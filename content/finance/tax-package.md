@@ -1,7 +1,7 @@
 ---
 title: Tax package
 description: Everything your accountant asks for at year end - the year's summary, every payment, expense, invoice and trip as spreadsheets, and the receipts - in one download.
-where: Tools > Reports > Tax Package
+where: Tools > Reports > Tax Collected > Tax Package
 ---
 
 At year end your accountant, bookkeeper or tax preparer asks for the same things every time: what came in and went out, the sales tax, the bank balances, what clients still owed, who you paid for a 1099, the mileage, and the receipts. **Tax Package** gathers all of it for one tax year, and **Download package** hands it over as a single ZIP file.
@@ -10,7 +10,7 @@ At year end your accountant, bookkeeper or tax preparer asks for the same things
 
 ## Pick the year
 
-Open **Tools > Reports** and pick **Tax Package**, under **Finance**.
+Open **Tools > Reports**, pick **Tax Collected**, under **Finance**, and open its **Tax Package** tab.
 
 - **The year** opens on the last tax year that has ended - the one to file. The year you're in is there too, marked **(so far)**, for planning.
 - **Year starts in** is the month your tax year begins. It's January to start with - or April in the UK, New Zealand and India, July in Australia and March in South Africa. Pick another month if your business's year starts then.

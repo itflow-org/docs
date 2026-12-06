@@ -1,7 +1,7 @@
 ---
 title: Shared links
 description: Send a login, a document, a file, a secure note or a client's IT documentation to someone as a link that expires - or ask a client to send you a login safely - instead of putting it in an email.
-where: Clients > a client > Shared Links
+where: Clients > a client > Overview > Shared links
 ---
 
 Never send a password by email: it sits in mailboxes forever. A shared link sends it as a link that only works for a while, only opens a few times, and can ask for a passphrase or a code first. You can see when it's opened, and turn it off at any time.
@@ -57,7 +57,7 @@ They get a form for the website, username, password and 2FA secret. When they se
 
 ## Keep track of your links
 
-Each client has **Shared Links** in its menu, and **Across Clients > Shared Links**, in the top bar, shows every client's.
+A client's open links, and logins sent back, are on its [overview](/clients/overview), under **Shared links** - **All shared links** there opens every link the client has had. **Across Clients > Shared Links**, in the top bar, shows every client's.
 
 ![The Shared Links list](doc-shares.webp "Shared Links: what went out, to whom, until when, and how often it was opened")
 

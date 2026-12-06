@@ -51,7 +51,7 @@ Click a credential to open its quick look, with the username, the password (hidd
 
 When you change a password on the system itself, record it in ITFlow with **Change Password** (in the row's menu or the quick look) - it's quicker than editing the whole credential. It saves the new password, dates the change so the credential's age starts again, and notes it in the credential's history. A new password typed in **Edit** is dated the same way. Either way, the password it replaces is kept - see [Earlier passwords](#earlier).
 
-Passwords not changed in 90 days show on the client's overview and on the **Not changed in 90 days** tab. **Rotation Report**, in the New Credential menu, shows every client's passwords by age.
+Passwords not changed in 90 days show on the client's overview and on the **Not changed in 90 days** tab - for every client at once from **Across Clients > Credentials**. Sort by **Changed** to see the oldest first.
 
 ### Earlier passwords {#earlier}
 

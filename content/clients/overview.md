@@ -23,7 +23,7 @@ While the client is being [onboarded](/clients/onboarding#carry-on), **Finish on
 A row of tiles counting what needs doing for this client. Each one opens a list of exactly those. Only the ones that apply show up, such as:
 
 - tickets **past their SLA**, **unassigned tickets** and **overdue projects**
-- work **resolved, not invoiced** and **expenses to bill**
+- what's **to bill** - tickets resolved and not invoiced, and expenses and trips to bill on
 - **service reviews due**, **passwords due for a change**, **licenses over seats** and **certificate problems**
 - devices **overdue** in your [RMM](/admin/rmm#client-overview) - not checking in
 - documents, licenses or vendors the client should have and doesn't
