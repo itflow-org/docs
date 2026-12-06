@@ -13,7 +13,8 @@ Most releases need nothing but the update itself. The ones below need something 
 
 | Release | What to do |
 |---|---|
-| [26.12.6](#v26-12-6) | Before you update, check **Admin > Settings > Modules**: a module switched off now leaves ITFlow completely, its nightly work included. With **Invoicing and accounting** off, no recurring invoices are made, no autopay is charged and no payment reminders go out; with **Ticketing** off, no recurring tickets are raised. Switch on any you still use. See [Modules](/admin/settings#modules). Some settings are gone or have moved - if you had changed one, see [Fewer settings](#v26-12-6-settings) for what it does now and where it is. The login key is gone: agents sign in at `/login.php`. API keys go only in the `X-API-Key` header - move any script still sending one in the address first. |
+| [26.12.7](#v26-12-7) | Some settings are gone or have moved - if you had changed one, see [Fewer settings](#v26-12-7-settings) for what it does now and where it is. The login key is gone: agents sign in at `/login.php`. API keys go only in the `X-API-Key` header - move any script still sending one in the address first. |
+| [26.12.6](#v26-12-6) | Before you update, check **Admin > Settings > Modules**: a module switched off now leaves ITFlow completely, its nightly work included. With **Invoicing and accounting** off, no recurring invoices are made, no autopay is charged and no payment reminders go out; with **Ticketing** off, no recurring tickets are raised. Switch on any you still use. See [Modules](/admin/settings#modules). |
 | [26.12.3](#v26-12-3) | On nginx, add `location ^~ /uploads/mail_unprocessed/ { deny all; }` beside the other private folders - it holds copies of email kept for Unprocessed Email. Apache reads ITFlow's own `.htaccess` and needs nothing. See [Install by hand](/install/manual). |
 | [26.12](#v26-12) | Send API keys in the `X-API-Key` header instead of in the address. A key in the address still works, but ends up in your web server's logs - once a script sends it in the header, give it a new key. |
 | [26.09](#v26-09) | Coming from 26.08 or earlier: update the files as usual, then run the database update [from the command line](/install/updating#command-line) one last time. From then on, **Admin > Update** does both. |
@@ -27,17 +28,9 @@ Most releases need nothing but the update itself. The ones below need something 
 | [25.02](#v25-02) | The cron scripts moved to the `scripts` folder - point your cron lines at them. |
 | [25.01](#v25-01) | The client portal moved from `/portal` to `/client`, and guest links to `/guest`, so links in older emails stop working. Sign-in with Microsoft Entra ID needs its redirect address changed to `/client`. |
 
-## 26.12.6 {#v26-12-6}
+## 26.12.7 {#v26-12-7}
 
-- **Switching a module off takes it out completely.** A module switched off in **Admin > Settings > Modules** leaves every page, window and menu, the client portal, the nightly run and the API, and a bookmark or an old link to it says it's off. See [Modules](/admin/settings#modules).
-- **Warranty lookup.** Look up an asset's warranty by its serial number with Dell, HP or Lenovo - one asset from its form, or many at once from the assets list. Only empty dates are filled in. See [Warranty lookup](/admin/warranty-lookup).
-- **Markdown files become documents.** Upload a `.md` file with its pictures, or a zip from Notion, Obsidian or Confluence, and each page becomes a document you can edit. See [Markdown files](/documentation/files-and-documents#import-markdown).
-- **Linked assets.** Link an asset to the parts that go with it - a label printer and its cutter, a server and its disk shelf - each shown on the other, with swaps in both histories. See [Linked assets](/documentation/assets#linked).
-- **One Assets field on tickets.** Pick one asset or several in New Ticket, Edit and recurring tickets, in place of **Asset** and **Other assets**. See [Raise a ticket](/service-desk/new-ticket#raise-a-ticket).
-- **A Vendors permission** keeps a role's agents out of your own suppliers' accounts and numbers. See [Who sees them](/clients/vendors#who-sees-them).
-- **Copy a Knowledge Base article's link** - public, portal or for agents - from its **⋮** menu. See [Copy a link](/service-desk/knowledge-base#copy-link).
-- **Microsoft 365 mail with only Microsoft Graph's permissions**, and where your users can't approve apps. See [Microsoft Graph](/admin/mail#microsoft-graph).
-- **Fewer settings, on fewer pages.** 43 settings nearly everyone left alone are gone, each now working the way most had it, and four switches are gone into the setting they switched on - a late fee of 0% is none, say. Eight settings pages are in others, Admin > Settings has 6 entries in place of 16 - **Tickets** holds its statuses, SLAs and email rules as tabs, and **Billing** invoices, quotes, purchase orders, taxes and payment methods - and the admin menu is shorter: **Users**, **Lists**, **Integrations** and **Update** each hold pages that were entries of their own, as tabs, and **Email Rules** and **Announcements** stand in for four more. Find a setting finds the settings on admin pages too. See [Fewer settings](#v26-12-6-settings) below.
+- **Fewer settings, on fewer pages.** 43 settings nearly everyone left alone are gone, each now working the way most had it, and four switches are gone into the setting they switched on - a late fee of 0% is none, say. Eight settings pages are in others, Admin > Settings has 6 entries in place of 16 - **Tickets** holds its statuses, SLAs and email rules as tabs, and **Billing** invoices, quotes, purchase orders, taxes and payment methods - and the admin menu is shorter: **Users**, **Lists**, **Integrations** and **Update** each hold pages that were entries of their own, as tabs, and **Email Rules** and **Announcements** stand in for four more. Find a setting finds the settings on admin pages too. See [Fewer settings](#v26-12-7-settings) below.
 - **Your own start page, ticket timer, ticket emails and board order.** Each agent picks the page ITFlow opens on, whether a ticket's timer runs from opening it, whether they're emailed tickets assigned to them and clients' replies on tickets they help on, and whether the board is sorted by priority or by hand - and each admin whether they get the weekly summary. See [Preferences](/getting-started/account#preferences) and [Sort the board](/service-desk/tickets#sort-the-board).
 - **Integrations** - one page for everything ITFlow connects to, each saying whether it's set up and with what. See [Integrations](/admin/integrations).
 - **Round time** is one list - to the nearest 15 minutes, up to the next 6 minutes and so on - in place of **Round to** and **Rounding**. See [Time and expenses](/admin/billing#billing-time).
@@ -46,9 +39,9 @@ Most releases need nothing but the update itself. The ones below need something 
 - **Find a setting finds them all** - business hours, tax rules, cron alerts, the backup schedule, the default labor cost and the rest kept on their own admin pages - and so does the search in the top bar. See [Settings](/admin/settings).
 - **Delete archived records for good** - contacts, logins, locations, domains, networks and the rest - with **Full** access to them, as for assets and tickets. See [Deleting for good](/getting-started/lists#delete).
 - **Announcements to agents, the portal or both**, from one list in **Admin > Announcements**. See [Announcements](/admin/client-portal#announcements).
-- **Fixes:** CSV imports keep accented letters, UniFi gateways come in as **Firewall/Router** (see [Which UniFi devices](/admin/network-platforms#which-unifi)) and UniFi devices with their model as Ubiquiti sells it, such as UCG-Fiber (see [What comes in](/admin/network-platforms#what-comes-in)), a card is saved once per client however often it's entered (see [Saved cards](/admin/payment-providers#saved-cards)), email and phone links work in Knowledge Base articles and documents, the Ticket Email Parser connects again when the mail server closes the connection (see [Server closed the connection](/install/troubleshooting#email-parser-eof)), and CrowdSec and other web application firewalls no longer block a post for what's typed in it - a subject that starts with "schedule", or SQL in a subject or a task (see [Blocked by a web application firewall](/install/troubleshooting#waf)).
+- **Fixes:** UniFi devices come in with their model as Ubiquiti sells it, such as UCG-Fiber (see [What comes in](/admin/network-platforms#what-comes-in)), the Ticket Email Parser connects again when the mail server closes the connection (see [Server closed the connection](/install/troubleshooting#email-parser-eof)), CrowdSec and other web application firewalls no longer block a post for what's typed in it - a subject that starts with "schedule", or SQL in a subject or a task (see [Blocked by a web application firewall](/install/troubleshooting#waf)) - and the tickets board's columns can only be moved by someone who can change tickets.
 
-### Fewer settings {#v26-12-6-settings}
+### Fewer settings {#v26-12-7-settings}
 
 If you had changed one of these, here is what it does now:
 
@@ -103,6 +96,18 @@ And five more are gone:
 - **Show your tax ID** - a tax ID in Company details is on invoices whenever there's one. Where this was off, the update takes the tax ID off, so nothing new appears, and notes it in the [app logs](/admin/logs#app-logs).
 - **Take API keys in the address** - a key goes in the `X-API-Key` header, and one in the address is turned away. [API Keys](/admin/api-keys#address) flags the keys sent that way.
 - **Keep backups for (days)** - backups are kept by **Keep at most** alone, the newest of each type.
+
+## 26.12.6 {#v26-12-6}
+
+- **Switching a module off takes it out completely.** A module switched off in **Admin > Settings > Modules** leaves every page, window and menu, the client portal, the nightly run and the API, and a bookmark or an old link to it says it's off. See [Modules](/admin/settings#modules).
+- **Warranty lookup.** Look up an asset's warranty by its serial number with Dell, HP or Lenovo - one asset from its form, or many at once from the assets list. Only empty dates are filled in. See [Warranty lookup](/admin/warranty-lookup).
+- **Markdown files become documents.** Upload a `.md` file with its pictures, or a zip from Notion, Obsidian or Confluence, and each page becomes a document you can edit. See [Markdown files](/documentation/files-and-documents#import-markdown).
+- **Linked assets.** Link an asset to the parts that go with it - a label printer and its cutter, a server and its disk shelf - each shown on the other, with swaps in both histories. See [Linked assets](/documentation/assets#linked).
+- **One Assets field on tickets.** Pick one asset or several in New Ticket, Edit and recurring tickets, in place of **Asset** and **Other assets**. See [Raise a ticket](/service-desk/new-ticket#raise-a-ticket).
+- **A Vendors permission** keeps a role's agents out of your own suppliers' accounts and numbers. See [Who sees them](/clients/vendors#who-sees-them).
+- **Copy a Knowledge Base article's link** - public, portal or for agents - from its **⋮** menu. See [Copy a link](/service-desk/knowledge-base#copy-link).
+- **Microsoft 365 mail with only Microsoft Graph's permissions**, and where your users can't approve apps. See [Microsoft Graph](/admin/mail#microsoft-graph).
+- **Fixes:** CSV imports keep accented letters, UniFi gateways come in as **Firewall/Router** (see [Which UniFi devices](/admin/network-platforms#which-unifi)), a card is saved once per client however often it's entered (see [Saved cards](/admin/payment-providers#saved-cards)), email and phone links work in Knowledge Base articles and documents, and CrowdSec no longer blocks new tickets and recurring tickets (see [Blocked by a web application firewall](/install/troubleshooting#waf)).
 
 ## 26.12.5 {#v26-12-5}
 
