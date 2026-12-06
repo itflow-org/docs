@@ -17,7 +17,7 @@ Much of ITFlow happens in the background: sending email, reading the support mai
 
 That one line is all cron needs. An install from before 26.08 may still have a line for each job, in `/etc/cron.d/itflow` - **Admin > Cron** lists any it finds, with the file and line, under **Old cron lines run some jobs a second time**. Take them out. While `cron.php` is running they step aside, and a job one of them started says so under its name - see [troubleshooting](/install/troubleshooting#cron-old-lines). Started as root, cron runs as the user that owns ITFlow's files.
 
-![Cron and its jobs](adm-cron.webp "Cron: whether it's running, how each job's last run went, and the cron line for your server")
+![Cron and its jobs](adm-cron.webp "Cron: whether it's running, how each job's last run went, the alerts, and the cron line for your server")
 
 The top of the page says when cron last ran, how many jobs are on and how many of them have nothing to do yet, and which runs next. When something needs you, it says that instead:
 
@@ -104,7 +104,7 @@ The address has a key in it, so keep it private: anyone with it can see which jo
 
 **Admin > Backup** says whether ITFlow is backed up, makes a backup when you want one, keeps the nightly schedule, and holds the encryption key backups need.
 
-![Backup](adm-backup.webp "Backup: when the last one was made, the backups kept, the schedule, and the encryption key")
+![Backup](adm-backup.webp "Backup: when the last one was made, the backups kept, the schedule, the encryption key, development mode and restoring")
 
 The top of the page says when the last backup was made, what kind it was, and when the next scheduled one is due. When something needs you, it says that instead: a backup is being made, the last one didn't finish and why, there hasn't been one for a week, none has been made yet, or one is waiting because cron isn't running.
 
@@ -254,5 +254,5 @@ The page still opens when the database is behind the code - which is when you mo
 ## Other maintenance pages
 
 - **Admin > Mail Queue** - every email sent or waiting. See [Mail](/admin/mail#the-mail-queue).
-- **Admin > Integrations > Text Messaging > Messages** - every text sent and received, once texting is set up. See [Text messaging](/admin/text-messaging#log).
+- **Admin > Integrations > Text Messaging**, its **Text Messages** button - every text sent and received, once texting is set up. See [Text messaging](/admin/text-messaging#log).
 - **Admin > Logs** - **Audit Logs**, **Sign-ins**, **App Logs** and their **Settings**, as tabs. See [Logs](/admin/logs).

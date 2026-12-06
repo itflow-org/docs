@@ -39,7 +39,7 @@ ITFlow uses Graph for whichever it has permission for, and SMTP or IMAP for the 
 
 ![Connecting the mailbox, with email going through Microsoft Graph](adm-mail-graph.webp "Connecting the mailbox: email sent and the mailbox read through Microsoft Graph")
 
-Through Graph, **Test IMAP** checks the mailbox through Graph instead. A copy of each email ITFlow sends goes to the mailbox's **Sent Items**, and an email that's too big to send in one go - with big attachments - is sent in parts.
+Through Graph, **Test the Mailbox** checks it through Graph instead. A copy of each email ITFlow sends goes to the mailbox's **Sent Items**, and an email that's too big to send in one go - with big attachments - is sent in parts.
 
 Saved passwords and secrets are never shown again. Leave a field empty to keep what's saved.
 

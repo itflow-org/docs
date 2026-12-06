@@ -101,7 +101,7 @@ Each is noted on the ticket they're texting on.
 
 ## Every text sent and received {#log}
 
-**Admin > Integrations > Text Messaging > Messages** lists every text, newest first. Use the tabs for **Waiting**, **Failed**, **Sent** and **Received**, and search by number, words, contact, client or ticket.
+**Text Messages**, a button on **Admin > Integrations > Text Messaging**, lists every text, newest first. Use the tabs for **Waiting**, **Failed**, **Sent** and **Received**, and search by number, words, contact, client or ticket.
 
 Each text shows where it stands:
 

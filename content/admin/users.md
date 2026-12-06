@@ -7,7 +7,7 @@ access: Admins
 
 Users are your team: everyone who signs in to ITFlow to work. Your clients' contacts sign in to the client portal instead - see [Giving contacts access](/portal/access) - and the last tab here, **Client portal**, lists them all: see [Client portal logins](#client-portal).
 
-![The users list](adm-users.webp "Users: each agent's role, how they sign in, the clients they see and when they last signed in")
+![The users list](adm-users.webp "Users: each agent's role, how they sign in, the clients they see, what an hour of their time costs, and when they last signed in")
 
 Each row shows the agent, their **Role**, whether they can sign in and how (with or without two-step sign-in), the **Clients** they can see, and when they **Last signed in** and from where. The tabs show **Users**, **Admins**, **No MFA** (not using two-step sign-in), **Disabled**, **Invited** (people asked to join who aren't in yet) and **Archived**. **Client portal**, at the end, isn't your team - it's your clients' contacts.
 
@@ -23,9 +23,9 @@ You invite people rather than set a password for them: they're emailed a link, a
 4. On **Client access**, limit them to some clients if you need to (see below).
 5. Click **Send invite**.
 
-![The New User window](adm-user-new.webp "New User: their details and role, how they get in, and which clients they see")
+![The New User window](adm-user-new.webp "New User: their picture, details and role, how they get in, and which clients they see")
 
-![New User's Sign in tab](adm-user-invite.webp "Sign in: invite them - they choose their own password - or set one now")
+![New User's Sign in tab](adm-user-invite.webp "Sign in: invite them - they choose their own password - or set one now, and whether multi-factor authentication is required")
 
 They get an email from you with **Accept the invite**. Until they use it, they're on the **Invited** tab, not your list of users. The link works for 7 days.
 

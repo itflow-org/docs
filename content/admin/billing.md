@@ -97,7 +97,7 @@ Under **Pricing**, set how a quote line's price comes from [its cost](/billing/q
 
 **Admin > Settings > Billing > Payment Methods** lists the ways money comes in and goes out - Cash, Check, Bank Transfer, Credit Card, and your own, such as ACH or the company card. Each shows what it's for, what it has been used on - "138 payments · 38 income", each a link to them in Transactions - and when it was last used.
 
-![Payment methods](adm-payment-methods.webp "Payment methods: what each is offered for, what it was used on, and when")
+![Payment methods](adm-payment-methods.webp "Payment methods: what each is offered for, the defaults, what it was used on, and when")
 
 Click **New Method**, or **Edit** on a method's menu, for its **Name**, a description and what it's offered for:
 
@@ -108,7 +108,7 @@ Click **New Method**, or **Edit** on a method's menu, for its **Name**, a descri
 Each picker only offers the methods that fit, so the company card isn't offered on a client's payment. Transfers between accounts offer every method.
 
 - **Renaming** a method renames it on every payment, income, expense, transfer and autopay that used it, and in the defaults.
-- **Defaults** - the default for payments and the default for expenses are marked on the list: a new payment, or expense, starts with it. **Make the default for payments** (or expenses) on a method's menu sets one, and **No longer the default for payments** (or expenses) clears it.
+- **Defaults** - the default for payments and the default for expenses are marked on the list: a new payment, or expense, starts with it. **Make the default for payments** (or expenses) on a method's menu sets one, and **No longer the default for payments** (or expenses) clears it. While there's no default for one, a line above the list says so.
 - **Archive** a method you no longer take. It's no longer offered or a default, and the records that used it keep it. **Undo** on the message puts it back as it was, default and all, and **Restore** brings it back later.
 - **Delete** a method nothing used. One that was used is merged into another instead: its records change to the method you pick, which also takes its place as a default. Good for two names for one thing, such as "Card" and "Credit Card".
 
