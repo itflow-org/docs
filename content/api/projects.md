@@ -31,7 +31,7 @@ A project with no client (`project_client_id` `0`) is internal work. A key whose
 
 Open, completed and archived projects are all listed - `project_completed_at` and `project_archived_at` tell them apart. Each has its `project_reference`, the number people see.
 
-With `project_id`, the project also has `tickets` - its tickets of the clients the key's agent can see, with their status - and `stats`, its progress as on its page:
+With `project_id`, the project also has `tickets` - its tickets of the clients the key's agent can see, with their status and `ticket_project_phase_id`, the phase each is in (`0` for none) - `phases`, its [phases](/service-desk/projects#phases) in order, each with its `project_phase_id`, `project_phase_number`, `project_phase_name`, `project_phase_start`, `project_phase_due`, `project_phase_budget_hours`, `project_phase_completed_at` and its own `stats` (tickets, open, done, overdue and seconds, as below), and `stats`, its progress as on its page:
 
 | Field | Notes |
 |---|---|
@@ -103,7 +103,7 @@ A name left out, a date that isn't one, or a manager, contact, client or templat
 
 ### Tickets on a project {#projects-tickets}
 
-A ticket goes on a project with `ticket_project_id` on [tickets/create.php](/api/tickets#tickets-create) or [tickets/update.php](/api/tickets#tickets-update), and comes off with `0`. The project has to be the ticket's client's, or an internal one - an internal project takes any client's tickets.
+A ticket goes on a project with `ticket_project_id` on [tickets/create.php](/api/tickets#tickets-create) or [tickets/update.php](/api/tickets#tickets-update), and comes off with `0`. The project has to be the ticket's client's, or an internal one - an internal project takes any client's tickets. `ticket_project_phase_id` puts it in one of the project's phases.
 
 **Apply a Template** (`apply_template.php`) raises a project template's tickets on an open project, as **Add Tickets** does on its page. It takes `project_id`, `client_id`, `project_template_id` and `assign_to_manager` - `1` gives them to the project's manager. The answer has `tickets_raised`.
 

@@ -84,6 +84,7 @@ curl -G https://itflow.example.com/api/v1/tickets/read.php \
 | `ticket_status` | An open status to start in, by number - `3` On Hold, say. Not Resolved or Closed. Otherwise it starts New, or Open when assigned. |
 | `ticket_invoice_id` | One of the client's invoices it waits on. When that's paid in full, the ticket gets a note, goes from On Hold back to Open, and its agent is told. |
 | `ticket_project_id` | The [project](/api/projects) it's part of - one of the client's, or an internal one |
+| `ticket_project_phase_id` | The project's [phase](/service-desk/projects#phases) it's in - one of that project's, or `0` for none. Moved to another project, a ticket leaves its phase. |
 | `ticket_notify` | `1` to tell people about it as when it's raised in ITFlow, or `agents` to tell only your team. See below. |
 
 A contact, asset or vendor that isn't the client's is left off. A project that isn't the client's or an internal one is refused with `400`. The ticket gets its number and SLA as any other ticket does, and its source is **API**.
@@ -130,7 +131,7 @@ The template's id is the number in its address in Admin > Templates > Tickets. F
 
 ### Update {#tickets-update}
 
-Send `ticket_id`, `client_id` (the ticket's own client), and any of these fields under [Create](#tickets-create): `ticket_subject`, `ticket_details`, `ticket_priority`, `ticket_contact_id`, `ticket_asset_id`, `ticket_vendor_id`, `ticket_vendor_ticket_number`, `ticket_assigned_to`, `ticket_billable` and `ticket_project_id`. Its CCs are added and taken off with [CCs](#ccs). Only what you send changes, and a closed ticket can't be changed. A new `ticket_priority` picks the ticket's SLA again, as on the ticket page. `ticket_project_id` `0` takes it off its project. To change a ticket's status, add a [reply](#replies-create) with `ticket_status`, or resolve or close it.
+Send `ticket_id`, `client_id` (the ticket's own client), and any of these fields under [Create](#tickets-create): `ticket_subject`, `ticket_details`, `ticket_priority`, `ticket_contact_id`, `ticket_asset_id`, `ticket_vendor_id`, `ticket_vendor_ticket_number`, `ticket_assigned_to`, `ticket_billable`, `ticket_project_id` and `ticket_project_phase_id`. Its CCs are added and taken off with [CCs](#ccs). Only what you send changes, and a closed ticket can't be changed. A new `ticket_priority` picks the ticket's SLA again, as on the ticket page. `ticket_project_id` `0` takes it off its project. To change a ticket's status, add a [reply](#replies-create) with `ticket_status`, or resolve or close it.
 
 ```json
 { "client_id": 1, "ticket_id": 1880, "ticket_assigned_to": 2, "ticket_priority": "Urgent" }

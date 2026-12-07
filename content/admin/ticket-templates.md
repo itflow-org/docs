@@ -49,5 +49,9 @@ A project template is a plan a new project can start from - onboarding a client,
 
 Open **Admin > Templates > Projects**, click **New Project Template**, then add the ticket templates in order. When an agent starts a project from it, the project gets those tickets, ready to work. See [Projects](/service-desk/projects).
 
+A project template can have [phases](/service-desk/projects#phases) - **+ Phase** gives one a **Name**, its **Length** in days and a **Budget** in hours. Its ticket templates are listed under their phase: drag one to another phase to move it, and **Add Ticket Templates** in a phase's **⋮** adds them straight into it. A project started from the template gets its phases, end to end from the project's start - a 5-day phase starting on the 4th is due on the 8th, and the next starts on the 9th - with their budgets, and each ticket in its phase. Added to a project that has phases already, they go after them. A phase with no length has no dates.
+
+![A project template with three phases](adm-project-template-phases.webp "A project template's tickets, under its phases - each with its length in days and its budget")
+
 > [!TIP]
 > **How They Are Used**, in the menu beside **New Ticket Template**, is a report of which templates are used, by whom - agents, the portal, schedules or projects - how long their tickets take, and the ones nobody uses.

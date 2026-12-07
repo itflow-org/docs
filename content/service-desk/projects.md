@@ -32,32 +32,53 @@ Each row shows the project's progress on its tickets and tasks, the time logged 
 
 ### Project templates
 
-A project template is a set of ticket templates in order - say, "Client Onboarding": a site survey, documentation, monitoring, backups and a handover. Picking one raises all its tickets, set up as their templates say. Tick **Assign the template's tickets to the manager** to give them all to the project manager. Your admin makes project templates in [Ticket and project templates](/admin/ticket-templates).
+A project template is a set of ticket templates in order - say, "Client Onboarding": a site survey, documentation, monitoring, backups and a handover. Picking one raises all its tickets, set up as their templates say. A template with [phases](#phases) brings them too, each ticket in its own, their dates laid out from the project's **Start**. Tick **Assign the template's tickets to the manager** to give them all to the project manager. Your admin makes project templates in [Ticket and project templates](/admin/ticket-templates).
 
 ## The project's page
 
 ![A project's page with its stat cards, tickets tab, scope and details](sd-project.webp "A project's page: warnings, progress, its tickets, scope and team")
 
-Along the top, a warning shows when something needs a look - past its due date, over budget, stalled. Then four cards: **Tickets done**, **Tasks done**, **Time logged** against the budget (with what's billable and not yet invoiced), and **Due**.
+Along the top, under its name, is the [phase](#phases) it's at, when it has phases. A warning shows when something needs a look - past its due date, over budget, stalled. Then four cards: **Tickets done**, **Tasks done**, **Time logged** against the budget (with what's billable and not yet invoiced), and **Due**.
 
 - **New Ticket** raises a ticket in the project.
 - **Add Tickets** adds **Tickets already raised** - ticked in a list of the client's open tickets and those closed in the last 90 days (any client's for an internal project), with the project's own ticked already (untick one to take it off) - or more tickets **From a Project Template**.
 - **Edit**, **Mark Complete**, and **⋮** for its tickets on the ticket list, **Archive** and **Delete**.
 
-The tabs list its **Tickets** (open first, with each one's client on an internal project), its **Tasks** across every ticket, its **Timeline**, its **Activity** - the replies on its tickets - and **History**. Down the side are the **Scope**, the **Details** (client, contact, manager, dates and budget) and the **Team**, with the hours each person has logged.
+Then its **Phases**, when it has them - see below. The tabs list its **Tickets** (open first, under each phase, with each one's client on an internal project), its **Tasks** across every ticket, its **Timeline**, its **Activity** - the replies on its tickets - and **History**. Down the side are the **Scope**, the **Details** (client, contact, manager, dates and budget) and the **Team**, with the hours each person has logged.
+
+### Phases {#phases}
+
+A big project runs in stages - survey and design, build, cutover, handover. Each phase has its own dates and budget of hours, its tickets, and is marked complete and billed on its own. The work can happen in any order; a phase just groups it.
+
+![A project's Phases card](sd-project-phases.webp "Phases: each with its dates, its tickets done, its time against its budget, and what's left to bill")
+
+Click **+ Phase** on the **Phases** card and give it a **Name**, and its **Start**, **Due** and **Budget** in hours if it has them. It goes after the others, starting the day after the last one is due. Each phase shows:
+
+- its number - a tick once it's complete - and where it stands: **Not started**, **Due in 3 days**, **2 days overdue**, **Done**
+- its dates, and the time logged on its tickets against its budget. Time counts against the project's budget too.
+- its tickets done, and how much of their billable time isn't on an invoice yet - **to bill**
+- **Every ticket is resolved or closed**, with **Mark Complete**, once its tickets are done, and how far over its budget it is when it is
+
+Its **⋮** menu has **New Ticket** and **Add Tickets Already Raised** - ticked in the same list as the project's, its own ticked already - **Edit**, **Move Earlier** and **Move Later**, **Mark Complete** or **Reopen**, **Bill** and **Delete**. Deleting a phase leaves its tickets on the project, in no phase.
+
+A ticket's phase is its **Phase**, on the **Related** tab of [New Ticket](/service-desk/new-ticket) and **Edit Ticket** - it shows once the project picked has phases. To move several at once, tick them on the **Tickets** tab and use **Bulk Action > Edit**. A ticket moved to another project leaves its phase behind. The ticket's page shows its phase under its project, and the projects list the phase each project is at.
+
+#### Bill a phase {#bill-phase}
+
+**Bill** in a phase's menu puts its billable tickets that are resolved or closed and not on an invoice yet onto an invoice, at the hours their time comes to - its open ones wait for later. Pick **One line for the phase**, named after it with its tickets listed, or **A line for each ticket**; a new draft or one of the client's drafts; and the date, category and tax. An internal project's phase can have several clients' tickets - each client gets an invoice of their own. Billing needs **Sales** at **Modify**, with invoicing switched on. [Unbilled Time](/billing/unbilled-time) has the rest of the time waiting for an invoice.
 
 ### Timeline {#timeline}
 
-The **Timeline** tab shows its booked tickets in time, each as a bar from its booking's start to its end. It runs from the project's start to its due date - or further, when a booking is outside them - by the day, the week or the month, depending on how long that is. A red line marks now, and dashed lines the start and due dates.
+The **Timeline** tab shows its phases and booked tickets in time - each phase with dates as a band from its start to its due date, with its booked tickets under it, each as a bar from its booking's start to its end. It runs from the project's start to its due date - or further, when a booking is outside them - by the day, the week or the month, depending on how long that is. A red line marks now, and dashed lines the start and due dates.
 
-![A project's Timeline tab](sd-project-timeline.webp "Timeline: bookings in time, a clash flagged, and the open tickets not booked yet")
+![A project's Timeline tab](sd-project-timeline.webp "Timeline: each phase's dates with its bookings under it, and the open tickets not booked yet")
 
 - Blue is open, amber is a booking that has passed while the ticket is still open, and grey is resolved or closed.
 - Two bookings of the same technician at the same time are outlined in red, with **Same time as** and the other ticket.
 - Click a bar to open its ticket. Point at it for when it's booked.
 - **Open and not booked** lists its open tickets with no booking yet. **Book** sets one up.
 
-On the Tickets tab, tick tickets and use **Bulk Action** to **Edit** their technician, priority and category, reply to them, resolve them, or **Take Off the Project**.
+On the Tickets tab, tick tickets and use **Bulk Action** to **Edit** their technician, priority, category and phase, reply to them, resolve them, or **Take Off the Project**.
 
 ## Keep project tickets apart {#apart}
 
