@@ -12,7 +12,7 @@ Opening a client takes you to its **Overview**. It's built to answer "what do I 
 
 Along the top: the client's initials, name, industry and tags, their primary contact with phone and email, their primary location, and details such as their website, how long they've been a client and who referred them.
 
-**New Ticket** raises a ticket for this client. The **⋮** menu has **New Project**, **Edit Client**, **Onboard**, **New Banner**, **Export Data**, **Client Review**, **Offboard** and **Archive Client**.
+**New Ticket** raises a ticket for this client. The **⋮** menu has **New Project**, **Edit Client**, **Onboard**, **New Banner**, **Export Data**, **Client Review** and **Offboard & Archive** - see [Archive a client](/clients/clients#archive).
 
 [Banners](/clients/banners) for the client, and for every client, show above the header.
 
@@ -24,11 +24,12 @@ A row of tiles counting what needs doing for this client. Each one opens a list 
 
 - tickets **past their SLA**, **unassigned tickets** and **overdue projects**
 - what's **to bill** - tickets resolved and not invoiced, and expenses and trips to bill on
-- **service reviews due**, **passwords due for a change**, **licenses over seats** and **certificate problems**
+- **Reviews due** - the services and the documents due a review, as their templates ask - saying how many of each and opening the one with more
+- **passwords due for a change**, **licenses over seats** and **certificate problems**
 - devices **overdue** in your [RMM](/admin/rmm#client-overview) - not checking in
-- documents, licenses or vendors the client should have and doesn't
-- warranties, licenses, domains and certificates **expired** or **expiring soon**
-- [contracts](/billing/contracts) **ending** or **renewing soon**
+- **Missing** - the documents, licenses and vendors every client like this one should have and it doesn't, as your document, license and vendor templates say - opening the page of the kind with the most
+- **Expiring** - warranties, licenses, domains and certificates that have expired or expire in the next 45 days, opening **Renewals** further down. It's red while any have expired.
+- [contracts](/billing/contracts) **ending or renewing** soon - amber while one is ending, as it won't renew itself
 
 ## Technical {#technical}
 

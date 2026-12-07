@@ -1,10 +1,10 @@
 ---
 title: Dispatch
-description: Hand out tickets and book the work - each technician's day beside the tickets still waiting, their workload, and how the week is going.
-where: Support > Dispatch
+description: Hand out tickets and book the work - each technician's day beside the tickets still waiting, and their workload.
+where: Calendar > Dispatch
 ---
 
-**Dispatch** puts each technician's booked work beside the tickets that still need someone. Drag a ticket onto a technician and a time to give it to them and book it; drag booked work to someone else, or back to the queue, when plans change. Underneath, **This week** shows whether the team is keeping up.
+**Dispatch** puts each technician's booked work beside the tickets that still need someone. Drag a ticket onto a technician and a time to give it to them and book it; drag booked work to someone else, or back to the queue, when plans change. It's a tab of the [Calendar](/service-desk/calendar) - with the calendar switched off, **Dispatch** is in the main menu in its place.
 
 ![Dispatch in Day view, with the queue on the left and a column for each technician](sd-dispatch.webp "Dispatch: the tickets waiting on the left, and each technician's day beside them")
 
@@ -78,17 +78,6 @@ The **Week** view has a row for each technician and a column for each day, with 
 Each technician is flagged against the rest of the team: **Falling behind** (an SLA breached or a ticket past due), **Watch** (close to an SLA), **Overloaded** (well above the team's average in open tickets or booked hours, or booked past their working week) or **Has room** (well below it). Hover over a flag to see why.
 
 Click a technician to see their tickets, most urgent first. Drop a ticket from the queue on a technician to give it to them without booking a time. A booked ticket is moved on **Day** or **Week** instead, so the new technician gets the calendar file.
-
-## This week
-
-**This week**, under the board, covers every ticket you can see; its table has the technicians ticked under **Agents**:
-
-- **In**, **Closed** and **In minus closed** - tickets raised and closed this week, against last week (and, for closed, the average of the four weeks before). When more came in than were closed, the queue grew.
-- **Open now** - all open tickets, with how many are past their SLA or close to it.
-- **First responses** and **Resolutions** - this week's SLA results: met and missed.
-- A chart of tickets in and closed each day, and a table of each technician's share - tickets **Given** to them this week, **Closed**, **Open** and **SLA missed**.
-
-![This week, with the week's numbers, a chart of each day and each technician's share](sd-dispatch-week.webp "This week: in, closed, SLA results and each technician's share")
 
 ## Who can use it
 

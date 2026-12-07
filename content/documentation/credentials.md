@@ -49,13 +49,13 @@ Click a credential to open its quick look, with the username, the password (hidd
 
 ## Change a password
 
-When you change a password on the system itself, record it in ITFlow with **Change Password** (in the row's menu or the quick look) - it's quicker than editing the whole credential. It saves the new password, dates the change so the credential's age starts again, and notes it in the credential's history. A new password typed in **Edit** is dated the same way. Either way, the password it replaces is kept - see [Earlier passwords](#earlier).
+When you change a password on the system itself, record it in ITFlow with **Edit** (in the row's menu or the quick look). It opens on **Login**, where the generator beside **Password / key** makes a passphrase or a random password to copy and set on the system. Saving dates the change so the credential's age starts again, and the password it replaces is kept - see [Earlier passwords](#earlier).
 
 Passwords not changed in 90 days show on the client's overview and on the **Not changed in 90 days** tab - for every client at once from **Across Clients > Credentials**. Sort by **Changed** to see the oldest first.
 
 ### Earlier passwords {#earlier}
 
-When a password is changed - with **Change Password**, **Edit**, an import or the API - the one it had is kept, still encrypted. **Earlier passwords**, in the credential's quick look, lists them newest first, with when each was in use and who changed it.
+When a password is changed - with **Edit**, an import or the API - the one it had is kept, still encrypted. **Earlier passwords**, in the credential's quick look, lists them newest first, with when each was in use and who changed it.
 
 ![A credential's quick look with the Reused password warning and an earlier password shown](doc-credential-earlier.webp "Earlier passwords: the one before, shown with the eye, and Put back")
 
@@ -67,7 +67,7 @@ The newest ten are kept for each credential. They go when the credential is dele
 
 ## Reused passwords {#reused}
 
-The **Reused password** tab picks out the logins whose password another of the same client's logins also has, each marked **Reused** - hover it to see which. A credential's quick look names the others, with a link to each. If one of them leaks, so do the others: give each its own with **Change Password**.
+The **Reused password** tab picks out the logins whose password another of the same client's logins also has, each marked **Reused** - hover it to see which. A credential's quick look names the others, with a link to each. If one of them leaks, so do the others: give each its own with **Edit**.
 
 ITFlow compares the passwords as the page opens, using your vault key, and keeps nothing about them. Archived credentials, and logins of different clients, aren't compared.
 

@@ -94,7 +94,7 @@ Click **Send**. Pick who it goes to, add a message if you like, and choose wheth
 
 ![The Send Quote window](bill-quote-send.webp "Send Quote: who it goes to, an address that isn't a contact, a message of your own, and the PDF")
 
-The arrow beside **Send** has **Quick Send**, which sends it straight to the client's primary contact, and **Mark Sent**, for a quote you gave the client some other way - it stops being a draft and its link works.
+The arrow beside **Send** has **Mark Sent**, for a quote you gave the client some other way - it stops being a draft and its link works.
 
 > [!NOTE]
 > **Send** needs your outgoing mail set up. A client without a primary, billing, technical or important contact with an email address can still be sent one, to an address typed in **Also send to** - or use **Mark Sent**.
@@ -133,7 +133,7 @@ The quote is marked **Invoiced**, with a link to what it became. The invoice is 
 
 The **⋮** menu on a quote has:
 
-- **Download PDF** and **Print**
+- **PDF** - the quote as the client gets it, in a new tab, to print or save
 - **Copy Client Link** and **View as Client** - the client's link, and how it looks to them
 - **Copy** - a new draft with the same lines, for this client or another
 - **Mark Invoiced** - for a quote billed some other way. It's marked invoiced without making an invoice.

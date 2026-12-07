@@ -12,7 +12,7 @@ Invoices are what you bill clients. Most are made for you - by [recurring invoic
 
 Along the top: what's **Owed to you**, what's **Overdue**, what's sitting **In drafts** and what you've **Collected** in the last 30 days.
 
-The tabs are **All**, **Draft** (not sent yet - the client can't see them), **Drafts left a week** (made more than seven days ago and still not sent), **Unpaid** (sent and not paid in full), **Overdue**, **Paid** and **Cancelled**. Search by number, scope or client, and narrow by date, category or client. A draft left more than a week says **Draft 12 days**, say, under its status - send it, or delete it if it isn't wanted. A circular arrow beside a number means it was made by a recurring invoice, and **Autopay** under its due date means that recurring invoice's [autopay](/billing/recurring-invoices#autopay) pays it - point at it for how it stands.
+The tabs are **All**, **Draft** (not sent yet - the client can't see them), **Unpaid** (sent and not paid in full), **Overdue**, **Paid** and **Cancelled**. Search by number, scope or client, and narrow by date, category or client. A draft left more than a week says **Draft 12 days**, say, under its status, and the **Draft** tab's count turns amber while there's one - send it, or delete it if it isn't wanted. A circular arrow beside a number means it was made by a recurring invoice, and **Autopay** under its due date means that recurring invoice's [autopay](/billing/recurring-invoices#autopay) pays it - point at it for how it stands.
 
 An invoice moves through these statuses:
 
@@ -30,7 +30,7 @@ An invoice moves through these statuses:
 Tick invoices on the list - or the box at the top for the whole page - and use **Bulk Action**:
 
 - **Mark Sent** - drafts that went out some other way. Pick how, and add a note for their history.
-- **Send by Email** - each one goes to its client's primary and billing contacts, as **Quick Send** does. Drafts become **Sent**.
+- **Send by Email** - each one goes to its client's primary and billing contacts. Drafts become **Sent**.
 - **Mark Paid** - each one gets a payment of what's still owed on it. Pick the **Date**, **Method** and the account it went **Into**, add a **Reference** if you have one, and choose whether each client gets one receipt listing what they paid.
 - **Set Category** - the income category reports group them by.
 - **Cancel** and **Delete** - as they do on one invoice (see below).
@@ -80,7 +80,7 @@ Drag a line by its handle to move it. Its **⋮** menu has **Edit**, which has e
 The **Notes** under the lines are printed on the invoice - payment details, terms, a thank you.
 
 > [!TIP]
-> On a billable ticket, **⋮ > Create Invoice** bills that one ticket's time straight away - on a new draft invoice, or added to one of the client's drafts. With AI set up, **Write It** describes the work done for the client, from the ticket's replies and notes.
+> On a billable ticket, **Invoice** - beside **Reopen** once it's resolved, or **⋮ > Create Invoice** while it's open - bills that one ticket's time straight away, on a new draft invoice or added to one of the client's drafts. With AI set up, **Write It** describes the work done for the client, from the ticket's replies and notes.
 
 ## The invoice's page
 
@@ -91,18 +91,20 @@ On the left is the invoice as the client will see it. Down the right:
 - **Payment** - the balance, when it's due, the client's terms, any reminders sent or due, and your margin on it. When autopay pays it, **Autopay** says which card and when - see below.
 - **Payments** - each payment taken, with **Add** for another.
 - **Hardware** - products on it that become client assets, with **Add to Assets**. See [Hardware becomes client assets](/billing/products#hardware-becomes-client-assets).
-- **Tickets** and **Expenses** - what's been billed on it, and how many unbilled tickets and expenses could go on it, with **Add**.
+- **Tickets**, **Expenses** and **Travel** - what's been billed on it, and how many unbilled tickets, expenses and trips could go on it, with **Add**.
 - **History** - when it was made, sent, viewed, reminded and paid, and an email about it that bounced, with who it didn't reach and why.
 
-### Add tickets and expenses
+### Add unbilled work {#add-unbilled-work}
 
-**Add** on the **Tickets** card lists the client's billable tickets, resolved or closed, that aren't on an invoice yet, with the time logged on each - rounded the way your admin set. Tick the ones to bill and change the hours if you need to.
+**Add** on the **Tickets**, **Expenses** or **Travel** card opens **Add Unbilled Work**, on that card's tab. It has a tab for each - with how many are waiting on each - so you can add the tickets, then the expenses, without going back to the invoice.
 
-![Add Tickets to an invoice](bill-add-tickets.webp "Add Tickets: the client's unbilled tickets, and the line and rate to bill them at")
+![Add Unbilled Work on an invoice, on its Tickets tab](bill-add-unbilled.webp "Add Unbilled Work: a tab each for the client's tickets, expenses and travel, and the line and rate to bill the tickets at")
 
-With **Bill their time** on, they're added as lines at the client's rate - its contract's, else your default - **One each**, or **One for all** of them. Switch it off to put the tickets on the invoice without adding lines, for work you've already billed by hand.
+- **Tickets** lists the client's billable tickets, resolved or closed, that aren't on an invoice yet, with the time logged on each - rounded the way your admin set. Tick the ones to bill and change the hours if you need to. With **Bill their time** on, they're added as lines at the client's rate - its contract's, else your default - **One each**, or **One for all** of them. Switch it off to put the tickets on the invoice without adding lines, for work you've already billed by hand.
+- **Expenses** does the same for billable expenses - what you paid on the client's behalf - at their cost with their markup. Each goes on as a line of its own.
+- **Travel** does the same for billable [trips](/billing/trips), at your trip charge and rate - each a line of its own.
 
-**Add** on the **Expenses** card does the same for billable expenses - what you paid on the client's behalf - at their cost with their markup. Each goes on as a line of its own.
+Each tab adds its own with its **Add** button. The Expenses and Travel tabs need **Financial** at **Modify**.
 
 To bill everything waiting for a client in one go, use [Unbilled Time](/billing/unbilled-time) instead.
 
@@ -114,12 +116,9 @@ To send it to someone who isn't one of the client's contacts - their accountant,
 
 ![The Send Invoice window](bill-send.webp "Send Invoice: who it goes to, an address that isn't a contact, a message of your own, and the PDF")
 
-The arrow beside **Send** has two more ways:
+The arrow beside **Send** has **Mark Sent**, for an invoice that went out some other way, such as by post. It stops being a draft, counts as owed from now, and the client can open and pay it from its link.
 
-![The menu beside Send](bill-send-menu.webp "Quick Send, or Mark Sent for an invoice that went out another way")
-
-- **Quick Send** - straight to the client's primary and billing contacts, with no window.
-- **Mark Sent** - for an invoice that went out some other way, such as by post. It stops being a draft, counts as owed from now, and the client can open and pay it from its link.
+![The menu beside Send](bill-send-menu.webp "Mark Sent, for an invoice that went out another way")
 
 Once sent, **Send Again** sends it again, and **⋮ > Send Reminder** sends a payment reminder - see [Reminders and statements](/billing/reminders-and-statements).
 
@@ -151,7 +150,7 @@ A draft or unpaid invoice can still be changed: **Edit** for its scope, dates an
 
 The **⋮** menu has:
 
-- **Download PDF**, **Print** and **Packing Slip** - the items without prices, to go in the box
+- **PDF** - the invoice as the client gets it, in a new tab, to print or save - and **Packing Slip**, the items without prices, to go in the box
 - **Copy Client Link** and **View as Client**
 - **Copy** - a new draft with the same lines, scope, discount and notes
 - **Make Recurring** - bill the same lines, with the same discount, again every month, quarter or year from a [recurring invoice](/billing/recurring-invoices)

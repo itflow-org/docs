@@ -32,7 +32,7 @@ To add many at once - with their seats, by the names of the client's devices and
 - **Renew** moves the renewal date on, and **New** has a **Renewal Ticket** - a ticket for the renewal, already filled in - as well as keys, documents and files.
 - **License** shows the seats in use against bought, the type, the key, when it renews, when it was bought and the order reference - each copyable.
 - **Vendor** shows your account number, PIN, and the vendor's support line, email, site, hours and SLA.
-- The tabs list the **Seats** - the devices and users that have it, with **Manage Seats** - the **Keys** and who each is handed to, linked **Credentials**, **Documents**, **Files** and **History**.
+- The tabs list the **Seats** - the devices and users that have it, with **Manage Seats**, which opens **Edit** on its **Seats** tab - the **Keys** and who each is handed to, linked **Credentials**, **Documents**, **Files** and **History**.
 
 ### Individual keys
 

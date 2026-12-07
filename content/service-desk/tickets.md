@@ -48,7 +48,7 @@ The search box finds tickets by number, subject, client, contact, asset or the v
 
 You can change a ticket's status, priority, technician and billable right in the row: click the value and pick another. See [Lists, quick looks and bulk actions](/getting-started/lists#change-it-where-you-see-it).
 
-The **⋮** at the end of a row has **Quick Look**, **Open in a New Tab**, **Edit** and **Assign to Me**.
+The **⋮** at the end of a row has **Quick Look**, **Edit** and **Assign to Me**. To open a ticket in a new tab, Ctrl-click (Cmd-click on a Mac) or middle-click its subject.
 
 ![A ticket's last reply showing beside its row](sd-tickets-peek.webp "Rest the pointer on Activity to read the last reply")
 
@@ -79,12 +79,11 @@ Anyone who can change tickets can also drag a column by its heading to put the s
 
 Tick tickets and use **Bulk Action** to:
 
-- **Edit** their technician, priority and category in one window - each is left as it is unless you pick something for it. A technician gets one email listing them all, and closed tickets keep who closed them
+- **Edit** their technician, priority, category and project in one window - each is left as it is unless you pick something for it. A technician gets one email listing them all, and closed tickets keep who closed them. A ticket only goes on its own client's project or an internal one - the others are skipped, and the message says how many
 - add or remove **Tags**
-- **Add to a Project**
 - **Mark as Read**, to take the bold off them without opening each one
 - **Reply or Add a Note** to each of them at once - see below
-- **Merge into a Ticket**, when several tickets are about the same problem
+- **Merge into a Ticket**, when several tickets are about the same problem - the window a ticket's own **Merge into Another Ticket** opens, with **Also move their replies onto it** to bring the conversations across
 - **Link Together**, to keep them apart but [related](/service-desk/working-a-ticket#related) - the same outage at several clients
 - **Resolve** them
 - **Delete** them

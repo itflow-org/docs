@@ -44,7 +44,7 @@ The review opens on **Money out**: every charge, with the vendor, category and c
 Set a category or client for all the ticked lines at once from the boxes above the list. When it looks right, click **Import**. Nothing is saved until you do. If the statement has deposits still to bring in, ITFlow goes on to **Money in**.
 
 > [!TIP]
-> The more statements you import, the less there is to check: each vendor you pick for a merchant, and each client you pick for a payer, is remembered, and the first step shows how many it knows.
+> The more statements you import, the less there is to check: each vendor you pick for a merchant, and each client you pick for a payer, is remembered, and the first step shows how many it knows. **See them** lists them, a tab for **Money out** and one for **Money in** - forget one with its **×** and the next statement matches it afresh.
 
 ## 4. Money in
 

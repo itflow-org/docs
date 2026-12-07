@@ -20,7 +20,7 @@ On the right is the one action for where the ticket is:
 - **Reopen** and **Close** once it's resolved.
 - **Invoice** once a billable ticket is done.
 
-The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Log a Trip**, **Merge into Another Ticket**, **[Link related tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
+The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Log a Trip**, **Merge into Another Ticket**, **[Link related tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
 
 ![The ticket's menu](sd-ticket-menu.webp "The ticket's ⋮ menu")
 
@@ -213,7 +213,7 @@ A client's reply also has **Split into a New Ticket** - for when they raise a se
 
 ## Contact, site and vendor
 
-- **Contact** - who the ticket is for, with their phone numbers, email and PIN. Click the pencil to change the contact.
+- **Contact** - who the ticket is for, with their phone numbers, email and PIN. Click the pencil to change the contact - it opens **Edit Ticket**.
 - **Site** - the location's address, phone, opening hours and access notes, with directions.
 - **Also open** - the client's other open tickets, in case they're about the same thing.
 - **Trips** - the driving done for the ticket, for onsite work. See [Trips and mileage](/billing/trips).
@@ -245,7 +245,7 @@ The **Linked** card shows what the ticket is about and who's on it:
 - **Services** - the client services it affects, directly or through its asset.
 - **CC** - extra people copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client copies in when they email you are added for you - on the email that raises the ticket, or on a reply to one of its emails.
 
-Use the **+** on the card to **Change assets**, **Change vendor**, **Change project**, **Link a service** or **Add CC**.
+Use the **+** on the card to **Change assets**, **Change vendor**, **Change project**, **Link a service** or **Add CC**. The assets, the vendor and the project are set on the **Related** tab of **Edit Ticket**, which those three open on - with the vendor's case number under **Vendor ticket number** - and the change shows in the ticket's history.
 
 ## Fill-ins
 
@@ -326,7 +326,7 @@ The [tickets list](/service-desk/tickets) shows a link and a count on related ti
 
 ## Merge, move and delete
 
-- **Merge into Another Ticket** - when two tickets are about the same thing. Pick the ticket to keep and give a reason; this ticket is closed and can move its replies across, with their attachments.
+- **Merge into Another Ticket** - when two tickets are about the same thing. Pick the ticket to keep and give a reason; this ticket is closed and can move its replies across, with their attachments, and you're taken to the one you kept. It's the same window as **Merge into a Ticket** on the [tickets list](/service-desk/tickets), for several at once.
 - **Move to Another Client** - for a ticket raised under the wrong client. CCs who aren't on your team or contacts at the new client come off it, and its [To line](#email-to) starts again. The links to the ticket, and to its task approvals, already emailed to the old client stop working - the new client gets a working link with the next email.
 - **Delete Ticket** - only for tickets raised by mistake. Normally resolve or close them instead.
 

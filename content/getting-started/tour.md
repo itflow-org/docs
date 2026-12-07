@@ -27,14 +27,14 @@ The main menu is grouped by the kind of work:
 | Group | What's in it |
 |---|---|
 | (top) | **Dashboard**, **Clients**, **Vendors**, **Calendar** and **Knowledge Base** |
-| **Support** | **Tickets**, **Dispatch**, **Calls** - once a phone system or texting is set up - and **Projects** |
+| **Support** | **Tickets**, **Calls** - once a phone system or texting is set up - and **Projects** |
 | **Billing** | **Quotes**, **Invoices**, **Contracts**, **Products** and **Purchasing** |
 | **Finance** | **Income**, **Expenses** and **Accounts** |
 | **Tools** | **Reports**, [**Archived**](/getting-started/lists#archived) - everything archived lately, to restore - and any links your admin has added |
 
 The numbers beside an item tell you how many are waiting there: open tickets, unpaid invoices, tickets waiting to be billed and so on.
 
-Some items open a few pages, with tabs across the top to move between them: **Tickets** has **Recurring**, **Calls** has **Texts**, **Invoices** has **Recurring** and **Unbilled Time**, **Expenses** has **Recurring** and **Trips**, **Accounts** has **Transactions**, and **Purchasing** has **To Order**, **Purchase Orders** and **Receiving**.
+Some items open a few pages, with tabs across the top to move between them: **Calendar** has **Dispatch**, **Tickets** has **Recurring**, **Calls** has **Texts**, **Invoices** has **Recurring** and **Unbilled Time**, **Expenses** has **Recurring** and **Trips**, **Accounts** has **Transactions**, and **Purchasing** has **To Order**, **Purchase Orders** and **Receiving**.
 
 > [!NOTE]
 > You only see the parts of ITFlow your role can open. A technician who doesn't handle billing won't see Billing or Finance at all. Your admin sets this up in [Roles and permissions](/admin/roles). Whole parts of ITFlow can also be switched off in **Admin > Settings > Modules**.
@@ -59,7 +59,7 @@ The client's audit log and shared links open from their **Overview** - **Audit l
 
 **Calendar**, **Services** and **Trips** stay out of the menu while the client has none of them, to keep it short - when at least two are empty. **More**, at the bottom of the menu, shows them, such as to add a client's first rack. Each one shows as soon as the client has something there.
 
-Every page inside a client starts with the client's header: their initials, name, industry and tags, with their primary location, open tickets and balance. Click the arrow at the left of the header to see more about them. The **⋮** button on the right has **New Ticket**, **New Project**, **Edit Client**, **Export Data**, **Client Review** and **Archive Client**.
+Every page inside a client starts with the client's header: their initials, name, industry and tags, with their primary location, open tickets and balance. Click the arrow at the left of the header to see more about them. The **⋮** button on the right has **New Ticket**, **New Project**, **Edit Client**, **Export Data**, **Client Review** and **Offboard & Archive**.
 
 ### Switch to another client
 
@@ -80,7 +80,7 @@ Once you're there, the menu on the left lists them all, to move from one to anot
 
 The **Dashboard** is the first page you see when you sign in. What it shows depends on your role:
 
-- **Needs attention** along the top: tickets past their SLA, unassigned tickets, overdue projects, overdue invoices, what's **To bill** - tickets, expenses and trips waiting for an invoice - and what's **Expiring soon** - domains, certificates, licenses and warranties in the next 30 days. Click any of them to open a list of exactly those.
+- **Needs attention** along the top: tickets past their SLA, unassigned tickets, overdue projects, overdue invoices, what's **To bill** - tickets, expenses and trips waiting for an invoice - what's **To pay back** - expenses your team paid for themselves and the driving they did in their own vehicles - and what's **Expiring soon** - domains, certificates, licenses and warranties in the next 30 days. Click any of them to open a list of exactly those.
 - **Your day**: your open tickets, your schedule for the week, the time you have logged this week, and tickets opened against resolved. Admins also see open tickets for each technician.
 - **Finance**, if your role covers sales or the books: income, expenses and profit for the period you pick at the top right, cash flow, money owed to you, your top clients, your account balances, and income and expenses by category.
 

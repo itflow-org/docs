@@ -42,7 +42,7 @@ Drag things onto a folder to move them. The folder lights up when it can take wh
 - **A folder inside a closed one** - hold what you're dragging over the closed folder for a moment and it opens.
 - **Up a level** - the path above the list takes a drop too. Drag onto **Top level** or a folder in the path.
 
-Each move goes in the audit log, and the message after it has [Undo](/getting-started/lists#undo) to put things back where they were. On a phone or tablet, use **Move** in an item's **⋮** menu, or **Rename or Move** in a folder's.
+Each move goes in the audit log, and the message after it has [Undo](/getting-started/lists#undo) to put things back where they were. On a phone or tablet, use **Move** in an item's **⋮** menu, **Move** in **Bulk Action** for the ticked ones, or **Rename or Move** in a folder's. Files and documents move in the same **Move** window, one or many - pick the folder, or **Top level**.
 
 ## Upload files
 
@@ -132,7 +132,7 @@ Along the top: **Edit**, **Share**, **Export** - **PDF**, **Markdown (.md)** and
 - **Contents** - a document with three headings or more has a list of them beside it. Click one to jump to it. It has the same list in the client portal and on a shared link.
 - **Linked** lists the assets, contacts, locations, licenses, vendors, services and files the document is about. Use **Link** to add more. A document linked to an asset shows on the asset's page, and so on.
 - **Versions** keeps every earlier version. View one, restore it (the current one is kept as a version too), or delete it. See [What an edit changed](#changes).
-- **Show in client portal** lets the client's technical contacts read it in the portal - for how-tos written for them.
+- **Show in client portal** lets the client's technical contacts read it in the portal - for how-tos written for them. It happens straight away, with [Undo](/getting-started/lists#undo) on the message; **Hide from client portal** takes it out again.
 
 ### Copy a document {#copy}
 

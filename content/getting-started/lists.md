@@ -100,7 +100,7 @@ What's in the Bulk Action menu depends on the list and on your role: editing, ta
 
 ### Edit several at once {#bulk-edit}
 
-**Edit** in the Bulk Action menu opens one window for the things you can set on all the rows ticked - an asset's contact, location, physical location and status, say, or a ticket's technician, priority and category. Every field starts on **No change**: only the ones you pick or fill in are changed, and the rest stay as each record has them. A text or date field has **Clear** beside it, to empty it on all of them.
+**Edit** in the Bulk Action menu opens one window for the things you can set on all the rows ticked - an asset's contact, location, physical location and status, say, or a ticket's technician, priority, category and project. Every field starts on **No change**: only the ones you pick or fill in are changed, and the rest stay as each record has them. A text or date field has **Clear** beside it, to empty it on all of them.
 
 ![The Edit window for three assets, with the location, physical location and status set](gs-bulk-edit.webp "Edit 3 assets: the contact stays as it is on each, the rest are set on all three")
 
@@ -112,9 +112,9 @@ Archiving doesn't ask "Are you sure?" first. Instead, the message that says it's
 
 ![The message after archiving an asset, with Undo](gs-undo.webp "Asset archived - Undo puts it back")
 
-- **Archiving** - one record or several, of every kind on [Archived](#archived). Undo brings back what archiving took with it too: a contact's roles, a document's links, a client's recurring invoices. Archiving a client still asks first - and has no Undo if it withdrew a contract out for signing, as that can't be put back.
+- **Archiving** - one record or several, of every kind on [Archived](#archived). Undo brings back what archiving took with it too: a contact's roles, a document's links, a client's recurring invoices. Archiving a client still asks first, in its [Offboard & Archive](/clients/clients#archive) window - and has no Undo if it withdrew a contract out for signing, as that can't be put back. Archiving a note on an asset or a contact has Undo too - it's the only way back, as archived notes aren't listed anywhere.
 - **Moves** - files, documents and folders moved to another folder, by dragging or with **Move**, and kit dragged to another place on a [rack](/documentation/racks#move).
-- **Bulk changes** that set a field: from **Edit**, a ticket's priority and category, an asset's location, physical location, contact and status, a contact's location, department, phone number and roles, a client's industry and referral, and a project's manager and due date - whatever the window changed goes back together; and a ticket's project, an invoice's or product's category, and an IP address's type.
+- **Bulk changes** that set a field: from **Edit**, a ticket's priority, category and project, an asset's location, physical location, contact and status, a contact's location, department, phone number and roles, a client's industry and referral, and a project's manager and due date - whatever the window changed goes back together; and an invoice's or product's category, and an IP address's type.
 - **In Admin** - archiving tags and categories, one or several; canned responses; ticket, project, document, vendor, license and contract templates; roles; payment methods, with any default the method was; SLAs; custom links; portal announcements and banners. Archiving a tax and switching off a ticket status have Undo too, when nothing was moved to another.
 
 The message stays up for ten seconds, and for as long as the pointer is on it. Only the x at its right closes it - a click on the message itself does nothing, so one that just misses **Undo** doesn't lose it. Undo works once, and only for you. Anything changed again in the meantime - by you or anyone else - is left as it is, and the message after Undo says how many were.

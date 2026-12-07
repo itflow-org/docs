@@ -4,12 +4,12 @@ description: Your team's schedule - booked tickets, events, project dates, servi
 where: Calendar
 ---
 
-The **Calendar** shows what's booked: tickets scheduled for a visit or a call, events such as meetings and maintenance windows, and dates from the rest of ITFlow. Each client also has its own **Calendar** in its menu.
+The **Calendar** shows what's booked: tickets scheduled for a visit or a call, events such as meetings and maintenance windows, and dates from the rest of ITFlow. Its **Dispatch** tab puts each technician's day beside the tickets still waiting - see [Dispatch](/service-desk/dispatch). Each client also has its own **Calendar** in its menu.
 
 ![The calendar in week view, with events, scheduled tickets and service reviews](sd-calendar-week.webp "The calendar: your own calendars on the left, dates from ITFlow below them, open tickets waiting to be booked, and the ones left behind")
 
 > [!NOTE]
-> The calendar can be switched off in [Admin > Settings > Modules](/admin/settings#modules). Its events and feeds go with it, but tickets are still booked, and booked work still shows on [Dispatch](/service-desk/dispatch).
+> The calendar can be switched off in [Admin > Settings > Modules](/admin/settings#modules). Its events and feeds go with it, but tickets are still booked, and booked work still shows on [Dispatch](/service-desk/dispatch) - which is then in the main menu in its place.
 
 ## Find your way around
 

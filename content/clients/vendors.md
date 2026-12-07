@@ -40,7 +40,7 @@ To add many at once, use **Import**, under the arrow beside **New Vendor**, with
 
 ### Start from a template
 
-Common vendors - Microsoft, Dell, your local internet provider - can be set up once as a **vendor template** by an admin. Use the arrow beside **New Vendor** and pick **New from Template**, or pick one under **Start from a template** at the top of the New Vendor window: the support details are filled in, and you add the client's own account number and PIN.
+Common vendors - Microsoft, Dell, your local internet provider - can be set up once as a **vendor template** by an admin. Pick one under **Start from a template** at the top of the New Vendor window: the support details are filled in, and you add the client's own account number and PIN.
 
 A vendor made from a template is kept in step with it: when an admin changes the template's support line or site, every client's vendor made from it changes too. See [License and vendor templates](/admin/license-and-vendor-templates).
 

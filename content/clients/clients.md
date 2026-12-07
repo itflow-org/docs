@@ -75,7 +75,7 @@ A client has no hourly rate, payment terms or SLAs of its own - they come from i
 
 ## Change a client's details
 
-Open the client and click **⋮** in its header, then **Edit Client**. The Edit window has **Details**, **Billing** and **Notes**. **New contract** on **Billing** starts another contract from a template, from the day you pick. For what it sets, it comes first, ahead of the contract in force now - end that one from its page if the new one replaces it.
+Open the client and click **⋮** in its header, then **Edit Client**. The Edit window has **Details**, **Billing** and **Notes**. To start another contract, use **New Contract** on the client's [Contracts](/billing/contracts).
 
 The same **⋮** menu has:
 
@@ -84,8 +84,7 @@ The same **⋮** menu has:
 - **New Banner** - a note along the top of the client's pages for your team, such as a credit hold, and below it the client's banners to change. See [Banners for your team](/clients/banners).
 - **Export Data** - a documentation PDF or a full export. See [Exporting a client's data](/clients/export).
 - **Client Review** - a report of the client's quarter, made to print for a business review. See [Reports](/finance/reports).
-- **Offboard** - everything that still runs for a client you've stopped working with, in one go. See [Offboard a client](#offboard).
-- **Archive Client**
+- **Offboard & Archive** - archive the client, with everything that still runs for them stopped in the same go. See [Archive a client](#archive).
 - **Merge into Another Client** - for the same company added twice. See [Merge duplicate clients](#merge).
 
 ![The client header with its menu open](cl-client-menu.webp "The menu in a client's header")
@@ -101,15 +100,15 @@ Tick the clients in the list and click **Action**. You can:
 - **Start Contract** - a contract from a template for each of them, active from the day you pick
 - **Archive**
 
-## Archive a client
+## Archive a client {#archive}
 
 When you stop working with a client, archive them rather than deleting them. An archived client drops out of the lists and menus, but everything you had for them - tickets, invoices, documentation - is kept, and their contacts can no longer sign in to the client portal - anyone signed in is signed out. Their [contracts](/billing/contracts#renew) are left as they are - not renewed, ended or reminded of overnight - and a contract out for them to sign is withdrawn.
 
-Open the client and click **⋮ > Archive Client**. The message after has [Undo](/getting-started/lists#undo), which brings the client and their recurring invoices back - unless a contract out for signing was withdrawn. To see archived clients, click **Archived** on the clients list. **Restore** is in each one's **⋮** menu, and in the header menu of an archived client.
+Open the client and click **⋮ > Offboard & Archive** - or **Archive...** in its row's menu on the clients list. The window archives the client, and does the jobs for a client you've stopped working with in the same go, so none gets missed. To see archived clients, click **Archived** on the clients list. **Restore** is in each one's **⋮** menu, and in the header menu of an archived client. To archive several at once, tick them and use **Bulk Action > Archive**.
 
-### Offboard a client {#offboard}
+### What the window does {#offboard}
 
-**⋮ > Offboard** does the jobs for a client you've stopped working with in one window, so none gets missed. Each step says how much it will do, and is ticked when there's something to do:
+Each step says how much it will do, and is ticked when there's something to do:
 
 - **Turn off client portal sign-in** - nobody at the client can sign in to the portal any more, and invites still waiting are cancelled.
 - **End shared links** - links you've shared with them that still work stop working.
@@ -119,7 +118,7 @@ Open the client and click **⋮ > Archive Client**. The message after has [Undo]
 
 ![The Offboard window with a step for portal sign-in, shared links, recurring invoices, recurring tickets and archiving](cl-offboard.webp "Offboard: each step says what it will do, and is ticked when there's something to do")
 
-Untick any you want to leave, and click **Offboard**. Nothing is deleted, and everything but the ended links can be turned back on from where it lives. To keep a copy of everything first, click **Export Data** at the top of the window - see [Exporting a client's data](/clients/export). The window also says how many of their tickets are still open, to resolve or close as you finish the work.
+Untick any you want to leave, and click **Offboard**. With only **Archive the client** ticked, the button says **Archive**, and the message after has [Undo](/getting-started/lists#undo), which brings the client and their recurring invoices back - unless a contract out for signing was withdrawn. Nothing is deleted, and everything but the ended links can be turned back on from where it lives. To keep a copy of everything first, click **Export Data** at the top of the window - see [Exporting a client's data](/clients/export). The window also says how many of their tickets are still open, to resolve or close as you finish the work.
 
 ## Merge duplicate clients {#merge}
 
