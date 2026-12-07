@@ -30,7 +30,7 @@ Email the support mailbox took but couldn't make a ticket from waits in [Unproce
 
 When the views don't all fit across the screen, the last ones go into **More** - and **More** shows the Overdue count in red, or Unassigned and Needs reply in amber, when one of them is in there.
 
-Beside the search box, pick a technician (**Anyone**) or a client to narrow any view. The sliders button opens more filters: **Status**, **Priority**, **Category**, **Project**, **Tags**, **SLA**, **Billing** and when it was **Created**. Set ones open with the page, and the **×** at the end of the search box takes them all off.
+Beside the search box, pick a technician (**Anyone**) or a client to narrow any view - or **Internal**, for your own work, or **No client**, for tickets from someone who isn't a client yet. The sliders button opens more filters: **Status**, **Priority**, **Category**, **Project**, **Tags**, **SLA**, **Billing** and when it was **Created**. Set ones open with the page, and the **×** at the end of the search box takes them all off.
 
 The search box finds tickets by number, subject, client, contact, asset or the vendor's reference.
 
@@ -39,12 +39,12 @@ The search box finds tickets by number, subject, client, contact, asset or the v
 - A **blue dot** before the subject means it's your move: the client spoke last, or nobody has replied yet.
 - A subject in **bold** means the client has written since you last opened the ticket - a reply from them, or a ticket they raised by email, in the client portal or by text. Opening the ticket, or its quick look, takes the bold away. It's your own: another technician's list goes by what they've opened.
 - Under the subject: the ticket number, how long ago it was opened, where it came from (an envelope for email, a globe for the client portal, arrows for a recurring ticket), its category, its asset, when it's scheduled, and how many of its tasks are done.
-- **Client / Contact** - who it's for.
+- **Client / Contact** - who it's for: **Internal** for your own [internal tickets](/service-desk/new-ticket#internal), **No client** for one from someone who isn't a client yet.
 - **Status** - with **With client** underneath when you're waiting on them.
 - **Priority** and **Assigned** - with **+1**, **+2** after the technician when others are helping, or **Helping** when one of them is you.
 - **Due** - when the SLA's next target is due, or **Breached** in red once it's missed. **Paused** shows when the ticket is in a status that stops the SLA clock.
 - **Activity** - the latest reply: a paper plane when you replied, an arrow when the client did, with who and when. Rest the pointer on it to see what the reply said, without opening the ticket.
-- **Billing** - a green **$** for billable, grey for not billable.
+- **Billing** - a green **$** for billable, grey for not billable. An internal ticket says **Internal** - it's never billable.
 
 You can change a ticket's status, priority, technician and billable right in the row: click the value and pick another. See [Lists, quick looks and bulk actions](/getting-started/lists#change-it-where-you-see-it).
 

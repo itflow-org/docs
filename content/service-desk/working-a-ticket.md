@@ -10,7 +10,7 @@ Click a ticket to open its page. On the left is the conversation and the reply b
 
 ## The header
 
-At the top: the ticket number, the client and contact, the subject (click the pencil to edit the ticket), where it came from, and its tags. If someone else on your team has the ticket open, it says so here, so you don't both reply.
+At the top: the ticket number, the client and contact - **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - the subject (click the pencil to edit the ticket), where it came from, and its tags. If someone else on your team has the ticket open, it says so here, so you don't both reply.
 
 If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge beside their name says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
 
@@ -353,7 +353,7 @@ The [tickets list](/service-desk/tickets) shows a link and a count on related ti
 ## Merge, move and delete
 
 - **Merge into Another Ticket** - when two tickets are about the same thing. Pick the ticket to keep and give a reason; this ticket is closed and can move its replies across, with their attachments, and you're taken to the one you kept. It's the same window as **Merge into a Ticket** on the [tickets list](/service-desk/tickets), for several at once.
-- **Move to Another Client** - for a ticket raised under the wrong client. It keeps an internal project; a project of the old client's comes off. CCs who aren't on your team or contacts at the new client come off it, and its [To line](#email-to) starts again. The links to the ticket, and to its task approvals, already emailed to the old client stop working - the new client gets a working link with the next email.
+- **Move to Another Client** - for a ticket raised under the wrong client, or one with no client yet. **Internal**, first in the list, makes it [your own work](/service-desk/new-ticket#internal): no contact or assets, and not billable - its public replies become internal notes, and the links to it already emailed stop working. It keeps an internal project; a project of the old client's comes off. CCs who aren't on your team or contacts at the new client come off it, and its [To line](#email-to) starts again. The links to the ticket, and to its task approvals, already emailed to the old client stop working - the new client gets a working link with the next email.
 - **Delete Ticket** - only for tickets raised by mistake. Normally resolve or close them instead.
 
 ## Billing a ticket

@@ -10,7 +10,7 @@ Tickets reach ITFlow in several ways:
 - **From the client portal** - clients raise their own tickets, or fill in a request form. See [Tickets and requests](/portal/tickets).
 - **On a schedule** - recurring tickets raise themselves. See [Recurring tickets](/service-desk/recurring-tickets).
 - **From a project** - a project template raises its tickets. See [Projects](/service-desk/projects).
-- **By you** - for a phone call, something you spotted, or work you're planning. For a call, [Quick ticket](#quick-ticket) is the fastest way.
+- **By you** - for a phone call, something you spotted, or work you're planning. For a call, [Quick ticket](#quick-ticket) is the fastest way. Your own work - no client - is an [internal ticket](#internal).
 
 ## Raise a ticket
 
@@ -28,6 +28,16 @@ Tickets reach ITFlow in several ways:
 4. On **Related**, pick the **Assets** it's about - one or several - the **Site**, a **Project** - one of theirs, or an internal one for work across clients - and its **Phase** when it has [phases](/service-desk/projects#phases), and a **Vendor** with **Their reference** if a vendor is involved. Add anyone else to **CC** - people copied in on every email about the ticket.
 5. On **Tasks**, add the steps to work through.
 6. Click **Create**.
+
+### Internal tickets {#internal}
+
+For your own work - renewing your certificate, a new starter on your team, cleaning up the rack - pick **Internal**, first in the **Client** list. An internal ticket has no client, so no contact, assets or site, and it's never billable - those fields go, and a line under **Client** says so. It can have one of your own vendors (one with no client) and an [internal project](/service-desk/projects).
+
+![New Ticket with Internal picked](sd-ticket-internal-new.webp "New Ticket with Internal picked: no contact, and a line saying what it means")
+
+The ticket says **Internal** where a client's name would be, and its **Billing** says **Internal - not billed**. **Copy as a New Ticket** on one starts as Internal too. A [recurring ticket](/service-desk/recurring-tickets) can be internal, and an internal project's template raises internal tickets.
+
+A ticket from someone who isn't a client yet - an email or a text from an unknown sender - isn't internal: it says **No client**, with **Pick a Client** beside it. See [Move to Another Client](/service-desk/working-a-ticket#merge-move-and-delete).
 
 The first asset you pick fills in the person it's assigned to and its site, unless you've picked those yourself. Opened from an asset's page, **New Ticket** starts with that asset.
 

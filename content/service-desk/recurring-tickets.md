@@ -13,7 +13,7 @@ The list shows each one's client, **How often**, **Next run**, **Last ticket** a
 ## Set one up
 
 1. Go to **Support > Tickets**, open the **Recurring** tab (or a client's) and click **New Recurring Ticket**.
-2. On **Details**, pick the **Client** and **Contact**, and a **Template** if one fits. Type the **Subject** and details, and pick who to **Assign to**.
+2. On **Details**, pick the **Client** and **Contact** - or **Internal**, for your own work - and a **Template** if one fits. Type the **Subject** and details, and pick who to **Assign to**.
 3. On **Planning**, pick **How often** - every three days, weekly, biweekly, monthly, quarterly, twice a year or yearly - and the **First run**. For a monthly to yearly one, **Repeats on** picks the same date or the same weekday each time - see [Repeat on a weekday](#weekday). The schedule is written out in plain words, with when it will next run. To book the work, and to raise the tickets ahead of the day, see [Book the work and make it ahead](#ahead). Under **The tickets it raises**, set their **Priority** and **Category**, and whether **The tickets it raises are billable**.
 4. On **Related**, pick the **Assets** it's for - one or several. On **Tasks**, add the steps.
 5. Click **Create**.
@@ -24,6 +24,8 @@ The nightly run raises the ticket on the day, then again each time it comes roun
 
 > [!TIP]
 > Placeholders such as `[Month]` and `[Quarter]` are filled in each time it raises a ticket, so "Monthly maintenance - [Month]" becomes "Monthly maintenance - November 2026". A template's fill-ins are answered once, here, for every ticket it raises.
+
+An internal recurring ticket - checking your own backups each month, say - raises [internal tickets](/service-desk/new-ticket#internal): no client, contact or assets, and never billable. The recurring tickets list says **Internal** for it, and **Internal** in its client filter lists them.
 
 ## Repeat on a weekday {#weekday}
 
