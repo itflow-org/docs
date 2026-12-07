@@ -10,7 +10,7 @@ A project groups the tickets for a job that's bigger than one ticket. It has a m
 
 ![The projects list with progress, time against budget and due dates](sd-projects.webp "Projects: progress on tickets and tasks, time logged against the budget, and when each is due")
 
-The tabs are the views you'll want: **Active**, **Mine** (the ones you manage), **Overdue**, **Due soon** (in the next 14 days), **Stalled** (none of its tickets has moved for 14 days), **Over budget** (more hours logged than budgeted), **Ready to close** (every ticket is done), **Completed**, **Archived** and **All**.
+The tabs are the views you'll want: **Active**, **Mine** (the ones you manage), **Overdue**, **Due soon** (in the next 14 days), **Stalled** (none of its tickets has moved for 14 days), **Over budget** (more hours logged than budgeted), **Ready to close** (every ticket is done), **Completed** and **All**. **Archived**, the box button by the filters, switches to the archived projects - see [Lists](/getting-started/lists).
 
 Each row shows the project's progress on its tickets and tasks, the time logged against its budget (and how much of it isn't billed yet), when it's due, its manager and the latest activity. Change the manager right in the row.
 

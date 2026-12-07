@@ -43,6 +43,7 @@ Click an item for its page.
 
 - Along the top: its **Price** and margin, what it **Sold** in the last 12 months, what's billed for it **On recurring** invoices, and how many are **On the shelf**.
 - **Pricing**, **Ordering** (vendor, part number, code) and, for products, **Stock** and **Client asset**.
+- **Notes** for agents - type in them and they save as you click away. **Edit** leaves the notes to this card.
 - The tabs list its **Stock** moves, the **Invoices** and open **Quotes** it's on, the **Assets** it became, the **Recurring** invoices billing it, its earlier **Prices**, and its **History**.
 
 **Edit** changes it, and **⋮** has **Copy** and **Archive**. Archiving it takes it out of the catalog; lines it's already on aren't touched.

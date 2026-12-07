@@ -75,7 +75,7 @@ A client has no hourly rate, payment terms or SLAs of its own - they come from i
 
 ## Change a client's details
 
-Open the client and click **⋮** in its header, then **Edit Client**. The Edit window has **Details**, **Billing** and **Notes**. To start another contract, use **New Contract** on the client's [Contracts](/billing/contracts).
+Open the client and click **⋮** in its header, then **Edit Client**. The Edit window has **Details** and **Billing**. The client's notes are the **Quick notes** on its [Overview](/clients/overview), which save as you click away. To start another contract, use **New Contract** on the client's [Contracts](/billing/contracts).
 
 The same **⋮** menu has:
 

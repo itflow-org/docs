@@ -24,7 +24,7 @@ Each account shows its **Kind**, what it **Holds** (what's owed, for a card), th
 5. Say **What it is for** and add **Notes** - the bank, the last four digits, who can sign.
 6. Click **Create**.
 
-Archive an account you've closed, once it's empty, from its **⋮** menu. It's kept on the **Archived** tab, with its history.
+Archive an account you've closed, once it's empty, from its **⋮** menu. It's kept, with its history - **Archived**, the box button beside the search, lists the archived accounts.
 
 ## Transactions
 
