@@ -39,7 +39,7 @@ Click a trip for its quick look: where it went, the client, site and ticket, wha
 
 ![A trip's quick look](bill-trip-ql.webp "A trip: the route, who drove, what it's paid back and what it bills")
 
-Tick trips and use **Bulk > Edit** to set their driver, client, vehicle and whether they're billable, in one window - each left as it is unless you pick something for it.
+Tick trips and use **Bulk Action > Edit** to set their driver, client, vehicle and whether they're billable, in one window - each left as it is unless you pick something for it.
 
 ## Bill trips to the client
 

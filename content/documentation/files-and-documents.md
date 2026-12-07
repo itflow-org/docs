@@ -13,7 +13,7 @@ where: Clients > a client > Files
 
 ![A client's Files in grid view, with folders, a diagram and documents](doc-files-grid.webp "Files in grid view: folders on the left, a preview of each file and document")
 
-- **Folders** are down the left, with how many items each holds. The buttons above them expand or collapse the tree and add a folder.
+- **Folders** are down the left, with how many items each holds. The buttons above them expand or collapse the tree. **New Folder**, in the menu beside **Upload**, adds one to the folder you're in; a folder's own **⋮** has **New Folder Inside**, **Rename or Move** and **Delete**.
 - The tabs show **All**, **Documents** or **Uploads**. A **Review due** tab appears when documents are due a review.
 - **Search all folders** searches every folder at once - names and the text of documents - and shows where each result lives.
 - The list and grid buttons switch views. The grid shows real previews: image thumbnails, the first page of a PDF, the start of a document. Click one to open the previewer, and use the arrow keys to move between files.

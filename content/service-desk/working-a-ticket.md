@@ -203,7 +203,7 @@ Pictures in tickets from before 26.12.3 move to files by themselves, a batch eve
 
 A reply that came in by email keeps the email as it arrived, as **Original-parsed-email.eml** under it - and so does a ticket raised by email. **Read** beside it shows who it was from and to, when, its headers, and everything it said, including what ITFlow trimmed off below the reply line. **Download .eml** opens it in your email app.
 
-Each reply's **⋮** has **Edit or Change Type**, **Redact** (to blank out something that shouldn't be kept, such as a password the client sent) and **Archive**. Editing an email reply changes it on the ticket and in the portal - the people it was emailed to keep the email as it was sent.
+Each of your team's replies has **Edit or Change Type** and **Archive** in its **⋮**. A client's reply, and any reply once the ticket is closed, has **Redact** - to blank out something that shouldn't be kept, such as a password the client sent. Editing an email reply changes it on the ticket and in the portal - the people it was emailed to keep the email as it was sent.
 
 **Edit or Change Type** also changes who sees a note: **Internal note**, **Public note**, or **Email reply**. Email reply makes it public and emails it when you click **Save and Email** - to the people in its **To** line, from whoever wrote it by name, with their signature and the note's files - as the reply box would. It's there while the ticket isn't closed, mail is set up and the contact has an email address, until the note has been emailed. A note the client can see now counts as the ticket's first response, and a ticket nobody had becomes its writer's. The ticket's history says who changed it, and how.
 

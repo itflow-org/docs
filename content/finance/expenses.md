@@ -16,7 +16,7 @@ Along the top: what you've spent **This month** against the same days last month
 
 The tabs are **All**, **For a client**, **No receipt**, **To bill** (billable, not on an invoice yet), **Billed** and **To reimburse** (paid personally by someone on the team). Search, and narrow by vendor, category, client, account, how it was paid and date. The total of what's shown is under the list.
 
-Tick expenses and use **Bulk** to **Edit** them - their category, account, payment method, client and whether they're billed on, in one window - or to reimburse them or delete them. In **Edit**, each is left as it is unless you pick something for it, and the message says what each one changed.
+Tick expenses and use **Bulk Action** to **Edit** them - their category, account, payment method, client and whether they're billed on, in one window - or to reimburse them or delete them. In **Edit**, each is left as it is unless you pick something for it, and the message says what each one changed.
 
 ## Add an expense
 
@@ -50,11 +50,11 @@ Along the bottom: **Receipt** to download it, **Edit**, **Copy** and **Delete**.
 
 When you buy something for a client - a part, a license, a courier - switch on **Bill it on to them** and set the markup. Your admin sets the markup it starts with. The expense waits under **To bill** and in the client's [Unbilled Time](/billing/unbilled-time#one-client), and goes on their next invoice at its cost plus markup, with a line of its own. You can change the price before billing it.
 
-To make several billable at once, tick them and use **Bulk > Edit**, with **Billable** set to bill them on and the markup it shows.
+To make several billable at once, tick them and use **Bulk Action > Edit**, with **Billable** set to bill them on and the markup it shows.
 
 ## Pay someone back
 
-An expense **Paid personally** is owed to whoever paid it, and waits under **To reimburse**. Tick the ones to pay back and use **Bulk > Reimburse**: pick the account it's **Paid back from**, the date, how and a reference, and click **Pay Back**. Each expense still counts as spent on its own date; the money leaves the account on the day you pay it back.
+An expense **Paid personally** is owed to whoever paid it, and waits under **To reimburse**. Tick the ones to pay back and use **Bulk Action > Reimburse**: pick the account it's **Paid back from**, the date, how and a reference, and click **Pay Back**. Each expense still counts as spent on its own date; the money leaves the account on the day you pay it back.
 
 Mileage works the same way - see [Trips and mileage](/billing/trips#pay-drivers-back).
 

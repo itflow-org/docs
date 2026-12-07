@@ -13,7 +13,7 @@ where: Finance > Income
 
 Along the top: what came in **This month** against the same days last month, the year **So far** with its monthly average, what your **Recurring** invoices bill a month, and what's **Still owed** on invoices.
 
-The tabs are **All**, **Invoice payments**, **Other income**, **Paid online** and **No category**. Search, and narrow by date, category, client, account and payment method. Tick lines and use **Bulk** to **Edit** their category, account, payment method and client in one window - each left as it is unless you pick something for it - or delete them.
+The tabs are **All**, **Invoice payments**, **Other income**, **Paid online** and **No category**. Search, and narrow by date, category, client, account and payment method. Tick lines and use **Bulk Action** to **Edit** their category, account, payment method and client in one window - each left as it is unless you pick something for it - or delete them.
 
 Click a line for its quick look. A payment's shows the invoice it paid, with **Open Invoice** and **Email Receipt** - see [Taking payments](/billing/payments#change-or-remove-a-payment).
 
