@@ -43,7 +43,7 @@ The **Search** box in the top bar - on a smaller screen the magnifying glass, or
 
 ![Searching the portal](portal-search.webp "One search across tickets, documents and Help")
 
-Their name opens **Your Account** - their details, the emails they get from you, whether you text them, their password, two-step sign-in and phone PIN - and **Activity**, every sign-in and everything they did in the portal. They can switch to dark mode there too.
+Their name opens **Your Account** - their details, the emails they get from you, whether you text them, their password, two-step sign-in and phone PIN - and **Activity**, every sign-in and everything they did in the portal. The portal is light or dark as their device is set; **Dark mode** or **Light mode** there switches it on that browser, and the [public help center](/service-desk/knowledge-base#help-center) follows the same choice.
 
 ![The portal on a phone](portal-home-phone.webp "On a phone, the portal fits the screen")
 

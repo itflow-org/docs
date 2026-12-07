@@ -127,7 +127,7 @@ A link that won't open yet stays in the menu, greyed out, with the reason under 
 
 ### What clients see {#portal}
 
-Once a client has an article to read, their contacts see **Help** in the client portal's top bar. It lists the articles shared with their company, by category, with a search box. Each article reads as it does here, with its **Contents** beside a long one, and has **Print**, **Still Stuck? Ask Us**, which starts a ticket about it, its files to download, and **Was this helpful?** under it - see [What readers think](#readers). Every contact with portal access can read them, whatever their roles.
+Once a client has an article to read, their contacts see **Help** in the client portal's top bar. It lists the articles shared with their company, newest first, with a search box and the categories down the left - **All** to start with, each with how many articles it has. On a phone the categories are one **Category** list under the search box, saying which is open. Each article reads as it does here, with its **Contents** beside a long one, and has **Print**, **Still Stuck? Ask Us**, which starts a ticket about it, its files to download, and **Was this helpful?** under it - see [What readers think](#readers). Every contact with portal access can read them, whatever their roles.
 
 ![Help in the client portal](portal-help.webp "Help in the client portal: the articles shared with this client")
 
@@ -135,9 +135,15 @@ To see what one contact sees, use **View portal as them** on their page - see [W
 
 ### The public help center {#help-center}
 
-Articles for **Anyone** can also go on a public help center: a page of its own, with your logo, that anyone with the link can read without signing in. Put it on your website, or in your email signature. It has the same categories and search as the portal, and a long article has its **Contents** beside it there too.
+Articles for **Anyone** can also go on a public help center: a page of its own, with your logo, that anyone with the link can read without signing in. Put it on your website, or in your email signature. It has the same categories and search as the portal - every category down the left, however many you have, and one list on a phone - and a long article has its **Contents** beside it there too.
 
-![The public help center](sd-kb-help-center.webp "The public help center: the articles anyone can read")
+![The public help center](sd-kb-help-center.webp "The public help center: every category down the left")
+
+It's light or dark as the reader's own device is set. The button beside **Sign in** switches it, and their choice stays on that browser - shared with the client portal, so a contact who picked dark there sees the help center dark too. Picking what their device is set to goes back to following it.
+
+![The public help center in dark mode](sd-kb-help-center-dark.webp "In dark mode, as the reader's device is set or as they picked")
+
+![The public help center on a phone](sd-kb-help-center-phone.webp "On a phone, the categories are one list under the search box")
 
 It's off to start with. An admin switches it on with **Public help center**, under the Knowledge Base in [Admin > Settings > Modules](/admin/settings#modules), which also has its link to copy. While it's on:
 
