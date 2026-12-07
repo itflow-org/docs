@@ -25,7 +25,7 @@ Tickets reach ITFlow in several ways:
    - The **Status** it starts in, if not the usual - it's New, or Open once it's assigned.
    - To book the work now, the **Schedule** date and time, how long it takes, and **Remote** or **Onsite**. Leave it empty to book it later from the ticket.
    - **Tags**, and **Mark Billable** if the client pays for this work.
-4. On **Related**, pick the **Assets** it's about - one or several - the **Site**, a **Project** - any client's, theirs listed first - and a **Vendor** with **Their reference** if a vendor is involved. Add anyone else to **CC** - people copied in on every email about the ticket.
+4. On **Related**, pick the **Assets** it's about - one or several - the **Site**, a **Project** - one of theirs, or an internal one for work across clients - and a **Vendor** with **Their reference** if a vendor is involved. Add anyone else to **CC** - people copied in on every email about the ticket.
 5. On **Tasks**, add the steps to work through.
 6. Click **Create**.
 

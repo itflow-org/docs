@@ -83,10 +83,10 @@ curl -G https://itflow.example.com/api/v1/tickets/read.php \
 | `ticket_fill_ins` | The template's fill-ins answered, as an object: `{"Employee Name": "Sam Reyes", "Needs a Computer": "Yes"}` |
 | `ticket_status` | An open status to start in, by number - `3` On Hold, say. Not Resolved or Closed. Otherwise it starts New, or Open when assigned. |
 | `ticket_invoice_id` | One of the client's invoices it waits on. When that's paid in full, the ticket gets a note, goes from On Hold back to Open, and its agent is told. |
-| `ticket_project_id` | The [project](/api/projects) it's part of - any client's the key's agent can reach, or an internal one |
+| `ticket_project_id` | The [project](/api/projects) it's part of - one of the client's, or an internal one |
 | `ticket_notify` | `1` to tell people about it as when it's raised in ITFlow, or `agents` to tell only your team. See below. |
 
-A contact, asset or vendor that isn't the client's is left off. A project that isn't there, or is a client's the key's agent can't reach, is refused with `400`. The ticket gets its number and SLA as any other ticket does, and its source is **API**.
+A contact, asset or vendor that isn't the client's is left off. A project that isn't the client's or an internal one is refused with `400`. The ticket gets its number and SLA as any other ticket does, and its source is **API**.
 
 No email goes out unless you send `ticket_notify`. With `1`, the contact and the ticket's CCs get the **Ticket Created** email (when **Email clients about their tickets** is on, in [Admin > Settings > Tickets](/admin/tickets#emails-about-a-ticket)), the [new-ticket address](/admin/tickets) hears about it, and so does the agent it's assigned to. With `agents`, only the new-ticket address and the agent do - for a ticket the client already has an email about, such as its invoice.
 

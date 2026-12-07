@@ -79,7 +79,7 @@ Anyone who can change tickets can also drag a column by its heading to put the s
 
 Tick tickets and use **Bulk Action** to:
 
-- **Edit** their technician, priority, category and project in one window - each is left as it is unless you pick something for it. A technician gets one email listing them all, and closed tickets keep who closed them. The project can be any client's - each ticket keeps its own client
+- **Edit** their technician, priority, category and project in one window - each is left as it is unless you pick something for it. A technician gets one email listing them all, and closed tickets keep who closed them. A ticket only goes on its own client's project or an internal one - the others are skipped, and the message says how many
 - add or remove **Tags**
 - **Mark as Read**, to take the bold off them without opening each one
 - **Reply or Add a Note** to each of them at once - see below

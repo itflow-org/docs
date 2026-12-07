@@ -6,7 +6,7 @@ where: Support > Projects
 
 A project groups the tickets for a job that's bigger than one ticket. It has a manager, a start and due date, a budget of hours and a scope, and it shows how far along the work is.
 
-Its tickets can be any client's - a rollout to several clients, say, run as one project from one of them or as an internal one. Each ticket keeps its own client, contact and billing; the project only gathers them. A ticket's **Project** picker lists every open project you can reach, its own client's first, then the internal ones, then the rest, each with its client under its name.
+A client's project holds that client's tickets. For work across several clients - a rollout to all of them, say - make it an internal project, with no client: it takes any client's tickets, each keeping its own client, contact and billing. A ticket's **Project** picker lists its client's open projects, then the internal ones.
 
 ## The projects list
 
@@ -41,10 +41,10 @@ A project template is a set of ticket templates in order - say, "Client Onboardi
 Along the top, a warning shows when something needs a look - past its due date, over budget, stalled. Then four cards: **Tickets done**, **Tasks done**, **Time logged** against the budget (with what's billable and not yet invoiced), and **Due**.
 
 - **New Ticket** raises a ticket in the project.
-- **Add Tickets** adds **Tickets already raised** - ticked in a list of open tickets of any client you can reach, with the project's own client's first and their tickets closed in the last 90 days too, and the project's own ticked already (untick one to take it off) - or more tickets **From a Project Template**.
+- **Add Tickets** adds **Tickets already raised** - ticked in a list of the client's open tickets and those closed in the last 90 days (any client's for an internal project), with the project's own ticked already (untick one to take it off) - or more tickets **From a Project Template**.
 - **Edit**, **Mark Complete**, and **⋮** for its tickets on the ticket list, **Archive** and **Delete**.
 
-The tabs list its **Tickets** (open first, with each one's client when they aren't all the project's own), its **Tasks** across every ticket, its **Timeline**, its **Activity** - the replies on its tickets - and **History**. Down the side are the **Scope**, the **Details** (client, contact, manager, dates and budget) and the **Team**, with the hours each person has logged.
+The tabs list its **Tickets** (open first, with each one's client on an internal project), its **Tasks** across every ticket, its **Timeline**, its **Activity** - the replies on its tickets - and **History**. Down the side are the **Scope**, the **Details** (client, contact, manager, dates and budget) and the **Team**, with the hours each person has logged.
 
 ### Timeline {#timeline}
 
