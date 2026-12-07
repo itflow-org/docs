@@ -10,11 +10,11 @@ A network is one of a client's subnets: the office LAN, the guest Wi-Fi, the ser
 
 ![A client's networks list](doc-networks.webp "Networks by type, with each one's subnet, gateway, DNS and DHCP, and how full it is")
 
-Tabs split the list by type - LAN, Guest, Servers, WAN and so on - plus **Starred** and **Archived**. Each row shows the subnet, the gateway, DNS servers and DHCP range, and a bar for how many addresses are in use.
+Tabs split the list by type - LAN, Guest, Servers, WAN and so on - plus **Favorites**. **Archived**, the box button by the filters, switches to the archived networks - see [Lists](/getting-started/lists). Each row shows the subnet, the gateway, DNS servers and DHCP range, and a bar for how many addresses are in use.
 
 Search finds the network an IP address belongs to: type `192.168.10.57` and the office LAN comes up.
 
-Tick networks and use **Bulk Action** to **Edit** their type and site - each left as it is unless you pick one, and the site only in one client's networks, as sites are theirs - or to tag, star or archive them.
+Tick networks and use **Bulk Action** to **Edit** their type and site - each left as it is unless you pick one, and the site only in one client's networks, as sites are theirs - or to tag, favorite or archive them.
 
 ## Add a network
 

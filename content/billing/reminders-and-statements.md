@@ -55,7 +55,7 @@ To send one, open the client's **Invoices**, use the arrow beside **New Invoice*
 3. **Download PDF** gets the statement without sending it.
 4. Pick who to **Send to**, add a message if you like, and click **Send Statement**.
 
-**Statement PDF** in the same menu downloads it straight away.
+Where mail isn't set up, or your role can't send statements, the menu has **Statement PDF** instead - it downloads the statement straight away, outstanding items only.
 
 Your admin can also have a statement emailed to every client with a balance on the 1st of each month.
 

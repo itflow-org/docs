@@ -13,9 +13,9 @@ A domain is one of the client's web addresses, such as `ravenwooddental.example`
 - **Expires** shows a pill - red when it has expired, amber when it's close, and blue when it's close but set to renew by itself.
 - **Registrar and hosts** shows who it's registered with, and who hosts its DNS, website and email.
 - **Email** shows **SPF**, **DMARC** and **DKIM** pills - green when they're set up.
-- Tabs: **Starred**, **Expiring in 45 days**, **Expired**, **No auto-renew** and **Email gaps** (domains missing one of the email checks).
+- Tabs: **Favorites**, **Expiring in 45 days**, **Expired**, **No auto-renew** and **Email gaps** (domains missing one of the email checks).
 
-Tick domains and use **Bulk Action** to **Look Up Now**, **Edit** who their registrar, DNS, website or email host is, tag, star or archive them.
+Tick domains and use **Bulk Action** to **Look Up Now**, **Edit** who their registrar, DNS, website or email host is, tag, favorite or archive them.
 
 ## Add domains
 

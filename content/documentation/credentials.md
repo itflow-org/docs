@@ -10,7 +10,7 @@ Credentials are the logins you hold for a client: the firewall admin, the Micros
 
 ![A client's credentials, with logins, what each is for and when the password last changed](doc-credentials.webp "Credentials: the login, what it's for, and how old the password is")
 
-- **Tabs**: **Starred**, **No 2FA**, **Not changed in 90 days**, **Reused password** (see [Reused passwords](#reused)) and **Shared** (logins you've sent as a [shared link](/documentation/shared-links)).
+- **Tabs**: **Favorites**, **No 2FA**, **Not changed in 90 days**, **Reused password** (see [Reused passwords](#reused)) and **Shared** (logins you've sent as a [shared link](/documentation/shared-links)).
 - **Login** shows the username with a copy button, the password as dots - click the eye to show it, or copy it without showing it - and where it opens, as a link.
 - **2FA** fetches the current 6-digit code when you click it, so you can sign in without a phone.
 - **For** shows the device, vendor, service or license the login is for.
@@ -22,7 +22,7 @@ To see every client's credentials, use **Across Clients > Credentials** in the t
 
 1. Open the client, go to **Credentials** and click **New Credential**.
 2. On **Login**:
-   - Give it a **Name**, such as "Firewall Administrator". Click the star to make it a favorite.
+   - Give it a **Name**, such as "Firewall Administrator". Turn on **Favorite** to list it first.
    - Type the **Username / ID**.
    - Type the **Password / key**, or click the generator to make one - a passphrase or a random password. The strength meter shows how strong it is.
    - Paste the **2FA secret** if it has one. It takes the secret with or without spaces, or the whole `otpauth://` link from the setup QR code, and shows the current code so you can check it's right. It's kept encrypted, as the username and password are.

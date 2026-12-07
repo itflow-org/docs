@@ -89,7 +89,7 @@ The **Notes** under the lines are printed on the invoice - payment details, term
 On the left is the invoice as the client will see it. Down the right:
 
 - **Payment** - the balance, when it's due, the client's terms, any reminders sent or due, and your margin on it. When autopay pays it, **Autopay** says which card and when - see below.
-- **Payments** - each payment taken, with **Add** for another.
+- **Payments** - each payment taken. **Add Payment** at the top takes another.
 - **Hardware** - products on it that become client assets, with **Add to Assets**. See [Hardware becomes client assets](/billing/products#hardware-becomes-client-assets).
 - **Tickets**, **Expenses** and **Travel** - what's been billed on it, and how many unbilled tickets, expenses and trips could go on it, with **Add**.
 - **History** - when it was made, sent, viewed, reminded and paid, and an email about it that bounced, with who it didn't reach and why.

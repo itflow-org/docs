@@ -12,9 +12,9 @@ ITFlow watches what a service depends on and tells you when something needs atte
 
 ![A client's services with importance, what each depends on and when it's next reviewed](doc-services.webp "Services: how important each is, what it depends on, and when it's next reviewed")
 
-The tabs are **Active**, **Needs attention**, **Review due**, **High importance**, **No review set**, **Starred**, **Archived** and **All**. Each row shows the service's importance, what it depends on, anything needing attention, and its next review.
+The tabs are **Active**, **Needs attention**, **Review due**, **High importance**, **No review set**, **Favorites** and **All**. **Archived**, the box button by the filters, switches to the archived services - see [Lists](/getting-started/lists). Each row shows the service's importance, what it depends on, anything needing attention, and its next review.
 
-Tick services and use **Bulk Action** to **Edit** their importance, category and review schedule, mark them reviewed, tag, star or archive them.
+Tick services and use **Bulk Action** to **Edit** their importance, category and review schedule, mark them reviewed, tag, favorite or archive them.
 
 ## Add a service
 
@@ -36,7 +36,7 @@ To add many at once - with what they run on, their vendors, people and domains, 
 
 - **Report a Problem** opens a ticket linked to the service.
 - **Link** adds what the service depends on: an **Asset it runs on**, a **Login**, a **Domain**, a **Certificate**, a **Person** at the client, a **Vendor**, a **Document** or a **Ticket**.
-- **Mark Reviewed**, **Edit**, and **⋮** for **New Runbook Document**, **Star** and **Archive**.
+- **Mark Reviewed**, **Edit**, and **⋮** for **New Runbook Document**, **Favorite** and **Archive**.
 
 Down the side: the **Service** card (importance, review schedule, where it opens), **Backup and recovery**, **Who to call** (its vendors with their support line, account number and PIN, and the people at the client who own it) and **Notes**.
 

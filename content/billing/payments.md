@@ -12,7 +12,7 @@ A payment marks an invoice paid - in full, or in part - and puts the money in on
 
 ## Record a payment
 
-1. Open the invoice and click **Add Payment** - or use **Add** on its **Payments** card, or **Add Payment** in its row's menu in the invoices list.
+1. Open the invoice and click **Add Payment** at the top - or use **Add Payment** in its row's menu in the invoices list.
 2. **Amount** starts at what's owed. Change it for a part payment - the line under it says whether it pays the invoice in full.
 3. Set the **Date** it came in, the **Method** (check, bank transfer and so on) and a **Reference** such as the check or transaction number.
 4. Pick the account it went **Into**.

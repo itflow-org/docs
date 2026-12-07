@@ -24,7 +24,7 @@ To keep technicians out of your suppliers' numbers, accounts and contacts, set t
 
 ![Your own vendors with their support line, account and spend](cl-vendors-ours.webp "Your own vendors: support line, hours, account number and PIN, and what you've spent with them this year")
 
-Each row shows the vendor's support line with its extension, their hours and SLA, their support email and site, your account number with the PIN hidden until you click the eye, your account manager, and - for your own vendors - what you've spent with them this year. Starred vendors come first.
+Each row shows the vendor's support line with its extension, their hours and SLA, their support email and site, your account number with the PIN hidden until you click the eye, your account manager, and - for your own vendors - what you've spent with them this year. Favorite vendors come first.
 
 ## Add a vendor
 

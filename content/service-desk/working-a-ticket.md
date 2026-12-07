@@ -50,7 +50,7 @@ The **Details** card shows where the ticket stands. Click a value to change it.
 - **Priority** - Low, Medium, High or Urgent.
 - **Assigned to** - the technician working it. They're told when you change it. If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
 - **Additional agents** - other technicians helping, each with their booking. See [Get help from another technician](#helpers).
-- **SLA** - the next target and when it's due, or **Breached** once it's missed. See [SLAs](#slas) below.
+- **SLA** - the next target and when it's due, or **Breached** once it's missed. Its pencil changes the ticket's SLA plan. See [SLAs](#slas) below.
 - **Category**, **Scheduled** (see [Book a visit](#book-a-visit-or-a-call)), **Billing** and **Time logged**.
 
 ## Reply to the client or your team {#reply}
@@ -339,3 +339,5 @@ Set **Billing** in the Details card to **Billable** for work the client pays for
 An SLA (service level agreement) sets how fast you reply to and fix tickets, by priority - for example, an Urgent ticket gets a first response within an hour and is fixed within four. A ticket gets the SLA the client's [contract](/billing/contracts#in-force) sets for its priority, or your default.
 
 The ticket's **SLA** row shows the next target: **First response due in 2 hours**, then the resolution target once you've replied where the client can see it. Internal notes don't count as a response - but moving the ticket into a status your admin set to [count as the first response](/admin/tickets#first-response) does, such as "Assigned". A status that pauses the SLA, such as On Hold, stops the clock. When a target is close, the ticket turns amber; once it's missed, it shows **Breached**, and the SLA alert address and the technician are emailed. Your admin sets SLAs up in [Tickets, statuses and SLAs](/admin/tickets).
+
+To give one ticket another plan, click the pencil on its **SLA** row - or open **Edit Ticket** and go to **Planning** - and pick the **SLA plan**, or **No SLA**. Its targets are worked out again from when the ticket was opened, and the change goes in the ticket's history. A plan picked this way stays when the ticket is edited, until its priority changes - that gives it the new priority's plan.
