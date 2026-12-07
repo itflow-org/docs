@@ -55,13 +55,15 @@ Each move goes in the audit log, and the message after it has [Undo](/getting-st
 
 A `.md` file you upload becomes a document you can edit, with the pictures you upload with it - see [Markdown files](#import-markdown).
 
+A file a client sent with a ticket can go in too - **Save to Files** beside it on the ticket. See [Save to Files](/service-desk/working-a-ticket#save-to-files).
+
 ### Upload a folder {#upload-folder}
 
 To upload a whole folder with the folders inside it, click **Choose a folder** in the **Upload** window, or drop the folder onto the box or onto the list. The folders are made inside the folder you pick, each file goes into its own, and files go into folders that are already there when the names match. Files your computer keeps beside your own, such as `.DS_Store` and `Thumbs.db`, are left out.
 
 A folder goes up 20 files at a time, so it can be bigger than an upload of files - up to 1,000 files and 2 GB. The window counts them as they go, and says at the end how many went up and which were skipped. The `.md` files in it become documents, in their folders, with the pictures in the folder that they use.
 
-Click a file to open its quick look: a preview, its folder, who uploaded it and when, whether it's shared, and what it's linked to.
+Click a file to open its quick look: a preview, its folder, who uploaded it and when, the ticket it was saved from, whether it's shared, and what it's linked to.
 
 Click a document to open its page. **Quick Look** in its row's **⋮** menu - and the view button beside a document on an asset or contact - shows it in a window instead: what it says, laid out as on its page, with its folder, template and review above it and what it's linked to as a count of each kind, which opens to the list. **Open Document**, **Edit**, **Share** and **Export** are along the bottom.
 

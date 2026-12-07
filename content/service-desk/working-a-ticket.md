@@ -199,6 +199,32 @@ Pictures a client's email loads from other sites - a logo, or a tracking pixel t
 
 Pictures in tickets from before 26.12.3 move to files by themselves, a batch every minute, with the **Ticket Pictures** job in [Maintenance > Cron](/admin/maintenance#cron).
 
+### A ticket's files {#attachments}
+
+Files attached to a ticket - by you, by the client from the client portal, or with their email - are listed under its details, or under the reply they came with. A picture shows as a small thumbnail.
+
+![A ticket's files](sd-ticket-attachments.webp "A ticket's files: pictures as thumbnails, one In Files already, and the client's email")
+
+Click a picture's thumbnail, its name or **View** to see it full size, over the ticket. The arrows, or the left and right keys, go through the ticket's pictures, those on its replies too. **Open** shows it in a tab of its own and **Download** saves it. Other files open in a new tab with **View**, and a client's email has **Read**.
+
+![A picture attached to a ticket, open full size](sd-ticket-attachment-preview.webp "A picture attached to a ticket, full size: the arrows go through the ticket's pictures, with Save to Files, Open and Download")
+
+#### Save to Files {#save-to-files}
+
+**Save to Files** beside a file, or in the picture's window, puts a copy of it in the client's [Files](/documentation/files-and-documents) - a config a client sent, a vendor's quote, a photo of the rack. The ticket keeps its own.
+
+![The Save to Files window](sd-ticket-attachment-save.webp "Save to Files: the name, the folder, a description, and the ticket's contact and assets to link it to")
+
+1. Change the **Name** if you like. Leave off the extension and it's put back.
+2. Pick the **Folder** - it starts in the one you used last for this client.
+3. Add a **Description** if you like.
+4. Tick the ticket's contact or assets under **Link it to**, to find it on their pages too.
+5. Click **Save to Files**.
+
+Once it's there, the file says **In Files** - click that for the copy's quick look, which says which ticket it came from. The copy stays when the file is deleted from the ticket, and a file that moves to another ticket in a merge or split still says **In Files** there. If the copy is archived, **Save to Files** comes back. Saving a file again makes another copy - the window says it's in Files already.
+
+Files take the same kinds of file as an upload, so an email (`.eml`) or a `.log`, say, has no **Save to Files** - and neither does a file on a ticket with no client. Saving takes **Support** at **Modify**, as uploading does. Each one goes in the ticket's **Changes** and the audit log.
+
 ### A reply after it's posted {#edit-reply}
 
 A reply that came in by email keeps the email as it arrived, as **Original-parsed-email.eml** under it - and so does a ticket raised by email. **Read** beside it shows who it was from and to, when, its headers, and everything it said, including what ITFlow trimmed off below the reply line. **Download .eml** opens it in your email app.
