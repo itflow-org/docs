@@ -103,7 +103,7 @@ A name left out, a date that isn't one, or a manager, contact, client or templat
 
 ### Tickets on a project {#projects-tickets}
 
-A ticket goes on a project with `ticket_project_id` on [tickets/create.php](/api/tickets#tickets-create) or [tickets/update.php](/api/tickets#tickets-update), and comes off with `0`. The project has to be the ticket's client's, or an internal one.
+A ticket goes on a project with `ticket_project_id` on [tickets/create.php](/api/tickets#tickets-create) or [tickets/update.php](/api/tickets#tickets-update), and comes off with `0`. The project can be any client's the key's agent can reach, or an internal one - a project can gather several clients' tickets.
 
 **Apply a Template** (`apply_template.php`) raises a project template's tickets on an open project, as **Add Tickets** does on its page. It takes `project_id`, `client_id`, `project_template_id` and `assign_to_manager` - `1` gives them to the project's manager. The answer has `tickets_raised`.
 
