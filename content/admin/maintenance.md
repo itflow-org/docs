@@ -121,7 +121,7 @@ Cron makes it within a minute, so cron needs to be running. The page keeps itsel
 
 Every backup is an encrypted zip, and the **Encryption key** opens it. It's hidden until you click the eye, and the button beside it copies it. Keep a copy somewhere other than the server - without it, a backup can't be restored, by anyone.
 
-**Export the Master Key**, under **Credential vault key**, gives you the key to the credential vault, for when every user's password is lost - a restore brings the vault back by itself as long as one user still knows theirs. It asks for your password, shows the key once, and files an encrypted copy with the backups. Every agent is notified that it was exported.
+**Export the Master Key**, under **Credential vault key**, gives you the key to the credential vault, for when no agent's copy of it opens any more - a restore brings the vault back by itself as long as one user still knows their password. It asks for your password, shows the key once, and files an encrypted copy with the backups. Every agent is notified that it was exported. [Restoring the master key](#master-key-restore) puts it back.
 
 Each agent, and each API key that reads credentials, has its own copy of the vault's key, sealed under its password with AES-256. **Copies of the key**, under it, says how many are sealed the current way. A copy made before 26.12.2 is sealed the older, weaker way and moves on by itself - an agent's the next time they sign in, an API key's on its next call that reads credentials. Those still waiting are listed by name. **Retire the Old Copies** stops them opening the vault, for agents who've left or keys no longer used: an agent gets the vault back when an admin resets their password, and an API key has to be made again. It's there once your own copy is sealed the current way, so a copy that opens the vault is always left.
 
@@ -143,6 +143,29 @@ A restore needs free space of about three times the backup's size. **From the co
 
 > [!TIP]
 > Restoring production's backup onto a test server? Turn on [development mode](#dev-mode) on the test server first.
+
+### Restoring the master key {#master-key-restore}
+
+When no agent's copy of the vault key opens any more, nobody can read or save credentials or make API keys. Every agent sees "Your vault session has expired", and **Export the Master Key** says your password is correct but the master key could not be unwrapped. The master key you exported puts it back, without restoring a backup - nothing else in ITFlow changes.
+
+First, check whether anyone's credentials still open. If an admin's do, they set your password on your **Sign in** tab in [Users](/admin/users#new-password), and that gives you a new copy - you don't need the master key.
+
+Otherwise, on the server, from ITFlow's folder:
+
+```
+sudo -u www-data php scripts/master_key_restore_cli.php
+```
+
+1. Type the **email** of an agent who can sign in, and their ITFlow **password**.
+2. Type the **master key** - the 16 characters **Export the Master Key** showed. If you kept only the encrypted copy filed with the backups, download it and open it with the [encryption key](#backup): the key is in `master_key.txt`.
+3. The key is tried on the most recent saved credentials, and if it isn't this ITFlow's, nothing is changed. With none saved, there's nothing to try it on - it says so, and it's up to you to be sure it's this ITFlow's key.
+4. Type **yes**. That agent has a new copy of the key, sealed under their password.
+5. They sign out and back in, and their credentials open.
+
+The others get their copies back as that agent - an admin - sets each one's password in [Users](/admin/users#new-password), and gives it to them. Restoring the key is logged, and every agent is notified, as when it's exported.
+
+> [!NOTE]
+> What you type shows on the screen - clear it when you're done.
 
 ### Development mode {#dev-mode}
 

@@ -36,6 +36,12 @@ After 15 failed sign-ins in 10 minutes, ITFlow turns away sign-ins from that add
 
 The two-step code has to go in within five minutes of the password - after that, sign in again, with your authenticator app open first. From 26.12 to 26.12.3, pressing Enter after typing the code - or a password manager sending it too - could also show this straight away and leave you signed out; update to 26.12.4 or later.
 
+### "Your vault session has expired" {#vault-expired}
+
+Saving a credential or making an API key says this when your credentials aren't open. Sign out and back in, with your password, and it should go.
+
+If it doesn't, an admin can check on **Admin > Backup** with **Export the Master Key**. "Your password is correct but the master key could not be unwrapped" means your copy of the vault key is gone, and signing in again can't bring it back. An admin whose credentials open gives you a new copy by [setting your password](/admin/users#new-password). When nobody's open, see [Restoring the master key](/admin/maintenance#master-key-restore). In 26.12.7 and earlier, changing a password while your credentials were locked lost the copy this way - your own on **Account > Security**, or another agent's set from **Users**.
+
 ### Email isn't going out, or email isn't becoming tickets
 
 Go to **Admin > Cron**:

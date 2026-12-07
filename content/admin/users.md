@@ -92,6 +92,14 @@ If someone loses their phone, open them with **Edit** and use **Reset it** under
 
 **Forget Remembered Browsers**, in the bulk menu, makes them enter a code again everywhere.
 
+## Set a new password {#new-password}
+
+For an agent who has forgotten theirs: open them with **Edit**, type a **New password** on their **Sign in** tab - or make one up with the wand - and save. Give it to them yourself. They're emailed that it changed, and should change it once they're in.
+
+Their password also opens their copy of the [credential vault](/documentation/credentials) key, so setting it gives them a new copy, from yours. That needs your own credentials open. If they're locked - you signed in with a passkey, an identity provider or a mail password - their password stays as it is, so they don't lose the copy they have, and you're told why when you save. Sign out and back in with your password, then set it.
+
+The same goes for a **New User** you set a password for while your credentials are locked: they're made, but you're told they can't open credentials until you set their password again.
+
 ## Labor costs {#labor-costs}
 
 With invoicing and accounting on, the list shows what an hour of each agent costs the company - their wage, plus payroll taxes and benefits - under **Cost an hour**. [Client Profitability](/finance/reports#client-profitability) costs the hours on each client's tickets at these rates, so it can show what each client really earns you. Each shows their own rate now, **Default** and the company default's amount, or **Not set**.
@@ -116,7 +124,7 @@ A new rate applies from its date, so a raise doesn't change what last year cost.
 - **Archive** is for good. They're signed out and can't sign in, their password, passkeys and copy of the credential vault key are wiped, and you hand their open tickets to someone else - or leave them unassigned. Everything they did stays, under their name.
 
 > [!WARNING]
-> If an agent's account may have been compromised, use **Incident Response** in the menu beside **New User**. It resets the password of every other agent, shows you the new passwords once to give out by phone, and forgets every remembered browser. Client portal logins are left alone. Change your own password first.
+> If an agent's account may have been compromised, use **Incident Response** in the menu beside **New User**. It resets the password of every other agent, shows you the new passwords once to give out by phone, and forgets every remembered browser. Client portal logins are left alone. Change your own password first. It needs your credentials open, as each agent's new copy of the vault key comes from yours - if they're locked, nobody is reset until you sign out and back in.
 
 ## API / service accounts {#service-accounts}
 

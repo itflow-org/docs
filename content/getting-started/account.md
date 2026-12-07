@@ -39,6 +39,8 @@ What's kept is what's in the frame, at up to 512 pixels across for a person, 204
 2. Type your **Current password**, then the **New password** twice. It must be at least 8 characters.
 3. Click **Change Password**. You're signed out, so you can sign in again with the new one.
 
+Your password also opens your copy of the [credential vault](/documentation/credentials) key. Your current password opens it, and the new one seals it again, so you can change your password with your credentials locked, too. If your copy doesn't open with your current password, your password isn't changed - ask an admin to [set a new one](/admin/users#new-password) for you.
+
 ### Turn on multi-factor authentication (MFA)
 
 With MFA on, signing in takes your password and a 6-digit code from an app on your phone, so a stolen password alone doesn't get anyone in. Your administrator may require it - in that case ITFlow asks you to set it up when you sign in.
