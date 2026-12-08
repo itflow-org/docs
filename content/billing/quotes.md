@@ -31,7 +31,7 @@ A quote that passes its **Valid until** date shows **Expired** as well, and the 
 1. Go to **Billing > Quotes** (or the client's **Quotes**) and click **New Quote**.
 2. Type the **Scope** - what it's for, in a few words. It's shown on the quote and in lists.
 3. Pick a **Category**, the **Quote date** and how long it's **Valid until** - the **15 days**, **30 days**, **60 days** and **90 days** links set it for you.
-4. Add a **Discount** if there is one. It comes off the total, after the lines.
+4. Add a **Discount** if there is one. It comes off the total, after the lines - or click **%** for a percentage of them. See [A percentage discount](/billing/invoices#percent).
 5. Click **Create**. The quote opens as a draft, ready for its lines.
 
 ![The New Quote window](bill-quote-new.webp "New Quote: what it's for, when it's valid until, and any discount")
@@ -45,6 +45,8 @@ Lines go on a quote the way they do on an invoice. Under the lines, type in **Ad
 - Each line is billed **One time**, or **Monthly**, **Quarterly** or **Yearly**. To change that, open the line's **⋮** menu and pick under **Billed** - the line moves under its heading. The quote shows the two apart - what's paid up front and what's paid each month - with a total for each.
 - Drag a line by its handle to move it. Its **⋮** menu also has **Edit** and **Remove**.
 - The **Notes** under the lines are shown on the quote - terms, what's included, what happens next.
+- A percentage discount comes off each part apart - what's billed once and what's billed monthly, quarterly or yearly each take their own share, and the totals say **Discount (10%)** under each.
+- A [minimum commit](/billing/invoices#minimum) line tops up the lines billed as often as it is - a monthly one, the monthly lines.
 
 ![A quote line's menu, with how often it is billed](bill-quote-billed.webp "A line's menu: Edit, how often it's billed, and Remove")
 

@@ -17,6 +17,7 @@ Installing ITFlow on a server of your own? Start with [Before you install](/inst
 | Document client networks and devices | [Assets](/documentation/assets), [Networks and IP addresses](/documentation/networks), [Credentials](/documentation/credentials) |
 | Send quotes and invoices | [Quotes](/billing/quotes), [Invoices](/billing/invoices), [Unbilled time](/billing/unbilled-time) |
 | Look after the books | [Expenses](/finance/expenses), [Importing bank statements](/finance/importing-statements), [Reconciling an account](/finance/reconciling) |
+| Run payroll from timesheets | [Approving timesheets](/timesheets/approving), [The payroll report](/timesheets/payroll), [Leave](/timesheets/leave) |
 | Answer questions from clients | [What clients see](/portal/overview) |
 | Run ITFlow for your company | [Settings](/admin/settings), [Users](/admin/users), [Roles and permissions](/admin/roles) |
 | Connect your RMM, phone system or scripts | [Getting started with the API](/api/overview), [Examples](/api/examples) |

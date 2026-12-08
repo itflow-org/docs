@@ -31,9 +31,9 @@ These endpoints need the **Sales** area of the key's role, as [contracts](/billi
 | `client_id` | Just this client's |
 | `limit`, `offset` | [Paging](/api/requests#paging) |
 
-`contract_status` is `Draft`, `Active`, `Ended` or `Cancelled`. With `contract_id`, `hours` is its [prepaid hours](/billing/prepaid-hours) - `bought`, `used`, `left`, `lapsed`, `next_expiry` and each of its `blocks` - and `signature` its latest [signing request](/billing/contract-signing): its `contract_signature_id`, `state` - `sent` or `viewed` while it waits on the client, `countersign` once they signed, `signed` by both, or `withdrawn` - and who it went to.
+`contract_status` is `Draft`, `Active`, `Ended` or `Cancelled`. With `contract_id`, `hours` is its [prepaid hours](/billing/prepaid-hours) - `bought`, `used`, `left`, `lapsed`, `next_expiry`, `unlimited` (`true` while it has [unlimited support hours](/billing/prepaid-hours#unlimited)) and each of its `blocks` - and `signature` its latest [signing request](/billing/contract-signing): its `contract_signature_id`, `state` - `sent` or `viewed` while it waits on the client, `countersign` once they signed, `signed` by both, or `withdrawn` - and who it went to.
 
-**Fields:** `contract_id`, `contract_name`, `contract_status`, `contract_type`, `contract_details`, `contract_client_id`, `contract_rate_standard`, `contract_rate_after_hours`, `contract_net_terms`, `contract_support_hours`, `contract_start_date`, `contract_end_date`, `contract_created_at`, `contract_updated_at`, `contract_archived_at`, `contract_term_months`, `contract_auto_renew`, `contract_notice_days`, `contract_sla_low_id`, `contract_sla_medium_id`, `contract_sla_high_id`, `contract_sla_urgent_id`, `contract_template_id`, `contract_contact_id`, `contract_owner_id`, `contract_notes`, `contract_renewed_at`, `contract_reminded_at`, `contract_cancelled_at`, `contract_cancel_reason`, `contract_created_by`, `contract_monthly_hours`, `contract_hours_alert`, `contract_hours_alerted_at`, `contract_recurring_invoice_id`, `contract_recurring_stopped_at`.
+**Fields:** `contract_id`, `contract_name`, `contract_status`, `contract_type`, `contract_details`, `contract_client_id`, `contract_rate_standard`, `contract_rate_after_hours`, `contract_net_terms`, `contract_support_hours`, `contract_start_date`, `contract_end_date`, `contract_created_at`, `contract_updated_at`, `contract_archived_at`, `contract_term_months`, `contract_auto_renew`, `contract_notice_days`, `contract_sla_low_id`, `contract_sla_medium_id`, `contract_sla_high_id`, `contract_sla_urgent_id`, `contract_template_id`, `contract_contact_id`, `contract_owner_id`, `contract_notes`, `contract_renewed_at`, `contract_reminded_at`, `contract_cancelled_at`, `contract_cancel_reason`, `contract_created_by`, `contract_monthly_hours`, `contract_hours_alert`, `contract_hours_alerted_at`, `contract_unlimited_hours`, `contract_recurring_invoice_id`, `contract_recurring_stopped_at`.
 
 ## Create and update {#contracts-create}
 
@@ -51,6 +51,7 @@ These endpoints need the **Sales** area of the key's role, as [contracts](/billi
 | `contract_net_terms`, `contract_rate_standard`, `contract_rate_after_hours`, `contract_support_hours` | Empty rates are the default ones - 0 is a rate of nothing |
 | `contract_sla_low_id`, `contract_sla_medium_id`, `contract_sla_high_id`, `contract_sla_urgent_id` | The SLA for each priority |
 | `contract_monthly_hours`, `contract_hours_alert` | Hours included each month, and how few left to be told at |
+| `contract_unlimited_hours` | `1` for [unlimited support hours](/billing/prepaid-hours#unlimited) - it empties the two above - or `0` |
 
 Update takes `contract_id` and changes only what you send. A contract stays with its client and in its status - those change through the calls below. One out for signature whose wording changes has that request withdrawn; the answer's `withdrawn` is `1` then.
 
@@ -79,7 +80,7 @@ Countersigning is done in ITFlow.
 
 **Delete hours** (`contract_hours/delete.php`) takes `contract_block_id` - from the contract's `hours` - and `client_id`. Time drawn from them keeps them; an invoice made for them stays.
 
-**Draw** (`contracts/draw.php`) takes `contract_id` and `client_id`, and draws the time on the client's done tickets waiting to bill from its prepaid hours now - or just `ticket_id`'s. The nightly run does it too. The answer has `tickets`, `hours`, what's `left`, and `overage` - hours over what was left, still to bill.
+**Draw** (`contracts/draw.php`) takes `contract_id` and `client_id`, and draws the time on the client's done tickets waiting to bill from its prepaid hours now - or just `ticket_id`'s. The nightly run does it too. The answer has `tickets`, `hours`, what's `left`, `overage` - hours over what was left, still to bill - and `unlimited`, `true` when it drew on unlimited support hours.
 
 **Put back** (`contracts/put_back.php`) takes `contract_id`, `client_id` and `ticket_id`, and the ticket's time is to bill as usual again - not once it's on an invoice. The answer has `hours`.
 

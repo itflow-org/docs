@@ -149,7 +149,7 @@ To say why when you resolve, add a reply with `"ticket_status": 4` instead. See 
 
 ### Delete {#tickets-delete}
 
-`delete.php` takes `ticket_id` and `client_id`, and needs **Full** on Support. The ticket's replies, tasks, attachments and history go with it, and its trips stay, without it. A closed ticket is kept, not deleted.
+`delete.php` takes `ticket_id` and `client_id`, and needs **Full** on Support. The ticket's replies, tasks, attachments and history go with it, and its trips stay, without it. A closed ticket is kept, not deleted - and so is one whose time is on a [timesheet](/timesheets/approving) waiting for approval, with `400` and why in `message`.
 
 ## Ticket replies {#replies}
 

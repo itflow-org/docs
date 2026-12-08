@@ -44,7 +44,7 @@ Each one is only done to the invoices it suits - a draft can't be marked paid, a
 1. Go to **Billing > Invoices** (or the client's **Invoices**) and click **New Invoice**.
 2. Type the **Scope** - what it's for, in a few words.
 3. Pick a **Category** and the **Invoice date**. The **Due** date follows from the client's payment terms.
-4. Add a **Discount** if there is one, and click **Create**.
+4. Add a **Discount** if there is one - an amount, or click **%** for a percentage of the lines (see [below](#percent)) - and click **Create**.
 
 ![The New Invoice window](bill-invoice-new.webp "New Invoice: what it's for, its category and dates")
 
@@ -78,6 +78,29 @@ A line with no description shows **Add a description** while you're working on i
 Drag a line by its handle to move it. Its **⋮** menu has **Edit**, which has everything about the line in one window, and **Remove**. Lines can be changed until the invoice is paid or cancelled.
 
 The **Notes** under the lines are printed on the invoice - payment details, terms, a thank you.
+
+### A percentage discount {#percent}
+
+Click **%** beside **Discount**, in the window you make or edit the invoice in, and type the percentage - 10 for 10%. It's a percentage of the lines, so it's worked out again as they change, and the totals say **Discount (10%)**. It leaves out:
+
+- [minimum commit](#minimum) lines
+- lines of products marked **Never discounted** - licensing you resell at cost, say (see [Products](/billing/products#add-a-service-or-product)) - and a line you typed with the name of one
+
+Tax is worked out on each line after its share of the discount. Once an invoice is paid, its discount stays what it came to. **Copy** and **Make Recurring** keep the percentage, so the new invoice works it out on its own lines.
+
+### A minimum commit {#minimum}
+
+A line can top an invoice up to a minimum - for a client who pays at least $300 a month, whatever the lines come to:
+
+1. Add a line for it - **Minimum commit**, say - and open its **⋮ > Edit**.
+2. Switch on **Minimum commit** and type the **Minimum**.
+3. Click **Save**.
+
+Its quantity is 1 and its price is the minimum less every other line, before tax and discount: with $180 of other lines and a $300 minimum, it's $120. As the other lines grow it shrinks, down to $0.00 once they pass the minimum, and it comes back if they shrink again. Under the line, agents see **Minimum $300.00 · other lines $180.00** - the client sees only the line. A percentage discount leaves it out.
+
+![Edit Line with Minimum commit switched on](bill-line-minimum.webp "A minimum commit: its price is the minimum less the other lines, worked out as they change")
+
+On a [recurring invoice](/billing/recurring-invoices) it tops up each invoice it makes. On a [quote](/billing/quotes), it tops up the lines billed as often as it is.
 
 > [!TIP]
 > On a billable ticket, **Invoice** - beside **Reopen** once it's resolved, or **⋮ > Create Invoice** while it's open - bills that one ticket's time straight away, on a new draft invoice or added to one of the client's drafts. With AI set up, **Write It** describes the work done for the client, from the ticket's replies and notes.
@@ -146,7 +169,7 @@ When the client opens it, the invoice is marked **Viewed**. When they pay online
 
 ## Change, copy or cancel an invoice
 
-A draft or unpaid invoice can still be changed: **Edit** for its scope, dates and discount, and the lines themselves. Once it's paid or cancelled, its lines are locked.
+A draft or unpaid invoice can still be changed: **Edit** for its scope, dates and discount - in money or a [percentage](#percent) - and the lines themselves. Once it's paid or cancelled, its lines are locked.
 
 The **⋮** menu has:
 

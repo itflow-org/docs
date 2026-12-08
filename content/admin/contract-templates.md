@@ -16,7 +16,7 @@ A contract template is one of your standard agreements: "Fully Managed Services"
 Click **New Template**, or **Edit** on a template's menu. The window has three tabs:
 
 - **Template** - its **Name**, a **Description**, the **Type**, **Term**, whether it **Renews itself for another term**, and the **Notice to end it**
-- **Cover** - the support hours, hours included each month, rates, net terms and an SLA for each priority, as on a [contract](/billing/contracts#add)
+- **Cover** - the support hours, hours included each month or [unlimited support hours](/billing/prepaid-hours#unlimited), rates, net terms and an SLA for each priority, as on a [contract](/billing/contracts#add)
 - **Terms** - the agreement's words, with the same [placeholders](/billing/contract-signing#placeholders) as a contract
 
 A template has everything a contract has except the client and the dates.

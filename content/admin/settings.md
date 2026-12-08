@@ -68,10 +68,10 @@ Switch off the parts of ITFlow you don't use and they're hidden from everyone - 
 
 A page or window of a module that is off says so, whatever leads there - a bookmark, a link in an old email or notification, an address typed in - and takes you back where you came from, or to the dashboard. An admin page goes to Modules. A link someone was sent - to a ticket, invoice, quote or contract, or a shared login or file - of a module that is off says it isn't available, without saying why. Shared links work again when IT documentation is back on, if they haven't run out. API calls for it get a 403 that says which module is off. Audit logs and old notifications still name its records, without linking them.
 
-- **IT documentation**, **Ticketing**, **Invoicing and accounting**, **Calendar**, **Knowledge Base** and **Client portal** stand on their own. Switching off **Client portal** also signs out every contact signed in to it.
+- **IT documentation**, **Ticketing**, **Invoicing and accounting**, **Calendar**, **Knowledge Base**, **Timesheets** and **Client portal** stand on their own. Switching off **Client portal** also signs out every contact signed in to it.
 - **Dispatch** comes with **Ticketing**, and **Bookkeeping**, **Purchasing** and **Trips** come with **Invoicing and accounting**. Each is listed under the module it comes with, and is off while that module is - it fades when you switch that one off.
 
-Everything starts on except **Purchasing**, which is off until you switch it on.
+Everything starts on except **Purchasing** and **Timesheets**, which are off until you switch them on.
 
 While a module is off the nightly run leaves its work alone, and [Maintenance > Cron](/admin/maintenance#cron) shows its jobs as **Not in use**. Switch it back on and the next run picks up what is due. Settings you save while a module is off keep what that module had.
 
@@ -87,6 +87,7 @@ What each one takes away:
 - **Trips** - [Trips and mileage](/billing/trips), with the **Mileage** report and the trips in the [Tax package](/finance/tax-package).
 - **Calendar** - the [Calendar](/service-desk/calendar), its events and the calendar feeds: a calendar subscribed to a feed stops getting it. Tickets are still booked, and booked work shows on [Dispatch](/service-desk/dispatch) and the dashboard.
 - **Knowledge Base** - the [Knowledge Base](/service-desk/knowledge-base) and its articles.
+- **Timesheets** - [timesheets](/timesheets/your-timesheet), Team, their settings and the [payroll report](/timesheets/payroll). No reminders go out, no leave is earned and closure days aren't filled in. See [Timesheets and payroll settings](/admin/timesheets).
 
 Two modules have a switch of their own under them:
 

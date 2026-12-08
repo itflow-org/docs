@@ -60,7 +60,7 @@ Once accepted, **Signed copy or PO** lets them send you the signed quote or a pu
 
 ![A contract in the portal](portal-contract.webp "A contract in the portal: the document, where it stands, and its term")
 
-A contract opens as its document, with where it stands and its term alongside. One waiting for them has the signing panel - their name, job title and signature, drawn or typed - and one that's signed has the copy signed by both, to download as a PDF. A contract with [prepaid hours](/billing/prepaid-hours) shows the hours left, what runs out when, and the tickets they went on.
+A contract opens as its document, with where it stands and its term alongside. One waiting for them has the signing panel - their name, job title and signature, drawn or typed - and one that's signed has the copy signed by both, to download as a PDF. A contract with [prepaid hours](/billing/prepaid-hours) shows the hours left, what runs out when, and the tickets they went on - or **Unlimited** for [unlimited support hours](/billing/prepaid-hours#unlimited).
 
 ## Cards and autopay
 

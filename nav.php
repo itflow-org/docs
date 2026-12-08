@@ -109,6 +109,18 @@ return [
             'tax-package' => 'Tax package',
         ],
     ],
+    'timesheets' => [
+        'title' => 'Timesheets',
+        'icon' => 'business-time',
+        'summary' => 'Your team\'s hours for payroll: filling in timesheets, approving them, leave, California rules and the payroll report.',
+        'pages' => [
+            'your-timesheet' => 'Your timesheet',
+            'approving' => 'Approving timesheets',
+            'leave' => 'Leave',
+            'california' => 'California rules',
+            'payroll' => 'The payroll report',
+        ],
+    ],
     'portal' => [
         'title' => 'Client portal',
         'icon' => 'globe',
@@ -133,6 +145,7 @@ return [
             'mail' => 'Mail',
             'tickets' => 'Tickets, statuses and SLAs',
             'billing' => 'Invoices and billing settings',
+            'timesheets' => 'Timesheets and payroll',
             'integrations' => 'Integrations',
             'payment-providers' => 'Card payments with Stripe',
             'text-messaging' => 'Text messaging with Skyetel',

@@ -235,7 +235,7 @@ Each of your team's replies has **Edit or Change Type** and **Archive** in its *
 
 A client's reply also has **Split into a New Ticket** - for when they raise a second problem in a reply. Give it a subject, and pick its priority and who it's assigned to. The new ticket is for the same client and the person who wrote the reply, with what they wrote as its details and their attachments. The reply leaves this ticket, and a note on each ticket points to the other. The client is told about the new ticket as for any other.
 
-**Edit or Change Type** changes a note's time and when it was worked too: change the times and the time worked follows, or change only the time worked and the start moves. Notes from before this, and from bulk replies and the API, ended when they were posted.
+**Edit or Change Type** changes a note's time and when it was worked too: change the times and the time worked follows, or change only the time worked and the start moves. Notes from before this, and from bulk replies and the API, ended when they were posted. With [timesheets](/timesheets/your-timesheet) on, a note's time stays as it is once its day is on a submitted or approved timesheet, and a note with time on it can't be archived then - ITFlow says why.
 
 ## Contact, site and vendor
 
@@ -354,7 +354,7 @@ The [tickets list](/service-desk/tickets) shows a link and a count on related ti
 
 - **Merge into Another Ticket** - when two tickets are about the same thing. Pick the ticket to keep and give a reason; this ticket is closed and can move its replies across, with their attachments, and you're taken to the one you kept. It's the same window as **Merge into a Ticket** on the [tickets list](/service-desk/tickets), for several at once.
 - **Move to Another Client** - for a ticket raised under the wrong client, or one with no client yet. **Internal**, first in the list, makes it [your own work](/service-desk/new-ticket#internal): no contact or assets, and not billable - its public replies become internal notes, and the links to it already emailed stop working. It keeps an internal project; a project of the old client's comes off. CCs who aren't on your team or contacts at the new client come off it, and its [To line](#email-to) starts again. The links to the ticket, and to its task approvals, already emailed to the old client stop working - the new client gets a working link with the next email.
-- **Delete Ticket** - only for tickets raised by mistake. Normally resolve or close them instead.
+- **Delete Ticket** - only for tickets raised by mistake. Normally resolve or close them instead. A ticket whose time is on a timesheet waiting for approval is kept until it's approved or sent back.
 
 ## Billing a ticket
 

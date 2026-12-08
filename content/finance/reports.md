@@ -23,6 +23,7 @@ Some reports have tabs across the top - **Profit & Loss** has **Budget**, **Inco
 | **Expenses** | Spending by category and month. **By Vendor**: who you pay the most - and the vendors paid 600 or more, for 1099 forms |
 | **Tax Collected** | Tax on sales by rate, invoiced or paid, with taxable, exempt and non-taxable sales and the tax paid on purchases. **Tax Package**: everything your accountant asks for at year end, in one download - see [Tax package](/finance/tax-package) |
 | **Mileage** | Distance driven by agent and client, and what it comes to at your mileage rate |
+| **Payroll** | Each person's hours from their timesheets - by charge code, regular and overtime, paid and unpaid, leave left - and what they paid for themselves. With timesheets on - see [The payroll report](/timesheets/payroll) |
 
 ![The Profit & Loss report](fin-report-pl.webp "Profit & Loss: income, expenses and profit by month, with last year beside it")
 

@@ -59,7 +59,7 @@ Every invoice is listed, whatever its status. `invoice_amount` is its total. ITF
 }
 ```
 
-**Fields:** `invoice_id`, `invoice_prefix`, `invoice_number`, `invoice_scope`, `invoice_status`, `invoice_date`, `invoice_due`, `invoice_discount_amount`, `invoice_credit_amount`, `invoice_amount`, `invoice_currency_code`, `invoice_note`, `invoice_url_key`, `invoice_category_id`, `invoice_recurring_invoice_id`, `invoice_quote_id`, `invoice_client_id`, `invoice_created_at`, `invoice_updated_at`, `invoice_archived_at`, and the sums above.
+**Fields:** `invoice_id`, `invoice_prefix`, `invoice_number`, `invoice_scope`, `invoice_status`, `invoice_date`, `invoice_due`, `invoice_discount_amount`, `invoice_discount_percent` (a [percentage discount](/billing/invoices#percent), or null for one in money), `invoice_credit_amount`, `invoice_amount`, `invoice_currency_code`, `invoice_note`, `invoice_url_key`, `invoice_category_id`, `invoice_recurring_invoice_id`, `invoice_quote_id`, `invoice_client_id`, `invoice_created_at`, `invoice_updated_at`, `invoice_archived_at`, and the sums above.
 
 Its payments are under [Payments](#payments).
 
@@ -72,6 +72,7 @@ Its payments are under [Payments](#payments).
 | `scope` | What it's for |
 | `category_id` | An income [category](/api/lookups#categories) |
 | `discount` | An amount off it |
+| `discount_percent` | Or a [percentage](/billing/invoices#percent) of the lines off it, in its place - 10 for 10% |
 | `note` | The note it carries |
 | `items` | Its lines, up to 100. Each is a `product_id` - its name, description and price unless you send them - or a `name` and `price`; with `qty` (1 if left out), `description`, and `tax_id`: a tax's id, or `default` for the client's usual rate. A product whose stock is tracked has to have enough on the shelf. |
 
@@ -96,7 +97,7 @@ curl -X POST https://itflow.example.com/api/v1/invoices/create.php \
 
 ### Update {#invoices-update}
 
-`update.php` takes `invoice_id`, `client_id` - the invoice's own client - and any of `date`, `due` (both as `2026-11-05`), `scope`, `category_id`, `discount` and `note`. Only what you send changes, and the total follows the discount. Its lines change through [Invoice lines](#invoice-items).
+`update.php` takes `invoice_id`, `client_id` - the invoice's own client - and any of `date`, `due` (both as `2026-11-05`), `scope`, `category_id`, `discount`, `discount_percent` and `note`. Only what you send changes, and the total follows the discount. `discount` replaces a percentage, and `discount_percent` an amount - `0` for no discount. Its lines change through [Invoice lines](#invoice-items).
 
 ### Send {#invoices-send}
 
@@ -158,7 +159,7 @@ Each line comes with its tax rate's `tax_name` and `tax_percent`.
 }
 ```
 
-**Fields:** `item_id`, `item_name`, `item_description`, `item_quantity`, `item_price`, `item_subtotal`, `item_tax`, `item_total`, `item_order`, `item_tax_id`, `item_product_id`, `item_invoice_id`, `item_created_at`, `item_updated_at`, `item_archived_at`, `tax_name`, `tax_percent`.
+**Fields:** `item_id`, `item_name`, `item_description`, `item_quantity`, `item_price`, `item_subtotal`, `item_tax`, `item_total`, `item_order`, `item_tax_id`, `item_product_id`, `item_invoice_id`, `item_created_at`, `item_updated_at`, `item_archived_at`, `item_minimum` (a [minimum commit](/billing/invoices#minimum) line's minimum, else null), `tax_name`, `tax_percent`.
 
 ### Create {#invoice-items-create}
 
@@ -288,6 +289,7 @@ A payment that cleared on a [reconciled statement](/finance/reconciling) keeps i
 | `start_date` | Its first run, as `2026-11-05`. Today if you leave it out. |
 | `scope` | What it's for, shown on each invoice |
 | `note`, `category_id`, `discount` | The note each invoice carries, an income category, and an amount off each one |
+| `discount_percent` | Or a [percentage](/billing/invoices#percent) of the lines off each one, in its place |
 | `auto_send` | `1`, the default: each invoice it makes is emailed by itself. `0` leaves them as drafts. |
 | `invoice_now` | `1` makes the first invoice now, in place of the run on `start_date` - the next is a period later |
 | `invoice_send` | With `invoice_now`, `1` (the default) emails it to the client's primary and billing contacts and marks it Sent, so it can be paid from its link. `0` leaves it a draft. |
@@ -316,7 +318,7 @@ curl -X POST https://itflow.example.com/api/v1/recurring_invoices/create.php \
 
 Each takes `recurring_invoice_id` and `client_id`, its own client.
 
-- **Update** takes any of `frequency`, `next_date` (its next run, as `2026-11-05` - the day of the month it bills on moves with it), `scope`, `note`, `category_id`, `discount` and `auto_send`, and changes only what you send. Its lines change through [Recurring invoice lines](#recurring-invoice-items).
+- **Update** takes any of `frequency`, `next_date` (its next run, as `2026-11-05` - the day of the month it bills on moves with it), `scope`, `note`, `category_id`, `discount`, `discount_percent` and `auto_send`, and changes only what you send. Its lines change through [Recurring invoice lines](#recurring-invoice-items).
 - **Status** takes `status`: `0` pauses it, `1` resumes it. Resumed with its next run already past, it won't run until `next_date` is moved on - the answer's `message` says so.
 - **Delete** needs **Full** on Sales. Its lines, history and autopay go with it; the invoices it made stay.
 
@@ -376,7 +378,7 @@ Like invoices, each quote comes with `quote_subtotal`, `quote_tax`, `quote_taxes
 }
 ```
 
-**Fields:** `quote_id`, `quote_prefix`, `quote_number`, `quote_scope`, `quote_status`, `quote_discount_amount`, `quote_date`, `quote_expire`, `quote_amount`, `quote_monthly_amount`, `quote_currency_code`, `quote_note`, `quote_url_key`, `quote_category_id`, `quote_client_id`, `quote_created_at`, `quote_updated_at`, `quote_archived_at`, and the sums above.
+**Fields:** `quote_id`, `quote_prefix`, `quote_number`, `quote_scope`, `quote_status`, `quote_discount_amount`, `quote_discount_percent`, `quote_date`, `quote_expire`, `quote_amount`, `quote_monthly_amount`, `quote_currency_code`, `quote_note`, `quote_url_key`, `quote_category_id`, `quote_client_id`, `quote_created_at`, `quote_updated_at`, `quote_archived_at`, and the sums above.
 
 ### Create {#quotes-create}
 
@@ -385,7 +387,7 @@ Like invoices, each quote comes with `quote_subtotal`, `quote_tax`, `quote_taxes
 | `client_id` | Required |
 | `date` | Its date, as `2026-11-05`. Today if you leave it out. |
 | `expire` | The day it runs out. 30 days on if you leave it out. |
-| `scope`, `category_id`, `discount`, `note` | As for [invoices](#invoices-create) |
+| `scope`, `category_id`, `discount`, `discount_percent`, `note` | As for [invoices](#invoices-create) - a percentage comes off each part billed once, monthly, quarterly or yearly apart |
 | `items` | Its lines, up to 100, as for [invoices](#invoices-create) - each also with `frequency`: billed once if you leave it out, or `month`, `quarter` or `year` |
 
 It's made as New Quote makes one, and stays a draft until it's sent. The answer has `quote_reference`, `amount` and `url`, where the client views it and accepts or declines.
@@ -401,7 +403,7 @@ curl -X POST https://itflow.example.com/api/v1/quotes/create.php \
 
 Each takes `quote_id` and `client_id`, the quote's own client.
 
-- **Update** takes any of `date`, `expire`, `scope`, `category_id`, `discount` and `note`, and changes only what you send. Its lines change through [Quote lines](#quote-items).
+- **Update** takes any of `date`, `expire`, `scope`, `category_id`, `discount`, `discount_percent` and `note`, and changes only what you send. Its lines change through [Quote lines](#quote-items).
 - **Send** takes `contact_ids` - the client's primary contact if you leave it out - `note` and `attach_pdf`, as [Send](#invoices-send) does for an invoice. A draft becomes Sent. The answer has `emailed_to`, `status` and `url`.
 - **Mark sent** takes `sent_method` and `note`, as for [invoices](#invoices-cancel).
 
@@ -466,7 +468,7 @@ Products aren't a client's, so `client_id` doesn't apply. The list includes arch
 }
 ```
 
-**Fields:** `product_id`, `product_name`, `product_type`, `product_description`, `product_notes`, `product_code`, `product_vendor_part`, `product_location`, `product_price`, `product_cost`, `product_currency_code`, `product_frequency`, `product_seat_source`, `product_track_stock`, `product_reorder_level`, `product_reorder_qty`, `product_asset_type`, `product_make`, `product_model`, `product_warranty_months`, `product_tax_id`, `product_category_id`, `product_vendor_id`, `product_created_at`, `product_updated_at`, `product_archived_at`.
+**Fields:** `product_id`, `product_name`, `product_type`, `product_description`, `product_notes`, `product_code`, `product_vendor_part`, `product_location`, `product_price`, `product_cost`, `product_currency_code`, `product_frequency`, `product_seat_source`, `product_track_stock`, `product_reorder_level`, `product_reorder_qty`, `product_asset_type`, `product_make`, `product_model`, `product_warranty_months`, `product_tax_id`, `product_category_id`, `product_vendor_id`, `product_never_discounted`, `product_created_at`, `product_updated_at`, `product_archived_at`.
 
 ### Create and update {#products-create}
 

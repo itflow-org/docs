@@ -7,7 +7,7 @@ where: Finance > Expenses > Trips
 A trip is a drive: to a client's site for a ticket, to the supplier to collect parts, to the bank. Logging trips does three jobs at once:
 
 - **billing** - trips for a client can go on their invoice, at your trip charge
-- **paying agents back** - trips in an agent's own vehicle add up to what they're owed, at your mileage rate
+- **paying agents back** - trips in an agent's own vehicle add up to what they're owed, at your mileage rate. With [timesheets](/timesheets/your-timesheet#paid-for-yourself) on, they're listed on the driver's timesheet and in the payroll report too.
 - **a mileage log** - every trip, who drove, where and why, for your records and your accountant
 
 > [!NOTE]

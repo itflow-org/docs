@@ -28,7 +28,7 @@ There are three ways to start one:
 1. Go to **Billing > Invoices**, open the **Recurring** tab (or the client's) and click **New Recurring Invoice**.
 2. Type the **Scope**. Put `{month}`, `{quarter}`, `{year}` or `{period}` in it and each invoice says the period it covers: "Managed services - {month}" reads "Managed services - November 2026".
 3. Pick a **Category**, how often it's **Billed** - **Monthly**, **Quarterly** or **Yearly** - and the date of the **First invoice**.
-4. Add a **Discount** if there is one.
+4. Add a **Discount** if there is one - an amount, or click **%** for a percentage of the lines, worked out again on each invoice it makes. See [A percentage discount](/billing/invoices#percent).
 5. Under **When it is made**, pick **Send it automatically** or **Leave a draft to check**.
 6. To send it before its date, set **Make it ahead** - see [Make it ahead](#ahead).
 7. Click **Create**, then add its lines - the same way as on an invoice: see [Add and change the lines](/billing/invoices#add-and-change-the-lines).
@@ -36,6 +36,8 @@ There are three ways to start one:
 ![The New Recurring Invoice window](bill-recurring-new.webp "New Recurring Invoice: what it's for, how often it bills, and whether it emails itself")
 
 The placeholders work in the notes and on lines too - a line described as "Support for {month}" changes every month.
+
+A [minimum commit](/billing/invoices#minimum) line tops up each invoice it makes - with seats counted per user or per device, it shrinks as the client grows.
 
 ## The recurring invoice's page
 

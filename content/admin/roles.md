@@ -28,6 +28,7 @@ Open a role with **Edit**. Its name, description and the **Admin** switch are on
 | **Purchasing** | Items to order, purchase orders to vendors and receiving - with invoicing on. See [Purchase orders](/billing/purchase-orders) |
 | **Reports** | The reports - each needs access to what it reports on too |
 | **AI** | Rewording, summaries and drafts - see [Using AI](/getting-started/ai) |
+| **Timesheets** | Everyone's timesheets and the payroll report - with timesheets on. Everyone keeps their own, whatever their level. **Full** approves, sends back and reopens them - see [Timesheets and payroll settings](/admin/timesheets#switch-on) |
 
 The levels are **None**, **Read** (see them), **Modify** (add and change them) and **Full** (delete them too - for **Purchasing**, approve and cancel purchase orders and undo a receipt). Under each part, the window spells out what the level picked allows - "See and copy them · Add, edit and share them" - so there's no guessing. Point at a level for what it adds.
 

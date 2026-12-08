@@ -104,7 +104,7 @@ Send `client_id` and any of the fields under [Create](#clients-create). Only wha
 `delete.php` takes `client_id`, and needs **Full** on Clients. The client has to be archived first.
 
 > [!WARNING]
-> Deleting a client deletes everything of theirs: contacts, locations, assets, tickets and their replies, invoices, quotes and payments, documents, files, credentials and the rest. It can't be undone. A client whose money has cleared on a reconciled bank statement can't be deleted.
+> Deleting a client deletes everything that was only theirs: contacts and their portal sign-ins, locations, assets, tickets and their replies, invoices, quotes and payments and their history, documents and their earlier versions, files, credentials, DNS records and the rest. Their expenses, purchasing lines, import rules, RMM devices, phone system domains and managed instances stay, with no client. It can't be undone. A client whose money has cleared on a reconciled bank statement can't be deleted, and nor can one whose tickets' time is on a [timesheet](/timesheets/approving) waiting for approval.
 
 ## Contacts {#contacts}
 

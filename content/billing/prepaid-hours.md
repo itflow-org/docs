@@ -1,6 +1,6 @@
 ---
 title: Prepaid hours
-description: Hours a client buys up front, or that a contract includes each month - drawn down by the time on their tickets before it's billed, with a warning when they run low.
+description: Hours a client buys up front, that a contract includes each month, or unlimited support hours - drawn down by the time on their tickets before it's billed, with a warning when they run low.
 where: Billing > Contracts > a contract > Prepaid hours
 ---
 
@@ -9,6 +9,19 @@ A [contract](/billing/contracts) can hold hours the client has paid for - a bloc
 ## Hours included each month {#monthly}
 
 Set **Hours included each month** on the **Cover** tab of the contract's window - or its [template's](/admin/contract-templates). They're for that month only: what isn't used doesn't carry over. `[Monthly Hours]` puts them in the contract's terms.
+
+A contract that renews on a day other than the 1st - the 15th, say - keeps its month's hours to the end of the month, or to the last day of its new term when that's sooner.
+
+## Unlimited support hours {#unlimited}
+
+For an all-you-can-eat plan, switch on **Unlimited support hours** on the **Cover** tab, in place of the hours included each month. While the contract is in force, every billable ticket the client has is drawn in full - after-hours work too - so none of its time goes to bill, and nobody is told the hours run low.
+
+![The Cover tab with Unlimited support hours on](bill-contract-unlimited.webp "Unlimited support hours: every billable ticket is covered while the contract is in force")
+
+- The contract, the contracts list, the client's overview, Unbilled Time and the client portal say **Unlimited** in place of the hours left.
+- The contract's document says **Unlimited support hours each month**, and `[Monthly Hours]` reads **Unlimited hours**.
+- Hours the client bought on the contract are kept, for if it stops being unlimited.
+- A [contract template](/admin/contract-templates) can be unlimited too, and a contract started from it is.
 
 ## Add hours the client bought {#add}
 
@@ -35,6 +48,8 @@ A ticket the hours cover leaves [Unbilled time](/billing/unbilled-time). One the
 
 Each ticket's history says what it drew. A ticket worked on again after it was covered goes back to Unbilled Time for the extra time.
 
+A billable ticket with no time on it is covered too, with nothing drawn, so it doesn't wait in Unbilled Time at 0.00. It shows as **No time** among the tickets drawn, and the ticket's **Prepaid** line says it's covered by the contract. Time added to it later sends it back to Unbilled Time for the next draw.
+
 ## The Prepaid hours card {#card}
 
 ![The Prepaid hours card](bill-contract-hours.webp "Prepaid hours: what's left, what runs out when, each block bought, and the tickets drawn from them")
@@ -54,7 +69,7 @@ Set **Tell the owner under** on the **Cover** tab - 5 hours, say. When the hours
 
 ## Where else they show {#elsewhere}
 
-- The contracts list shows the hours left on each contract, and the client overview the hours left across them.
+- The contracts list shows the hours left on each contract, and the client overview the hours left across them - or **Unlimited**.
 - A ticket shows what it drew.
 - Unbilled Time shows what's left, with **Draw Now**, and how much a ticket's hours were cut by.
 - In the client portal, a contract shows the hours left, what runs out when, and the tickets they went on - a ticket's subject only to a contact who can open it.

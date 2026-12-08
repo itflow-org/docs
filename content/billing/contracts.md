@@ -45,12 +45,12 @@ You can also start one from a template as you add a client: **Contract** on the 
 - **Starts**, **Term** and **Ends** - the end follows the start and term until you change it. A term keeps to the day of the month it starts on, or the last day of a shorter month: a monthly contract from January 31 runs to February 27, then March 30.
 - **Renews itself for another term**, and the **Notice to end it** in days. The window says when notice is due.
 
-![New Contract, the Cover tab](bill-contract-cover.webp "Cover: support hours, hours included each month, rates, payment terms and an SLA for each priority")
+![New Contract, the Cover tab](bill-contract-cover.webp "Cover: support hours, hours included each month - or unlimited - rates, payment terms and an SLA for each priority")
 
 **Cover**
 
 - **Support hours** - as it should read on the contract, such as "Mon-Fri 8am-6pm, emergencies 24/7"
-- **Hours included each month** and **Tell the owner under** - see [Prepaid hours](/billing/prepaid-hours)
+- **Unlimited support hours**, or the **Hours included each month** and **Tell the owner under** - see [Prepaid hours](/billing/prepaid-hours) and [Unlimited support hours](/billing/prepaid-hours#unlimited)
 - **Hourly rate**, **After hours** rate and **Net terms**
 - **SLA by ticket priority** - an SLA from [Admin > Settings > Tickets > SLAs](/admin/tickets#slas) for **Low**, **Medium**, **High** and **Urgent**. Each shows its targets in business time, as the SLA clock counts them.
 

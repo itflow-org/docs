@@ -225,4 +225,4 @@ The **Closure days** tab lists the days the office is shut - public holidays, or
 - **Add US Holidays**, on the menu beside it, adds the eleven US federal holidays for the year you pick, each on the day it's observed. The window says how many of each year's are already in, and a day already on the list is left as it is.
 - The bin removes a day, after asking.
 
-Search by name, date, month or day of the week, and click a heading to sort. A day that falls on one you're shut anyway says so. Days gone by move to **Past closure days**. Adding or removing a day works the targets out again on tickets that aren't closed yet.
+Search by name, date, month or day of the week, and click a heading to sort. A day that falls on one you're shut anyway says so. Days gone by move to **Past closure days**. Adding or removing a day works the targets out again on tickets that aren't closed yet. With [timesheets](/admin/timesheets#closure-days) on, a closure day is filled in on timesheets too, with each person's normal hours.

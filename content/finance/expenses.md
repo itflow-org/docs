@@ -54,7 +54,7 @@ To make several billable at once, tick them and use **Bulk Action > Edit**, with
 
 ## Pay someone back
 
-An expense **Paid personally** is owed to whoever paid it, and waits under **To reimburse**. Tick the ones to pay back and use **Bulk Action > Reimburse**: pick the account it's **Paid back from**, the date, how and a reference, and click **Pay Back**. Each expense still counts as spent on its own date; the money leaves the account on the day you pay it back.
+An expense **Paid personally** is owed to whoever paid it, and waits under **To reimburse** - and, with [timesheets](/timesheets/your-timesheet#paid-for-yourself) on, shows on their timesheet. Tick the ones to pay back and use **Bulk Action > Reimburse**: pick the account it's **Paid back from**, the date, how and a reference, and click **Pay Back**. Each expense still counts as spent on its own date; the money leaves the account on the day you pay it back.
 
 Mileage works the same way - see [Trips and mileage](/billing/trips#pay-drivers-back).
 

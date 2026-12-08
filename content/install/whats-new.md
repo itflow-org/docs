@@ -32,6 +32,15 @@ Most releases need nothing but the update itself. The ones below need something 
 ## 26.12.9 {#v26-12-9}
 
 - **Re-key the vault.** On an ITFlow set up before this release, the credential vault's key is 96 bits, with credentials encrypted with AES-128. **Re-key the Vault** on [Backups](/admin/maintenance#vault-rekey) makes a new 256-bit key and encrypts every saved credential again with AES-256-GCM, in one go, after a backup. Everyone's copy of the key moves to it by itself; export the master key again after. A new install starts with a 256-bit key.
+- **Timesheets.** A module of its own, off until an admin switches it on: everyone has a timesheet for each pay period, with ticket time filled in by itself and other hours on charge codes, submitted and approved - or not, as you choose. **Team** shows everyone's period, who's waiting and who's behind, with reminders. See [Your timesheet](/timesheets/your-timesheet), [Approving timesheets](/timesheets/approving) and [Timesheets and payroll settings](/admin/timesheets).
+- **The Payroll report** adds up everyone's hours for a pay period - by charge code, regular and overtime, paid and unpaid, leave left - with a summary and a detail export for your payroll. See [The payroll report](/timesheets/payroll).
+- **Leave balances.** PTO, sick leave and any other leave bank, earned each pay period, per hour worked or once a year, with a limit, the year end and a waiting period, and each person's own rate. Closure days fill themselves in on timesheets as holidays, and a timesheet lists the trips and purchases the person paid for themselves. See [Leave](/timesheets/leave).
+- **California rules** for the people you switch them on for: start, meal and end times each day, missed or short meal periods and rest breaks with premium pay, California overtime and double time, and a signed timesheet. See [California rules](/timesheets/california).
+- **Unlimited support hours.** A contract can cover every billable ticket - after hours too - in place of hours included each month, so none of its time goes to bill. See [Unlimited support hours](/billing/prepaid-hours#unlimited).
+- **Percentage discounts** on invoices, quotes and recurring invoices, worked out again as the lines change and leaving out products marked **Never discounted**. See [A percentage discount](/billing/invoices#percent).
+- **Minimum commits.** A line can top an invoice, quote or recurring invoice up to a minimum - $300 a month whatever the lines come to. See [A minimum commit](/billing/invoices#minimum).
+- **Pages open faster after the first** on Apache: browsers keep ITFlow's scripts, styles, fonts and pictures, and pick up an update straight away.
+- **Fixes:** a contract that renews on a day other than the 1st no longer stops covering tickets part way through the month, a billable ticket with no time is covered by prepaid hours instead of waiting in Unbilled Time at 0.00, deleting a client deletes everything that was only theirs, **Select all** with hundreds of rows ticked opens its Bulk Action window again, and in dark mode an email's own black text is readable on the ticket.
 
 ## 26.12.8 {#v26-12-8}
 
