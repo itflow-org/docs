@@ -29,6 +29,10 @@ Most releases need nothing but the update itself. The ones below need something 
 | [25.02](#v25-02) | The cron scripts moved to the `scripts` folder - point your cron lines at them. |
 | [25.01](#v25-01) | The client portal moved from `/portal` to `/client`, and guest links to `/guest`, so links in older emails stop working. Sign-in with Microsoft Entra ID needs its redirect address changed to `/client`. |
 
+## 26.12.9 {#v26-12-9}
+
+- **Re-key the vault.** On an ITFlow set up before this release, the credential vault's key is 96 bits, with credentials encrypted with AES-128. **Re-key the Vault** on [Backups](/admin/maintenance#vault-rekey) makes a new 256-bit key and encrypts every saved credential again with AES-256-GCM, in one go, after a backup. Everyone's copy of the key moves to it by itself; export the master key again after. A new install starts with a 256-bit key.
+
 ## 26.12.8 {#v26-12-8}
 
 - **Shorter menus.** **Recurring** is a tab of **Tickets** and of **Invoices**, **Unbilled Time** a tab of **Invoices** - and inside a client, so is **Income** - **Transactions** a tab of **Accounts**, **Certificates** a tab of **Domains**, **Racks** a tab of **Assets**, **Texts** a tab of **Calls**, and **Recurring** and **Trips** tabs of **Expenses** - in the main menu, a client's menu and Across clients. A client's audit log and shared links open from their **Overview**. See [Finding your way around](/getting-started/tour).

@@ -123,7 +123,25 @@ Every backup is an encrypted zip, and the **Encryption key** opens it. It's hidd
 
 **Export the Master Key**, under **Credential vault key**, gives you the key to the credential vault, for when no agent's copy of it opens any more - a restore brings the vault back by itself as long as one user still knows their password. It asks for your password, shows the key once, and files an encrypted copy with the backups. Every agent is notified that it was exported. [Restoring the master key](#master-key-restore) puts it back.
 
-Each agent, and each API key that reads credentials, has its own copy of the vault's key, sealed under its password with AES-256. **Copies of the key**, under it, says how many are sealed the current way. A copy made before 26.12.2 is sealed the older, weaker way and moves on by itself - an agent's the next time they sign in, an API key's on its next call that reads credentials. Those still waiting are listed by name. **Retire the Old Copies** stops them opening the vault, for agents who've left or keys no longer used: an agent gets the vault back when an admin resets their password, and an API key has to be made again. It's there once your own copy is sealed the current way, so a copy that opens the vault is always left.
+Each agent, and each API key that reads credentials, has its own copy of the vault's key, sealed under its password with AES-256 - and once the vault is [re-keyed](#vault-rekey), so does each passkey that opens credentials, and each invite not yet accepted. **Copies of the key**, under it, says how many are current. A copy made before 26.12.2 is sealed the older, weaker way, and once the vault is re-keyed a copy of the old key is old too. Each moves on by itself - an agent's the next time they sign in, an API key's on its next call that reads credentials, a passkey's the next time it opens them, an invite's when it's accepted. Those still waiting are listed by name. **Retire the Old Copies** stops them opening the vault, for agents who've left or keys no longer used: an agent gets the vault back when an admin resets their password, an API key has to be made again, a passkey opens credentials again once its agent has typed their password, and an invite has to be sent again. It's there once your own copy is current, so a copy that opens the vault is always left.
+
+### Re-keying the vault {#vault-rekey}
+
+The vault's key on an ITFlow set up before 26.12.9 is the one setup made: 96 bits, with credentials encrypted with AES-128. **The key**, under **Credential vault key**, says so, and **Re-key the Vault** makes a new 256-bit key and encrypts every saved credential again with AES-256-GCM - usernames, passwords and 2FA keys, past passwords, and the logins clients send back through request links. An ITFlow set up since starts with a 256-bit key, and has nothing to re-key.
+
+![Re-key the Vault](adm-backup-vault-rekey.webp "Re-key the Vault: what happens, the backup from the last hour, and your password")
+
+1. Take a backup first - **Back Up Now**, or **Database Only**. The vault is only re-keyed after a backup from the last hour, and the window offers to take one when there isn't one.
+2. Click **Re-key the Vault**, type your password, and click **Re-key the Vault** in the window.
+
+It's done in one go: if any of it fails, nothing changes. With many credentials it takes a moment - leave the page open until it's done. Re-keying is logged, and every agent is notified.
+
+Your copy of the key moves to the new one straight away. Nobody else has to do anything: the other copies move to it by themselves at their next use, and **Copies of the key** lists those still to go. Until the last has, the old key is kept, sealed under the new one, so they can. Once none is left - each moved on, or retired - it goes by itself.
+
+Restoring a backup from before the re-key puts the vault back as it was, old key and all.
+
+> [!IMPORTANT]
+> Export the master key again after re-keying. One exported before works only until the old key is gone.
 
 ### Restoring {#restore}
 
@@ -141,6 +159,8 @@ Like a backup, the restore is done by cron, within a minute. The top of the page
 
 A restore needs free space of about three times the backup's size. **From the command line**, under **Restoring**, has the command for a backup of any size, or for when cron isn't running. On a brand new install, the setup wizard also has a restore step. [Moving to a new server](/install/moving) goes through both.
 
+An agent signed in while a backup with another vault key is restored - one from before the vault was [re-keyed](#vault-rekey), say - sees their credentials as locked. **Unlock**, with their password, opens them.
+
 > [!TIP]
 > Restoring production's backup onto a test server? Turn on [development mode](#dev-mode) on the test server first.
 
@@ -157,7 +177,7 @@ sudo -u www-data php scripts/master_key_restore_cli.php
 ```
 
 1. Type the **email** of an agent who can sign in, and their ITFlow **password**.
-2. Type the **master key** - the 16 characters **Export the Master Key** showed. If you kept only the encrypted copy filed with the backups, download it and open it with the [encryption key](#backup): the key is in `master_key.txt`.
+2. Type the **master key** - the 44 characters **Export the Master Key** showed. A key exported before the vault was [re-keyed](#vault-rekey) is 16 characters, and works only until the old key is gone. If you kept only the encrypted copy filed with the backups, download it and open it with the [encryption key](#backup): the key is in `master_key.txt`.
 3. The key is tried on the most recent saved credentials, and if it isn't this ITFlow's, nothing is changed. With none saved, there's nothing to try it on - it says so, and it's up to you to be sure it's this ITFlow's key.
 4. Type **yes**. That agent has a new copy of the key, sealed under their password.
 5. They sign out and back in, and their credentials open.
