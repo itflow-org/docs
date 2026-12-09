@@ -13,6 +13,7 @@ Most releases need nothing but the update itself. The ones below need something 
 
 | Release | What to do |
 |---|---|
+| [26.12.9](#v26-12-9) | API scripts that send or read a credential's `credential_asset_id` or `credential_contact_id` use `credential_asset_ids` and `credential_contact_ids` instead - see [Credentials](/api/documentation#credentials-create). |
 | [26.12.8](#v26-12-8) | Bookmarks to the Unbilled Work, Geography and Credential Rotation reports, and to Import Statement and Import Deposits from before, stop opening - use [Unbilled Time](/billing/unbilled-time) and the new [Import Statement](/finance/importing-statements). |
 | [26.12.7](#v26-12-7) | Some settings are gone or have moved - if you had changed one, see [Fewer settings](#v26-12-7-settings) for what it does now and where it is. The login key is gone: agents sign in at `/login.php`. API keys go only in the `X-API-Key` header - move any script still sending one in the address first. |
 | [26.12.6](#v26-12-6) | Before you update, check **Admin > Settings > Modules**: a module switched off now leaves ITFlow completely, its nightly work included. With **Invoicing and accounting** off, no recurring invoices are made, no autopay is charged and no payment reminders go out; with **Ticketing** off, no recurring tickets are raised. Switch on any you still use. See [Modules](/admin/settings#modules). |
@@ -40,6 +41,7 @@ Most releases need nothing but the update itself. The ones below need something 
 - **Percentage discounts** on invoices, quotes and recurring invoices, worked out again as the lines change and leaving out products marked **Never discounted**. See [A percentage discount](/billing/invoices#percent).
 - **Minimum commits.** A line can top an invoice, quote or recurring invoice up to a minimum - $300 a month whatever the lines come to. See [A minimum commit](/billing/invoices#minimum).
 - **Reply** at the top of a ticket in the client portal takes the contact straight down to the reply box under the conversation. See [Follow a ticket](/portal/tickets#follow-a-ticket).
+- **One credential on several devices and people.** A password the switches share goes on each switch, and a shared login on everyone who uses it - linking it from a second asset no longer takes it off the first. See [Add a credential](/documentation/credentials#add-a-credential).
 - **Pages open faster after the first** on Apache: browsers keep ITFlow's scripts, styles, fonts and pictures, and pick up an update straight away.
 - **Fixes:** a contract that renews on a day other than the 1st no longer stops covering tickets part way through the month, a billable ticket with no time is covered by prepaid hours instead of waiting in Unbilled Time at 0.00, deleting a client deletes everything that was only theirs, **Select all** with hundreds of rows ticked opens its Bulk Action window again, and in dark mode an email's own black text is readable on the ticket.
 

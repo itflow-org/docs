@@ -13,7 +13,7 @@ Credentials are the logins you hold for a client: the firewall admin, the Micros
 - **Tabs**: **Favorites**, **No 2FA**, **Not changed in 90 days**, **Reused password** (see [Reused passwords](#reused)) and **Shared** (logins you've sent as a [shared link](/documentation/shared-links)).
 - **Login** shows the username with a copy button, the password as dots - click the eye to show it, or copy it without showing it - and where it opens, as a link.
 - **2FA** fetches the current 6-digit code when you click it, so you can sign in without a phone.
-- **For** shows the device, vendor, service or license the login is for.
+- **For** shows the devices, people, vendors, services and licenses the login is for - the first three, and how many more.
 - **Changed** shows how old the password is - green when recent, amber, then red when it's due for a change - and when it was last used.
 
 To see every client's credentials, use **Across Clients > Credentials** in the top bar.
@@ -27,14 +27,16 @@ To see every client's credentials, use **Across Clients > Credentials** in the t
    - Type the **Password / key**, or click the generator to make one - a passphrase or a random password. The strength meter shows how strong it is.
    - Paste the **2FA secret** if it has one. It takes the secret with or without spaces, or the whole `otpauth://` link from the setup QR code, and shows the current code so you can check it's right. It's kept encrypted, as the username and password are.
    - **Opens at** is the address you sign in at. **Also at** is a second address.
-3. On **Belongs to**, link the **Asset** or **Contact** it's for.
+3. On **Belongs to**, pick the **Assets** and **Contacts** it's for - as many as share it, such as every switch with the same admin password, or everyone who uses a shared mailbox.
 4. On **Details**, add a **Description** and **Tags** - such as Break Glass, Local Admin or Rotate Quarterly.
 5. On **Notes**, add anything else.
 6. Click **Create**.
 
 ![The New Credential window](doc-credential-form.webp "New Credential: the login, what it belongs to, and notes")
 
-To link a login to a vendor, service or license, use **Link** on that record's page or the credential's quick look.
+![The Belongs to tab of a login the switches and access points share](doc-credential-belongs.webp "Belongs to: every device and person the login is for")
+
+To link a login to another device or person, or to a vendor, service or license, use **Link** on that record's page, or beside **For** in the credential's quick look. Linking it from a second asset or contact adds it there - it stays on the first. **Unlink** takes it off just the one.
 
 To add many at once - from another password manager's export, say - use **Import**, under the arrow beside **New Credential**, with a CSV spreadsheet. See [Importing from a spreadsheet](/getting-started/importing).
 

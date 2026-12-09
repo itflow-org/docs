@@ -370,15 +370,16 @@ curl -X GET "https://itflow.example.com/api/v1/credentials/read.php?credential_i
       "credential_password": "A265CDE06D86CE!aA1",
       "credential_otp_secret": "",
       "credential_password_changed_at": "2026-09-26 16:10:00",
-      "credential_asset_id": "1",
       "credential_client_id": "1",
+      "credential_asset_ids": [1, 2],
+      "credential_contact_ids": [3],
       "tags": [ { "tag_id": 52, "tag_name": "Rotate Quarterly", "tag_kind": "credential", "tag_color": "#6f42c1", "tag_icon": "sync-alt" } ]
     }
   ]
 }
 ```
 
-**Fields:** `credential_id`, `credential_name`, `credential_description`, `credential_category`, `credential_uri`, `credential_uri_2`, `credential_username`, `credential_password`, `credential_otp_secret`, `credential_note`, `credential_favorite`, `credential_password_changed_at`, `credential_folder_id`, `credential_contact_id`, `credential_asset_id`, `credential_client_id`, `credential_created_at`, `credential_updated_at`, `credential_archived_at`, `credential_accessed_at`, `tags`.
+**Fields:** `credential_id`, `credential_name`, `credential_description`, `credential_category`, `credential_uri`, `credential_uri_2`, `credential_username`, `credential_password`, `credential_otp_secret`, `credential_note`, `credential_favorite`, `credential_password_changed_at`, `credential_folder_id`, `credential_client_id`, `credential_created_at`, `credential_updated_at`, `credential_archived_at`, `credential_accessed_at`, `credential_asset_ids`, `credential_contact_ids`, `tags`. `credential_asset_ids` and `credential_contact_ids` are the ids of the [assets](#assets) and [contacts](/api/clients#contacts) it is for, archived ones left out.
 
 ### Create {#credentials-create}
 
@@ -391,7 +392,7 @@ curl -X GET "https://itflow.example.com/api/v1/credentials/read.php?credential_i
 | `credential_username` | |
 | `credential_uri`, `credential_uri_2` | Where it signs in |
 | `credential_otp_secret` | The two-step sign-in key, or its `otpauth://` link |
-| `credential_contact_id`, `credential_asset_id` | The [contact](/api/clients#contacts) or [asset](#assets) it belongs to |
+| `credential_asset_ids`, `credential_contact_ids` | The [assets](#assets) and [contacts](/api/clients#contacts) it is for - as many as share it - as an array or ids separated by commas, such as `"8,9"`. Another client's are left out. |
 | `credential_description`, `credential_note` | |
 | `credential_favorite` | `1` to make it a favourite |
 
@@ -401,12 +402,12 @@ A field too long to store is turned down with a message that names it, such as "
 curl -X POST https://itflow.example.com/api/v1/credentials/create.php \
   -H "X-API-Key: YOUR_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"api_key_decrypt_password": "YOUR_DECRYPTION_PASSWORD", "client_id": 1, "credential_name": "Imaging Server - local admin", "credential_username": "rdg-admin", "credential_password": "Tq7!mV2#pL9w", "credential_uri": "https://192.168.30.10", "credential_asset_id": 9}'
+  -d '{"api_key_decrypt_password": "YOUR_DECRYPTION_PASSWORD", "client_id": 1, "credential_name": "Imaging Server - local admin", "credential_username": "rdg-admin", "credential_password": "Tq7!mV2#pL9w", "credential_uri": "https://192.168.30.10", "credential_asset_ids": [8, 9]}'
 ```
 
 ### Update, archive, unarchive and delete {#credentials-update}
 
-Each takes `credential_id` and `client_id`, the credential's own client. `update.php` also needs `api_key_decrypt_password`, even when the password isn't changing, and takes any of the fields under [Create](#credentials-create). Changing `credential_password` records when it changed, for the [credential rotation report](/finance/reports). `delete.php` needs **Full** on Credentials, and the credential has to be archived first. Deleting one also deletes its shared links.
+Each takes `credential_id` and `client_id`, the credential's own client. `update.php` also needs `api_key_decrypt_password`, even when the password isn't changing, and takes any of the fields under [Create](#credentials-create). `credential_asset_ids` and `credential_contact_ids` are the whole list - those sent are linked and the rest unlinked, an empty one unlinks them all - and left out, the links stay as they are. Changing `credential_password` records when it changed, for the [credential rotation report](/finance/reports). `delete.php` needs **Full** on Credentials, and the credential has to be archived first. Deleting one also deletes its shared links.
 
 ## Licenses {#licenses}
 
