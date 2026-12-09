@@ -39,7 +39,7 @@ Click a domain to see everything about it.
 - **Registration**: when it expires, whether it auto-renews, when it was registered, who the registry says it's with, and its status.
 - **DNS**: its A records, name servers and MX records, each copyable.
 - **Email**: the SPF, DMARC and DKIM checks in plain words - such as "SPF, hard fail (-all)" or "No DKIM at the usual selectors".
-- **Certificates** on the domain, the **services that use it**, and the **logins** for its registrar and hosts.
+- **Certificates** that cover the domain - **Link** adds one it has already, and the unlink button takes one off - the **services that use it**, and the **logins** for its registrar and hosts.
 - **TXT records** and the raw **WHOIS**, folded away at the bottom.
 
 **Look Up Now** checks it again straight away.

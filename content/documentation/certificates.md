@@ -10,19 +10,19 @@ ITFlow keeps track of the certificates that secure a client's websites, remote a
 
 ![Certificates across every client](doc-certificates.webp "Certificates: the host, who issued it, when it expires and how its last check went")
 
-Each row shows the host it's served on, the issuer, when it expires and how the last check went. The tabs are **Favorites**, **Expiring soon**, **Expired**, **Problems** and **Not checked**. Tick certificates and use **Bulk Action > Check Now** to check several at once.
+Each row shows the host it's served on and the client's domains it covers, the issuer, when it expires and how the last check went. The button beside the domains changes them. The tabs are **Favorites**, **Expiring soon**, **Expired**, **Problems** and **Not checked**. Tick certificates and use **Bulk Action > Check Now** to check several at once.
 
 ## Add a certificate
 
 1. Open the client, go to **Domains**, open the **Certificates** tab and click **New Certificate**.
 2. On **Certificate**, type the **Host** - such as `remote.ravenwooddental.example` - and click **Check**. ITFlow connects to it and fills in what it serves: the issuer, the dates and the names it covers.
 3. If ITFlow can't reach the host - it's only on the client's own network - use **Paste or by hand**: paste the certificate (PEM), or type the **Issuer** and **Expires** date yourself.
-4. Link it to its **Domain**, and add notes.
+4. Pick the **Domains** it covers - one, or each a certificate for several domains has names under, such as a SAN certificate for `example.com` and `example.net`. Left empty, it covers the client's domains its host and the names it covers are under, and **Check** fills them in. Add notes.
 5. Click **Create**.
 
 ![The New Certificate window](doc-certificate-form.webp "New Certificate: check the host, or paste the certificate if ITFlow can't reach it")
 
-To add many at once, use **Import**, under the arrow beside **New Certificate**, with a CSV spreadsheet. Imported certificates with a host are checked by the background checks. See [Importing from a spreadsheet](/getting-started/importing).
+To add many at once, use **Import**, under the arrow beside **New Certificate**, with a CSV spreadsheet. **Domains** takes the client's domains by name, separated by commas - added to the ones it has. Imported certificates with a host are checked by the background checks. See [Importing from a spreadsheet](/getting-started/importing).
 
 ## Checks
 

@@ -581,12 +581,12 @@ Each takes `domain_id` and `client_id`, the domain's own client. `update.php` al
   "success": "True",
   "count": 1,
   "data": [
-    { "certificate_id": "1", "certificate_name": "www.ravenwooddental.example", "certificate_domain": "www.ravenwooddental.example", "certificate_issued_by": "Let's Encrypt", "certificate_expire": "2026-11-21", "certificate_check_status": "ok", "certificate_checked_at": "2026-10-20 03:30:00", "certificate_client_id": "1" }
+    { "certificate_id": "1", "certificate_name": "www.ravenwooddental.example", "certificate_domain": "www.ravenwooddental.example", "certificate_issued_by": "Let's Encrypt", "certificate_expire": "2026-11-21", "certificate_check_status": "ok", "certificate_checked_at": "2026-10-20 03:30:00", "certificate_client_id": "1", "certificate_domain_ids": [1] }
   ]
 }
 ```
 
-**Fields:** `certificate_id`, `certificate_name`, `certificate_description`, `certificate_domain`, `certificate_names`, `certificate_issued_by`, `certificate_issued_at`, `certificate_expire`, `certificate_public_key`, `certificate_fingerprint`, `certificate_check_status`, `certificate_notes`, `certificate_favorite`, `certificate_checked_at`, `certificate_domain_id`, `certificate_client_id`, `certificate_created_at`, `certificate_updated_at`, `certificate_archived_at`, `certificate_accessed_at`.
+**Fields:** `certificate_id`, `certificate_name`, `certificate_description`, `certificate_domain`, `certificate_names`, `certificate_issued_by`, `certificate_issued_at`, `certificate_expire`, `certificate_public_key`, `certificate_fingerprint`, `certificate_check_status`, `certificate_notes`, `certificate_favorite`, `certificate_checked_at`, `certificate_client_id`, `certificate_created_at`, `certificate_updated_at`, `certificate_archived_at`, `certificate_accessed_at`, `certificate_domain_ids`.
 
 ### Create {#certificates-create}
 
@@ -597,7 +597,7 @@ Each takes `domain_id` and `client_id`, the domain's own client. `update.php` al
 | `certificate_domain` | The host it's served on, such as `portal.example.com`, or `portal.example.com:8443` for another port |
 | `certificate_public_key` | The certificate itself, as PEM. Its issuer, dates, names and fingerprint are taken from it. |
 | `certificate_issued_by`, `certificate_expire` | When there's no PEM |
-| `certificate_domain_id` | The client's [domain](#domains) it's for. Worked out from the host when you leave it out. |
+| `certificate_domain_ids` | The client's [domains](#domains) it covers, as an array or ids separated by commas, such as `"1,4"`. Another client's are left out. Left out or empty, the ones its host and the names it covers are under. |
 | `certificate_description`, `certificate_notes` | |
 | `certificate_favorite` | `1` to make it a favourite |
 
@@ -605,7 +605,7 @@ With a host, ITFlow connects to it as the certificate is saved, and records what
 
 ### Update, archive, unarchive and delete {#certificates-update}
 
-Each takes `certificate_id` and `client_id`, the certificate's own client. `update.php` also takes any of the fields under [Create](#certificates-create), and changes only what you send - a PEM still has the last word on the issuer, dates and names. A new host is connected to as it is saved. Only active certificates can be changed, and what changed goes in the certificate's history. `delete.php` needs **Full** on Support, and the certificate has to be archived first. Its history and its links to services go with it.
+Each takes `certificate_id` and `client_id`, the certificate's own client. `update.php` also takes any of the fields under [Create](#certificates-create), and changes only what you send - a PEM still has the last word on the issuer, dates and names. A new host is connected to as it is saved. `certificate_domain_ids` is the whole list: those sent are the domains it covers and the rest are taken off, an empty one covers the ones its host and names are under, and left out, its domains stay as they are. Only active certificates can be changed, and what changed goes in the certificate's history. `delete.php` needs **Full** on Support, and the certificate has to be archived first. Its history and its links to services and domains go with it.
 
 ## Services {#services}
 
