@@ -39,6 +39,7 @@ Most releases need nothing but the update itself. The ones below need something 
 - **Unlimited support hours.** A contract can cover every billable ticket - after hours too - in place of hours included each month, so none of its time goes to bill. See [Unlimited support hours](/billing/prepaid-hours#unlimited).
 - **Percentage discounts** on invoices, quotes and recurring invoices, worked out again as the lines change and leaving out products marked **Never discounted**. See [A percentage discount](/billing/invoices#percent).
 - **Minimum commits.** A line can top an invoice, quote or recurring invoice up to a minimum - $300 a month whatever the lines come to. See [A minimum commit](/billing/invoices#minimum).
+- **Reply** at the top of a ticket in the client portal takes the contact straight down to the reply box under the conversation. See [Follow a ticket](/portal/tickets#follow-a-ticket).
 - **Pages open faster after the first** on Apache: browsers keep ITFlow's scripts, styles, fonts and pictures, and pick up an update straight away.
 - **Fixes:** a contract that renews on a day other than the 1st no longer stops covering tickets part way through the month, a billable ticket with no time is covered by prepaid hours instead of waiting in Unbilled Time at 0.00, deleting a client deletes everything that was only theirs, **Select all** with hundreds of rows ticked opens its Bulk Action window again, and in dark mode an email's own black text is readable on the ticket.
 
