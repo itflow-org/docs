@@ -69,7 +69,7 @@ If a device was matched to the wrong asset, or came in as a new one beside the a
 
 An asset from Tactical shows whether the device is **Online**, **Offline** or **Overdue** beside its status. Its **Tactical RMM** card has when it was last seen, who's signed in, how long it's been up, its public IP, its site and its agent, and what needs attention: a reboot waiting, patches waiting, checks failing, and alerts with their tickets.
 
-![An asset from Tactical RMM](doc-asset-rmm.webp "A desktop from Tactical: online, who's signed in with Assign to make them its contact, a failing check, and the ticket its alert opened")
+![An asset from Tactical RMM](doc-asset-rmm.webp "A desktop from Tactical: online, who's signed in with Assign to assign it to them, a failing check, and the ticket its alert opened")
 
 - **Take Control** opens Tactical's remote session for the device, in a new tab. Its menu has **Open in Tactical RMM** and **Remote Background**.
 - The asset's quick look has the same state, and **Take Control**.
@@ -79,7 +79,7 @@ The card shows what Tactical said at the last sync, and says when that was.
 
 ### Who it's assigned to {#assign}
 
-When the asset isn't assigned to anyone and the person signed in is one of the client's contacts, the card offers **Assign** with their name. Click it to make them the asset's contact. The username is matched to the contact's email, or to their name - `RDG\mwhitfield`, `marla.whitfield` and `AzureAD\MarlaWhitfield` are all Marla Whitfield. Nothing is offered when no contact matches, or when more than one could.
+When the person signed in is one of the client's contacts and the asset isn't assigned to them yet, the card offers **Assign** with their name. Click it to assign it to them - as well as anyone it's assigned to already. The username is matched to the contact's email, or to their name - `RDG\mwhitfield`, `marla.whitfield` and `AzureAD\MarlaWhitfield` are all Marla Whitfield. Nothing is offered when no contact matches, or when more than one could.
 
 To do it for many assets at once, tick them on the assets list and use **Bulk Action > Assign Signed-in Users**. Only assets with nobody assigned are changed, and the message says how many were assigned and how many had nobody to match.
 

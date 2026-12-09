@@ -54,6 +54,7 @@ curl -G https://itflow.example.com/api/v1/assets/read.php \
       "asset_warranty_expire": "2028-11-08",
       "asset_location_id": "1",
       "asset_client_id": "1",
+      "asset_contact_ids": [],
       "interface_ip": "192.168.10.11",
       "interface_mac": "02:56:C0:D6:2E:2C",
       "interface_network_id": "1",
@@ -65,7 +66,7 @@ curl -G https://itflow.example.com/api/v1/assets/read.php \
 }
 ```
 
-**Fields:** `asset_id`, `asset_type`, `asset_name`, `asset_description`, `asset_make`, `asset_model`, `asset_serial`, `asset_os`, `asset_uri`, `asset_uri_2`, `asset_uri_client`, `asset_status`, `asset_purchase_reference`, `asset_purchase_date`, `asset_warranty_expire`, `asset_install_date`, `asset_photo`, `asset_physical_location`, `asset_notes`, `asset_favorite`, `asset_vendor_id`, `asset_location_id`, `asset_contact_id`, `asset_client_id`, `asset_product_id`, `asset_invoice_id`, `asset_invoice_item_id`, `asset_created_at`, `asset_updated_at`, `asset_archived_at`, `asset_accessed_at`, `tags`. With the interface: `interface_id`, `interface_name`, `interface_description`, `interface_type`, `interface_mac`, `interface_ip`, `interface_nat_ip`, `interface_ipv6`, `interface_vlans`, `interface_notes`, `interface_primary`, `interface_network_id`. And `asset_specs`, its details (`{}` for none).
+**Fields:** `asset_id`, `asset_type`, `asset_name`, `asset_description`, `asset_make`, `asset_model`, `asset_serial`, `asset_os`, `asset_uri`, `asset_uri_2`, `asset_uri_client`, `asset_status`, `asset_purchase_reference`, `asset_purchase_date`, `asset_warranty_expire`, `asset_install_date`, `asset_photo`, `asset_physical_location`, `asset_notes`, `asset_favorite`, `asset_vendor_id`, `asset_location_id`, `asset_client_id`, `asset_product_id`, `asset_invoice_id`, `asset_invoice_item_id`, `asset_created_at`, `asset_updated_at`, `asset_archived_at`, `asset_accessed_at`, `tags`. With the interface: `interface_id`, `interface_name`, `interface_description`, `interface_type`, `interface_mac`, `interface_ip`, `interface_nat_ip`, `interface_ipv6`, `interface_vlans`, `interface_notes`, `interface_primary`, `interface_network_id`. And `asset_specs`, its details (`{}` for none), and `asset_contact_ids`, the [contacts](/api/clients#contacts) it is assigned to (archived ones left out).
 
 ### Devices in an RMM {#assets-rmm}
 
@@ -96,7 +97,8 @@ curl -G https://itflow.example.com/api/v1/assets/read.php \
 | `asset_status` | One of your asset statuses, such as `Deployed` - see [categories](/api/lookups#categories) |
 | `asset_purchase_date`, `asset_warranty_expire`, `asset_install_date` | Dates |
 | `asset_uri` | A link to it, such as its management page |
-| `asset_location_id`, `asset_contact_id` | One of the client's [locations](/api/clients#locations) and [contacts](/api/clients#contacts) |
+| `asset_location_id` | One of the client's [locations](/api/clients#locations) |
+| `asset_contact_ids` | The [contacts](/api/clients#contacts) it is assigned to - everyone who uses it - as an array or ids separated by commas, such as `"4,7"`. Another client's are left out. |
 | `asset_vendor_id` | A [vendor](/api/clients#vendors) |
 | `asset_ip`, `asset_mac`, `asset_network_id` | Its primary network interface: IP address, MAC address and [network](#networks) |
 | `asset_notes` | |
@@ -106,12 +108,12 @@ curl -G https://itflow.example.com/api/v1/assets/read.php \
 curl -X POST https://itflow.example.com/api/v1/assets/create.php \
   -H "X-API-Key: YOUR_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"client_id": 1, "asset_name": "RDG-WS-14", "asset_type": "Desktop", "asset_make": "Dell", "asset_model": "OptiPlex 7020", "asset_serial": "H7Q2LM3", "asset_os": "Windows 11 Pro", "asset_ip": "192.168.10.64", "asset_mac": "B0:4F:13:2A:9C:11", "asset_network_id": 1, "asset_location_id": 1, "asset_status": "Deployed"}'
+  -d '{"client_id": 1, "asset_name": "RDG-WS-14", "asset_type": "Desktop", "asset_make": "Dell", "asset_model": "OptiPlex 7020", "asset_serial": "H7Q2LM3", "asset_os": "Windows 11 Pro", "asset_ip": "192.168.10.64", "asset_mac": "B0:4F:13:2A:9C:11", "asset_network_id": 1, "asset_location_id": 1, "asset_contact_ids": [4], "asset_status": "Deployed"}'
 ```
 
 ### Update {#assets-update}
 
-Send `asset_id`, `client_id` (the asset's own client), and any of the fields under [Create](#assets-create), or `asset_uri_2` for a second link. A field you don't send keeps what the asset has - its primary IP address, MAC address and network included.
+Send `asset_id`, `client_id` (the asset's own client), and any of the fields under [Create](#assets-create), or `asset_uri_2` for a second link. A field you don't send keeps what the asset has - its primary IP address, MAC address and network included. `asset_contact_ids` is the whole list: those sent are assigned and the rest unassigned, an empty one unassigns everyone, and left out, who it is assigned to stays as it is.
 
 `asset_specs` on an update is laid over the details the asset has: send just the ones to change, and `""` to clear one. When `asset_type` changes, the asset keeps only the details its new type has.
 
