@@ -14,7 +14,7 @@ The tabs split contacts by role - **Important**, **Billing**, **Technical** and 
 
 - the contact's name, title and department, with role labels such as **Primary** and **Billing**, and their tags
 - **Reach** - phone with extension, mobile, email and [alternate email](#alternate-email), each with a copy button when you point at it, and **Email bounced** when mail to them has come back - see [Email bounced](#bounced)
-- **Location** - click it to change which of the client's sites they're based at
+- **Location** - the client's sites they work at; the button beside them changes it. Someone who covers several sites works at each of them
 - **Linked** - how many assets, logins and licenses they have, and their open tickets
 
 The **⋮** at the end of a row has **New Ticket**, to raise a ticket for them straight from the list, with **Edit**, **Add Note** and **Archive**.
@@ -24,7 +24,7 @@ To see the contacts of every client together, use **Across Clients > Contacts** 
 ## Add a contact
 
 1. Open the client and go to **Contacts**, then click **New Contact**.
-2. On **Details**, type their **Name**, then their **Title**, **Department / group**, **Location**, phone numbers and **Email**, and an **Alternate email** if they write from another address too - see [Alternate email](#alternate-email). ITFlow tells you if another contact already has that email - who, and at which client - here and when you change a contact's email.
+2. On **Details**, type their **Name**, then their **Title**, **Department / group**, **Works at** - their site, or each office they cover - phone numbers and **Email**, and an **Alternate email** if they write from another address too - see [Alternate email](#alternate-email). ITFlow tells you if another contact already has that email - who, and at which client - here and when you change a contact's email.
 3. On **Roles**, switch on what applies:
    - **Primary contact** - the client's main contact. There is one per client, so this takes over from the current one.
    - **Important** - pinned to the top of the contacts list.
@@ -39,7 +39,7 @@ To see the contacts of every client together, use **Across Clients > Contacts** 
 
 ![The Roles tab with Primary contact, Important, Billing and Technical](cl-contact-roles.webp "Roles decide who gets invoices, who is pinned to the top, and who sees what in the portal")
 
-To add many at once - from a Microsoft 365 user export, say - use **Import**, under the arrow beside **New Contact**, with a CSV spreadsheet. See [Importing from a spreadsheet](/getting-started/importing).
+To add many at once - from a Microsoft 365 user export, say - use **Import**, under the arrow beside **New Contact**, with a CSV spreadsheet. **Location** takes the client's sites by name, as many as they work at, separated by commas - added to where they work already. See [Importing from a spreadsheet](/getting-started/importing).
 
 ### Alternate email {#alternate-email}
 
@@ -73,7 +73,7 @@ Click a contact's name to open their page.
 
 - Along the top: **Call** and **Email**, **New** (a ticket, recurring ticket, meeting, asset, credential, document, file, license or note for them), **Link** (to link a service, file or other record that already exists) and **Edit**.
 - **Reach** - their phone numbers, email and alternate email.
-- **Details** - their location, their PIN, whether they can sign in to the portal and when they last did, whether they get [bulk email](#bulk-email), which ticket emails they get, and whether they agreed to texts. **View portal as them** opens the client portal as they see it, read only. **Ask them by text** asks whether texts are all right - a YES turns them on.
+- **Details** - the sites they work at, with **Change** to add or take one off, their PIN, whether they can sign in to the portal and when they last did, whether they get [bulk email](#bulk-email), which ticket emails they get, and whether they agreed to texts. **View portal as them** opens the client portal as they see it, read only. **Ask them by text** asks whether texts are all right - a YES turns them on.
 - **Quick notes** - notes that save as you click away.
 - Tabs for their **Assets**, **Credentials**, **Tickets**, **Calls** (once a [phone system](/admin/phone-systems) is set up), **Recurring** tickets, **Licenses**, **Documents**, **Files**, **Services**, **Notes** and **History**.
 
@@ -102,7 +102,7 @@ Archived contacts are under **Archived** on the contacts list, each with **Resto
 
 ## Bulk actions
 
-Tick contacts in the list and use **Bulk Action** to **Edit** them - their location, phone number, department and roles, in one window - or to tag them, email them, or archive them. In **Edit**, each is left as it is unless you fill it in or pick something for it, and **Clear** beside the phone number or department empties it. The location is there when you're in one client's contacts, as locations are theirs.
+Tick contacts in the list and use **Bulk Action** to **Edit** them - a site they work at, their phone number, department and roles, in one window - or to tag them, email them, or archive them. In **Edit**, each is left as it is unless you fill it in or pick something for it, and **Clear** beside the phone number or department empties it. **Works at** adds the site to wherever each one works already, and **Undo** on the message takes it off again. It's there when you're in one client's contacts, as locations are theirs.
 
 **Email** sends what you write in your email look, from the mailbox you pick, to each address once:
 

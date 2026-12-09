@@ -149,15 +149,15 @@ curl -G https://itflow.example.com/api/v1/contacts/read.php \
       "contact_mobile": "4125550101",
       "contact_primary": "0",
       "contact_billing": "1",
-      "contact_location_id": "1",
       "contact_client_id": "1",
+      "contact_location_ids": [1, 2],
       "tags": [ { "tag_id": 30, "tag_name": "Billing", "tag_kind": "contact", "tag_color": "#28a745", "tag_icon": "file-invoice-dollar" } ]
     }
   ]
 }
 ```
 
-**Fields:** `contact_id`, `contact_name`, `contact_title`, `contact_department`, `contact_email`, `contact_email_alt`, `contact_phone_country_code`, `contact_phone`, `contact_extension`, `contact_mobile_country_code`, `contact_mobile`, `contact_photo`, `contact_pin`, `contact_notes`, `contact_primary`, `contact_important`, `contact_billing`, `contact_technical`, `contact_ticket_emails`, `contact_company_ticket_emails`, `contact_location_id`, `contact_vendor_id`, `contact_user_id`, `contact_client_id`, `contact_created_at`, `contact_updated_at`, `contact_archived_at`, `contact_accessed_at`, `tags`.
+**Fields:** `contact_id`, `contact_name`, `contact_title`, `contact_department`, `contact_email`, `contact_email_alt`, `contact_phone_country_code`, `contact_phone`, `contact_extension`, `contact_mobile_country_code`, `contact_mobile`, `contact_photo`, `contact_pin`, `contact_notes`, `contact_primary`, `contact_important`, `contact_billing`, `contact_technical`, `contact_ticket_emails`, `contact_company_ticket_emails`, `contact_vendor_id`, `contact_user_id`, `contact_client_id`, `contact_created_at`, `contact_updated_at`, `contact_archived_at`, `contact_accessed_at`, `contact_location_ids`, `tags`.
 
 ### Create {#contacts-create}
 
@@ -169,7 +169,7 @@ curl -G https://itflow.example.com/api/v1/contacts/read.php \
 | `contact_email_alt` | Their [alternate email](/clients/contacts#alternate-email): email from it is theirs, and nothing is sent to it. Left out when it isn't an email address or is the same as `contact_email`; send it empty to take it away |
 | `contact_title`, `contact_department` | |
 | `contact_phone`, `contact_extension`, `contact_mobile` | Digits are kept, anything else is taken out |
-| `contact_location_id` | One of the client's [locations](#locations) |
+| `contact_location_ids` | The client's [locations](#locations) they work at - one, or each site they cover - as an array or ids separated by commas, such as `"1,2"`. Another client's are left out. |
 | `contact_primary` | `1` makes them the client's primary contact, instead of whoever was |
 | `contact_important`, `contact_billing`, `contact_technical` | `1` or `0` |
 | `contact_notes` | |
@@ -178,12 +178,12 @@ curl -G https://itflow.example.com/api/v1/contacts/read.php \
 curl -X POST https://itflow.example.com/api/v1/contacts/create.php \
   -H "X-API-Key: YOUR_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"client_id": 1, "contact_name": "Janelle Ortiz", "contact_email": "jortiz@ravenwooddental.example", "contact_title": "Office Manager", "contact_mobile": "412-555-0144", "contact_location_id": 2, "contact_billing": 1}'
+  -d '{"client_id": 1, "contact_name": "Janelle Ortiz", "contact_email": "jortiz@ravenwooddental.example", "contact_title": "Office Manager", "contact_mobile": "412-555-0144", "contact_location_ids": [2], "contact_billing": 1}'
 ```
 
 ### Update, archive, unarchive and delete {#contacts-update}
 
-Each takes `contact_id` and `client_id`, the contact's own client. `update.php` also takes any of the fields under [Create](#contacts-create), and changes only what you send. Archiving a contact also archives their client portal sign-in. `delete.php` needs **Full** on Clients, and the contact has to be archived first.
+Each takes `contact_id` and `client_id`, the contact's own client. `update.php` also takes any of the fields under [Create](#contacts-create), and changes only what you send. `contact_location_ids` is the whole list: those sent are where they work and the rest are taken off, an empty one takes them off every site, and left out, where they work stays as it is. Archiving a contact also archives their client portal sign-in. `delete.php` needs **Full** on Clients, and the contact has to be archived first.
 
 ### Notes {#contact-notes}
 

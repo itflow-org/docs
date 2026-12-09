@@ -35,7 +35,7 @@ Along the top:
 
 - **Directions** opens the address in your maps app, and **Call** rings the site.
 - **New** starts something already set to this location: a **Ticket Here**, a **Visit Here** on the calendar, a contact, asset, network, rack, document or file upload, or a **Trip Here**.
-- **Move Here** moves contacts, assets, networks or racks to this location in one go - when a client moves office, say - or links a document or file to it.
+- **Move Here** moves assets, networks or racks to this location in one go - when a client moves office, say - or links a document or file to it.
 - **Edit**, and **⋮** for the rest.
 
 Down the side:
@@ -45,6 +45,8 @@ Down the side:
 - **Access notes** - door codes, where the comms cupboard is, where to park. Type in it and it saves when you click away.
 
 The tabs list everything at the location: **People**, **Assets**, **Networks**, **Racks**, **Tickets**, **Trips**, **Documents**, **Files** and **History**.
+
+**People** lists everyone who works at the site. **Link** adds people who work here - someone who covers several sites stays at the others too - and the unlink button beside a person takes them off this one. **New Contact** adds someone who works here.
 
 > [!TIP]
 > Tickets show the site's address, hours and access notes in their **Site** card, so whoever goes out has them without looking them up. See [Working a ticket](/service-desk/working-a-ticket).
