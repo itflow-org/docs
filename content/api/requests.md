@@ -63,7 +63,7 @@ curl -X POST https://itflow.example.com/api/v1/contacts/update.php \
 - **Only JSON is read.** A body that isn't a JSON object - form fields, say - is read as no fields at all.
 - **Dates** are `YYYY-MM-DD`, such as `2027-06-30`.
 - **Yes or no** fields take `1` or `0`.
-- **Ids** link records. For example, `contact_location_id` is a location's `location_id`, and `ticket_assigned_to` is an agent's `technician_id`.
+- **Ids** link records. For example, `asset_location_id` is a location's `location_id`, and `ticket_assigned_to` is an agent's `technician_id`. A field ending in `_ids`, such as `contact_location_ids`, takes several - as an array, or ids separated by commas.
 
 ## What comes back {#responses}
 
