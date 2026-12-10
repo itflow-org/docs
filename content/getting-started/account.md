@@ -1,10 +1,10 @@
 ---
 title: Your account
-description: Your name, picture and email signature, your password, multi-factor sign-in and passkeys, how ITFlow looks for you, and a record of everything you've done.
+description: Your name, picture and email signature, your password, multi-factor sign-in and passkeys, how ITFlow looks for you, your own calendar, and a record of everything you've done.
 where: Your name > Account
 ---
 
-Click your name in the top bar and pick **Account**. Your account has its own menu: **Profile**, **Security**, **Preferences**, **Canned Responses** and **Activity**.
+Click your name in the top bar and pick **Account**. Your account has its own menu: **Profile**, **Security**, **Preferences**, **Calendar**, **Canned Responses** and **Activity**.
 
 ## Profile
 
@@ -103,6 +103,24 @@ Click **Remove** beside a passkey you no longer use. You're emailed whenever one
 How many rows a list shows is set at the foot of any list, and kept for every list. Weeks start on the day your company's language starts them - Sunday in the US, Monday in the UK - on the calendar, Dispatch and project timelines; an admin sets the language in [Admin > Settings > Company](/admin/settings).
 - **Calendar color** - the colour your booked tickets and the events assigned to you are drawn in on the [calendar](/service-desk/calendar#colours). Click one of the twelve, or the box to pick any colour. **Automatic** goes back to the one you started with.
 - **My desk phone** - your extension, once an admin has set up a [phone system](/admin/phone-systems). Calls on it [pop up](/service-desk/calls#pops) in ITFlow as they ring, with who's calling.
+
+## Calendar {#calendar}
+
+Connect your own Microsoft 365 calendar and ITFlow keeps it in step with your work, both ways - once an admin has [set it up](/admin/calendar-sync#setup). Until then, **Calendar** says no calendar can be connected yet.
+
+- The work booked for you on tickets - leading or helping - and the calendar entries you are on go into your calendar within a minute of a change, in the **ITFlow** category. ITFlow wins: move or delete one in Outlook and it's put back, so change it in ITFlow instead.
+- Your own appointments come into ITFlow as busy times - on the calendar and Dispatch, and among the clashes when someone books work over one. You see their titles; everyone else sees **Busy**.
+- Your booking emails come without the calendar file, as the event is in your calendar already.
+
+![Account > Calendar, connected to Microsoft 365](gs-account-calendar.webp "Calendar: the account it's connected to, when it last synced, and how much it keeps")
+
+1. Click **Connect Microsoft 365**.
+2. Sign in to Microsoft with your work account, and accept if it asks.
+3. You're back on **Calendar**, connected. Your work is in your calendar within a minute.
+
+Once connected, **Calendar** shows the account, when it last synced, how many events ITFlow keeps in it and how many of your appointments it read in. **Sync now** syncs it straight away and checks it for changes you made in Outlook. **Reconnect** signs you in again - when it says Microsoft wants you to, say. **Disconnect** takes ITFlow's events out of your calendar and stops syncing it.
+
+If your calendar subscribes to your [calendar link](/service-desk/calendar#see-your-schedule-on-your-phone), remove that subscription once you connect, or your work shows twice. See [Calendar sync](/admin/calendar-sync) for everything it does.
 
 ## Your canned responses
 

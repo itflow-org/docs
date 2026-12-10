@@ -44,6 +44,7 @@ The list starts in the order the day runs - the every-minute jobs, then the nigh
 | Ticket Email Parser | every minute | Turns email to your support mailbox into tickets and replies |
 | Ticket SLA Monitor | every minute | Warns about SLAs close to a breach, and records breaches |
 | Reminders | every minute | Sends the [reminders](/service-desk/calendar#reminders) of events and of work booked on tickets |
+| Calendar Sync | every minute | Keeps the calendars technicians [connected](/admin/calendar-sync) in step with their bookings and calendar entries, and reads their appointments in as busy times. Not in use until someone connects theirs. |
 | AI Triage | every minute | Triages new tickets, when that's switched on |
 | Ticket Pictures | every minute | Moves pictures still kept inside tickets' text - from before 26.12.3, or put there by a recurring ticket or a template - into each ticket's files, a batch at a time. Once it has been through every ticket it only looks at new ones. See [pictures in a ticket](/service-desk/working-a-ticket#pictures). |
 | Payment Provider Fees | every 15 minutes | Records Stripe's fee on each card payment as an expense, when that's switched on |

@@ -54,7 +54,7 @@ For work that isn't a ticket yet - a call that's just come in, say - drag down a
 - **Off the schedule** - drag a booking back onto the queue and click **Take It Off**. The technician, and the client when emails to clients are on, are sent the cancellation, and the ticket goes back to **Not booked**.
 - **Events** - a one-off event moves the same way, to another time or to another technician. The people with the invitation are sent the new time; a technician taken off it is sent the cancellation. A repeating event is moved from its **Edit**, so the whole series moves together.
 
-Bookings for technicians helping on a ticket, and holidays, are on the board to plan around, but don't move from here.
+Bookings for technicians helping on a ticket, holidays, and the appointments in a technician's own calendar - once they've [connected it](/getting-started/account#calendar), striped and marked **Busy** - are on the board to plan around, but don't move from here.
 
 An onsite booking has an orange **Onsite** strip with a car across the top, as on the calendar - on the **Week** view, an orange line along the top of it.
 

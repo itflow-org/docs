@@ -16,7 +16,7 @@ The **Calendar** shows what's booked: tickets scheduled for a visit or a call, e
 - **Month**, **Week**, **7 days**, **Day** and **List** at the top right switch the view. **7 days** shows seven days from any day, and its arrows move a day at a time - handy for dragging a booking from Friday to Monday without leaving the view. The arrows move back and forward, and **Today** brings you back.
 - **Whose** narrows the calendar to one technician, or shows **Everyone**. The first time you open the calendar it shows your own.
 - **Calendars** lists your team's calendars - Default, Internal, Maintenance Windows, Onsite Visits and any others you add with the **+**. Tick or untick one to show or hide it.
-- **From ITFlow** shows or hides **Scheduled tickets**, **Projects** (start and due dates), **Service reviews**, **Recurring tickets** (when they'll next run), **Renewals** (domains, certificates, licenses and warranties), **Invoices due** and **Holidays** (the [closure days](/admin/tickets#closure-days) in **Admin > SLA**).
+- **From ITFlow** shows or hides **Scheduled tickets**, **Projects** (start and due dates), **Service reviews**, **Recurring tickets** (when they'll next run), **Renewals** (domains, certificates, licenses and warranties), **Invoices due**, **Holidays** (the [closure days](/admin/tickets#closure-days) in **Admin > SLA**) and **Busy times** - the appointments in technicians' own calendars, once one has [connected theirs](/getting-started/account#calendar). A busy time is striped, in its technician's colour: you see your own appointments' titles, and everyone else's as **Busy**.
 
 What you show - the calendars, the dates from ITFlow, **Whose** and the view - is kept to your account, so the calendar opens the same way on your computer and your phone.
 
@@ -87,3 +87,5 @@ Every technician has a private link to subscribe to from their phone, Outlook, G
 > Anyone with the link can read what it shows, so keep it to yourself. If it gets out, click **Make a New Link** in the same window - the old one stops working - or **Stop the Link** altogether. It also stops working when your account is disabled, and only shows what your role and client access let you see.
 
 A calendar can be shared the same way: **Share** in its **⋮** menu makes a subscription link for that calendar alone.
+
+With Microsoft 365, you can instead [connect your own calendar](/getting-started/account#calendar) under **Account > Calendar**, once an admin has [set it up](/admin/calendar-sync) - **Or sync your own calendar, both ways** under the link's button takes you there. Your work goes into it as events of its own, and your appointments come back into ITFlow as busy times.

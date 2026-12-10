@@ -153,6 +153,7 @@ return [
             'network-platforms' => 'Network platforms with UniFi',
             'phone-systems' => 'Phone systems with FusionPBX',
             'warranty-lookup' => 'Warranty lookup',
+            'calendar-sync' => 'Calendar sync with Microsoft 365',
             'taxes' => 'Taxes',
             'categories-and-tags' => 'Categories and tags',
             'asset-types' => 'Asset types',

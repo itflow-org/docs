@@ -1,6 +1,6 @@
 ---
 title: Integrations
-description: Everything ITFlow connects to, on one page - card payments, AI, texting, RMM, network platforms, phone systems, warranty lookup and sign-in - and whether each is set up.
+description: Everything ITFlow connects to, on one page - card payments, AI, texting, RMM, network platforms, phone systems, warranty lookup, calendars and sign-in - and whether each is set up.
 where: Admin > Integrations
 access: Admins
 ---
@@ -18,6 +18,7 @@ access: Admins
 | **Network Platforms** | Gateways, switches and access points come in as assets. With IT documentation on. | [Network platforms with UniFi](/admin/network-platforms) |
 | **Phone Systems** | Calls pop up with who's calling, and calls are logged. | [Phone systems with FusionPBX](/admin/phone-systems) |
 | **Warranty Lookup** | An asset's warranty from its serial number - Dell, HP and Lenovo. With IT documentation on. | [Warranty lookup](/admin/warranty-lookup) |
+| **Calendar Sync** | Technicians' own calendars kept in step with their bookings, and their appointments shown as busy - Microsoft 365. With the calendar on. | [Calendar sync with Microsoft 365](/admin/calendar-sync) |
 | **Identity Providers** | Sign in with Microsoft 365, Google Workspace, Nextcloud or a mail password. | [Identity providers](/admin/identity-providers) |
 
 Each card says **Set up** with what it's set up with, **Off** when one is set up but turned off, or **Not set up**. One for a part of ITFlow that's [switched off](/admin/settings#modules) isn't shown.
