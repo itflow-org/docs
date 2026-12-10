@@ -57,7 +57,7 @@ Anyone can turn their own reminders off in [Preferences](/getting-started/accoun
 **Ticket time**
 
 - **Fill in ticket time** - the time worked on ticket replies goes on timesheets by itself, on the day the work was done in each person's own [time zone](/getting-started/account#preferences).
-- **Billable is** - **All ticket time**, **Tickets marked billable** or **Every ticket for a client**. It's for the billable share on timesheets and the payroll report - not what is invoiced.
+- **Billable is** - **All ticket time**, **Tickets marked billable** or **Every ticket for a client**. It's for the billable share on timesheets and the payroll report - not what is invoiced. Time on an internal ticket is never billable.
 - **Round each day's ticket time to** - no rounding, or the nearest 6, 15 or 30 minutes.
 
 **Overtime and lost time** - overtime is for people paid by the hour:
