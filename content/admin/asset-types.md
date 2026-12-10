@@ -19,7 +19,7 @@ Add a type for anything ITFlow doesn't have one for - a badge reader, a kiosk, a
 2. On **Type**, pick what to **Start from**: one of ITFlow's types. Its group, colour, icon, fields, details and rack setting fill in, and its examples show on the asset form. Change any of them after.
 3. Give it a **Name** and pick its **Group** - its tab on the assets list, and how the client overview, the portal and client exports count it. A hypervisor in **Servers & storage** shows on the **Servers & NAS** tab. Add a **Description** if it helps.
 4. Pick its **Color** and **Icon**. Search the icons, or type the name of any Font Awesome icon that isn't shown.
-5. On **Fields**, tick the standard fields it asks for - **Assigned to**, **Operating system or firmware**, **Network**, **NAT address**, **Links**, **Serial number**, **Purchase** and **Warranty** - and whether its operating system field is called **Operating system** or **Firmware**. Turn on **Goes in a rack** to offer it first when racking an asset.
+5. On **Fields**, tick the standard fields it asks for - **Assigned to**, **Operating system or firmware**, **Network** (its IP, NAT and MAC addresses), **Links**, **Serial number**, **Purchase** and **Warranty** - and whether its operating system field is called **Operating system** or **Firmware**. Turn on **Goes in a rack** to offer it first when racking an asset.
 6. On **Details**, tick **ITFlow's details** it has - CPU and RAM, ports, a battery date - and add its own (see below).
 7. Click **Create**.
 
