@@ -22,7 +22,7 @@ For a server, type the **Server**, **Port** and **Encryption** (STARTTLS, usuall
 
 For Google or Microsoft, register an app with them and put its details under **The app** - **Client ID**, **Client secret** and, for Microsoft, **Tenant ID** - then connect the mailbox. The page gives you the **Redirect address** to paste into the app registration. Sending and receiving share the same app.
 
-For Microsoft, set **The app has** to the permissions you gave the app - [Microsoft Graph's](#microsoft-graph) or Exchange's SMTP.Send and IMAP.AccessAsUser.All - before you click **Connect Microsoft 365**. ITFlow asks Microsoft for just those, and Microsoft asks you which account to sign in as - sign in as the mailbox. Once an admin has granted consent, the mailbox account isn't asked to approve anything, even where your users can't approve apps.
+For Microsoft, set **The app has** to the permissions you gave the app - [Microsoft Graph's](#microsoft-graph) or Exchange's SMTP.Send and IMAP.AccessAsUser.All. It's saved with the app. When you click **Connect Microsoft 365**, ITFlow asks Microsoft for just those, and Microsoft asks you which account to sign in as - sign in as the mailbox. Once an admin has granted consent, the mailbox account isn't asked to approve anything, even where your users can't approve apps.
 
 Under **Pace**, **Emails a minute** is the most ITFlow sends in a minute - 30 to start, which is what Microsoft 365 takes from one mailbox. The rest wait their turn in the [mail queue](#the-mail-queue): password links and invites first, as someone is waiting for them, and email from the contacts or clients list ([Bulk actions](/clients/contacts#bulk-actions)) last. Raise it only if your mail host takes more - past its limit, a host turns email away.
 
@@ -33,7 +33,7 @@ Microsoft 365 can send email and read your support mailbox through Microsoft Gra
 1. In Microsoft Entra, open the app registration and go to **API permissions**.
 2. Add the **Microsoft Graph** delegated permissions **Mail.Send**, to send, and **Mail.ReadWrite**, to read the mailbox. If ITFlow reads or sends as a shared mailbox, add **Mail.ReadWrite.Shared** and **Mail.Send.Shared** too.
 3. Click **Grant admin consent**.
-4. In ITFlow, on the **OAuth** tab, set **The app has** to **Microsoft Graph's Mail.Send and Mail.ReadWrite** and click **Connect Microsoft 365**. A mailbox connected before doesn't need connecting again - click **Test OAuth Token Refresh** on the **Tests** tab instead. Either way, ITFlow says how email now goes.
+4. In ITFlow, on the **OAuth** tab, set **The app has** to **Microsoft Graph's Mail.Send and Mail.ReadWrite** and click **Connect Microsoft 365**. A mailbox connected before doesn't need connecting again - save, then click **Test OAuth Token Refresh** under **Test the sign-in** instead. Either way, ITFlow says how email now goes.
 
 ITFlow uses Graph for whichever it has permission for, and SMTP or IMAP for the rest - there's nothing to switch on. On the **OAuth** tab, **Connecting the mailbox** says which way email goes. ITFlow checks again every hour, and straight away when you save the app or connect again.
 
