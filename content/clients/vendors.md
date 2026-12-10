@@ -24,7 +24,7 @@ To keep technicians out of your suppliers' numbers, accounts and contacts, set t
 
 ![Your own vendors with their support line, account and spend](cl-vendors-ours.webp "Your own vendors: support line, hours, account number and PIN, and what you've spent with them this year")
 
-Each row shows the vendor's support line with its extension, their hours and SLA, their support email and site, your account number with the PIN hidden until you click the eye, your account manager, and - for your own vendors - what you've spent with them this year. Favorite vendors come first.
+Each row shows the vendor's support line with its extension, their hours and SLA, their support email and site, your account number with the PIN hidden until you click the eye, their main contact (with how many others there are), and - for your own vendors - what you've spent with them this year. Favorite vendors come first.
 
 ## Add a vendor
 
@@ -32,7 +32,7 @@ Each row shows the vendor's support line with its extension, their hours and SLA
 2. Fill in the tabs:
    - **Details** - the **Name**, **What they are** to you (such as "Primary internet circuit"), and **Tags**.
    - **Support** - the **Support phone** and **Extension / option**, **Support hours**, **SLA**, **Support email**, **Support site**, **Status page** and the **Support portal** you open cases in.
-   - **Account** - the **Account number**, **PIN / passcode**, and your **Account manager** with their direct line and email.
+   - **Account** - the **Account number**, **PIN / passcode**, and your **Account manager** with their direct line and email. They become the vendor's main contact - anyone else there is added on its page.
    - **Notes**
 3. Click **Create**.
 
@@ -48,18 +48,31 @@ A vendor made from a template is kept in step with it: when an admin changes the
 
 The page is built around calling them.
 
-![A client's vendor page with Call support, the Support and Account cards, and the Cases tab](cl-vendor.webp "A vendor's page: call them, quote the account number, and see every case you've had with them")
+![A client's vendor page with Call Support, the Support, Account and Contacts cards, and the Cases tab](cl-vendor.webp "A vendor's page: call them, quote the account number, reach the right person there, and see every case you've had with them")
 
 - **Call Support** dials their support line with the extension, and **Email** and **Support site** are beside it.
 - **New** starts something with them: a **Case with Them** (a ticket you're working with the vendor), a **License from Them**, an **Asset Bought from Them**, a **Portal Login** for their site, a document or a file. For your own vendors there's also an expense.
 - **Support** - phone, hours, SLA, email, support site and status page.
-- **Account** - your account number, the PIN (hidden until you show or copy it), and your account manager's direct line and email.
+- **Account** - your account number and the PIN (hidden until you show or copy it).
+- **Contacts** - the people there: the account manager, the support engineer who knows the client's setup, billing. See [Contacts at a vendor](#contacts-at-a-vendor).
 - **Notes**, such as who is allowed to call them.
 - **Also used by** lists your other clients with the same vendor - handy when one of them has an outage.
 
 For a client's vendor, the tabs list the **Cases** you've opened with them (with their reference numbers, open ones first), and the **Licenses**, **Assets**, **Domains**, **Services**, **Logins**, **Documents** and **Files** that involve them, and **History**.
 
 For one of your own vendors, the tabs are what you spend with them: **Expenses**, **Recurring** expenses, the **Products** you buy from them, any **Cases**, the **Client domains** they host, and **History**. The page also shows your spend this year, last year and in total.
+
+## Contacts at a vendor
+
+A vendor can have any number of contacts, each with a title, a phone and extension, a mobile and an email.
+
+1. On the vendor's page, click **Add** on the **Contacts** card.
+2. Type their **Name** and **Title** - such as "Account manager", "Support engineer" or "Billing" - and how to reach them.
+3. Click **Add**.
+
+One of them is the vendor's **main contact**, marked with a star: the first one added, until you pick another with **Make Main Contact** in the menu beside them. The main contact shows in the vendors list, and purchase orders go to them. **Edit** and **Delete** are in the same menu; when the main contact is deleted, the next one added becomes it.
+
+The vendor's quick look shows every contact, and searching the vendors list or everywhere finds a vendor by a contact's name, email or phone number.
 
 ## Opening a case with a vendor
 

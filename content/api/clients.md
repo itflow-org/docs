@@ -157,7 +157,7 @@ curl -G https://itflow.example.com/api/v1/contacts/read.php \
 }
 ```
 
-**Fields:** `contact_id`, `contact_name`, `contact_title`, `contact_department`, `contact_email`, `contact_email_alt`, `contact_phone_country_code`, `contact_phone`, `contact_extension`, `contact_mobile_country_code`, `contact_mobile`, `contact_photo`, `contact_pin`, `contact_notes`, `contact_primary`, `contact_important`, `contact_billing`, `contact_technical`, `contact_ticket_emails`, `contact_company_ticket_emails`, `contact_vendor_id`, `contact_user_id`, `contact_client_id`, `contact_created_at`, `contact_updated_at`, `contact_archived_at`, `contact_accessed_at`, `contact_location_ids`, `tags`.
+**Fields:** `contact_id`, `contact_name`, `contact_title`, `contact_department`, `contact_email`, `contact_email_alt`, `contact_phone_country_code`, `contact_phone`, `contact_extension`, `contact_mobile_country_code`, `contact_mobile`, `contact_photo`, `contact_pin`, `contact_notes`, `contact_primary`, `contact_important`, `contact_billing`, `contact_technical`, `contact_ticket_emails`, `contact_company_ticket_emails`, `contact_user_id`, `contact_client_id`, `contact_created_at`, `contact_updated_at`, `contact_archived_at`, `contact_accessed_at`, `contact_location_ids`, `tags`.
 
 ### Create {#contacts-create}
 
@@ -313,7 +313,7 @@ Archived vendors are left out.
 }
 ```
 
-**Fields:** `vendor_id`, `vendor_name`, `vendor_description`, `vendor_contact_name`, `vendor_contact_phone_country_code`, `vendor_contact_phone`, `vendor_contact_email`, `vendor_phone_country_code`, `vendor_phone`, `vendor_extension`, `vendor_email`, `vendor_website`, `vendor_status_page`, `vendor_portal`, `vendor_hours`, `vendor_sla`, `vendor_code`, `vendor_account_number`, `vendor_notes`, `vendor_favorite`, `vendor_client_id`, `vendor_template_id`, `vendor_created_at`, `vendor_updated_at`, `vendor_archived_at`, `vendor_accessed_at`, `tags`.
+**Fields:** `vendor_id`, `vendor_name`, `vendor_description`, `vendor_phone_country_code`, `vendor_phone`, `vendor_extension`, `vendor_email`, `vendor_website`, `vendor_status_page`, `vendor_portal`, `vendor_hours`, `vendor_sla`, `vendor_code`, `vendor_account_number`, `vendor_notes`, `vendor_favorite`, `vendor_client_id`, `vendor_template_id`, `vendor_created_at`, `vendor_updated_at`, `vendor_archived_at`, `vendor_accessed_at`, `tags`.
 
 ### Create {#vendors-create}
 
@@ -323,7 +323,6 @@ Archived vendors are left out.
 | `client_id` | The client it's a vendor of. Leave it out for one of your own. |
 | `vendor_description` | |
 | `vendor_phone_country_code`, `vendor_phone`, `vendor_extension`, `vendor_email` | Their main phone and email. Phone numbers keep their digits only. |
-| `vendor_contact_name`, `vendor_contact_phone_country_code`, `vendor_contact_phone`, `vendor_contact_email` | Your contact there |
 | `vendor_website`, `vendor_status_page`, `vendor_portal` | `https://` is taken off |
 | `vendor_account_number`, `vendor_code` | Your account number, and any PIN or code they ask for |
 | `vendor_hours`, `vendor_sla` | Support hours and response times |
@@ -331,4 +330,36 @@ Archived vendors are left out.
 
 ### Update, archive, unarchive and delete {#vendors-update}
 
-Each takes `vendor_id` and `client_id` - the vendor's client, or `0` for one of your own. `update.php` also takes any of the fields under [Create](#vendors-create). Only active vendors can be changed. `delete.php` needs **Full** on Clients, and the vendor has to be archived first. A vendor with expenses or recurring expenses booked to it, or a payment provider's fees, can't be deleted - it stays archived. Its tickets, licenses, assets and domains stay, with no vendor.
+Each takes `vendor_id` and `client_id` - the vendor's client, or `0` for one of your own. `update.php` also takes any of the fields under [Create](#vendors-create). Only active vendors can be changed. `delete.php` needs **Full** on Clients, and the vendor has to be archived first. A vendor with expenses or recurring expenses booked to it, or a payment provider's fees, can't be deleted - it stays archived. Its tickets, licenses, assets and domains stay, with no vendor, and its contacts go with it.
+
+### Contacts at a vendor {#vendor-contacts}
+
+`/api/v1/vendor_contacts/` - the people at a vendor, such as the account manager and support engineers. A client's vendor's need **Clients**, and your own vendors' need **Vendors**, at the level each operation takes - deleting one is an edit of the vendor, so it needs **Modify**. `client_id` is optional; when it's sent, it has to be the vendor's client (`0` for one of your own).
+
+**Read** takes `vendor_id` for a vendor's contacts, or `vendor_contact_id` for one, and [paging](/api/requests#paging). The main contact comes first, then the rest by name.
+
+```json
+{
+  "success": "True",
+  "count": 2,
+  "data": [
+    { "vendor_contact_id": "12", "vendor_contact_name": "Dana Whitlock", "vendor_contact_title": "Account manager", "vendor_contact_phone_country_code": "1", "vendor_contact_phone": "5125550119", "vendor_contact_email": "dana.whitlock@netgate.example", "vendor_contact_primary": "1", "vendor_contact_vendor_id": "2" },
+    { "vendor_contact_id": "31", "vendor_contact_name": "Sam Ortega", "vendor_contact_title": "Support engineer", "vendor_contact_phone_country_code": "1", "vendor_contact_phone": "5125550182", "vendor_contact_extension": "221", "vendor_contact_primary": "0", "vendor_contact_vendor_id": "2" }
+  ]
+}
+```
+
+**Fields:** `vendor_contact_id`, `vendor_contact_name`, `vendor_contact_title`, `vendor_contact_phone_country_code`, `vendor_contact_phone`, `vendor_contact_extension`, `vendor_contact_mobile_country_code`, `vendor_contact_mobile`, `vendor_contact_email`, `vendor_contact_primary`, `vendor_contact_created_at`, `vendor_contact_updated_at`, `vendor_contact_vendor_id`.
+
+**Create** takes `vendor_id` and:
+
+| Field | Notes |
+|---|---|
+| `vendor_contact_name` | Required |
+| `vendor_contact_title` | Such as Account manager, Support engineer or Billing |
+| `vendor_contact_phone_country_code`, `vendor_contact_phone`, `vendor_contact_extension` | Their direct line. Phone numbers keep their digits only. |
+| `vendor_contact_mobile_country_code`, `vendor_contact_mobile` | |
+| `vendor_contact_email` | |
+| `vendor_contact_primary` | `1` makes them the vendor's main contact. A vendor's first contact is its main contact anyway. |
+
+**Update** takes `vendor_contact_id` and any of the fields under Create, and changes only what you send. To change the main contact, make someone else it. **Delete** takes `vendor_contact_id`; when the main contact is deleted, the earliest added of the rest becomes it.
