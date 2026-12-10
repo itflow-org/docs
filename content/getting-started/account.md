@@ -106,19 +106,29 @@ How many rows a list shows is set at the foot of any list, and kept for every li
 
 ## Calendar {#calendar}
 
-Connect your own Microsoft 365 calendar and ITFlow keeps it in step with your work, both ways - once an admin has [set it up](/admin/calendar-sync#setup). Until then, **Calendar** says no calendar can be connected yet.
+Connect your own calendar - Microsoft 365, or Nextcloud or another CalDAV calendar - and ITFlow keeps it in step with your work, both ways, once an admin has [set it up](/admin/calendar-sync#setup). Until then, **Calendar** says no calendar can be connected yet.
 
-- The work booked for you on tickets - leading or helping - and the calendar entries you are on go into your calendar within a minute of a change, in the **ITFlow** category. ITFlow wins: move or delete one in Outlook and it's put back, so change it in ITFlow instead.
+- The work booked for you on tickets - leading or helping - and the calendar entries you are on go into your calendar within a minute of a change, in the **ITFlow** category. ITFlow wins: move or delete one in your calendar and it's put back, so change it in ITFlow instead.
 - Your own appointments come into ITFlow as busy times - on the calendar and Dispatch, and among the clashes when someone books work over one. You see their titles; everyone else sees **Busy**.
 - Your booking emails come without the calendar file, as the event is in your calendar already.
 
 ![Account > Calendar, connected to Microsoft 365](gs-account-calendar.webp "Calendar: the account it's connected to, when it last synced, and how much it keeps")
 
+**Microsoft 365:**
+
 1. Click **Connect Microsoft 365**.
 2. Sign in to Microsoft with your work account, and accept if it asks.
 3. You're back on **Calendar**, connected. Your work is in your calendar within a minute.
 
-Once connected, **Calendar** shows the account, when it last synced, how many events ITFlow keeps in it and how many of your appointments it read in. **Sync now** syncs it straight away and checks it for changes you made in Outlook. **Reconnect** signs you in again - when it says Microsoft wants you to, say. **Disconnect** takes ITFlow's events out of your calendar and stops syncing it.
+**Nextcloud or another CalDAV calendar:**
+
+1. Make an app password for ITFlow on your server - in Nextcloud, **Settings > Security > Devices & sessions > Create new app password**; in iCloud or Fastmail, an app-specific password.
+2. Click **Connect CalDAV**, and type your username and the app password - and the server's address, when your admin hasn't given it.
+3. Click **Connect**. Your work goes into your own calendar - Nextcloud's **Personal** - within a minute. **Change calendar** puts it in another of yours, taking ITFlow's events out of the one they're in.
+
+![The Connect CalDAV window](gs-account-calendar-caldav.webp "Connect CalDAV: the server, your username and an app password")
+
+Once connected, **Calendar** shows the account, when it last synced, how many events ITFlow keeps in it and how many of your appointments it read in. **Sync now** syncs it straight away and checks it for changes you made there. **Reconnect** signs you in again - when it says your sign-in or password was refused, say. **Disconnect** takes ITFlow's events out of your calendar and stops syncing it. To change to another kind of calendar, disconnect, then connect the other.
 
 If your calendar subscribes to your [calendar link](/service-desk/calendar#see-your-schedule-on-your-phone), remove that subscription once you connect, or your work shows twice. See [Calendar sync](/admin/calendar-sync) for everything it does.
 

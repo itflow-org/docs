@@ -1,15 +1,15 @@
 ---
-title: Calendar sync with Microsoft 365
-description: Keep each technician's own Outlook calendar in step with the work booked for them in ITFlow, and show their appointments in ITFlow as busy times.
+title: Calendar sync
+description: Keep each technician's own calendar - Microsoft 365, Nextcloud or any other CalDAV calendar - in step with the work booked for them in ITFlow, and show their appointments in ITFlow as busy times.
 where: Admin > Integrations > Calendar Sync
 access: Admins set it up; each agent connects their own calendar
 ---
 
 Calendar sync keeps each technician's own calendar in step with their work in ITFlow, both ways. Into their calendar go the work booked for them on tickets - leading or helping - and the calendar entries they are on. Out of it come their own appointments, shown in ITFlow as busy times, so nobody books them over the dentist.
 
-An admin sets up the Microsoft 365 app once, in **Admin > Integrations > Calendar Sync**. Then each technician connects their own calendar under [Account > Calendar](/getting-started/account#calendar), signing in themselves - ITFlow reaches their calendar and no one else's.
+It works with Microsoft 365 (Outlook) and with CalDAV - Nextcloud, Stalwart, Fastmail, iCloud, SOGo, Baikal, Radicale and the rest. An admin sets up the ones your team uses once, in **Admin > Integrations > Calendar Sync**. Then each technician connects their own calendar under [Account > Calendar](/getting-started/account#calendar), signing in themselves - ITFlow reaches their calendar and no one else's.
 
-![Admin > Integrations > Calendar Sync](adm-calendar-sync.webp "Calendar Sync: the Microsoft 365 app, and who has connected their calendar")
+![Admin > Integrations > Calendar Sync](adm-calendar-sync.webp "Calendar Sync: the Microsoft 365 app, CalDAV and its server, and who has connected their calendar")
 
 ## What goes where {#what}
 
@@ -18,11 +18,11 @@ An admin sets up the Microsoft 365 app once, in **Admin > Integrations > Calenda
 - Each ticket booked for them, as the lead or helping - at the lead's time or their own. Its title is the ticket's reference, onsite or remote, the client and the subject; it has the address for an onsite visit, and a link to the ticket with the client and contact in its notes.
 - Each calendar entry they are on, or made with nobody on it. A repeating entry goes in as an event for each time it comes round, for the next eight weeks.
 
-ITFlow wins. An event moved, changed or deleted in Outlook is put back as ITFlow has it within 15 minutes - change it in ITFlow instead, and it moves in Outlook. Booked work that is cancelled, given to someone else or archived is taken out of their calendar. Once something is more than a week gone by, ITFlow stops following it and leaves it in their calendar as a record.
+ITFlow wins. An event moved, changed or deleted in their calendar is put back as ITFlow has it within 15 minutes - change it in ITFlow instead, and it moves there. Booked work that is cancelled, given to someone else or archived is taken out of their calendar. Once something is more than a week gone by, ITFlow stops following it and leaves it in their calendar as a record.
 
-ITFlow's events are in the **ITFlow** category in Outlook, so they're easy to tell apart.
+ITFlow's events are in the **ITFlow** category, so they're easy to tell apart. With Microsoft 365 they go in the technician's main calendar; with CalDAV, in the calendar they pick - Nextcloud's **Personal** to start with.
 
-**Out of their calendar**, every 5 minutes, from a week back to eight weeks ahead: their own appointments that show as busy, tentative or out of office, and all-day ones whatever they show as.
+**Out of their calendar**, every 5 minutes, from a week back to eight weeks ahead: their own appointments that show as busy, tentative or out of office, and all-day ones whatever they show as. With Microsoft 365 they're read from the main calendar; with CalDAV, from every calendar of their own on the account - not ones shared with them, nor read-only ones such as Nextcloud's birthdays.
 
 - On the [calendar](/service-desk/calendar), under **From ITFlow**, **Busy times** shows them in each technician's colour, striped.
 - On [Dispatch](/service-desk/dispatch), they're on each technician's row beside their bookings, and in the **Schedule** window's day.
@@ -37,6 +37,10 @@ With their calendar connected, a technician's booking emails come without the ca
 
 ## Set it up {#setup}
 
+Set up Microsoft 365, CalDAV or both - each technician then picks theirs.
+
+### Microsoft 365 {#microsoft}
+
 The app is an app registration in your company's Microsoft Entra ID. You can make one just for this, or add calendars to the one [mail](/admin/mail) or [sign-in](/admin/identity-providers) uses.
 
 1. In ITFlow, open **Admin > Integrations > Calendar Sync** and copy the **Redirect address**.
@@ -50,7 +54,28 @@ Left empty, **Directory (tenant) ID** lets an account of any organization sign i
 > [!WARNING]
 > A client secret expires - after six months by default, two years at most. When it does, every technician's calendar stops syncing until a new one is saved here. Make a new secret in Entra before then, and paste it in **Client secret**.
 
-The secret is kept encrypted. To switch calendar sync off, empty **Application (client) ID** and save - the secret is forgotten too, and the calendars already connected stop syncing.
+The secret is kept encrypted. To switch Microsoft 365 off, empty **Application (client) ID** and save - the secret is forgotten too, and the calendars already connected to it stop syncing.
+
+### CalDAV {#caldav}
+
+CalDAV needs no app: each technician signs in with their username and an app password.
+
+1. Under **CalDAV**, switch on **Agents can connect a CalDAV calendar**.
+2. In **Server**, give your company's server - your Nextcloud's own address, such as `https://cloud.example.com`. Technicians then type only their username and password.
+3. Click **Save**.
+
+Leave **Server** empty to let each technician give their own - one on Fastmail, another on iCloud. A server a technician gives has to be reached by https, on the public internet: ITFlow won't go to an address on your own network for anyone but an admin. A server on your own network - `http://192.168.1.20:5232`, say - works when you give it here.
+
+The address can be the server's own - ITFlow finds the calendars through `/.well-known/caldav` - or its CalDAV address, such as `https://cloud.example.com/remote.php/dav` for Nextcloud or `https://dav.example.com/dav.php` for Baikal. Some to give:
+
+| Server | Address | Password |
+|---|---|---|
+| Nextcloud | `https://cloud.example.com` - its own address | An app password: **Settings > Security > Devices & sessions > Create new app password** |
+| Stalwart | `https://mail.example.com` - the server's own address | The account's password, or an app password if you use them |
+| Fastmail | `https://caldav.fastmail.com` | An app password made for CalDAV in Fastmail's settings |
+| iCloud | `https://caldav.icloud.com` - with the Apple Account's email as the username | An app-specific password from [account.apple.com](https://account.apple.com) |
+
+Switching CalDAV off stops the calendars connected through it syncing, as does changing **Server** to another one.
 
 ## Connected calendars {#connected}
 
@@ -67,7 +92,10 @@ A calendar that fails says why on the technician's **Account > Calendar** and on
 
 - **Microsoft wants you to sign in again** - their sign-in has expired or was revoked, or their password changed. They click **Reconnect** under **Account > Calendar**.
 - **Invalid client secret** - the secret expired or was replaced. Save a new one here.
-- **No longer set up in ITFlow** - the app was taken off this page.
+- **The server refused the username or password** - with CalDAV, their app password was revoked or their password changed. They click **Reconnect** and type a new one.
+- **The server couldn't be reached** - their CalDAV server is down, or its address has changed.
+- **On a private network** - the CalDAV server a technician gave isn't on the public internet. Give it as the **Server** here.
+- **No longer set up in ITFlow** - the app was taken off this page, or CalDAV switched off.
 
 Calendar sync runs on [cron](/admin/maintenance#cron) - the **Calendar Sync** job, every minute. It's **Not in use** until someone connects their calendar.
 

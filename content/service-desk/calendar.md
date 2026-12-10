@@ -88,4 +88,4 @@ Every technician has a private link to subscribe to from their phone, Outlook, G
 
 A calendar can be shared the same way: **Share** in its **⋮** menu makes a subscription link for that calendar alone.
 
-With Microsoft 365, you can instead [connect your own calendar](/getting-started/account#calendar) under **Account > Calendar**, once an admin has [set it up](/admin/calendar-sync) - **Or sync your own calendar, both ways** under the link's button takes you there. Your work goes into it as events of its own, and your appointments come back into ITFlow as busy times.
+With Microsoft 365, Nextcloud or another CalDAV calendar, you can instead [connect your own calendar](/getting-started/account#calendar) under **Account > Calendar**, once an admin has [set it up](/admin/calendar-sync) - **Or sync your own calendar, both ways** under the link's button takes you there. Your work goes into it as events of its own, and your appointments come back into ITFlow as busy times.
