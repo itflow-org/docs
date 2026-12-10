@@ -91,7 +91,7 @@ What each one takes away:
 
 Two modules have a switch of their own under them:
 
-- **Public help center**, under **Knowledge Base** - the articles set for anyone to read, on a page of their own with no sign-in. Its link is under it, to copy or open. See [The public help center](/service-desk/knowledge-base#help-center).
+- **Public help center**, under **Knowledge Base** - the articles set for anyone to read, on a page of their own with no sign-in. Its link is under it, to copy or open, and **Let search engines list it**, for Google and the others to find its articles. See [The public help center](/service-desk/knowledge-base#help-center).
 - **Let people sign up**, under **Client portal** - people at a client can make their own portal account, for the clients that let them. The clients that do are listed under it. See [Signing up](/admin/client-portal#signing-up).
 
 ![Modules](adm-modules.webp "Modules: the parts of ITFlow in use, with the parts that come with each under it")

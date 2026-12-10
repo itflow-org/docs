@@ -30,6 +30,11 @@ Most releases need nothing but the update itself. The ones below need something 
 | [25.02](#v25-02) | The cron scripts moved to the `scripts` folder - point your cron lines at them. |
 | [25.01](#v25-01) | The client portal moved from `/portal` to `/client`, and guest links to `/guest`, so links in older emails stop working. Sign-in with Microsoft Entra ID needs its redirect address changed to `/client`. |
 
+## 26.12.10 {#v26-12-10}
+
+- **The public help center in search results.** Switch on **Let search engines list it**, under **Public help center**, and Google and the others can find its articles. See [In search results](/service-desk/knowledge-base#help-center-search).
+- **Fixes:** **Archive** in a file's menu, and **Restore** on an archived file, work again - since 26.12.8 they opened a blank page.
+
 ## 26.12.9 {#v26-12-9}
 
 - **Re-key the vault.** On an ITFlow set up before this release, the credential vault's key is 96 bits, with credentials encrypted with AES-128. **Re-key the Vault** on [Backups](/admin/maintenance#vault-rekey) makes a new 256-bit key and encrypts every saved credential again with AES-256-GCM, in one go, after a backup. Everyone's copy of the key moves to it by itself; export the master key again after. A new install starts with a 256-bit key.

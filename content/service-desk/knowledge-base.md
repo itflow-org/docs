@@ -150,7 +150,13 @@ It's off to start with. An admin switches it on with **Public help center**, und
 - the client portal's sign-in page links to it, as **Help center**
 - an article for anyone shows its own public link on its page, and **Copy Public Link** in its **⋮** menu, to copy and send
 
-Search engines are asked not to list it. While it's off, its link says there's nothing there, and articles for anyone are only in your clients' portals.
+While it's off, its link says there's nothing there, and articles for anyone are only in your clients' portals.
+
+#### In search results {#help-center-search}
+
+To start with, search engines are asked not to list the help center. For a help center that brings people to you, switch on **Let search engines list it**, under **Public help center**: Google and the others can then find its articles and show them in their results, with each article's summary under its title. A search on the help center is never listed, and search engines can't reach any other part of ITFlow either way.
+
+Search engines find the help center through a link to it, such as one on your website. With [Google Search Console](https://search.google.com/search-console), you can give Google its link yourself.
 
 ## On tickets {#tickets}
 
