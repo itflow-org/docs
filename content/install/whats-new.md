@@ -33,6 +33,7 @@ Most releases need nothing but the update itself. The ones below need something 
 ## 26.12.10 {#v26-12-10}
 
 - **The public help center in search results.** Switch on **Let search engines list it**, under **Public help center**, and Google and the others can find its articles. See [In search results](/service-desk/knowledge-base#help-center-search).
+- **A shorter New Recurring Invoice window.** It asks only for the client, what it's for, how often it bills, the first invoice, and whether each invoice is emailed or kept as a draft. A discount and making invoices ahead are set with **Edit** once it has its lines. See [Set one up](/billing/recurring-invoices#set-one-up).
 - **Fixes:** **Archive** in a file's menu, and **Restore** on an archived file, work again - since 26.12.8 they opened a blank page.
 
 ## 26.12.9 {#v26-12-9}

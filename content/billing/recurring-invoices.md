@@ -28,12 +28,12 @@ There are three ways to start one:
 1. Go to **Billing > Invoices**, open the **Recurring** tab (or the client's) and click **New Recurring Invoice**.
 2. Type the **Scope**. Put `{month}`, `{quarter}`, `{year}` or `{period}` in it and each invoice says the period it covers: "Managed services - {month}" reads "Managed services - November 2026".
 3. Pick a **Category**, how often it's **Billed** - **Monthly**, **Quarterly** or **Yearly** - and the date of the **First invoice**.
-4. Add a **Discount** if there is one - an amount, or click **%** for a percentage of the lines, worked out again on each invoice it makes. See [A percentage discount](/billing/invoices#percent).
-5. Under **When it is made**, pick **Send it automatically** or **Leave a draft to check**.
-6. To send it before its date, set **Make it ahead** - see [Make it ahead](#ahead).
-7. Click **Create**, then add its lines - the same way as on an invoice: see [Add and change the lines](/billing/invoices#add-and-change-the-lines).
+4. Under **Each invoice**, pick **Emailed to the client** or **Kept as a draft to check**.
+5. Click **Create**, then add its lines - the same way as on an invoice: see [Add and change the lines](/billing/invoices#add-and-change-the-lines).
 
 ![The New Recurring Invoice window](bill-recurring-new.webp "New Recurring Invoice: what it's for, how often it bills, and whether it emails itself")
+
+A discount, and making each invoice before its date, are set with **Edit** on its page once it has its lines. The **Discount** is an amount, or click **%** for a percentage of the lines, worked out again on each invoice it makes - see [A percentage discount](/billing/invoices#percent). For making it early, see [Make it ahead](#ahead).
 
 The placeholders work in the notes and on lines too - a line described as "Support for {month}" changes every month.
 
@@ -133,13 +133,13 @@ ITFlow's nightly job makes each invoice on its day, dated that day:
 
 - per-user, per-device, per-managed-device and per-seat lines are counted again
 - placeholders such as `{month}` are filled in for the period
-- it's emailed to the client's primary and billing contacts, if it's set to **Send it automatically** and emailing is on - otherwise it's left as a draft in **Invoices**, ready for you to check and send
+- it's emailed to the client's primary and billing contacts, if **Each invoice** is set to **Emailed to the client** and emailing is on - otherwise it's left as a draft in **Invoices**, ready for you to check and send
 
 If a run is missed - the server was off, say - the job catches up on runs up to a week old. A recurring invoice whose next date has passed further back than that is listed under **Late**, and won't bill until you use **Invoice Now** or **Edit** its **Next invoice** date.
 
 ### Make it ahead {#ahead}
 
-Some clients want their invoice before the month starts. **Make it ahead** makes each invoice so many days before its date - dated the day it's made. **Due, when made ahead** sets when it's due:
+Some clients want their invoice before the month starts. **Make it ahead**, in the recurring invoice's **Edit** window, makes each invoice so many days before its date - dated the day it's made. Once it's above 0, **Due** sets when it's due:
 
 - **Its date, plus** the client's terms - with Net 15, an invoice for December 1 made on November 24 is due December 16
 - **On its date** - due December 1
