@@ -62,6 +62,10 @@ An onsite booking has an orange **Onsite** strip with a car across the top, as o
 
 The **Week** view has a row for each technician and a column for each day, with their bookings and events in their [colour](/service-desk/calendar#colours) and the hours booked that week under each name. Drag a ticket from the queue onto a technician and a day to book it at the start of the working day, drag a booking to another day or technician (it keeps its time), or drag it back onto the queue to take it off. The **Schedule** window opens each time, as in **Day**.
 
+To book a time, rest on the technician's day for a moment while you drag. A larger copy of the day opens beside it, with its hours and what's booked. As you move over it, the time under the pointer shows in 15-minute steps - drop there to book that time. A booking moved this way keeps its length.
+
+![Dragging a ticket over Wednesday in the Week view, with the day open larger beside it](sd-dispatch-week.webp "Week: rest on a day while dragging and it opens larger - drop on the time")
+
 ## Workload {#workload}
 
 **Workload** shows how much each technician is carrying:
