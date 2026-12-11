@@ -240,7 +240,7 @@ A client's reply also has **Split into a New Ticket** - for when they raise a se
 ## Contact, site and vendor
 
 - **Contact** - who the ticket is for, with their phone numbers, email and PIN. Click the pencil to change the contact - it opens **Edit Ticket**.
-- **Site** - the location's address, phone, opening hours and access notes, with directions.
+- **Site** - the location's address, phone, opening hours and access notes, with directions - and the time there, when it's in another time zone than you and the client's primary location.
 - **Also open** - the client's other open tickets, in case they're about the same thing.
 - **Trips** - the driving done for the ticket, for onsite work. See [Trips and mileage](/billing/trips).
 

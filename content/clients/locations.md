@@ -40,7 +40,7 @@ Along the top:
 
 Down the side:
 
-- **Getting there** - the address, phone and hours.
+- **Getting there** - the address, phone and hours. When the location is in another time zone than you, the time there shows along the top too - see [Their time](/clients/overview#their-time).
 - **Ask for** - the person to ask for on site, with their phone and email.
 - **Access notes** - door codes, where the comms cupboard is, where to park. Type in it and it saves when you click away.
 

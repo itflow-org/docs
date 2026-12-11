@@ -12,6 +12,12 @@ Opening a client takes you to its **Overview**. It's built to answer "what do I 
 
 Along the top: the client's initials, name, industry and tags, their primary contact with phone and email, their primary location, and details such as their website, how long they've been a client and who referred them.
 
+### Their time {#their-time}
+
+When the client is in another time zone than you, their date and time now show under their primary location, with their time zone and how many hours ahead or behind you they are - "Sat, Dec 12, 4:20 AM · Sydney (AEDT) · 16 hours ahead of you". On the client's other pages it's in the bar along the top, beside their open tickets, with the rest when you point at it. It keeps time while the page is open.
+
+ITFlow works their time zone out from the primary location's address - the country, and the state or province in the United States, Canada and Australia. An address with no country is taken to be in yours. Where a country has several time zones and ITFlow can't tell which, it shows nothing. "You" is your own time zone if you've set **My time zone** under [Account > Preferences](/getting-started/account#preferences), and your company's otherwise.
+
 **New Ticket** raises a ticket for this client. The **⋮** menu has **New Project**, **Edit Client**, **Onboard**, **New Banner**, **Export Data**, **Client Review** and **Offboard & Archive** - see [Archive a client](/clients/clients#archive).
 
 [Banners](/clients/banners) for the client, and for every client, show above the header.
