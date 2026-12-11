@@ -96,17 +96,29 @@ When the client has saved a card in the client portal, the **Autopay** card can 
 
 When part of an invoice has already been paid, autopay charges what's still owed.
 
+Autopay only charges an invoice on its due date, so one already past due when autopay goes on isn't charged by it. When the client turns autopay on themselves, they're offered to pay those at the same time - see [What's past due](#past-due). When you turn it on for them, use [Charge Saved Card](/billing/payments#saved-cards-and-autopay) on each invoice still owed.
+
 When the client pays the [card fee](/admin/payment-providers#card-fee), autopay charges it too, and it goes on the invoice as a **Card Fee** line.
 
 ### Offering autopay to the client {#offer-autopay}
 
 Many clients never turn autopay on because they don't know they can. So while a recurring invoice has no autopay, each invoice it makes offers it: the invoice email has a **Set up autopay** box under **View and pay invoice**, and the invoice's page has the same button. It opens a page that needs no sign-in:
 
-1. It says what autopay pays - the recurring invoice, how much each month, quarter or year, when the next invoice comes, whether this invoice is charged too, and the [card fee](/admin/payment-providers#card-fee) when the client pays one.
+1. It says what autopay pays - the recurring invoice, how much each month, quarter or year, when the next invoice comes, whether this invoice is charged too, and the [card fee](/admin/payment-providers#card-fee) when the client pays one. Anything already past due from it is listed with a box to [pay it now too](#past-due).
 2. The client enters their name and email, and ticks the box to agree.
 3. Stripe's own form takes the card. Once it's added, autopay is on for that recurring invoice.
 
 From then on autopay charges each invoice on its due date - the one they set it up from too, when it isn't due yet. The card is saved for the client, the recurring invoice's **History** keeps who set it up, from which invoice and what they agreed to, your team gets a notification, and whoever set it up gets a confirmation email. In the [client portal](/portal/billing), a client with a card already saved can turn autopay on right from the invoice, with that card.
+
+### What's past due {#past-due}
+
+Wherever the client turns autopay on - from an invoice's link, the invoice in the client portal, the recurring invoice's page there or **Cards & Autopay** - the invoices from that recurring invoice that are already past due are listed with what they come to, card fee included, under a box ticked to **pay them now too**:
+
+- Ticked, the same card is charged for them as autopay goes on, with a receipt by email. In the portal they go on to the payment's receipt.
+- Unticked, autopay goes on and they stay owed.
+- If one was paid or changed after the page opened, nothing is charged for them and the client is told. A declined card leaves autopay on, with the bank's reason.
+
+The recurring invoice's **History** says when they ticked to pay. With autopay already on, the portal names what's past due, says autopay won't pay it, and has **Pay now**.
 
 The offer needs Stripe set up in [Payment providers](/admin/payment-providers), and isn't made for a recurring invoice that bills more than its **Card limit**. To stop offering it to one client - one who pays by bank transfer, say - switch off **Offer autopay to the client** in the **Autopay** card. **Offer autopay on recurring invoices** in [Invoices and billing](/admin/billing#paid-online) turns it off for everyone.
 

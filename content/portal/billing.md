@@ -14,7 +14,7 @@ Billing contacts and the primary contact see the client's money side of things u
 
 Each invoice opens in the portal as it prints, with what's due, **Pay**, **Download PDF** and print. **Ask us** raises a ticket about it, with the invoice in the subject.
 
-An invoice from a recurring invoice with no autopay offers it: with a card already saved, they pick it and **Turn on autopay**; without one, **Set up autopay** takes them to add a card. See [Offering autopay to the client](/billing/recurring-invoices#offer-autopay).
+An invoice from a recurring invoice with no autopay offers it: with a card already saved, they pick it and **Turn on autopay**; without one, **Set up autopay** takes them to add a card. Either way, what's already past due from that recurring invoice can be paid at the same time. See [Offering autopay to the client](/billing/recurring-invoices#offer-autopay). When autopay is on but the invoice is past its due date, it says autopay won't pay it.
 
 ![An invoice in the portal](portal-invoice.webp "An invoice, with what's due and a button to pay it")
 
@@ -69,5 +69,7 @@ Under **Cards & Autopay**, they can save a card - entered on the payment provide
 ![Cards and autopay](portal-cards.webp "Cards & autopay: their saved cards, and which recurring invoices pay themselves")
 
 **Autopay** lists their recurring invoices. Picking a card for one means each invoice it makes is charged on its due date, with a receipt emailed every time. **Off - I'll pay each invoice** turns it off. When they pay the card fee, the page says so, and autopay adds it to each charge.
+
+Autopay only charges invoices on their due date. So when something from a recurring invoice is already past due, they pick the card and press **Turn on**, with a box ticked to pay what's past due now too - see [What's past due](/billing/recurring-invoices#past-due). With autopay on, it names what's past due, with **Pay now**.
 
 A saved card also lets your team use **Charge Saved Card** on an invoice, and shows on the client's recurring invoices in ITFlow - see [Recurring invoices](/billing/recurring-invoices#autopay).
