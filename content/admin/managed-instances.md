@@ -41,11 +41,11 @@ Lost the code, or moving the instance to a new server? **New Connection Code** i
 
 ### Set up a new install and connect it in one go {#set-up-new}
 
-For an install you're setting up yourself - one you host for a client, say - the page also gives a command for [setting up from the command line](/install/manual#setup-cli) under **Setting up a new install for it?**, with the code in it. It fills in what your ITFlow knows: the address, and the client's company name, primary location, phone, website, tax ID and currency, with its primary contact as the first admin.
+For an install you're setting up yourself - one you host for a client, say - the page also gives a command for [setting up from the command line](/install/manual#setup-cli) under **Setting up a new install for it?**, with the code in it. It fills in what your ITFlow knows: the address, and the client's company name, primary location, phone, website and tax ID, with its primary contact as the first admin - and their phone, when none of the client's locations has one. The language, currency and timezone are guessed from where the client is: the currency its country uses, not the one you bill it in, and the timezone its state or province is in. Check those three before you run it.
 
 1. Download ITFlow into the new install's folder, and make an empty database for it - in the hosting control panel, if it has one.
 2. Copy the command, and run it in that folder as the user that owns its files.
-3. It asks for the database, and anything else it couldn't fill in, such as the time zone.
+3. It asks for the database, and anything else it couldn't fill in - the country, when the client's location doesn't have one.
 4. It sets ITFlow up and connects it with the code. Managed mode is turned on in its `config.php` and kept on (`--manager-required`), so its admins can't disconnect it. Take that option off the command if they should be able to.
 5. It shows the password it made for the first admin - give it to them by a [secure link](/documentation/shared-links) - its backup key, and its cron job.
 6. Add the cron job: in the crontab, or in the hosting control panel as a cron job that runs every minute with the command it shows.

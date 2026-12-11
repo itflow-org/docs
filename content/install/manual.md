@@ -180,7 +180,7 @@ sudo -u www-data php scripts/setup_cli.php --non-interactive \
   --company-name="Summit IT Partners" --country="United States" --timezone=America/New_York
 ```
 
-It works out the language and currency from the country, and the timezone too when the country has only one. Give `--timezone` for a country with several, and `--locale` or `--currency` to choose your own. `--help` lists every option, including the company's address and phone. When it's done, it shows the [backup key](/install/after-install#backup-key) and the cron job - as a crontab line, and as the command for a hosting control panel's cron job that runs every minute, with the full path of the PHP that ran setup.
+It works out the language and currency from the country, and the timezone too when the country has only one - or, in the United States, Canada and Australia, from `--state`. Give `--timezone` for another country with several, and `--locale` or `--currency` to choose your own. `--help` lists every option, including the company's address and phone. When it's done, it shows the [backup key](/install/after-install#backup-key) and the cron job - as a crontab line, and as the command for a hosting control panel's cron job that runs every minute, with the full path of the PHP that ran setup.
 
 Other options:
 
