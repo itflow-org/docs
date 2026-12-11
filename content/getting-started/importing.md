@@ -56,7 +56,7 @@ Some things to know:
 - A row for the same record as a row above it is skipped.
 - An archived record is never changed. Restore it first.
 - A network's subnet, gateway, DNS servers and DHCP range are checked as the network form checks them.
-- Credentials' usernames and passwords are encrypted as they go in. The file has them in plain text, so delete it when you're done.
+- Credentials' usernames and passwords are encrypted as they go in. The file has them in plain text, so delete it when you're done. A credential whose password is kept in the client's own password manager has its link in **External Vault**, with **Password** and **TOTP** left empty - see [Passwords in the client's own vault](/documentation/credentials#external).
 - The first location a client gets becomes its primary location.
 - Imported domains aren't looked up as they go in. ITFlow's background checks look up their DNS records and registration, and check imported certificates that have a host, a batch at a time.
 - A license's **Assets** and **Contacts** give it seats, a credential's **Assets** and **Contacts** are the devices and people it's for, and a service's **Runs On**, **Vendors**, **People** and **Domains** link it to them. Each is the client's own, by name, separated by commas - added to what it already has, never taken away.

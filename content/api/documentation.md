@@ -381,7 +381,7 @@ curl -X GET "https://itflow.example.com/api/v1/credentials/read.php?credential_i
 }
 ```
 
-**Fields:** `credential_id`, `credential_name`, `credential_description`, `credential_category`, `credential_uri`, `credential_uri_2`, `credential_username`, `credential_password`, `credential_otp_secret`, `credential_note`, `credential_favorite`, `credential_password_changed_at`, `credential_folder_id`, `credential_client_id`, `credential_created_at`, `credential_updated_at`, `credential_archived_at`, `credential_accessed_at`, `credential_asset_ids`, `credential_contact_ids`, `tags`. `credential_asset_ids` and `credential_contact_ids` are the ids of the [assets](#assets) and [contacts](/api/clients#contacts) it is for, archived ones left out.
+**Fields:** `credential_id`, `credential_name`, `credential_description`, `credential_category`, `credential_uri`, `credential_uri_2`, `credential_username`, `credential_password`, `credential_otp_secret`, `credential_external_url`, `credential_note`, `credential_favorite`, `credential_password_changed_at`, `credential_folder_id`, `credential_client_id`, `credential_created_at`, `credential_updated_at`, `credential_archived_at`, `credential_accessed_at`, `credential_asset_ids`, `credential_contact_ids`, `tags`. `credential_asset_ids` and `credential_contact_ids` are the ids of the [assets](#assets) and [contacts](/api/clients#contacts) it is for, archived ones left out. `credential_external_url` is the link to the login in the client's own password manager when its password is kept there - then `credential_password` and `credential_otp_secret` are empty.
 
 ### Create {#credentials-create}
 
@@ -389,11 +389,12 @@ curl -X GET "https://itflow.example.com/api/v1/credentials/read.php?credential_i
 |---|---|
 | `api_key_decrypt_password` | Required |
 | `credential_name` | Required |
-| `credential_password` | Required |
+| `credential_password` | Required, unless it has `credential_external_url` |
 | `client_id` | The client. Leave it out for one of your own, which needs a key that can see every client. |
 | `credential_username` | |
 | `credential_uri`, `credential_uri_2` | Where it signs in |
 | `credential_otp_secret` | The two-step sign-in key, or its `otpauth://` link |
+| `credential_external_url` | The login's `https://` link in the client's own password manager, when its password is kept there and not in ITFlow. It can't be sent with `credential_password` or `credential_otp_secret`. |
 | `credential_asset_ids`, `credential_contact_ids` | The [assets](#assets) and [contacts](/api/clients#contacts) it is for - as many as share it - as an array or ids separated by commas, such as `"8,9"`. Another client's are left out. |
 | `credential_description`, `credential_note` | |
 | `credential_favorite` | `1` to make it a favourite |
@@ -409,7 +410,7 @@ curl -X POST https://itflow.example.com/api/v1/credentials/create.php \
 
 ### Update, archive, unarchive and delete {#credentials-update}
 
-Each takes `credential_id` and `client_id`, the credential's own client. `update.php` also needs `api_key_decrypt_password`, even when the password isn't changing, and takes any of the fields under [Create](#credentials-create). `credential_asset_ids` and `credential_contact_ids` are the whole list - those sent are linked and the rest unlinked, an empty one unlinks them all - and left out, the links stay as they are. Changing `credential_password` records when it changed, for the [credential rotation report](/finance/reports). `delete.php` needs **Full** on Credentials, and the credential has to be archived first. Deleting one also deletes its shared links.
+Each takes `credential_id` and `client_id`, the credential's own client. `update.php` also needs `api_key_decrypt_password`, even when the password isn't changing, and takes any of the fields under [Create](#credentials-create). `credential_asset_ids` and `credential_contact_ids` are the whole list - those sent are linked and the rest unlinked, an empty one unlinks them all - and left out, the links stay as they are. Changing `credential_password` records when it changed, for the [credential rotation report](/finance/reports). Sending `credential_external_url` moves its password to the client's vault - its password, 2FA key and earlier passwords are removed - and sending it empty keeps the password in ITFlow again, with a `credential_password`. `delete.php` needs **Full** on Credentials, and the credential has to be archived first. Deleting one also deletes its shared links.
 
 ## Licenses {#licenses}
 
