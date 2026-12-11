@@ -168,7 +168,8 @@ curl -G https://itflow.example.com/api/v1/contacts/read.php \
 | `contact_email` | Required, and unique within the client - nobody there has it as their email or alternate email |
 | `contact_email_alt` | Their [alternate email](/clients/contacts#alternate-email): email from it is theirs, and nothing is sent to it. Left out when it isn't an email address or is the same as `contact_email`; send it empty to take it away |
 | `contact_title`, `contact_department` | |
-| `contact_phone`, `contact_extension`, `contact_mobile` | Digits are kept, anything else is taken out |
+| `contact_phone`, `contact_extension`, `contact_mobile` | Digits are kept, anything else is taken out. A phone or mobile sent with its dial code in front - `+353 87 679 9972` or `00353 87 679 9972` - is kept as the number with that dial code as its country code |
+| `contact_phone_country_code`, `contact_mobile_country_code` | The number's dial code, as digits - `1` for North America, `353` for Ireland - so it is shown and dialled in that country's format. Left out, it is the one the number was sent with, or on an update the one it had |
 | `contact_location_ids` | The client's [locations](#locations) they work at - one, or each site they cover - as an array or ids separated by commas, such as `"1,2"`. Another client's are left out. |
 | `contact_primary` | `1` makes them the client's primary contact, instead of whoever was |
 | `contact_important`, `contact_billing`, `contact_technical` | `1` or `0` |
