@@ -16,12 +16,12 @@ A contract that renews on a day other than the 1st - the 15th, say - keeps its m
 
 For an all-you-can-eat plan, switch on **Unlimited support hours** on the **Cover** tab, in place of the hours included each month. While the contract is in force, every billable ticket the client has is drawn in full, so none of its time goes to bill, and nobody is told the hours run low.
 
-After-hours work is covered too, unless the contract has an **After hours** rate of its own. For a plan that covers business hours only, put one in: tickets opened outside the business days and hours in [Admin > Settings > Tickets > SLAs](/admin/tickets#slas) aren't drawn, and bill at that rate. Leave it empty - the field reads **Covered** - and every ticket is covered, whenever it was opened. The note under the switch says which.
+After-hours work is covered too, unless the contract has an **After hours** rate of its own. For a plan that covers business hours only, put one in: tickets opened outside the business days and hours in [Admin > Settings > Tickets > SLAs](/admin/tickets#slas) aren't drawn, and bill at that rate. Leave it empty - the field reads **Covered** - and every ticket is covered, whenever it was opened. The note under the switch says which, and names the business hours.
 
 ![The Cover tab with Unlimited support hours on](bill-contract-unlimited.webp "Unlimited support hours with an After hours rate: business-hours tickets are covered, after-hours ones bill at the rate")
 
 - The contract, the contracts list, the client's overview, Unbilled Time and the client portal say **Unlimited** in place of the hours left. With an after-hours rate, the contract and the client portal say the hours are unlimited during business hours, and that tickets opened outside them are billed.
-- The contract's document says **Unlimited support hours each month**, and `[Monthly Hours]` reads **Unlimited hours**.
+- The contract's document says **Unlimited support hours each month** - with an after-hours rate, during the business hours it names, and that after-hours tickets are billed. `[Monthly Hours]` reads **Unlimited hours**.
 - Hours the client bought on the contract are kept, for if it stops being unlimited.
 - A [contract template](/admin/contract-templates) can be unlimited too, and a contract started from it is.
 
