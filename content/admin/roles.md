@@ -20,7 +20,7 @@ Open a role with **Edit**. Its name, description and the **Admin** switch are on
 | Part | Covers |
 |---|---|
 | **Clients** | Clients, contacts, locations and their vendors |
-| **Support** | Tickets, projects, assets, documentation and the Knowledge Base |
+| **Support** | Tickets, projects, assets, documentation and the Knowledge Base - and [managed instances](/admin/managed-instances#access), where this ITFlow manages others |
 | **Credentials** | Client usernames, passwords and 2FA codes, and the verification codes texted to your number ([Texts > Codes](/service-desk/texts#codes)) |
 | **Sales** | Quotes, invoices, recurring invoices and products |
 | **Financial** | Payments, income, expenses, accounts, budgets and trips |

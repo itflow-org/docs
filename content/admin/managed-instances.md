@@ -1,8 +1,8 @@
 ---
 title: Managing other ITFlow installs
 description: Run other ITFlow installs from your own - see how each is doing, who its agents are and its history, have their problems open tickets, update them, set their seat limit and white label, sign in as support, and make one read-only or suspend it.
-where: Admin > Managed Instances
-access: Admins
+where: Support > Managed Instances
+access: Agents with access to Support; admins set problem tickets
 ---
 
 One ITFlow can manage others: your clients' own ITFlows, a reseller's, or the ones you host. Each one checks in with yours every minute, so you see how they're all doing in one list - and their problems can open tickets - and from there you can update them, set how many agents they can have and their white-label key, sign in to one as support, and make one read-only or suspend it.
@@ -15,16 +15,28 @@ Managed mode is off on every ITFlow until a line in its `config.php` turns it on
 
 | On | Add | And it gets |
 |---|---|---|
-| The manager | `$config_enable_managed_instances = true;` | **Admin > Managed Instances** and the Managed Instances cron job |
+| The manager | `$config_enable_managed_instances = true;` | **Managed Instances**, under **Support** in the main menu, and the Managed Instances cron job |
 | Each instance | `$config_enable_managed_by = true;` | **Admin > Managed By**, the Manager Check-in cron job and support sign-in |
 
 A reseller's ITFlow that is managed and manages others has both lines. An ITFlow with neither shows nothing of managed mode - no menu entries, pages or cron jobs.
 
 Taking a line out again keeps what's there. An instance stays connected but stops checking in, so its manager sees it go offline, and nothing the manager set is locked any more - read-only and suspended included. A manager keeps its instances: their check-ins are turned away until the line is back, and then they carry on.
 
+## Who can do what {#access}
+
+**Managed Instances** is under **Support** in the main menu. A client's own pages show it under Support too, once the client has an instance, listing just theirs - **New Instance** there starts one for that client. What an agent can do goes by their role's **Support** level - see [Roles and permissions](/admin/roles):
+
+| Support level | Can |
+|---|---|
+| Read | See the instances and their pages |
+| Modify | Add and edit them, make connection codes, update them, make them read-only or suspend them, and sign in as support |
+| Full | Remove and delete them as well |
+
+Agents see only the instances of the clients they can open, and the ones that are your own. Which problems open tickets is for an admin to set.
+
 ## Add an instance
 
-1. Go to **Admin > Managed Instances** and click **New Instance**.
+1. Go to **Support > Managed Instances** - or a client's **Managed Instances** - and click **New Instance**.
 2. Give it a **Name**, and pick the **Client** it belongs to, if it's a client's. **Address** is where it will be reached, such as `itflow.ravenwooddental.com` - it goes in the [setup command](#set-up-new). Once it connects, its address is the one it says it has.
 3. On **Seats & updates** and **Access**, set what you want to control now - you can change it any time.
 4. Click **Create**. Its page opens with a **connection code**.
@@ -102,7 +114,7 @@ Over a year, the bar charts and backups go by the week. History is kept for good
 
 An instance's problems can open tickets, so they land in your queue with the rest of your work. It's off to start with.
 
-1. On **Admin > Managed Instances**, click **Problem Tickets**.
+1. As an admin, on **Support > Managed Instances**, click **Problem Tickets**.
 2. Pick which **Problems open tickets**:
    - **Problems** - it has stopped checking in, cron isn't running, an update failed, its database update isn't applied, or a security update is waiting on one that doesn't update itself. These open at High priority.
    - **Problems and warnings** - those, and its backups failing or none for three days, and errors being logged. Warnings open at Medium.
