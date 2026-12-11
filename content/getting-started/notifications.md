@@ -35,7 +35,7 @@ The [tickets list](/service-desk/tickets#views)'s browser tab starts with how ma
 
 ## The Notifications page
 
-The full page lists every notification you've had, with a search box, a filter by type and **Unread** or **All**. Point at a notification to mark it read or unread on its own.
+The full page lists every notification you've had, with a search box, the dates, a filter by type and **Unread** or **All**. Point at a notification to mark it read or unread on its own.
 
 ![The Notifications page with search, a type filter and Unread and All buttons](gs-notifications-page.webp "The Notifications page: search, filter by type, and mark one or all as read")
 

@@ -34,7 +34,7 @@ Archive an account you've closed, once it's empty, from its **⋮** menu. It's k
 
 Along the top: what it **Holds now**, and the money in, out and the difference for the dates you pick. The tabs are **All**, **Money in**, **Money out**, **Transfers** and **Uncleared** - lines not on a reconciled statement yet. A line that's cleared has a tick by its date.
 
-Pick another account at the top, or every account at once. Narrow by date, category or client; **More filters** narrows by kind, how it was paid and the amount. Click a line for its quick look.
+Pick another account beside the search, or every account at once. Narrow by date or category; **More filters** narrows by client, kind, how it was paid and the amount. Click a line for its quick look.
 
 ## Move money between accounts
 
