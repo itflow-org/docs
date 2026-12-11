@@ -29,8 +29,8 @@ Taking a line out again keeps what's there. An instance stays connected but stop
 | Support level | Can |
 |---|---|
 | Read | See the instances and their pages |
-| Modify | Add and edit them, make connection codes, update them, make them read-only or suspend them, sign in as support, clear their errors and put errors on tickets |
-| Full | Remove and delete them as well |
+| Modify | Add and edit them - their backups included - make connection codes, update them, make them read-only or suspend them, sign in as support, clear their errors and put errors on tickets |
+| Full | Delete their backups, and remove and delete them, as well |
 
 Agents see only the instances of the clients they can open, and the ones that are your own. Which problems open tickets is for an admin to set.
 
@@ -76,9 +76,10 @@ Click an instance for everything it reported:
 
 - **Health** lists what needs a look: cron switched off or not running, a database update not applied, the last update failed, an update or security update waiting, the last backup failed or none for three days, errors logged today and the categories they were logged under, every seat taken - or **All good**. A problem that has opened a [ticket](#problem-tickets) links to it.
 - **Errors** shows the newest errors it has logged, in full. See [Errors](#errors).
+- **Backups** lists its backups, and how they're made and kept. See [Backups](#backups).
 - **Agents** lists who holds its seats: each active agent's name and email, their role, whether they sign in with MFA, and when they last signed in - then the invites waiting, with the day each runs out. API accounts are marked, and take no seat. Its support user isn't there, as it takes no seat either. An instance on an older version shows only how many, until it's updated.
 - **History** is how it has done day by day - its agents, clients, storage, uptime, errors and backups - and how much it's used. See [History](#history).
-- **Requests** is what you've asked it to do - updates, checks for updates and clearing its errors, yours and automatic ones - and how they went.
+- **Requests** is what you've asked it to do - updates, checks for updates, clearing its errors and deleting backups, yours and automatic ones - and how they went.
 - **The instance** has its version, branch and database, when it last checked for updates, its agents and clients, last backup, cron, errors today, storage, PHP, time zone and where it checks in from. Under **Errors today**, the count and each category open those errors under [Errors](#errors). An instance on an older version doesn't send its errors, so there they [sign you in to it as support](#sign-in-as-support) on its **App Logs** instead, showing just those errors.
 
 You're notified when an instance stops checking in for ten minutes - or, for a new one, that it's still waiting for its cron job - and again when it's back, and when an update on one fails. Turn on [problem tickets](#problem-tickets) to have its problems open tickets as well.
@@ -109,6 +110,34 @@ It clears them at its next check-in, within a minute, and puts that in its own a
 
 An instance shows its errors, and can be cleared from here, once it's on 26.12.10 or later. Until then **Errors today** under **The instance** still has how many, and opens its own error log.
 
+### Backups {#backups}
+
+**Backups**, on an instance's page, lists the backups it has - each one's type, whether it was scheduled or who started it, when it was made, its size, and whether it worked - with how many there are and the space they take. Under them is how they're made and kept, and whether that's set from here or by its own admins.
+
+![Backups](adm-managed-instance-backups.webp "Backups: an instance's backups, and how they're made and kept")
+
+**Set from Here** - **Change** once it is - opens its **Backups** tab, also in **Edit**:
+
+![Edit Instance: Backups](adm-managed-instance-backup-settings.webp "Edit Instance's Backups tab: when backups are made, what they are and how many are kept")
+
+- **Backups** - **Every night**, or **Off** for none on a schedule. **Its admins decide** leaves them to the instance, as before.
+- **At** - the time of the nightly one, in the instance's own time.
+- **Each one is** a **Full Backup** or **Database Only**.
+- **Keep** - how many of each type it keeps, the newest. Older ones are removed each night.
+
+It takes them at its next check-in, and its audit log says so. While they're set from here, its admins see on their own [Backup](/admin/maintenance#backup) page that you set them, and can't change the schedule, the type or how many are kept - but they can still back up and download. Change them there some other way and it puts yours back at its next check-in. Back to **Its admins decide**, they're theirs again, as they were left.
+
+To delete backups - with Full Support access:
+
+- The bin on a backup deletes that one, the newest included.
+- **Delete** deletes them by type - or every type - and age: any age, or older than a day, a week, 30 days or 90 days. It always keeps the newest finished backup of each type, and never touches one waiting or being made.
+
+![Delete Backups](adm-managed-delete-backups.webp "Delete Backups: which type, and how old")
+
+It deletes them at its next check-in, within a minute; until then each one shows as waiting. Its audit log says what was deleted, and its admins are notified. **Requests** shows each delete, and how many it deleted and the space that freed.
+
+An instance shows its backups, and takes backup settings and deletes from here, once it's on 26.12.10 or later.
+
 ### History {#history}
 
 **History**, on an instance's page, shows how it has done a day at a time, over **30 days**, **90 days** or **1 year**:
@@ -135,7 +164,7 @@ Under **Usage**, the same period shows how much it's used, as it counts it by it
 Over a year, the bar charts and backups go by the week. History is kept for good - a line a day for each instance - from the day your ITFlow started keeping it; there's none from before. An instance shows its usage once it's on a version that counts it.
 
 > [!NOTE]
-> Instances send how they're doing and who their agents are - never tickets, documents, credentials, invoices or contacts. They send their errors in full, and an error can hold a client's email address or a ticket's subject. Of their use they send only counts - how many tickets, replies, invoices, payments, sign-ins, emails and API calls, with each API key's name. Their admins can see exactly what's sent on **Admin > Managed By**.
+> Instances send how they're doing and who their agents are - never tickets, documents, credentials, invoices or contacts. They send the list of their backups, never the files. They send their errors in full, and an error can hold a client's email address or a ticket's subject. Of their use they send only counts - how many tickets, replies, invoices, payments, sign-ins, emails and API calls, with each API key's name. Their admins can see exactly what's sent on **Admin > Managed By**.
 
 ## Problem tickets {#problem-tickets}
 
