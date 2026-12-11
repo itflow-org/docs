@@ -290,9 +290,7 @@ A payment that cleared on a [reconciled statement](/finance/reconciling) keeps i
 | `scope` | What it's for, shown on each invoice |
 | `note`, `category_id`, `discount` | The note each invoice carries, an income category, and an amount off each one |
 | `discount_percent` | Or a [percentage](/billing/invoices#percent) of the lines off each one, in its place |
-| `auto_send` | `1`, the default: each invoice it makes is emailed by itself. `0` leaves them as drafts. |
-| `invoice_now` | `1` makes the first invoice now, in place of the run on `start_date` - the next is a period later |
-| `invoice_send` | With `invoice_now`, `1` (the default) emails it to the client's primary and billing contacts and marks it Sent, so it can be paid from its link. `0` leaves it a draft. |
+| `invoice_now` | `1` makes the first invoice now, in place of the run on `start_date` - the next is a period later. It's emailed to the client's primary and billing contacts and marked Sent, so it can be paid from its link. |
 
 It's made in the client's currency, as a recurring invoice in ITFlow is. A client, date, product or line that won't do is refused with `400` and why in `message`.
 
@@ -318,7 +316,7 @@ curl -X POST https://itflow.example.com/api/v1/recurring_invoices/create.php \
 
 Each takes `recurring_invoice_id` and `client_id`, its own client.
 
-- **Update** takes any of `frequency`, `next_date` (its next run, as `2026-11-05` - the day of the month it bills on moves with it), `scope`, `note`, `category_id`, `discount`, `discount_percent` and `auto_send`, and changes only what you send. Its lines change through [Recurring invoice lines](#recurring-invoice-items).
+- **Update** takes any of `frequency`, `next_date` (its next run, as `2026-11-05` - the day of the month it bills on moves with it), `scope`, `note`, `category_id`, `discount` and `discount_percent`, and changes only what you send. Its lines change through [Recurring invoice lines](#recurring-invoice-items).
 - **Status** takes `status`: `0` pauses it, `1` resumes it. Resumed with its next run already past, it won't run until `next_date` is moved on - the answer's `message` says so.
 - **Delete** needs **Full** on Sales. Its lines, history and autopay go with it; the invoices it made stay.
 
@@ -419,7 +417,7 @@ Each takes `quote_id` and `client_id`, the quote's own client.
 | `client_id` | The quote's client. Needed when the key's agent can see only some clients. |
 | `date` | The invoice's date. Today if you leave it out. |
 | `first_period` | `1` puts the recurring lines on the invoice too, billing their first period now |
-| `recurring` | Where each frequency's lines go: `{"month": {"to": 0, "start": "2026-12-01", "auto_send": 1}}`. `to` is `0` for a new recurring invoice - the default - or one of the client's billed as often. `start` is a new one's first run, the first of next month if you leave it out. `auto_send` `1`, the default, emails its invoices; `0` leaves them drafts. |
+| `recurring` | Where each frequency's lines go: `{"month": {"to": 0, "start": "2026-12-01"}}`. `to` is `0` for a new recurring invoice - the default - or one of the client's billed as often. `start` is a new one's first run, the first of next month if you leave it out. |
 
 The quote becomes Invoiced. The answer has `invoice_id` - `0` when there were no one-time lines - `recurring_invoice_ids`, and `references`, such as `["INV-477", "REC-20"]`.
 

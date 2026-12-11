@@ -74,7 +74,7 @@ Switch **Send it to them to sign** off to make the contract active straight away
 - **Invoices go to** - their billing contact.
 - **Tax ID**, **Tax rate** and **Tax exempt** - as on the client's own Billing tab. See [Billing details](/clients/clients#billing-details).
 - **Payment reminders and statements** - switch off to leave them out of the automatic ones.
-- **The agreement's recurring invoice** - bills the contract from the Agreement step: **Amount each time**, **How often**, the **First invoice**, its **Category**, **Line**, **Description**, **Tax**, and whether to **Email each invoice by itself**. While the contract is out to sign, the recurring invoice waits, paused, and starts once it is countersigned. See [The recurring invoice](/billing/contracts#recurring).
+- **The agreement's recurring invoice** - bills the contract from the Agreement step: **Amount each time**, **How often**, the **First invoice**, its **Category**, **Line**, **Description** and **Tax**. While the contract is out to sign, the recurring invoice waits, paused, and starts once it is countersigned. See [The recurring invoice](/billing/contracts#recurring).
 
 Click **Save**. If anything in the step needs putting right, nothing in it is saved until it is.
 

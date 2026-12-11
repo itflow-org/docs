@@ -113,7 +113,7 @@ The recurring invoice that bills a contract goes on the contract's page. Click *
 
 ![The Recurring invoice window](bill-contract-recurring.webp "Make the recurring invoice that bills a contract, or link one the client has")
 
-- **Make one** - the **Amount each time**, **How often**, the **First invoice**, the **Line**, its **Category** and **Description**, the **Tax**, and whether to **Email each invoice by itself**. `{month}`, `{quarter}`, `{year}` and `{period}` in the description become the dates each invoice covers.
+- **Make one** - the **Amount each time**, **How often**, the **First invoice**, the **Line**, its **Category** and **Description**, and the **Tax**. `{month}`, `{quarter}`, `{year}` and `{period}` in the description become the dates each invoice covers.
 - **Link one** - one of the client's recurring invoices already made
 
 It's paused while the contract is a draft, starts when the contract is made active or renewed - runs missed in the meantime are skipped, not billed - and is paused once the contract ends or its cancellation takes effect. That happens once, so one you start again by hand is left alone. The recurring invoice and its list show the contract. **Unlink** lets it carry on as it is.

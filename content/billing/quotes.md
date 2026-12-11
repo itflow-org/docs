@@ -126,7 +126,7 @@ Once a quote is accepted, click **Make Invoice** - or **Start Billing**, when it
 ![Start Billing for a quote with one-time and monthly lines](bill-quote-start.webp "Start Billing: what's billed once goes on an invoice, the rest on a recurring invoice")
 
 - What's billed once goes on a **draft invoice** with the quote's discount and notes. Set its **Invoice date**; it's due on the client's terms.
-- Each kind of recurring line - monthly, quarterly, yearly - goes on **a new recurring invoice**, or is added to one the client already has. For a new one, pick the **First invoice** date and whether **Its invoices** are **Emailed as they are made** or **Left as drafts to check**.
+- Each kind of recurring line - monthly, quarterly, yearly - goes on **a new recurring invoice**, or is added to one the client already has. For a new one, pick the **First invoice** date.
 - **Bill the first month on the invoice now** puts the first period on the invoice as well, for clients who pay their first month up front. Start the recurring invoice a period later, so it isn't billed twice.
 
 The quote is marked **Invoiced**, with a link to what it became. The invoice is a draft, so you can check it before you [send it](/billing/invoices#send-an-invoice).

@@ -28,10 +28,9 @@ There are three ways to start one:
 1. Go to **Billing > Invoices**, open the **Recurring** tab (or the client's) and click **New Recurring Invoice**.
 2. Type the **Scope**. Put `{month}`, `{quarter}`, `{year}` or `{period}` in it and each invoice says the period it covers: "Managed services - {month}" reads "Managed services - November 2026".
 3. Pick a **Category**, how often it's **Billed** - **Monthly**, **Quarterly** or **Yearly** - and the date of the **First invoice**.
-4. Under **Each invoice**, pick **Emailed to the client** or **Kept as a draft to check**.
-5. Click **Create**, then add its lines - the same way as on an invoice: see [Add and change the lines](/billing/invoices#add-and-change-the-lines).
+4. Click **Create**, then add its lines - the same way as on an invoice: see [Add and change the lines](/billing/invoices#add-and-change-the-lines).
 
-![The New Recurring Invoice window](bill-recurring-new.webp "New Recurring Invoice: what it's for, how often it bills, and whether it emails itself")
+![The New Recurring Invoice window](bill-recurring-new.webp "New Recurring Invoice: who it's for, what it's for, how often it bills and when it starts")
 
 A discount, and making each invoice before its date, are set with **Edit** on its page once it has its lines. The **Discount** is an amount, or click **%** for a percentage of the lines, worked out again on each invoice it makes - see [A percentage discount](/billing/invoices#percent). For making it early, see [Make it ahead](#ahead).
 
@@ -45,7 +44,7 @@ A [minimum commit](/billing/invoices#minimum) line tops up each invoice it makes
 
 On the left are the lines, as each invoice will have them. Down the right:
 
-- **Schedule** - what it bills each period, the **Next** invoice and the period it covers, the **Last**, your **Margin**, and how it's sent.
+- **Schedule** - what it bills each period, the **Next** invoice and the period it covers, the **Last**, your **Margin**, and who each invoice is emailed to.
 - **Seats** - lines counted from the client's users, devices or licenses, with what they count now.
 - **Costs** - the recurring expenses it pays for, such as the licenses, hosting or backup it resells. **Add** one to see the margin it leaves each month.
 - **Autopay** - a saved card to charge on each invoice's due date.
@@ -55,8 +54,8 @@ Along the top:
 
 - **Invoice Now** makes the next invoice straight away, dated today, and moves the next one on a period.
 - **Pause** stops it making invoices. Pick a day in **Until** and it runs again by itself that day, from its next date after it - nothing is billed for the runs in between. Leave **Until** empty to pause it until you **Resume** it.
-- **Edit** changes the scope, category, how often it bills, the **Next invoice** date, the discount and how it's sent.
-- **⋮** has **Print**, **Invoices Made**, **Copy to Another Client**, **Email the invoices** (or **Don't email the invoices**) and **Delete**. Deleting it leaves the invoices it made.
+- **Edit** changes the scope, category, how often it bills, the **Next invoice** date, the discount and [Make it ahead](#ahead).
+- **⋮** has **Print**, **Invoices Made**, **Copy to Another Client** and **Delete**. Deleting it leaves the invoices it made.
 
 ![The Pause window, paused until a day in January](bill-recurring-pause.webp "Pause: until a day, when it runs again by itself - or empty, until you resume it")
 
@@ -133,7 +132,7 @@ ITFlow's nightly job makes each invoice on its day, dated that day:
 
 - per-user, per-device, per-managed-device and per-seat lines are counted again
 - placeholders such as `{month}` are filled in for the period
-- it's emailed to the client's primary and billing contacts, if **Each invoice** is set to **Emailed to the client** and emailing is on - otherwise it's left as a draft in **Invoices**, ready for you to check and send
+- it's emailed to the client's primary and billing contacts and marked sent. It's left as a draft in **Invoices**, for you to send, only while outgoing mail isn't set up or when none of those contacts has an email address - the **Sending** line on its page says which
 
 If a run is missed - the server was off, say - the job catches up on runs up to a week old. A recurring invoice whose next date has passed further back than that is listed under **Late**, and won't bill until you use **Invoice Now** or **Edit** its **Next invoice** date.
 
