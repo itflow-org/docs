@@ -34,7 +34,7 @@ Every line on the account up to the statement's end that hasn't cleared yet is l
 - **Find a line** searches by who, reference or amount. The tabs show **Money in**, **Money out**, **Not ticked** and **Ticked**, and **Tick All Shown** ticks everything the search or tab shows.
 - Ticks are saved as you go, so you can leave it and come back to finish another time.
 
-Missing a line - a bank fee, interest, a charge nobody entered? The arrow beside **Finish** has **New Expense**, **New Income** and **New Transfer** to add it there and then, and **Change the Statement** if you typed the date or balance wrong.
+Missing a line - a bank fee, interest, a charge nobody entered? The arrow beside **Finish** has **New Expense**, **New Payment** and **New Transfer** to add it there and then, and **Change the Statement** if you typed the date or balance wrong.
 
 When the **Difference** comes to nothing, click **Finish**. The ticked lines are marked cleared, with a tick by their date in **Transactions**.
 

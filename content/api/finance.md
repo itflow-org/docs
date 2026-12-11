@@ -1,6 +1,6 @@
 ---
 title: Accounts and money
-description: API reference for accounts and their balances, other income, transfers between accounts, and recurring expenses.
+description: API reference for accounts and their balances, other payments, transfers between accounts, and recurring expenses.
 ---
 
 These endpoints need the **Financial** area of the key's role: **Read** to list, **Modify** to record and change, and **Full** to delete. See [Keys and permissions](/api/permissions). Payments on invoices and expenses are under [Billing and expenses](/api/billing).
@@ -36,14 +36,14 @@ Read takes `account_id` (archived or not) and `archived` - `1` to include archiv
 
 Update takes `account_id` and changes only what you send. **Archive** needs the account empty, and not the one online payments go into. **Delete** needs **Full**, and only an account nothing has ever been on can be deleted - archive one with history instead. See [Accounts](/finance/accounts).
 
-## Other income {#revenues}
+## Other payments {#revenues}
 
-Money in that isn't a payment on an invoice - a referral fee, interest, a refund from a supplier. See [Other income](/finance/income).
+Money in that isn't a payment on an invoice - a referral fee, interest, a refund from a supplier. See [Other payments](/finance/payments#record-another-payment).
 
 | Endpoint | Does |
 |---|---|
-| GET `revenues/read.php` | Lists other income, or gets one |
-| POST `revenues/create.php` | Records other income |
+| GET `revenues/read.php` | Lists other payments, or gets one |
+| POST `revenues/create.php` | Records another payment |
 | POST `revenues/update.php` | Changes it |
 | POST `revenues/delete.php` | Deletes it |
 

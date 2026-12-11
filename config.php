@@ -45,7 +45,8 @@ $redirects = [
     'gathering_logs' => 'install/troubleshooting#error-logs',
     'backups' => 'admin/maintenance#backup',
     'telemetry' => 'admin/maintenance#telemetry',
-    // Pages folded into others
+    // Pages folded into others, or renamed
+    'finance/income' => 'finance/payments',
     'admin/labor-costs' => 'admin/users#labor-costs',
     'ticket_email_parse' => 'admin/tickets#email-to-ticket',
     // The old wiki's pages, which people may have bookmarked

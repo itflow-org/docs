@@ -9,11 +9,11 @@ Instead of typing in every card charge and deposit, download the statement from 
 One import takes both sides of a statement. Its review has a tab for each:
 
 - **Money out** brings in the charges as expenses.
-- **Money in** brings in the deposits - as payments on your clients' invoices, other income, or transfers from your other accounts.
+- **Money in** brings in the deposits - as payments on your clients' invoices, other payments, or transfers from your other accounts.
 
 ## 1. The statement
 
-Use **Import Statement** in the menu beside **New Account** on **Accounts**, in the menu on **Transactions**, or in the menu beside **New Expense** or **New Income**.
+Use **Import Statement** in the menu beside **New Account** on **Accounts**, in the menu on **Transactions**, or in the menu beside **New Expense** or **New Payment** on **Payments**.
 
 1. Pick the account **It is the statement of** - the card or bank account.
 2. Pick how its charges were paid under **Charges paid by**, such as Credit Card, and how its deposits usually are under **Deposits usually paid by**. A deposit that says ACH, check or wire in its text is read as that.
@@ -51,10 +51,10 @@ Set a category or client for all the ticked lines at once from the boxes above t
 Each deposit is matched as:
 
 - a **payment** on a client's invoices - it shows which invoices it pays off
-- **other income**, such as interest or a rebate
+- **other payments**, such as interest or a rebate
 - a **transfer** from another of your accounts, such as a payout from your payment processor
 
-![Reviewing the deposits before importing](fin-import-money-in.webp "Money in: a payment on an invoice and other income, ready to check before importing")
+![Reviewing the deposits before importing](fin-import-money-in.webp "Money in: a payment on an invoice and another payment, ready to check before importing")
 
 Deposits imported before, ones that look entered already, and payouts recorded already are left out. Tick the ones to bring in, choose whether to email receipts for the payments, and click **Import**.
 

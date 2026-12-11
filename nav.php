@@ -97,12 +97,12 @@ return [
     'finance' => [
         'title' => 'Finance',
         'icon' => 'coins',
-        'summary' => 'Expenses, income, your bank accounts and the reports that sum it all up.',
+        'summary' => 'Expenses, payments, your bank accounts and the reports that sum it all up.',
         'pages' => [
             'expenses' => 'Expenses',
             'recurring-expenses' => 'Recurring expenses',
             'importing-statements' => 'Importing bank statements',
-            'income' => 'Income',
+            'payments' => 'Payments',
             'accounts' => 'Accounts and transfers',
             'reconciling' => 'Reconciling an account',
             'reports' => 'Reports',

@@ -17,7 +17,7 @@ Each kind of record belongs to an area of the role:
 | Tickets, ticket replies, tasks, recurring tickets, projects, technicians, Knowledge Base articles, assets and their interfaces and notes, networks and their IP addresses, racks, licenses and their keys, domains, certificates, services, documents, files and folders | Support |
 | Credentials | Credentials |
 | Invoices, quotes, recurring invoices and their lines, products, taxes, contracts and their prepaid hours | Sales |
-| Expenses, accounts, other income, transfers, recurring expenses, and payments - with Read on Sales too | Financial |
+| Expenses, accounts, payments of every kind, transfers and recurring expenses - with Read on Sales too | Financial |
 
 What a call does sets the level it needs in that area:
 

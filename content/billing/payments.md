@@ -68,7 +68,7 @@ Each payment is listed on the invoice's **Payments** card. Its **⋮** menu has 
 
 A card payment also has **Refund Through Stripe**, which gives the money back to the client's card and takes the payment off the same way. A card fee the payment carried is refunded with it, and its **Card Fee** line comes off the invoice.
 
-Every payment, and income that isn't for an invoice, is also listed in **Finance > Income**. Click one for its quick look, with **Open Invoice**, **Email Receipt**, **Edit** and **Delete**.
+Every payment, and every other payment that isn't for an invoice, is also listed in [**Finance > Payments**](/finance/payments). Click one for its quick look, with **Open Invoice**, **Email Receipt**, **Edit** and **Delete**.
 
 ![A payment's quick look](bill-payment-ql.webp "A payment's quick look: the invoice it paid, what's still owed, and where the money went")
 

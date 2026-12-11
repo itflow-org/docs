@@ -29,7 +29,7 @@ The main menu is grouped by the kind of work:
 | (top) | **Dashboard**, **Clients**, **Vendors**, **Calendar** and **Knowledge Base** |
 | **Support** | **Tickets**, **Calls** - once a phone system or texting is set up - and **Projects** |
 | **Billing** | **Quotes**, **Invoices**, **Contracts**, **Products** and **Purchasing** |
-| **Finance** | **Income**, **Expenses** and **Accounts** |
+| **Finance** | **Payments**, **Expenses** and **Accounts** |
 | **Tools** | **Reports**, [**Archived**](/getting-started/lists#archived) - everything archived lately, to restore - and any links your admin has added |
 
 The numbers beside an item tell you how many are waiting there: open tickets, unpaid invoices, tickets waiting to be billed and so on.
@@ -53,7 +53,7 @@ The client menu has:
 - **Infrastructure** - **Assets**, with their **Racks** tab, and **Networks**
 - **Web & Security** - **Credentials**, and **Domains**, with their **Certificates** tab
 - **Documentation** - **Licenses**, **Services** and **Files**
-- **Billing** - the client's **Quotes**, **Invoices**, with their **Recurring**, **Unbilled Time** and **Income** tabs, **Contracts** and **Trips**
+- **Billing** - the client's **Quotes**, **Invoices**, with their **Recurring**, **Unbilled Time** and **Payments** tabs, **Contracts** and **Trips**
 
 The client's audit log and shared links open from their **Overview** - **Audit log**, on the **Recent activity** card, and **All shared links**, on the **Shared links** card.
 

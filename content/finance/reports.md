@@ -19,7 +19,7 @@ Some reports have tabs across the top - **Profit & Loss** has **Budget**, **Inco
 | Report | What it shows |
 |---|---|
 | **Profit & Loss** | Income against spending by month or quarter, with the margin and last year beside it. **Budget**: plan what you'll spend each month by category, and see how the real spending compares |
-| **Income** | Money received by category and month - invoice payments and other income. **By Client**: what each client paid in the period, against the period before |
+| **Income** | Money received by category and month - invoice payments and other payments, as on [Payments](/finance/payments). **By Client**: what each client paid in the period, against the period before |
 | **Expenses** | Spending by category and month. **By Vendor**: who you pay the most - and the vendors paid 600 or more, for 1099 forms |
 | **Tax Collected** | Tax on sales by rate, invoiced or paid, with taxable, exempt and non-taxable sales and the tax paid on purchases. **Tax Package**: everything your accountant asks for at year end, in one download - see [Tax package](/finance/tax-package) |
 | **Mileage** | Distance driven by agent and client, and what it comes to at your mileage rate |

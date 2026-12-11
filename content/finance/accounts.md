@@ -28,7 +28,7 @@ Archive an account you've closed, once it's empty, from its **⋮** menu. It's k
 
 ## Transactions
 
-**Transactions**, a tab of **Accounts**, is an account's ledger: every payment, other income, expense, transfer and reimbursement on it, in date order, with the balance after each.
+**Transactions**, a tab of **Accounts**, is an account's ledger: every payment, expense, transfer and reimbursement on it, in date order, with the balance after each.
 
 ![An account's transactions](fin-transactions.webp "Transactions: the account's ledger, with the balance after every line")
 
