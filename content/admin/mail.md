@@ -194,7 +194,7 @@ Each email ITFlow sends without anyone pressing Send is set where the thing it's
 
 - **Email clients about their tickets** - the contact and CCs hear when a ticket is raised, scheduled, resolved and closed. It's in [Admin > Settings > Tickets](/admin/tickets#emails-about-a-ticket), under **Emails about a ticket**.
 - **Texts to clients** - once texting is set up, on [Admin > Integrations > Text Messaging](/admin/text-messaging#texts-to-clients).
-- **Payment reminders and statements** - their own schedule, in [Billing](/admin/billing#reminders-and-statements). Each recurring invoice says whether the invoices it makes are emailed or left as drafts - see [Recurring invoices](/billing/recurring-invoices).
+- **Payment reminders and statements** - their own schedule, in [Billing](/admin/billing#reminders-and-statements). Each invoice a recurring invoice makes is emailed to the client's primary and billing contacts - see [Recurring invoices](/billing/recurring-invoices).
 - **Your team** - each technician decides whether they're emailed a ticket assigned to them, and a client's reply on a ticket they're [helping](/service-desk/working-a-ticket#helpers) on, in their [preferences](/getting-started/account#preferences). The technician a ticket is assigned to is always emailed the client's replies. Your team is alerted in the bell 45, 7 and 1 days before a domain expires, and a technician someone else assigns a ticket or recurring ticket to is told in the bell.
 - **The weekly summary** - each admin's own, below.
 

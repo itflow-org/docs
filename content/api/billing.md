@@ -290,7 +290,7 @@ A payment that cleared on a [reconciled statement](/finance/reconciling) keeps i
 | `scope` | What it's for, shown on each invoice |
 | `note`, `category_id`, `discount` | The note each invoice carries, an income category, and an amount off each one |
 | `discount_percent` | Or a [percentage](/billing/invoices#percent) of the lines off each one, in its place |
-| `invoice_now` | `1` makes the first invoice now, in place of the run on `start_date` - the next is a period later. It's emailed to the client's primary and billing contacts and marked Sent, so it can be paid from its link. |
+| `invoice_now` | `1` makes the first invoice now, in place of the run on `start_date` - the next is a period later. It's emailed to the client's primary and billing contacts while outgoing mail is set up, and marked Sent either way, so it can be paid from its link. |
 
 It's made in the client's currency, as a recurring invoice in ITFlow is. A client, date, product or line that won't do is refused with `400` and why in `message`.
 

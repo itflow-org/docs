@@ -4,7 +4,7 @@ description: Bill managed services, licenses and hosting automatically every mon
 where: Billing > Invoices > Recurring
 ---
 
-A recurring invoice is a client's agreement: the lines you bill them again and again. ITFlow makes the invoice for you on the day - monthly, quarterly or yearly - and emails it, or leaves it as a draft for you to check first. Per-user and per-device lines count the client's users and devices each time, so the bill keeps up with the client.
+A recurring invoice is a client's agreement: the lines you bill them again and again. ITFlow makes the invoice for you on the day - monthly, quarterly or yearly - and emails it to the client. Per-user and per-device lines count the client's users and devices each time, so the bill keeps up with the client.
 
 ## The recurring invoices list
 
