@@ -54,7 +54,7 @@ Under **Logo and branding** on the Company details page, below the logo, pick th
 
 Below the colours is the icon on ITFlow's browser tabs and bookmarks - ITFlow's paper plane, or an `.ico` file of your own, up to 1 MB. **Back to ITFlow's Icon** puts the paper plane back.
 
-Last is the **White-label key** - a key from the ITFlow project that takes "Powered by ITFlow" off the sign-in page, the client portal, shared links and client exports. Left empty, it shows. Above it, ITFlow says whether the key is in force and until when, and a week before it stops once it has run out. On an ITFlow that's [managed](/admin/managed-instances) by someone who sets the key, it's theirs to change.
+Last is the **White-label key** - a key from the ITFlow project that takes "Powered by ITFlow" off the sign-in page, the client portal, shared links and client exports. Left empty, it shows. Above it, ITFlow says whether the key is in force and until when, and a week before it stops once it has run out. On an ITFlow that's [managed](/admin/managed-instances) by someone who sets the key, it's theirs to change - and one managed by a white-labeled ITFlow is [white-labeled as that one is](/admin/managed-instances#white-label), with no key to put in.
 
 ![Logo and branding, and language, currency and timezone](adm-branding.webp "Company details: your logo, the colour ITFlow is shown in, the browser tab's icon, the white-label key, and how money and dates are written")
 

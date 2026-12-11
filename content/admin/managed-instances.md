@@ -201,6 +201,17 @@ On **Seats & updates**:
 - **Seat limit** - how many active agents it can have. API / service accounts don't count, as nobody signs in as them, and nor does your support user. Invites waiting count, so a seat is there when they join. Its admins can't add agents past it. Left empty, its own `config.php` decides, as on any ITFlow.
 - **White-label key** - a key from the ITFlow project that takes "Powered by ITFlow" off it. While it's set here, its admins can't change it; take it out and white label is theirs to set again.
 
+### White label without a key {#white-label}
+
+When your own ITFlow is white-labeled - its key is in [Company details](/admin/settings#branding) - every instance it manages is white-labeled too, with no key of its own. It takes that at its next check-in, and loses it at the one after your key runs out or comes out.
+
+- Your key is checked on the instance at each check-in, and never kept there - only how long it lasts is.
+- Its admins see on their **Company** settings that you've white-labeled it, with no key to put in.
+- A **White-label key** set for one instance on **Seats & updates** is used for it instead of yours.
+- An ITFlow that isn't white-labeled passes nothing on - its instances need keys of their own.
+
+On an instance's page, **White label** under **Set from here** says it's on as yours is, and **The instance** says whether it's white-labeled and how. It needs the instance to be on 26.12.10 or later.
+
 ## Read-only and suspended
 
 On **Access**, or from **⋮** on its page:
@@ -225,7 +236,7 @@ Add a **Message** to say why - "Your subscription has ended - call us to carry o
 
 ## Remove an instance
 
-**Remove**, in its menu, stops managing it. At its next check-in it lets go: what you set comes off it - the seat limit and white-label key - its support user is archived, and it's an ordinary ITFlow again. Its data stays where it is. Removed instances are under **Removed**, where they can be deleted.
+**Remove**, in its menu, stops managing it. At its next check-in it lets go: what you set comes off it - the seat limit, the white-label key, and the white label it had as yours - its support user is archived, and it's an ordinary ITFlow again. Its data stays where it is. Removed instances are under **Removed**, where they can be deleted.
 
 ## Being managed {#managed-by}
 
