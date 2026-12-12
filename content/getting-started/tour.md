@@ -67,14 +67,14 @@ Click the client's name at the top of the client menu and pick another client. Y
 
 ## Across clients
 
-**Across Clients**, in the top bar, shows the documentation of every client together. Its menu has contacts, locations, assets (with racks), networks, credentials, domains (with certificates), shared links, licenses, vendors and services - pick one to go straight to that list for every client. Use it when you are looking for something and don't know which client has it, or to see every client's expiring certificates at once.
+**Across Clients**, in the top bar, shows the documentation of every client together. Its menu has contacts, locations, assets (with racks), networks, credentials, domains (with certificates), shared links, licenses and services - pick one to go straight to that list for every client. Every client's vendors are in the main menu's **Vendors**, under **Clients'** - see [Vendors](/clients/vendors). Use it when you are looking for something and don't know which client has it, or to see every client's expiring certificates at once.
 
 Once you're there, the menu on the left lists them all, to move from one to another. **Back** at the top of it returns you to the main menu.
 
 ![Across clients, showing credentials across every client, with its menu open](gs-across-clients.webp "Across clients: the documentation of every client, from the top bar")
 
 > [!NOTE]
-> Across clients used to be **All Client Docs**, in the main menu. With IT documentation switched off in [Admin > Settings > Modules](/admin/settings#modules), it has only contacts, locations and vendors.
+> Across clients used to be **All Client Docs**, in the main menu. With IT documentation switched off in [Admin > Settings > Modules](/admin/settings#modules), it has only contacts and locations.
 
 ## The dashboard
 
