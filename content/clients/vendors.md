@@ -9,7 +9,7 @@ ITFlow keeps two kinds of vendor:
 - **A client's vendors** - the companies a client depends on: their internet provider, their line-of-business software, their phone system. When something breaks, these are the people you call on the client's behalf, quoting the client's account number and PIN.
 - **Your own vendors** - the companies *you* buy from: distributors, licensing partners, your accountant, your landlord. Expenses and products are linked to them, so you can see what you spend with each.
 
-**Vendors** in the main menu shows your own vendors, with **Ours** and **Clients'** to switch between them. A client's **Vendors** shows just that client's.
+**Vendors** in the main menu shows your own vendors, with **Ours** and **Clients'**, beside **Archived**, to switch between them and how many each has. A client's **Vendors** shows just that client's.
 
 ### Who sees your own vendors {#who-sees-them}
 
