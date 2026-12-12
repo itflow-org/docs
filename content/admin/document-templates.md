@@ -26,7 +26,7 @@ With AI set up, the template can be drafted for you from what it's for.
 
 ### Who should have one
 
-Set it to every client, or the clients with a tag - "every Managed client should have a Network Overview". Each client's Files then lists the documents it should have, a click from making them, and the Required tab shows who's missing one.
+Set it to every client, or the clients with a tag - "every Managed client should have a Network Overview". Each client's Files then lists the documents it should have, a click from making them, and **Required**, beside the search, shows who's missing one.
 
 Set **Reviewed every** so many months to have its documents come up for review. A document due a review says so, and shows on the client's overview and in the Documentation Coverage report.
 

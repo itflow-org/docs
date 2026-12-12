@@ -15,7 +15,7 @@ Each type shows its icon in its colour, the group it's counted in, its details a
 
 Add a type for anything ITFlow doesn't have one for - a badge reader, a kiosk, a vehicle, a hypervisor - with the facts you want to keep on each one.
 
-1. Click **New Type**.
+1. Click **New Asset Type**.
 2. On **Type**, pick what to **Start from**: one of ITFlow's types. Its group, colour, icon, fields, details and rack setting fill in, and its examples show on the asset form. Change any of them after.
 3. Give it a **Name** and pick its **Group** - its tab on the assets list, and how the client overview, the portal and client exports count it. A hypervisor in **Servers & storage** shows on the **Servers & NAS** tab. Add a **Description** if it helps.
 4. Pick its **Color** and **Icon**. Search the icons, or type the name of any Font Awesome icon that isn't shown.

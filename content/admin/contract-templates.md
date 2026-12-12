@@ -13,7 +13,7 @@ A contract template is one of your standard agreements: "Fully Managed Services"
 
 ## Add or change a template
 
-Click **New Template**, or **Edit** on a template's menu. The window has three tabs:
+Click **New Contract Template**, or **Edit** on a template's menu. The window has three tabs:
 
 - **Template** - its **Name**, a **Description**, the **Type**, **Term**, whether it **Renews itself for another term**, and the **Notice to end it**
 - **Cover** - the support hours, hours included each month or [unlimited support hours](/billing/prepaid-hours#unlimited), rates, net terms and an SLA for each priority, as on a [contract](/billing/contracts#add)

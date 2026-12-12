@@ -11,7 +11,7 @@ A canned response is a reply your team sends again and again - "Account unlocked
 
 Each row shows what the response says, the ticket categories it's **Offered on**, what it sets up on the reply - who sees it, the status after it, time worked - and how often it's been used.
 
-The tabs are **Active** and **Archived** for the shared ones, and **Agents' own** - the ones agents made for themselves. One of those can be shared with everyone from its menu.
+**Shared** and **Agents' own**, beside the search, switch between the ones offered to everyone and the ones agents made for themselves, with how many of each. One of the agents' own can be shared with everyone from its menu. **Archived**, the box button beside them, switches to the archived ones.
 
 ## Write a response
 

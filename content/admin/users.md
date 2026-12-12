@@ -9,7 +9,7 @@ Users are your team: everyone who signs in to ITFlow to work. Your clients' cont
 
 ![The users list](adm-users.webp "Users: each agent's role, how they sign in, the clients they see, what an hour of their time costs, and when they last signed in")
 
-Each row shows the agent, their **Role**, whether they can sign in and how (with or without two-step sign-in), the **Clients** they can see, and when they **Last signed in** and from where. The tabs show **Users**, **Admins**, **No MFA** (not using two-step sign-in), **Disabled**, **Invited** (people asked to join who aren't in yet) and **Archived**. **Client portal**, at the end, isn't your team - it's your clients' contacts.
+Each row shows the agent, their **Role**, whether they can sign in and how (with or without two-step sign-in), the **Clients** they can see, and when they **Last signed in** and from where. The tabs show **Users**, **Admins**, **No MFA** (not using two-step sign-in), **Disabled** and **Invited** (people asked to join who aren't in yet); **Archived**, the box button beside the search, switches to the archived ones. **Client portal**, at the end, isn't your team - it's your clients' contacts.
 
 Your own row can't be changed here - that's your [account](/getting-started/account) - so you can't lock yourself out by mistake.
 
@@ -141,7 +141,7 @@ It keeps its role, so its API keys work just as before, with the same access. Bu
 - it gets no notifications, and isn't one of the admins that alerts go to
 - it can't sign in to ITFlow in a browser - with a session open already, it's signed out
 
-Service accounts have a tab of their own, **API accounts**, and are left out of the others - except **Archived**, so one can be found and restored. An **API** badge marks them.
+Service accounts have a tab of their own, **API accounts**, and are left out of the others - but not out of **Archived**, so one can be found and restored. An **API** badge marks them.
 
 A service account doesn't take a seat if your ITFlow has a limit on agents - nobody signs in as it - so you can add one, enable one or restore one when every seat is taken. Turn the switch off to make it an ordinary agent again; that takes a seat, so there has to be one free.
 
@@ -184,7 +184,7 @@ You never set a password for a contact here - they choose their own from the ema
 
 ## Sign-ins
 
-**Admin > Logs > Sign-ins** shows who signs in and from where: each agent and portal contact with their last sign-in, how many sign-ins and failed ones, and how many addresses they've used. The **IP addresses** tab shows each address, the accounts it tried, and whether it's being turned away now.
+**Admin > Logs > Sign-ins** shows who signs in and from where: each agent and portal contact with their last sign-in, how many sign-ins and failed ones, and how many addresses they've used. **People** and **IP addresses**, beside the search, switch between the two, with how many of each: **IP addresses** shows each address, the accounts it tried, and whether it's being turned away now.
 
 ![Sign-ins](adm-sign-ins.webp "Sign-ins: who signs in, from where, and the failures")
 

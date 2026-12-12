@@ -98,7 +98,7 @@ Two modules have a switch of their own under them:
 
 ## Custom links
 
-**Admin > Lists > Custom Links** adds your own links to ITFlow's menus - your RMM, your team's wiki, a distributor's portal. There's a tab for each menu a link can show in, with how many it holds, plus **All menus** and **Archived**. Each link shows its icon, what it's for, where it shows and where it goes. A link whose address can't work is flagged.
+**Admin > Lists > Custom Links** adds your own links to ITFlow's menus - your RMM, your team's wiki, a distributor's portal. There's a tab for each menu a link can show in, with how many it holds, plus **All menus**; **Archived**, the box button beside the search, lists the archived ones. Each link shows its icon, what it's for, where it shows and where it goes. A link whose address can't work is flagged.
 
 ![Custom links](adm-custom-links.webp "Custom links: each link, the menu it shows in and where it goes")
 

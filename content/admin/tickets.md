@@ -172,7 +172,7 @@ It counts once, for a ticket nobody has answered yet, when an agent moves it int
 
 ### Switch off or delete a status
 
-**Switch Off** takes a status out of the pickers and off the board, but keeps it. Its tickets can be moved to another status first, or left where they are. With none moved, **Undo** on the message switches it back on. Switch it on again later from the **Switched off** tab.
+**Switch Off** takes a status out of the pickers and off the board, but keeps it. Its tickets can be moved to another status first, or left where they are. With none moved, **Undo** on the message switches it back on. Switch it on again later from **Switched off**, beside the search.
 
 **Delete** moves its tickets to the status you pick first. Each ticket's history says so, and its SLA clock follows the new status. Canned responses that set the deleted status leave the status as it is instead.
 
@@ -182,7 +182,7 @@ An SLA sets how long there is to first reply to a ticket and, if you like, how l
 
 ![SLAs](adm-sla.webp "SLAs: each SLA's targets and what uses it, with the default for each priority and your business hours beside the list")
 
-Each SLA shows its **Response** and **Resolution** targets, the priorities it's the default for, and what uses it: open tickets, contracts and contract templates. Search the list, click a heading to sort by it, and use the tabs for the **Active** and **Archived** SLAs. The other two tabs are your [closure days](#closure-days).
+Each SLA shows its **Response** and **Resolution** targets, the priorities it's the default for, and what uses it: open tickets, contracts and contract templates. Search the list, click a heading to sort by it, and use **Archived**, the box button beside the search, for the archived SLAs. The other two tabs are your [closure days](#closure-days).
 
 Targets are business time: a clock only runs in your business hours. So the list says what each target comes to. With a 9 to 5 day, a 4-hour target given at 4 PM runs out at noon on the next business day, and a 48-hour target is **6 business days** - shown with the 48 hours under it. With no business days picked, the clocks run around the clock and 48 hours is two days.
 

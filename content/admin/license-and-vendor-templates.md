@@ -18,7 +18,7 @@ Open one to see **What a license starts with**: its name, type and license type,
 ![A license template](adm-license-template.webp "A license template: what each client's license starts with, and who has one")
 
 - **New License for a Client** - or **For Several Clients** - makes licenses from it in one go.
-- **Who should have it** - every client, or the clients with a tag. The **Required** tab then shows who's missing it.
+- **Who should have it** - every client, or the clients with a tag. **Required**, beside the search, then shows who's missing it.
 - **Clients with it** lists every license made from it, with their seats.
 
 Agents pick a template when they add a license to a client - see [Licenses](/documentation/licenses). A license sold as a catalog product can be billed per seat on a recurring invoice - see [Recurring invoices](/billing/recurring-invoices#bill-per-user-per-device-or-per-seat).

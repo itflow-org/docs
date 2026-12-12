@@ -39,4 +39,4 @@ An announcement shows at the top of the portal's home page - planned maintenance
 
 ![A new announcement](adm-announcement-new.webp "New Announcement: where it shows, what to tell clients, how loudly, and for how long")
 
-**Current** lists what's showing or still to come, and **Archived** the ones that are over. **Shown anywhere** narrows the list to those in the client portal, or those agents see.
+The list shows what's showing or still to come, and **Archived**, the box button beside the filters, the ones that are over. **Shown anywhere** narrows the list to those in the client portal, or those agents see.

@@ -47,7 +47,8 @@ The list searches titles, summaries, the words in the articles and their tags. N
 - **Drafts** - the ones still being written
 - **Review due** - the ones due for a read-through (see below)
 - **Needs a look** - the ones readers said didn't help, that nobody has dealt with yet - see [What readers think](#readers)
-- **Archived** - kept, but out of the way
+
+**Archived**, the box button beside the filters, switches to the archived articles - kept, but out of the way.
 
 The **Readers** column shows how many times each article was read by your clients, and the share of them who said it helped. Click its heading to put the most read first.
 

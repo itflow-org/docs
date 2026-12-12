@@ -56,7 +56,7 @@ Your own canned responses are offered only to you. To make one:
 - **From scratch**: go to your name > **Account > Canned Responses** and click **New Canned Response**.
 - **From a shared one**: copy it to yours from your Canned Responses page, and change it as you like.
 
-![Your canned responses in your account, with Yours and Shared tabs](sd-canned-mine.webp "Your own canned responses, and the shared ones, with how often you've used each")
+![Your canned responses in your account, with Yours and Shared beside the search](sd-canned-mine.webp "Your own canned responses, and the shared ones, with how often you've used each")
 
 Your account's Canned Responses page lists yours and the shared ones, with how often you've used each.
 

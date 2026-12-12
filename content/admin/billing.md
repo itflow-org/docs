@@ -99,7 +99,7 @@ Under **Pricing**, set how a quote line's price comes from [its cost](/billing/q
 
 ![Payment methods](adm-payment-methods.webp "Payment methods: what each is offered for, the defaults, what it was used on, and when")
 
-Click **New Method**, or **Edit** on a method's menu, for its **Name**, a description and what it's offered for:
+Click **New Payment Method**, or **Edit** on a method's menu, for its **Name**, a description and what it's offered for:
 
 - **Money in** - payments, on invoices and otherwise
 - **Money out** - expenses, recurring expenses, reimbursements and mileage claims
