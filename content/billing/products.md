@@ -17,7 +17,7 @@ Tick items and use the bulk menu to set their category or archive them. **Archiv
 
 ## Add a service or product
 
-1. Click **New** and pick **New Service** or **New Product**. You can switch between the two at the top of the window.
+1. Click **New Product or Service** - **New Service** on the Services tab, **New Product** on the product tabs - or pick one under its arrow. You can switch between the two at the top of the window.
 2. On **Details**, give it a **Name** - what the client sees on the line - and a **Category**.
 3. Set its **Price**, and its **Cost** - what it costs you. Only agents see the cost; it's how ITFlow works out your margin, and a quote line added from the item starts with it (see [Your cost and margin](/billing/quotes#cost)).
 4. Pick its **Tax**. With **No tax**, its lines take the client's own rate when the client has one.

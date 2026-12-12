@@ -10,7 +10,7 @@ A network is one of a client's subnets: the office LAN, the guest Wi-Fi, the ser
 
 ![A client's networks list](doc-networks.webp "Networks by type, with each one's subnet, gateway, DNS and DHCP, and how full it is")
 
-Tabs split the list by type - LAN, Guest, Servers, WAN and so on - plus **Favorites**. **Archived**, the box button by the filters, switches to the archived networks - see [Lists](/getting-started/lists). Each row shows the subnet, the gateway, DNS servers and DHCP range, and a bar for how many addresses are in use.
+Tabs beside **All** split the list by type - LAN, Guest, Servers, WAN and so on - plus **Favorites**. **Archived**, the box button by the filters, switches to the archived networks - see [Lists](/getting-started/lists). Each row shows the subnet, the gateway, DNS servers and DHCP range, and a bar for how many addresses are in use.
 
 Search finds the network an IP address belongs to: type `192.168.10.57` and the office LAN comes up.
 
@@ -19,7 +19,7 @@ Tick networks and use **Bulk Action** to **Edit** their type and site - each lef
 ## Add a network
 
 1. Open the client, go to **Networks** and click **New Network**.
-2. On **Details**, give it a **Name** and **Type** (ITFlow guesses the type from the name - "Guest Wi-Fi" is a guest network), a **Description**, its **Site** and **VLAN**, and for a WAN, its **Provider**.
+2. On **Details**, give it a **Name** and **Type** (ITFlow guesses the type from the name - "Guest Wi-Fi" is a guest network), a **Description**, its **Site** and **VLAN**, and for a WAN, its **Provider**. The star at the end of the Name box makes it a favorite.
 3. On **Addressing**, type the **Subnet**, such as `192.168.10.0/24`. ITFlow shows how many addresses it has and suggests the **Gateway** and **DHCP range**, which you can change. Add the DNS servers.
 4. Click **Create**.
 

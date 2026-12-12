@@ -98,7 +98,7 @@ A leave bank is a balance of time off - PTO, sick leave - used up by the hours o
 
 ## People {#people}
 
-The **People** tab lists everyone on your team with how they're paid, their approver, their normal week and their leave.
+The **People** tab lists everyone on your team with how they're paid, their approver, their normal week and their leave. **Keep one** and **Left out**, beside the search, switch between those who keep a timesheet and those who don't.
 
 ![People](adm-timesheet-people.webp "People: who keeps a timesheet, how they're paid, who approves theirs, and their leave")
 

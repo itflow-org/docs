@@ -19,7 +19,7 @@ Tick services and use **Bulk Action** to **Edit** their importance, category and
 ## Add a service
 
 1. Open the client, go to **Services** and click **New Service**.
-2. Give it a **Name** - what the client calls it - a **Category** (pick a suggestion such as Email, Network or Backup, or type your own) and a **Description**.
+2. Give it a **Name** - what the client calls it; the star at the end of the box makes it a favorite - a **Category** (pick a suggestion such as Email, Network or Backup, or type your own) and a **Description**.
 3. Set its **Importance**: **High**, **Medium** or **Low**.
 4. Under **Review it**, pick how often it should be reviewed - every month, 3 months, 6 months, year or 2 years - and the **Next review** date.
 5. On **Recovery & notes**, write how it's backed up and how to get it back under **Backup and recovery**, and add notes.

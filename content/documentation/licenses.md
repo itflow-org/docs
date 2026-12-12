@@ -10,7 +10,7 @@ A license is software or a subscription the client has: Microsoft 365 Business P
 
 ![A client's licenses with seat bars and renewal dates](doc-licenses.webp "Licenses: seats in use against bought, and when each renews")
 
-Each row has a seat bar - red when more seats are in use than were bought - and a renewal date that turns amber and then red as it gets close. When there's something to see, tabs show **Renewing soon**, **Expired**, **Over seats** and **No seats assigned**.
+Each row has a seat bar - red when more seats are in use than were bought - and a renewal date that turns amber and then red as it gets close. Tabs beside **All** show **Renewing soon**, **Expired**, **Over seats** and **No seats assigned**, each with how many - a count that needs a look is coloured.
 
 Beside the search, narrow the list by type and license type. **More filters** holds the tags, when they renew and **More columns** - the key, when it was bought and the order reference.
 
