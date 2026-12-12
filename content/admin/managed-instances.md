@@ -236,7 +236,7 @@ Add a **Message** to say why - "Your subscription has ended - call us to carry o
 
 ## Remove an instance
 
-**Remove**, in its menu, stops managing it. At its next check-in it lets go: what you set comes off it - the seat limit, the white-label key, and the white label it had as yours - its support user is archived, and it's an ordinary ITFlow again. Its data stays where it is. Removed instances are under **Removed**, where they can be deleted.
+**Remove**, in its menu, stops managing it. At its next check-in it lets go: what you set comes off it - the seat limit, the white-label key, and the white label it had as yours - its support user is archived, and it's an ordinary ITFlow again. Its data stays where it is. Removed instances are under **Removed**, beside **Managed** at the top of the list, where they can be deleted.
 
 ## Being managed {#managed-by}
 
