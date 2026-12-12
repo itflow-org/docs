@@ -246,5 +246,7 @@ Add a **Message** to say why - "Your subscription has ended - call us to carry o
 
 **Check In Now** checks in straight away rather than waiting for cron - after the manager makes it active again, say. **Disconnect** stops it being managed: the manager is told, its support sign-ins stop, and what it set comes off.
 
+Restoring a backup on the instance - one of its own, or one from another ITFlow, as when you move a customer's own ITFlow onto one you host - keeps it connected, with what you set. A backup restored onto a new install doesn't bring a connection with it: connect the new install with **New Connection Code**.
+
 > [!NOTE]
 > For an ITFlow you host for a customer, add `$config_manager_required = true;` to its `config.php`. It turns **Managed By** on, as `$config_enable_managed_by` does, and its admins then can't disconnect it.

@@ -160,6 +160,8 @@ The Restore window says what's in the backup - when it was taken, its database v
 
 Like a backup, the restore is done by cron, within a minute. The top of the page says it's waiting, with **Cancel the Restore**, then that it's running, and keeps itself up to date. A restore not started within an hour - cron was stopped - isn't done at all. While it runs, the other cron jobs wait, and anyone working may see errors. After it, the database is brought up to this version of ITFlow if the backup was older. If your account or password is different in the backup, you're asked to sign in again - with an account from the backup. The top of the page says how the last restore went for a week afterwards.
 
+A restore doesn't change who [manages](/admin/managed-instances#managed-by) ITFlow. One that's managed stays connected to its manager, with what the manager sets - its seat limit, mode, white label and backups - whichever ITFlow the backup came from, and **Restoring** says so. One that isn't managed isn't connected by a backup from one that was.
+
 A restore needs free space of about three times the backup's size. **From the command line**, under **Restoring**, has the command for a backup of any size, or for when cron isn't running. On a brand new install, the setup wizard also has a restore step. [Moving to a new server](/install/moving) goes through both.
 
 An agent signed in while a backup with another vault key is restored - one from before the vault was [re-keyed](#vault-rekey), say - sees their credentials as locked. **Unlock**, with their password, opens them.
