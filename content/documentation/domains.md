@@ -20,7 +20,7 @@ Tick domains and use **Bulk Action** to **Look Up Now**, **Edit** who their regi
 ## Add domains
 
 1. Open the client, go to **Domains** and click **New Domain**.
-2. On **Domain**, pick **One domain** and type the **Domain name**, or pick **Several at once** and paste a list - one per line, or separated by spaces or commas. A pasted web address such as `https://www.example.com/contact` is tidied down to `example.com`, and the name is checked as you type.
+2. On **Domain**, pick **One domain** and type the **Domain name**, or pick **Several at once** and paste a list - one per line, or separated by spaces or commas. A pasted web address such as `https://www.example.com/contact` is tidied down to `example.com`, and the name is checked as you type. The star at the end of the box makes it a favorite.
 3. Leave **Expires** empty - it's looked up from the registry - unless the registry doesn't publish it. Switch on **Auto-renews at the registrar** if it does.
 4. On **Who**, pick the **Registrar**, and the **DNS host**, **Website host** and **Email host** - the client's own vendors, or yours if you host it. **Registrar Does It All** fills in the registrar for all of them.
 5. On **Details** add tags, and on **Notes** anything to know before touching DNS: who owns the registrar account, how renewal is paid.

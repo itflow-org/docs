@@ -36,7 +36,9 @@ To add many at once - with what they run on, their vendors, people and domains, 
 
 - **Report a Problem** opens a ticket linked to the service.
 - **Link** adds what the service depends on: an **Asset it runs on**, a **Login**, a **Domain**, a **Certificate**, a **Person** at the client, a **Vendor**, a **Document** or a **Ticket**.
-- **Mark Reviewed**, **Edit**, and **⋮** for **New Runbook Document**, **Favorite** and **Archive**.
+- **Mark Reviewed**, **Edit**, and **⋮** for **New Runbook Document** and **Archive**.
+
+The star beside its name makes it a favorite - favorite services come first in the list. Click it again to take it off.
 
 Down the side: the **Service** card (importance, review schedule, where it opens), **Backup and recovery**, **Who to call** (its vendors with their support line, account number and PIN, and the people at the client who own it) and **Notes**.
 

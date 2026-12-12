@@ -108,7 +108,7 @@ A `.md` file you upload becomes a document written in Markdown, in the folder it
 - When it's done, ITFlow says which pictures a file uses that weren't uploaded with it, to paste into the document in the editor. One file on its own opens on its new document.
 - To upload `.md` files as they are, turn on **Keep them as files** - a zip then uploads as a zip too.
 
-A `.md` uploaded before this, or kept as a file, shows as it reads in its preview and quick look. To make it a document, pick **Make it a document** in its **⋮** menu or its quick look. The pictures it uses that are in the client's files are copied into it and also stay where they are. The file is replaced by the document, which takes over what it was linked to - **Export > Markdown (.md)** on the document downloads a `.md` again.
+A `.md` uploaded before this, or kept as a file, shows as it reads in its preview and quick look. To make it a document, pick **Make It a Document** in its **⋮** menu or its quick look. The pictures it uses that are in the client's files are copied into it and also stay where they are. The file is replaced by the document, which takes over what it was linked to - **Export > Markdown (.md)** on the document downloads a `.md` again.
 
 ### Start from a template
 
@@ -129,7 +129,7 @@ When a template is required for the client - every managed client should have a 
 
 ![A document's page with its contents and the records linked to it](doc-document.webp "A document: what it says, and what it's linked to")
 
-Along the top: **Edit**, **Share**, **Export** - **PDF**, **Markdown (.md)** and **Print** - and the **⋮** menu with **Rename**, **Move**, **Copy**, **Link**, **Favorite**, **Show in client portal** (or **Hide from client portal**), **Copy to Knowledge Base**, **Archive** and **Delete**. **Copy to Knowledge Base** makes a draft [Knowledge Base](/service-desk/knowledge-base) article from it, for every client. **Markdown** downloads it as a `.md` file, with its name as the heading on top - a document written in the editor is turned into Markdown for it. **PDF** puts your logo and company details at the top, the client and the document's name at the top of each later page and page numbers at the foot, with its headings as bookmarks beside it.
+Along the top: **Edit**, **Share**, **Export** - **PDF**, **Markdown (.md)** and **Print** - and the **⋮** menu with **Rename**, **Move**, **Copy**, **Link**, **Show in client portal** (or **Hide from client portal**), **Copy to Knowledge Base**, **Archive** and **Delete**. **Copy to Knowledge Base** makes a draft [Knowledge Base](/service-desk/knowledge-base) article from it, for every client. **Markdown** downloads it as a `.md` file, with its name as the heading on top - a document written in the editor is turned into Markdown for it. **PDF** puts your logo and company details at the top, the client and the document's name at the top of each later page and page numbers at the foot, with its headings as bookmarks beside it.
 
 - **Contents** - a document with three headings or more has a list of them beside it. Click one to jump to it. It has the same list in the client portal and on a shared link.
 - **Linked** lists the assets, contacts, locations, licenses, vendors, services and files the document is about. Use **Link** to add more. A document linked to an asset shows on the asset's page, and so on.
@@ -142,7 +142,7 @@ Along the top: **Edit**, **Share**, **Export** - **PDF**, **Markdown (.md)** and
 
 ### Favorites {#favorite}
 
-**Favorite** puts a document on the client's [overview](/clients/overview), under **Favorites**, with their favorite assets, licenses and logins - for the network overview or the runbook you open on every call. A star marks it on its page and in **Files**. **Unfavorite** takes it off.
+The star beside a document's name makes it a favorite, which puts it on the client's [overview](/clients/overview), under **Favorites**, with their favorite assets, licenses and logins - for the network overview or the runbook you open on every call. A favorite's star is yellow, on its page and in **Files** - click it again to take it off.
 
 ### What an edit changed {#changes}
 

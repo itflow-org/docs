@@ -31,6 +31,7 @@ To add many at once - with their seats, by the names of the client's devices and
 
 ![A Microsoft 365 license with its seats, keys and vendor](doc-license.webp "A license's page: seats, the key, the vendor's support details, and who has it")
 
+- The star beside its name makes it a favorite, which puts it on the client's overview. Click it again to take it off.
 - **Renew** moves the renewal date on, and **New** has a **Renewal Ticket** - a ticket for the renewal, already filled in - as well as keys, documents and files.
 - **License** shows the seats in use against bought, the type, the key, when it renews, when it was bought and the order reference - each copyable.
 - **Vendor** shows your account number, PIN, and the vendor's support line, email, site, hours and SLA.

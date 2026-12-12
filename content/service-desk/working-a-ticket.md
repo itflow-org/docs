@@ -4,7 +4,7 @@ description: The ticket page - replying to the client or your team, logging time
 where: Support > Tickets > a ticket
 ---
 
-Click a ticket to open its page. On the left is the conversation and the reply box. On the right is everything you need to work it: its details, who it's for, where they are, its tasks and what's linked to it.
+Click a ticket to open its page. The line above it - the client, **Tickets**, then the ticket's number - goes back to the client's tickets, or all of them. On the left is the conversation and the reply box. On the right is everything you need to work it: its details, who it's for, where they are, its tasks and what's linked to it.
 
 ![A ticket's page: the header, description, reply buttons and conversation on the left, details, contact and site on the right](sd-ticket.webp "A ticket's page")
 

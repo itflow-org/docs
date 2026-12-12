@@ -30,7 +30,7 @@ Each row shows the vendor's support line with its extension, their hours and SLA
 
 1. Go to **Vendors** (or a client's **Vendors**) and click **New Vendor**.
 2. Fill in the tabs:
-   - **Details** - the **Name**, **What they are** to you (such as "Primary internet circuit"), and **Tags**.
+   - **Details** - the **Name** (the star at the end makes it a favorite, which lists it first), **What they are** to you (such as "Primary internet circuit"), and **Tags**.
    - **Support** - the **Support phone** and **Extension / option**, **Support hours**, **SLA**, **Support email**, **Support site**, **Status page** and the **Support portal** you open cases in.
    - **Account** - the **Account number**, **PIN / passcode**, and your **Account manager** with their direct line and email. They become the vendor's main contact - anyone else there is added on its page.
    - **Notes**
@@ -50,6 +50,7 @@ The page is built around calling them.
 
 ![A client's vendor page with Call Support, the Support, Account and Contacts cards, and the Cases tab](cl-vendor.webp "A vendor's page: call them, quote the account number, reach the right person there, and see every case you've had with them")
 
+- The star beside the name makes it a favorite - favorite vendors come first. Click it again to take it off.
 - **Call Support** dials their support line with the extension, and **Email** and **Support site** are beside it.
 - **New** starts something with them: a **Case with Them** (a ticket you're working with the vendor), a **License from Them**, an **Asset Bought from Them**, a **Portal Login** for their site, a document or a file. For your own vendors there's also an expense.
 - **Support** - phone, hours, SLA, email, support site and status page.

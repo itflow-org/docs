@@ -82,7 +82,7 @@ With trips on:
 
 The account **Payments go into** and the one **Expenses come out of**, to start with - each can be changed as a payment or expense is entered. With Bookkeeping switched off, they're where all payments go and all expenses come from. A new transfer starts with the accounts of the last one.
 
-The payment method a payment or an expense starts with is set in [Payment methods](#payment-methods), with **Make the default for** - the line under the accounts says which they are.
+The payment method a payment or an expense starts with is set in [Payment methods](#payment-methods), with **Make the Default for** - the line under the accounts says which they are.
 
 ## Quotes
 
@@ -108,9 +108,9 @@ Click **New Payment Method**, or **Edit** on a method's menu, for its **Name**, 
 Each picker only offers the methods that fit, so the company card isn't offered on a client's payment. Transfers between accounts offer every method.
 
 - **Renaming** a method renames it on every payment, income, expense, transfer and autopay that used it, and in the defaults.
-- **Defaults** - the default for payments and the default for expenses are marked on the list: a new payment, or expense, starts with it. **Make the default for payments** (or expenses) on a method's menu sets one, and **No longer the default for payments** (or expenses) clears it. While there's no default for one, a line above the list says so.
+- **Defaults** - the default for payments and the default for expenses are marked on the list: a new payment, or expense, starts with it. **Make the Default for Payments** (or Expenses) on a method's menu sets one, and **No Longer the Default for Payments** (or Expenses) clears it. While there's no default for one, a line above the list says so.
 - **Archive** a method you no longer take. It's no longer offered or a default, and the records that used it keep it. **Undo** on the message puts it back as it was, default and all, and **Restore** brings it back later.
-- **Delete** a method nothing used. One that was used is merged into another instead: its records change to the method you pick, which also takes its place as a default. Good for two names for one thing, such as "Card" and "Credit Card".
+- **Delete** a method nothing used. One that was used has **Merge into Another** instead: its records change to the method you pick, which also takes its place as a default. Good for two names for one thing, such as "Card" and "Credit Card".
 
 > [!TIP]
 > Methods your records were paid with that aren't in the list - from a bank import, an older version or demo data - are named at the top with how often they were used. **Add it** adds one, so it can be picked, renamed or merged.

@@ -33,7 +33,7 @@ To add many at once, use **Import**, under the arrow beside **New Network**, wit
 
 ## The address plan
 
-Open a network to see its address plan.
+Open a network to see its address plan. The star beside its name makes it a favorite, listed first.
 
 ![The Office LAN with its address plan](doc-network.webp "The address plan: every address in use, what has it, and the free ranges between")
 

@@ -27,7 +27,7 @@ Add a type for anything ITFlow doesn't have one for - a badge reader, a kiosk, a
 
 A new type comes after ITFlow's in its group in the type pickers - after Server and NAS for a hypervisor - and it works everywhere theirs do: the asset form and page, the quick look, the **Details** column on the assets list, exports and imports, products and receiving, racks and the [API](/api/documentation#assets-details). A type with **Ports** or **SFP ports** gets a port map on its page, like a switch.
 
-**New Type From It**, in a built-in type's menu, starts one from that type. **Copy**, in one of yours, starts a new one from it, its own details and all.
+**New Type from It**, in a built-in type's menu, starts one from that type. **Copy**, in one of yours, starts a new one from it, its own details and all.
 
 ### Its own details {#details}
 

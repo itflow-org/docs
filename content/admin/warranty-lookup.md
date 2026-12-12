@@ -9,7 +9,7 @@ ITFlow can ask an asset's manufacturer when its warranty runs out, by its serial
 
 Only empty dates are filled in. A warranty or purchase date already on an asset is never changed by a lookup.
 
-![Admin > Integrations > Warranty Lookup](adm-warranty.webp "Warranty Lookup: a key for Dell and HP, none for Lenovo, and a Save and test for each")
+![Admin > Integrations > Warranty Lookup](adm-warranty.webp "Warranty Lookup: a key for Dell and HP, none for Lenovo, and a Save and Test for each")
 
 ## Which assets {#which}
 
@@ -19,7 +19,7 @@ It needs its **Serial number** - a Dell's service tag.
 
 ## Set it up {#setup}
 
-In **Admin > Integrations > Warranty Lookup**, under Integrations, set up each maker you have assets from. Each has a box for a serial number to try and **Save and test**, which saves what you've put in and looks that serial number up straight away, so you can see the key works. The page shows **On** beside each maker that's ready.
+In **Admin > Integrations > Warranty Lookup**, under Integrations, set up each maker you have assets from. Each has a box for a serial number to try and **Save and Test**, which saves what you've put in and looks that serial number up straight away, so you can see the key works. The page shows **On** beside each maker that's ready.
 
 ### Dell {#dell}
 
@@ -27,7 +27,7 @@ Dell answers through its TechDirect Warranty API, which needs a key.
 
 1. Sign in to [TechDirect](https://techdirect.dell.com) with your company's account and, under **Services > APIs**, ask for the **Warranty** API. Dell approves it by hand, usually within a few days, and gives you a **Client ID** and a **Client secret**.
 2. In **Admin > Integrations > Warranty Lookup**, enter them under **Dell**.
-3. Type a service tag of one of your Dells in the box below and click **Save and test**.
+3. Type a service tag of one of your Dells in the box below and click **Save and Test**.
 
 ### Lenovo {#lenovo}
 
@@ -42,9 +42,9 @@ HP answers through the HP Warranty API, which needs a key.
 
 1. Register at [developers.hp.com](https://developers.hp.com), then email warrantyapi.customers@hp.com to ask for access to the Warranty API. HP approves each request by hand, and doesn't give it to every IT company - a company looking after its clients' devices may be turned down.
 2. Enter the **API key** and **API secret** HP gives you under **HP**.
-3. Type the serial number of one of your HPs in the box below and click **Save and test**.
+3. Type the serial number of one of your HPs in the box below and click **Save and Test**.
 
-HP works through each lookup as a job, so its answers can take a few minutes. **Save and test** waits up to 30 seconds for it; if HP is still working through it then, it says so - test again in a minute.
+HP works through each lookup as a job, so its answers can take a few minutes. **Save and Test** waits up to 30 seconds for it; if HP is still working through it then, it says so - test again in a minute.
 
 To stop looking up a maker, empty its Client ID or API key and save - its secret is forgotten too. Keys are kept encrypted.
 

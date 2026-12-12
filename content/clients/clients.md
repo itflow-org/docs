@@ -80,7 +80,7 @@ Open the client and click **⋮** in its header, then **Edit Client**. The Edit 
 The same **⋮** menu has:
 
 - **New Ticket** and **New Project** for this client
-- **Onboard** - take the client on a step at a time, or **Carry on onboarding**. See [Onboarding a client](/clients/onboarding).
+- **Onboard** - take the client on a step at a time, or **Carry On Onboarding**. See [Onboarding a client](/clients/onboarding).
 - **New Banner** - a note along the top of the client's pages for your team, such as a credit hold, and below it the client's banners to change. See [Banners for your team](/clients/banners).
 - **Export Data** - a documentation PDF or a full export. See [Exporting a client's data](/clients/export).
 - **Client Review** - a report of the client's quarter, made to print for a business review. See [Reports](/finance/reports).
@@ -104,7 +104,7 @@ Tick the clients in the list and click **Action**. You can:
 
 When you stop working with a client, archive them rather than deleting them. An archived client drops out of the lists and menus, but everything you had for them - tickets, invoices, documentation - is kept, and their contacts can no longer sign in to the client portal - anyone signed in is signed out. Their [contracts](/billing/contracts#renew) are left as they are - not renewed, ended or reminded of overnight - and a contract out for them to sign is withdrawn.
 
-Open the client and click **⋮ > Offboard & Archive** - or **Archive...** in its row's menu on the clients list. The window archives the client, and does the jobs for a client you've stopped working with in the same go, so none gets missed. To see archived clients, click **Archived** on the clients list. **Restore** is in each one's **⋮** menu, and in the header menu of an archived client. To archive several at once, tick them and use **Bulk Action > Archive**.
+Open the client and click **⋮ > Offboard & Archive** - or **Archive** in its row's menu on the clients list. The window archives the client, and does the jobs for a client you've stopped working with in the same go, so none gets missed. To see archived clients, click **Archived** on the clients list. **Restore** is in each one's **⋮** menu, and in the header menu of an archived client. To archive several at once, tick them and use **Bulk Action > Archive**.
 
 ### What the window does {#offboard}
 

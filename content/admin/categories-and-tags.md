@@ -23,7 +23,7 @@ Each category shows as it looks on records, with its description and what uses i
 Each category's menu has:
 
 - **Edit** - its name, colour, icon and description
-- **Merge into** - fold it into another category of the same kind, moving everything over. Good for tidying "Hardware" and "Hardware Purchases" into one.
+- **Merge into Another** - fold it into another category of the same kind, moving everything over. Good for tidying "Hardware" and "Hardware Purchases" into one.
 - **Archive** - it stays on its records, but isn't offered for new ones
 - **Delete** - only while nothing uses it
 

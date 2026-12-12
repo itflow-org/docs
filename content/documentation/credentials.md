@@ -22,7 +22,7 @@ To see every client's credentials, use **Across Clients > Credentials** in the t
 
 1. Open the client, go to **Credentials** and click **New Credential**.
 2. On **Login**:
-   - Give it a **Name**, such as "Firewall Administrator". Turn on **Favorite** to list it first.
+   - Give it a **Name**, such as "Firewall Administrator". Click the star at the end of the box to make it a favorite, which lists it first and puts it on the client's overview.
    - Type the **Username / ID**.
    - **Password stored** is **In ITFlow** to start with. If the client keeps this password in their own password manager, pick **External vault** - see [Passwords in the client's own vault](#external).
    - Type the **Password / key**, or click the generator to make one - a passphrase or a random password. The strength meter shows how strong it is.

@@ -16,7 +16,7 @@ Each row shows the host it's served on and the client's domains it covers, the i
 
 1. Open the client, go to **Domains**, open the **Certificates** tab and click **New Certificate**.
 2. On **Certificate**, type the **Host** - such as `remote.ravenwooddental.example` - and click **Check**. ITFlow connects to it and fills in what it serves: the issuer, the dates and the names it covers.
-3. If ITFlow can't reach the host - it's only on the client's own network - use **Paste or by hand**: paste the certificate (PEM), or type the **Issuer** and **Expires** date yourself.
+3. If ITFlow can't reach the host - it's only on the client's own network - use **Paste or by hand**: paste the certificate (PEM), or type the **Issuer** and **Expires** date yourself. The star at the end of the **Name** box makes it a favorite.
 4. Pick the **Domains** it covers - one, or each a certificate for several domains has names under, such as a SAN certificate for `example.com` and `example.net`. Left empty, it covers the client's domains its host and the names it covers are under, and **Check** fills them in. Add notes.
 5. Click **Create**.
 

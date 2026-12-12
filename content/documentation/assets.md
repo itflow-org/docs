@@ -89,7 +89,7 @@ A value a detail can't take - a word where a number goes, a date that doesn't ex
 
 ![A server's page with its Network, Hardware and Where & who cards and an Interfaces tab](doc-asset.webp "An asset's page: the device at a glance - here a server, with its CPU, RAM and the VMs it runs - with everything linked to it in tabs")
 
-Along the top are the asset's photo or type icon, name, status, type, model and tags, with:
+Along the top are the asset's photo or type icon, name, status, type, model and tags - the star beside the name makes it a favorite, which puts it on the client's overview, and takes it off again - with:
 
 - **Web** (and **SSH** or **RDP**) to connect to it
 - **New** - a ticket, recurring ticket, credential, interface, license, document, file or note for it

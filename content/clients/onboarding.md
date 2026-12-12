@@ -107,7 +107,7 @@ A step ticks itself off however it was done - here, or anywhere else in ITFlow. 
 
 Until every step is done or skipped, the client's [overview](/clients/overview) shows **Finish onboarding**, with how far it has got and what is next. **Carry on** opens the next step, and each chip goes straight to its step. **Do it later**, at the top of every step, takes you to the overview.
 
-The card goes once you click **Finish** on the summary, or its **×**. Onboarding stays in the client's **⋮** menu - **Carry on onboarding** while the card shows, and **Onboarding** after. The clients list has **Carry on onboarding** in the row's **⋮** until you click **Finish** or the card's **×**. Starting onboarding and finishing it are in the client's audit log.
+The card goes once you click **Finish** on the summary, or its **×**. Onboarding stays in the client's **⋮** menu - **Carry On Onboarding** while the card shows, and **Onboarding** after. The clients list has **Carry On Onboarding** in the row's **⋮** until you click **Finish** or the card's **×**. Starting onboarding and finishing it are in the client's audit log.
 
 ## Who sees which steps {#roles}
 
