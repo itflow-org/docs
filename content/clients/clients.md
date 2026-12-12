@@ -6,7 +6,7 @@ where: Clients
 
 A client is a company you look after. Its contacts, locations, devices, logins, tickets and invoices all sit under it. The **Clients** list shows every active client, with their open tickets, what they owe and what they bring in each month.
 
-![The clients list with tags, primary contacts, open tickets, contracts, balances and recurring revenue](cl-clients.webp "The clients list: who they are, who to call, open tickets, their contract, what they owe and what they pay each month")
+![The clients list with primary contacts, open tickets, contracts, balances and recurring revenue, and the Clients and Leads switch](cl-clients.webp "The clients list: who they are, who to call, open tickets, their contract, what they owe and what they pay each month")
 
 ## The clients list
 
@@ -26,7 +26,7 @@ Click anywhere in the client's name to open it. The **⋮** at the end of the ro
 
 ### Leads
 
-A lead is a company that isn't a client yet - someone you're quoting for. The title bar shows how many clients and leads you have: click **Leads** to switch to them, and back. You can send a lead a quote and keep notes on them like any client. When they sign up, edit them and untick **Is Lead** - or [onboard them](/clients/onboarding), which makes them a client and takes you through the rest.
+A lead is a company that isn't a client yet - someone you're quoting for. **Clients** and **Leads**, beside **Archived**, show how many of each you have: click **Leads** to switch to them, and **Clients** to go back. You can send a lead a quote and keep notes on them like any client. When they sign up, edit them and untick **Is Lead** - or [onboard them](/clients/onboarding), which makes them a client and takes you through the rest.
 
 Leads stay out of the way of the clients you work for. They aren't offered when you pick a client for something new - an asset, a contact, an invoice, a trip and so on - or in the client switcher and the client filters. They are offered when you pick a client for a quote, marked **Lead**, after your clients. Global search still finds a lead by name, marked **Lead**, after any clients that match. To add something to a lead, start from the lead's own page: whatever you add there is for it.
 
