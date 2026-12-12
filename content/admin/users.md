@@ -21,7 +21,7 @@ You invite people rather than set a password for them: they're emailed a link, a
 2. On **Details**, add their **Name**, the **Email** they sign in with, and their **Role** - what they can see and change (see [Roles](/admin/roles)). A picture is optional - click their initials to add one (see [Change a picture](/getting-started/account#picture)). If you have more than one office, pick the **Office** they'll work from (see [Offices](/admin/settings#offices)).
 3. On **Sign in**, leave **Invite them** picked. Switch on **Require it** under **Multi-factor authentication** to make them set up two-step sign-in as they first sign in.
 4. On **Client access**, limit them to some clients if you need to (see below).
-5. Click **Send invite**.
+5. Click **Send Invite**.
 
 ![The New User window](adm-user-new.webp "New User: their picture, details and role, how they get in, and which clients they see")
 
