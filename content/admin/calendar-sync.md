@@ -81,7 +81,7 @@ Switching CalDAV off stops the calendars connected through it syncing, as does c
 
 Below the app, **Connected calendars** lists each technician who has connected theirs, the account, and when it last synced - or what went wrong.
 
-- **Sync now** brings it in line straight away, checks it for changes made in Outlook and reads their appointments again.
+- **Sync Now** brings it in line straight away, checks it for changes made in Outlook and reads their appointments again.
 - **Disconnect** takes ITFlow's events out of their calendar and stops syncing it - for someone who has left, say. Their appointments are no longer shown.
 
 An archived technician's calendar isn't synced.

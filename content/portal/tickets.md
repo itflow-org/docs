@@ -66,9 +66,9 @@ Your ticket emails have a link to the ticket that opens without signing in - for
 It also shows:
 
 - when you'll reply, while the SLA's response time is still ahead
-- work booked on the ticket - onsite, with the site's address, or remote - with **Add to calendar**
+- work booked on the ticket - onsite, with the site's address, or remote - with **Add to Calendar**
 - tasks waiting for the client's approval, and who was emailed the link to approve them
-- **Reply by email**, with the ticket number in the subject so the reply lands on the ticket, **Reply in the client portal**, and **Call** for an Urgent or High ticket
+- **Reply by Email**, with the ticket number in the subject so the reply lands on the ticket, **Reply in the Client Portal**, and **Call** for an Urgent or High ticket
 
 Once the ticket has been closed a while - 90 days, to start with - the link stops working and says so, pointing to the client portal. An admin sets how long in [Security](/admin/security#links-in-emails).
 

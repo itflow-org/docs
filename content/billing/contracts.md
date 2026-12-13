@@ -56,7 +56,7 @@ You can also start one from a template as you add a client: **Contract** on the 
 
 Leave a rate, the net terms or an SLA empty and what applies without it does - another contract in force for the client that sets it, else your default from [Admin > Settings > Billing](/admin/billing#rates) and [Admin > Settings > Tickets > SLAs](/admin/tickets#slas). The empty fields show the default.
 
-A rate of **0** is a rate: the time it covers bills at no charge, but its tickets still wait in [Unbilled Time](/billing/unbilled-time) at $0 - put them on an invoice, where the time shows at $0, or mark them **Not billable**. The **Cover** tab says so when you type a 0.
+A rate of **0** is a rate: the time it covers bills at no charge, but its tickets still wait in [Unbilled Time](/billing/unbilled-time) at $0 - put them on an invoice, where the time shows at $0, or mark them **Not Billable**. The **Cover** tab says so when you type a 0.
 
 For a plan that covers business-hours work and bills after hours, switch on [Unlimited support hours](/billing/prepaid-hours#unlimited) and give the contract an **After hours** rate instead: business-hours tickets are covered and leave Unbilled Time, and after-hours ones bill at the rate.
 

@@ -35,7 +35,7 @@ To add many at once - with what they run on, their vendors, people and domains, 
 ![The Microsoft 365 service with its importance, review date, who to call and the logins it uses](doc-service.webp "A service's page: what it is, how to recover it, who to call, and everything it depends on")
 
 - **Report a Problem** opens a ticket linked to the service.
-- **Link** adds what the service depends on: an **Asset it runs on**, a **Login**, a **Domain**, a **Certificate**, a **Person** at the client, a **Vendor**, a **Document** or a **Ticket**.
+- **Link** adds what the service depends on: an **Asset It Runs On**, a **Login**, a **Domain**, a **Certificate**, a **Person** at the client, a **Vendor**, a **Document** or a **Ticket**.
 - **Mark Reviewed**, **Edit**, and **⋮** for **New Runbook Document** and **Archive**.
 
 The star beside its name makes it a favorite - favorite services come first in the list. Click it again to take it off.

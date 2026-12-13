@@ -23,7 +23,7 @@ Pictures - yours, a user's or a contact's, the photos of assets, locations and r
 
 1. Drop a picture on the window, paste one, or click **Choose a picture**. It can be a JPG, PNG, GIF or WebP. On a phone or tablet, **Take a Photo** opens the camera straight away.
 2. Crop it to fit. It sits in a frame the shape it's shown in - a circle for a person. Drag it into place, and scroll, pinch or use the slider to zoom; on the keyboard the arrow keys move it and **+** and **-** zoom. The arrow button turns it a quarter, and the one beside it fits it again. A photo of an asset, location or rack can also be **Square**, **4:3**, **3:4** or **Whole**. A receipt, a logo or a product's picture has no set shape: drag the corners and edges of the frame in to just what you want, and drag inside it to move it. For a logo or a product's picture, **Trim the Edges** cuts away the empty or plain-coloured space round it.
-3. Click **Use this picture**, then save the form. On an expense's quick look, a receipt is saved straight away.
+3. Click **Use This Picture**, then save the form. On an expense's quick look, a receipt is saved straight away.
 
 ![The Picture window, cropping a contact's photo to a circle](gs-picture.webp "The Picture window: drag the picture into the frame and zoom - what's in the frame is what's kept")
 
@@ -67,7 +67,7 @@ A passkey signs you in with your fingerprint, face or PIN instead of your passwo
 
 ![The Add a Passkey window, with a name and your password](gs-account-passkey.webp "Name it and type your password - your browser does the rest")
 
-To sign in with it, click **Sign in with a passkey** on the sign-in page, or click in the email box and pick it from what your browser offers.
+To sign in with it, click **Sign In with a Passkey** on the sign-in page, or click in the email box and pick it from what your browser offers.
 
 **Passkeys**, on the same page, lists yours: when each was added and last used, whether it's synced between your devices, and whether it **opens your credentials**. A passkey that can opens the credential vault, just as your password does. One that can't still signs you in, but usernames, passwords and 2FA codes show as **Locked** - the first one you open asks you to unlock them, and they stay open until you sign out.
 
@@ -124,11 +124,11 @@ Connect your own calendar - Microsoft 365, or Nextcloud or another CalDAV calend
 
 1. Make an app password for ITFlow on your server - in Nextcloud, **Settings > Security > Devices & sessions > Create new app password**; in iCloud or Fastmail, an app-specific password.
 2. Click **Connect CalDAV**, and type your username and the app password - and the server's address, when your admin hasn't given it.
-3. Click **Connect**. Your work goes into your own calendar - Nextcloud's **Personal** - within a minute. **Change calendar** puts it in another of yours, taking ITFlow's events out of the one they're in.
+3. Click **Connect**. Your work goes into your own calendar - Nextcloud's **Personal** - within a minute. **Change Calendar** puts it in another of yours, taking ITFlow's events out of the one they're in.
 
 ![The Connect CalDAV window](gs-account-calendar-caldav.webp "Connect CalDAV: the server, your username and an app password")
 
-Once connected, **Calendar** shows the account, when it last synced, how many events ITFlow keeps in it and how many of your appointments it read in. **Sync now** syncs it straight away and checks it for changes you made there. **Reconnect** signs you in again - when it says your sign-in or password was refused, say. **Disconnect** takes ITFlow's events out of your calendar and stops syncing it. To change to another kind of calendar, disconnect, then connect the other.
+Once connected, **Calendar** shows the account, when it last synced, how many events ITFlow keeps in it and how many of your appointments it read in. **Sync Now** syncs it straight away and checks it for changes you made there. **Reconnect** signs you in again - when it says your sign-in or password was refused, say. **Disconnect** takes ITFlow's events out of your calendar and stops syncing it. To change to another kind of calendar, disconnect, then connect the other.
 
 If your calendar subscribes to your [calendar link](/service-desk/calendar#see-your-schedule-on-your-phone), remove that subscription once you connect, or your work shows twice. See [Calendar sync](/admin/calendar-sync) for everything it does.
 

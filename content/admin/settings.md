@@ -14,7 +14,7 @@ access: Admins
 
 Don't know where something lives? Type in **Find a setting** - "late fee", "logo", "two-step", "timezone" - and pick it to go straight there. It finds the settings kept on their own admin pages too - business hours on SLAs, tax rules, cron alerts, the backup schedule, the default labor cost - and says where each is. The search in the top bar finds them as well.
 
-Each settings page saves on its own. **Undo changes** puts back what was there before you started.
+Each settings page saves on its own. **Undo Changes** puts back what was there before you started.
 
 ## Your company
 
@@ -34,7 +34,7 @@ The Company details page also has your [branding](#branding) and your [language,
 
 If you work from more than one place, list the others under **Offices** on the Company details page. The **Main office** is the address and phone above.
 
-1. Click **Add an office**.
+1. Click **Add an Office**.
 2. Give it a **Name**, and its address, **Phone** and **Email**. Leave the phone empty to show the main office's, and the email empty to show the address ticket emails come from.
 3. In **Who works there**, pick the agents who work from it. Picking someone moves them here from wherever they were.
 4. Click **Create**.

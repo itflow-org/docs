@@ -27,16 +27,16 @@ Each check that fails says how to fix it. Fix it, then click **Check Again**. A 
 
 ## Database {#database}
 
-Enter the empty database's **Database name**, **Host** (usually `localhost`), **User** and **Password**, then click **Connect and create the tables**.
+Enter the empty database's **Database name**, **Host** (usually `localhost`), **User** and **Password**, then click **Connect and Create the Tables**.
 
 ![The Database step, filled in](inst-database.webp "Database: the empty database ITFlow will use")
 
 Setup connects, checks the database is empty, and creates ITFlow's tables. Only then does it save the details in `config.php`.
 
 - If the database already has tables in it, setup stops. A new install needs an empty database.
-- If setup can't write `config.php`, it shows what to put in the file. Create the file yourself in ITFlow's folder, then click **I have created it**.
+- If setup can't write `config.php`, it shows what to put in the file. Create the file yourself in ITFlow's folder, then click **I Have Created It**.
 
-If you used the install script, this step is already done. Setup opens with **Create your account**:
+If you used the install script, this step is already done. Setup opens with **Create Your Account**:
 
 ![Setup after the install script, ready for an account](inst-welcome-ready.webp "After the install script: the database is ready")
 
@@ -79,7 +79,7 @@ The last step shows a few things to note before you sign in.
 - **Once you are signed in** - Get started opens and takes you through the rest, a step at a time: cron, email, backups, billing and support, your team and starter content, and your first client. The cron line ITFlow needs is here too, to copy. See [After installing](/install/after-install).
 - **Tell the ITFlow project about this install** - optional. It sends your company's name, website, city, state, country and currency to the ITFlow project, once, with a random id made for this install.
 
-Click **Finish and sign in**. Setup closes, and the sign-in page opens.
+Click **Finish and Sign In**. Setup closes, and the sign-in page opens.
 
 If you came to setup over http://, Finish warns you that signing in needs HTTPS. Get a certificate first. Only on a test install that stays on your own network, set `$config_https_only = FALSE;` in [config.php](/install/config-php) instead.
 
@@ -91,10 +91,10 @@ You can bring back an ITFlow you already have - when moving to a new server, say
 
 1. Choose the backup `.zip` from the old install's [Admin > Backup](/admin/maintenance#backup).
 2. Enter that install's **Backup encryption key**.
-3. Click **Restore the backup**.
+3. Click **Restore the Backup**.
 
 The restore replaces the database and the `uploads` folder. Sign in with an account from the backup. A backup too big to upload is restored [from the command line](/install/moving#command-line) instead.
 
 ## If setup stops part-way {#part-way}
 
-Setup saves each step as you go. Open ITFlow again and it carries on from where it stopped, with **Continue setup**. Once setup has finished, `/setup` goes to the sign-in page.
+Setup saves each step as you go. Open ITFlow again and it carries on from where it stopped, with **Continue Setup**. Once setup has finished, `/setup` goes to the sign-in page.

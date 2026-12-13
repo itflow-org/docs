@@ -36,7 +36,7 @@ The link is shown once, with the passphrase - copy them now, as they can't be sh
 
 ## What the client sees
 
-They open the link and, if you set one, type the passphrase or the code from their email. Then they see what you sent, with your company's name, copy buttons, and the 2FA code with a countdown when you included it. When they have what they need, **I have what I need - destroy this link** ends it.
+They open the link and, if you set one, type the passphrase or the code from their email. Then they see what you sent, with your company's name, copy buttons, and the 2FA code with a countdown when you included it. When they have what they need, **I Have What I Need - Destroy This Link** ends it.
 
 ![The passphrase page the client sees first](doc-share-guest.webp "First, the passphrase")
 
@@ -49,7 +49,7 @@ A document opens laid out as on its page, with the **Contents** of a long one be
 1. On the client's **Credentials**, use the arrow beside **New Credential** and pick **Ask the Client for a Login**.
 2. Under **What do you need?**, say what it's for - "Domain registrar login". They see this, and it becomes the credential's name when you save it.
 3. Pick who to **Ask**, how long the request **Works for**, and whether it asks for a passphrase or code first.
-4. Click **Make the request**.
+4. Click **Make the Request**.
 
 ![The Ask for a Login window](doc-share-ask.webp "Ask for a Login: they get a form to send it to you safely")
 

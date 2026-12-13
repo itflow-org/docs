@@ -29,7 +29,7 @@ To rename something in the list view, point at it and click the pencil beside it
 
 ### Download a folder {#zip}
 
-The **⋮** beside the folder's path has **Download as Zip**: everything in the folder and the folders under it, in the same folders. At the top level it's **Download everything as zip**. Documents go in as web pages, which open in any browser. Archived items are left out, and one zip can hold up to 2 GB.
+The **⋮** beside the folder's path has **Download as Zip**: everything in the folder and the folders under it, in the same folders. At the top level it's **Download Everything as ZIP**. Documents go in as web pages, which open in any browser. Archived items are left out, and one zip can hold up to 2 GB.
 
 ## Move things between folders {#move}
 
@@ -59,7 +59,7 @@ A file a client sent with a ticket can go in too - **Save to Files** beside it o
 
 ### Upload a folder {#upload-folder}
 
-To upload a whole folder with the folders inside it, click **Choose a folder** in the **Upload** window, or drop the folder onto the box or onto the list. The folders are made inside the folder you pick, each file goes into its own, and files go into folders that are already there when the names match. Files your computer keeps beside your own, such as `.DS_Store` and `Thumbs.db`, are left out.
+To upload a whole folder with the folders inside it, click **Choose a Folder** in the **Upload** window, or drop the folder onto the box or onto the list. The folders are made inside the folder you pick, each file goes into its own, and files go into folders that are already there when the names match. Files your computer keeps beside your own, such as `.DS_Store` and `Thumbs.db`, are left out.
 
 A folder goes up 20 files at a time, so it can be bigger than an upload of files - up to 1,000 files and 2 GB. The window counts them as they go, and says at the end how many went up and which were skipped. The `.md` files in it become documents, in their folders, with the pictures in the folder that they use.
 
@@ -88,7 +88,7 @@ A document can be written in Markdown, the plain-text formatting used on GitHub 
 - The **?** at the end of the toolbar shows how each is written in Markdown, for typing it yourself.
 - **Preview** shows the document as it will look. **Write** goes back to the box.
 - Paste or drop a picture into the box, or use the picture button, to add it. It shows in the box as `![Pasted image 1](pasted:1)` until you save, and is then kept with the document, as a pasted picture is in the editor.
-- **Rich text** switches it to the editor, and **Markdown** switches it back. What is already written comes over, either way. Colours, underlining, a table with merged cells or a picture with a set size have no Markdown of their own - they come over as HTML in the Markdown, and still show as they did. Alignment and indents don't come over. Switching to Markdown says when either happened.
+- **Rich Text** switches it to the editor, and **Markdown** switches it back. What is already written comes over, either way. Colours, underlining, a table with merged cells or a picture with a set size have no Markdown of their own - they come over as HTML in the Markdown, and still show as they did. Alignment and indents don't come over. Switching to Markdown says when either happened.
 
 ![The same document in Preview](doc-markdown-preview.webp "Preview: how the Markdown will look, with the table, checklist and quote")
 

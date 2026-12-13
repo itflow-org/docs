@@ -50,7 +50,7 @@ Closure days - public holidays your company is shut - fill themselves in on the 
 
 At the end of the pay period, check your days and click **Submit for Approval** at the foot of the page. Your approver is told.
 
-- **Take it back**, while it waits, opens it again to change something. Submit it again after.
+- **Take It Back**, while it waits, opens it again to change something. Submit it again after.
 - If your approver sends it back, it says why at the top. Put it right and submit it again.
 - Once it's approved, it says who approved it and when, and it's locked.
 

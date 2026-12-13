@@ -21,11 +21,11 @@ ITFlow is running, but some of it is switched off until you set it up. The first
 ![Get started, open on its first step](inst-start-cron.webp "Get started: the steps along the top, and the first one - cron")
 
 - The steps run along the top. Click any of them to go straight to it.
-- Each step is a short form. **Save and continue** saves it and goes on to the next.
-- **Skip for Now** leaves a step for later. On **Your team** it's **It's just me**.
+- Each step is a short form. **Save and Continue** saves it and goes on to the next.
+- **Skip for Now** leaves a step for later. On **Your team** it's **It's Just Me**.
 - A step ticks itself off once what it's about is set up - here, or on its own settings page. A step you skipped shows a dash until then.
-- **Do it later**, at the top, leaves at any time. What you've saved stays saved, and the dashboard shows what's left to carry on from.
-- **Skip all**, beside it, skips every step that's still to do, once you say yes, and the dashboard stops showing it. Each step is still in **Admin > Get started**, and doing one there ticks it off.
+- **Do It Later**, at the top, leaves at any time. What you've saved stays saved, and the dashboard shows what's left to carry on from.
+- **Skip All**, beside it, skips every step that's still to do, once you say yes, and the dashboard stops showing it. Each step is still in **Admin > Get started**, and doing one there ticks it off.
 
 **Billing** only shows while invoicing is turned on, and **Support** while ticketing is, in [Admin > Settings > Modules](/admin/settings#modules).
 
@@ -52,7 +52,7 @@ ITFlow needs a mailbox to send from: ticket updates, invoices, quotes and alerts
 - Under **Sent as**, give the **From address** and **From name** clients see. Invoices, quotes and ticket emails come from it too, until you give them their own in [Admin > Settings > Mail](/admin/mail#from-addresses).
 - To turn email into tickets, switch on **Turn email to a support mailbox into tickets** and give the mailbox's **IMAP server**, **Port**, **Encryption**, the **Support mailbox** and **Its password**. ITFlow reads it every minute: a new email is a new ticket, and a reply goes on its ticket.
 
-**Save and continue** saves it. **Save and Send Me a Test** saves it and emails you a test once cron is running - [the mail queue](/admin/mail#the-mail-queue) shows how it went.
+**Save and Continue** saves it. **Save and Send Me a Test** saves it and emails you a test once cron is running - [the mail queue](/admin/mail#the-mail-queue) shows how it went.
 
 > [!NOTE]
 > Microsoft 365 and Google Workspace sign in with an app you register with them, rather than a password. Set that up in [Admin > Settings > Mail](/admin/mail) first, then come back. The step keeps it and only asks for the address to send as.
@@ -75,7 +75,7 @@ Setup showed you the key on its last step. The Backups step shows it again, hidd
 - **What it takes** - **Everything** (the database and your files), or **The database only**
 - **Keep the last** so many backups, **For up to** so many days. 0 days keeps them however old they are. The same job clears old ones, and never before a new one is made.
 
-Switch on **I've kept a copy of the backup key somewhere else**, then click **Save and continue**. Backups aren't turned on until you have.
+Switch on **I've kept a copy of the backup key somewhere else**, then click **Save and Continue**. Backups aren't turned on until you have.
 
 Backups are kept on the server, in ITFlow's `uploads/backups` folder. Copy them somewhere else too - a backup on the same disk is lost with it. A snapshot of the whole VM is even better.
 
@@ -115,14 +115,14 @@ If you already have default SLAs, the step shows yours - with their time to reso
 
 ![The Your team step, inviting someone](inst-start-team.webp "Your team: who can sign in now, and someone to invite")
 
-The step lists who can sign in now, and who is invited. To add someone, give their **Name**, **Email** and **Role**, and click **Invite them**. Add as many people as you like, one at a time.
+The step lists who can sign in now, and who is invited. To add someone, give their **Name**, **Email** and **Role**, and click **Invite Them**. Add as many people as you like, one at a time.
 
 - With email set up, they're emailed an invite, once cron is running - a link to choose their own password and join. See [Invite someone](/admin/users#invite-someone).
 - Without email, the button is **Add Them**: ITFlow makes their password and shows it to you once - give it to them to sign in with, and they change it.
 - **Role** decides what they can see and change. Most people are **Technician**. See [Roles and permissions](/admin/roles).
 - A role that isn't an admin one sees every client, until you limit them in [Admin > Users](/admin/users#which-clients-they-see).
 
-Working on your own? Click **It's just me**.
+Working on your own? Click **It's Just Me**.
 
 ## Starter content {#starter-content}
 
@@ -150,19 +150,19 @@ Or click **Load the Demo Data** to look around first: 20 made-up clients, each w
 
 ## Where it stands {#summary}
 
-After the last step, Get started shows every step and where it stands. **Change** or **Set up** goes back to one.
+After the last step, Get started shows every step and where it stands. **Change** or **Set Up** goes back to one.
 
 ![Get started's summary](inst-start-summary.webp "The summary: every step, where it stands, and a way back to it")
 
-**Go to the dashboard** takes you into ITFlow.
+**Go to the Dashboard** takes you into ITFlow.
 
 ## On the dashboard {#dashboard}
 
-Until every step is done or skipped, the dashboard shows admins how far setting up has got and what's next. **Carry on** opens the next step. Click a step to go straight to it.
+Until every step is done or skipped, the dashboard shows admins how far setting up has got and what's next. **Carry On** opens the next step. Click a step to go straight to it.
 
 ![Finish setting up, on the dashboard](inst-start-card.webp "Finish setting up: how far it has got, and what's next")
 
-The **×** on the card stops showing it, as **Skip all** does. Get started stays in **Admin > Get started**, with how many steps are done or skipped, such as **3/8**.
+The **×** on the card stops showing it, as **Skip All** does. Get started stays in **Admin > Get started**, with how many steps are done or skipped, such as **3/8**.
 
 ## The rest of your settings {#settings}
 

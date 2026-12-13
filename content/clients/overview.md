@@ -22,7 +22,7 @@ ITFlow works their time zone out from the primary location's address - the count
 
 [Banners](/clients/banners) for the client, and for every client, show above the header.
 
-While the client is being [onboarded](/clients/onboarding#carry-on), **Finish onboarding** shows under the header, with how far it has got and **Carry on**.
+While the client is being [onboarded](/clients/onboarding#carry-on), **Finish onboarding** shows under the header, with how far it has got and **Carry On**.
 
 ## Needs attention
 

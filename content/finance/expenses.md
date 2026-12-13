@@ -27,7 +27,7 @@ Tick expenses and use **Bulk Action** to **Edit** them - their category, account
 5. Pick the account it was **Paid from** and how it was **Paid by**. If someone on the team paid it out of their own pocket, pick **Paid personally** and who paid it.
 6. Add a **Description**.
 7. On **Client & receipt**, if it was for a client, pick the **Client**. It counts as a direct cost of theirs in the Client Profitability report. Switch on **Bill it on to them** to bill it, with a markup. Add a **Reference** (their invoice or order number).
-8. Add the **Receipt**: click **Add a receipt**, then drop, paste or choose a photo or a PDF - on a phone or tablet, **Take a Photo** opens the camera straight away. Drag the corners and edges of a photo in to just the receipt, and click **Use this picture**. A PDF goes in as it is. See [Change a picture](/getting-started/account#picture).
+8. Add the **Receipt**: click **Add a receipt**, then drop, paste or choose a photo or a PDF - on a phone or tablet, **Take a Photo** opens the camera straight away. Drag the corners and edges of a photo in to just the receipt, and click **Use This Picture**. A PDF goes in as it is. See [Change a picture](/getting-started/account#picture).
 9. Click **Create**.
 
 ![The New Expense window](fin-expense-new.webp "New Expense: who, how much, what for and where it was paid from - the client and the receipt are on their own tab")
@@ -44,7 +44,7 @@ Click an expense to see it with its receipt.
 
 It shows the vendor, category, account, reference and client. For a billable expense, it says what it bills and whether it's waiting in [Unbilled Time](/billing/unbilled-time) or already on an invoice. **History** lists every change.
 
-Along the bottom: **Receipt** to download it, **Edit**, **Copy** and **Delete**. No receipt yet? Click **Add a receipt** at the top - it's saved as soon as you click **Use this picture** (or **Use this file** for a PDF).
+Along the bottom: **Receipt** to download it, **Edit**, **Copy** and **Delete**. No receipt yet? Click **Add a receipt** at the top - it's saved as soon as you click **Use This Picture** (or **Use This File** for a PDF).
 
 ## Bill an expense to the client
 

@@ -20,7 +20,7 @@ On the right is the one action for where the ticket is:
 - **Reopen** and **Close** once it's resolved.
 - **Invoice** once a billable ticket is done.
 
-The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Log a Trip**, **Merge into Another Ticket**, **[Link related tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
+The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Log a Trip**, **Merge into Another Ticket**, **[Link Related Tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
 
 ![The ticket's menu](sd-ticket-menu.webp "The ticket's ⋮ menu")
 
@@ -82,7 +82,7 @@ Sending a reply or note puts the time on it and stops the timer. The ticket come
 
 #### Undo send {#undo-send}
 
-An email or text reply waits 10 seconds before it goes - "Emailing it in 10 seconds" under the reply box, with **Undo** and **Send now**. **Undo** (or <kbd>Esc</kbd>) leaves it in the reply box, just as it was, to change or send later. Nothing about it has happened yet: no email or text, no new status, no time added, no assigning. Leaving the page while it waits asks first - and what you typed is kept as a draft either way. Notes go at once.
+An email or text reply waits 10 seconds before it goes - "Emailing it in 10 seconds" under the reply box, with **Undo** and **Send Now**. **Undo** (or <kbd>Esc</kbd>) leaves it in the reply box, just as it was, to change or send later. Nothing about it has happened yet: no email or text, no new status, no time added, no assigning. Leaving the page while it waits asks first - and what you typed is kept as a draft either way. Notes go at once.
 
 What you type is kept as you write. Leave the page, close the browser or get signed out, and it's still in the reply box next time, with a note saying so - pick who it's for to carry on, or **discard it**. Sending it clears it, and one left untouched for a month goes.
 
@@ -195,7 +195,7 @@ Paste or drop a screenshot straight into a reply, a note or the ticket's details
 - A picture from an internal note, put into a reply the client can see, is copied into that reply, so the client sees it too. Merging a ticket copies its pictures into the ticket it goes into.
 - Take a picture out when you edit a reply or the ticket's details, or redact it, and it's deleted.
 
-Pictures a client's email loads from other sites - a logo, or a tracking pixel that tells the sender when the email was read and from where - are hidden, and a note above the conversation says so. Click **Show pictures** to see them, on the ticket or its quick look. Pictures kept with the ticket always show.
+Pictures a client's email loads from other sites - a logo, or a tracking pixel that tells the sender when the email was read and from where - are hidden, and a note above the conversation says so. Click **Show Pictures** to see them, on the ticket or its quick look. Pictures kept with the ticket always show.
 
 Pictures in tickets from before 26.12.3 move to files by themselves, a batch every minute, with the **Ticket Pictures** job in [Maintenance > Cron](/admin/maintenance#cron).
 
@@ -336,7 +336,7 @@ Link tickets that are about the same thing - one outage at several clients, or a
 2. Tick the tickets it's related to. Any client's open tickets are offered, and those closed in the last 90 days - search by number, subject or client. The ones it's related to already are ticked: untick one to take it out.
 3. Click **Done**, or anywhere else.
 
-![The related tickets list with two tickets ticked](sd-ticket-link.webp "Link related tickets: tick the others, any client's")
+![The related tickets list with two tickets ticked](sd-ticket-link.webp "Link Related Tickets: tick the others, any client's")
 
 Linking a ticket to one that's already related to others brings it in with them all. To link several at once, tick them on the [tickets list](/service-desk/tickets#bulk) and use **Bulk Action** > **Link Together**.
 

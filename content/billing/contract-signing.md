@@ -70,7 +70,7 @@ The **Signing** card on the contract's page says where it stands - sent, opened,
 
 ![The Signing card, waiting to be countersigned](bill-contract-signing.webp "Signing: sent, opened and signed by the client - and waiting for you to countersign")
 
-It also has **Send to Sign** for an active contract, the signing link to copy, **Send the Link Again**, **Withdraw**, the copy sent or signed - **Copy sent** or **Signed copy** - to view or download, and the requests before this one.
+It also has **Send to Sign** for an active contract, the signing link to copy, **Send the Link Again**, **Withdraw**, the copy sent or signed - **Copy Sent** or **Signed Copy** - to view or download, and the requests before this one.
 
 The signed PDF ends with how it was signed: when it was sent and opened, who signed it, when and from which IP address, and the document's SHA-256 fingerprint.
 

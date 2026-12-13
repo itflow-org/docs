@@ -26,7 +26,7 @@ A draft is marked **Draft** until it's published. Publish one from its page, or 
 
 ### Write it in Markdown {#markdown}
 
-An article can be written in Markdown, the plain-text formatting used on GitHub and in many notes apps, just as a document can. Pick **Markdown** above the editor in **New Article** or **Edit**. It has the same toolbar, **Write** and **Preview**, and switching between **Rich text** and **Markdown** brings what's written across either way - see [Write it in Markdown](/documentation/files-and-documents#markdown) for documents, which works the same. **New Article** starts in whichever of the two you picked last.
+An article can be written in Markdown, the plain-text formatting used on GitHub and in many notes apps, just as a document can. Pick **Markdown** above the editor in **New Article** or **Edit**. It has the same toolbar, **Write** and **Preview**, and switching between **Rich Text** and **Markdown** brings what's written across either way - see [Write it in Markdown](/documentation/files-and-documents#markdown) for documents, which works the same. **New Article** starts in whichever of the two you picked last.
 
 A Markdown article shows the same as any other everywhere it's read: its page, the client portal, the public help center, a ticket reply and its PDF. The line under its title says **Markdown**. Its versions keep the Markdown, so restoring one brings back the way it was written then.
 
@@ -140,7 +140,7 @@ Articles for **Anyone** can also go on a public help center: a page of its own, 
 
 ![The public help center](sd-kb-help-center.webp "The public help center: every category down the left")
 
-It's light or dark as the reader's own device is set. The button beside **Sign in** switches it, and their choice stays on that browser - shared with the client portal, so a contact who picked dark there sees the help center dark too. Picking what their device is set to goes back to following it.
+It's light or dark as the reader's own device is set. The button beside **Sign In** switches it, and their choice stays on that browser - shared with the client portal, so a contact who picked dark there sees the help center dark too. Picking what their device is set to goes back to following it.
 
 ![The public help center in dark mode](sd-kb-help-center-dark.webp "In dark mode, as the reader's device is set or as they picked")
 

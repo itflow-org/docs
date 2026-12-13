@@ -41,17 +41,17 @@ For them, California overtime applies in place of your company's: over 8 hours a
 
 At the end of the period they click **Sign and Submit** - or **Sign My Hours** when timesheets aren't approved:
 
-![Signing a timesheet](ts-california-sign.webp "Sign and submit: the statement, meal periods and rest breaks, and their name as their signature")
+![Signing a timesheet](ts-california-sign.webp "Sign and Submit: the statement, meal periods and rest breaks, and their name as their signature")
 
 1. Tick that the times are complete and accurate, and that they didn't work off the clock.
 2. Under **Meal periods and rest breaks**, say they were able to take every one they were entitled to except where they said otherwise, or report something else.
-3. **Type your full name to sign**, and click **Sign and submit**.
+3. **Type your full name to sign**, and click **Sign and Submit**.
 
 The signature is kept with the statement word for word, when and from where it was signed, and a copy of the times it covers. Their approver sees anything they reported. Taking it back, sending it back or reopening it sets the signature aside, and they sign again next time. A timesheet on California rules is submitted by the person only - nobody can do it for them.
 
 ## When someone else changes their times {#changes}
 
-An approver who changes their times has to say **Why**. Every change is kept, with who made it, before and after, and the person is asked to look over it: **Changes made by someone else** on their timesheet, with **I have reviewed these**.
+An approver who changes their times has to say **Why**. Every change is kept, with who made it, before and after, and the person is asked to look over it: **Changes made by someone else** on their timesheet, with **I Have Reviewed These**.
 
 ## In the payroll report {#payroll}
 

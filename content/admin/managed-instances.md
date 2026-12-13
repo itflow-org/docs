@@ -86,7 +86,7 @@ You're notified when an instance stops checking in for ten minutes - or, for a n
 
 ### Errors {#errors}
 
-Each instance sends its errors with its check-in every minute, in full - when it logged each one, its category and what it says. The newest show under **Errors** on its page; **View all** lists every one it has sent, newest first, to search and to filter by category. **Last 24 hours** has the day's, and **Not on a ticket** the ones nobody has put on a ticket yet.
+Each instance sends its errors with its check-in every minute, in full - when it logged each one, its category and what it says. The newest show under **Errors** on its page; **View All** lists every one it has sent, newest first, to search and to filter by category. **Last 24 hours** has the day's, and **Not on a ticket** the ones nobody has put on a ticket yet.
 
 ![Errors](adm-managed-instance-errors.webp "Errors: an instance's errors in full, with the ticket each went on")
 

@@ -76,12 +76,12 @@ Reminders go out within a minute of their time, and each one only once. They nee
 
 Every technician has a private link to subscribe to from their phone, Outlook, Google Calendar, Apple Calendar, Nextcloud or Thunderbird. It stays up to date as work is booked.
 
-1. On the calendar, click **Set it up** (or **My Calendar Link** once you have one) under the calendars.
+1. On the calendar, click **Set It Up** (or **My Calendar Link** once you have one) under the calendars.
 2. Under **What it shows**, pick **Just mine** or **The whole team**, and which of **Scheduled tickets**, **Events** and **Projects** to include.
 3. Switch on **Busy only** to show just the times, with no titles, clients or addresses - for a calendar other people can see.
 4. Click **Make My Link**, copy it, and follow the setup help for your calendar app.
 
-![The My calendar link window](sd-calendar-feed.webp "Your calendar link: just yours or the whole team's, and how much it shows")
+![The My Calendar Link window](sd-calendar-feed.webp "Your calendar link: just yours or the whole team's, and how much it shows")
 
 > [!WARNING]
 > Anyone with the link can read what it shows, so keep it to yourself. If it gets out, click **Make a New Link** in the same window - the old one stops working - or **Stop the Link** altogether. It also stops working when your account is disabled, and only shows what your role and client access let you see.

@@ -97,7 +97,7 @@ The onboarding [project](/service-desk/projects), with its tickets raised from a
 
 ![The summary with every step done](cl-onboard-done.webp "The summary: every step and where it stands")
 
-After the last step, the summary lists every step with where it stands, and **Change** or **Do it now** goes back to one. Click **Finish** when you're done.
+After the last step, the summary lists every step with where it stands, and **Change** or **Do It Now** goes back to one. Click **Finish** when you're done.
 
 A step ticks itself off however it was done - here, or anywhere else in ITFlow. Once the client has a location, a contact, a contract, a recurring invoice, a vendor or license, or a project, that step is done.
 
@@ -105,7 +105,7 @@ A step ticks itself off however it was done - here, or anywhere else in ITFlow. 
 
 ![Finish onboarding, on the client's overview](cl-onboard-card.webp "Finish onboarding on the client's overview: how far it has got and what's next")
 
-Until every step is done or skipped, the client's [overview](/clients/overview) shows **Finish onboarding**, with how far it has got and what is next. **Carry on** opens the next step, and each chip goes straight to its step. **Do it later**, at the top of every step, takes you to the overview.
+Until every step is done or skipped, the client's [overview](/clients/overview) shows **Finish onboarding**, with how far it has got and what is next. **Carry On** opens the next step, and each chip goes straight to its step. **Do It Later**, at the top of every step, takes you to the overview.
 
 The card goes once you click **Finish** on the summary, or its **×**. Onboarding stays in the client's **⋮** menu - **Carry On Onboarding** while the card shows, and **Onboarding** after. The clients list has **Carry On Onboarding** in the row's **⋮** until you click **Finish** or the card's **×**. Starting onboarding and finishing it are in the client's audit log.
 

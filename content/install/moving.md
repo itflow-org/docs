@@ -50,7 +50,7 @@ Running as `www-data` keeps the restored files owned by the web server's user. T
    sudo -u www-data php scripts/update_cli.php --update_db
    ```
 4. Put the cron entry back: `mv /root/itflow.cron /etc/cron.d/itflow`
-5. Open ITFlow. After a restore from the command line, the setup wizard opens, because setup was never finished on the new server. Click **Continue setup**, then **Finish and sign in**.
+5. Open ITFlow. After a restore from the command line, the setup wizard opens, because setup was never finished on the new server. Click **Continue Setup**, then **Finish and Sign In**.
 6. Sign in with an account from the backup. Its password and two-step sign-in are as they were on the old server.
 7. In **Admin > Cron**, check the top of the page says **Cron is running**.
 8. Send a test email from [Admin > Settings > Mail](/admin/mail), and check a few clients' files open.

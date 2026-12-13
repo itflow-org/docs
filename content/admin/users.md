@@ -67,7 +67,7 @@ From a row's menu:
 - **Get the Link** makes a new link for you to send them yourself, shown once at the top of the page. The one sent before stops working.
 - **Cancel Invite** stops the link working.
 
-![An invite link to pass on](adm-user-invite-link.webp "Get the link: shown once, to send them yourself")
+![An invite link to pass on](adm-user-invite-link.webp "Get the Link: shown once, to send them yourself")
 
 To change an invite - a different role, say - use **New User** again with the same email. Their invite takes what you set now, and they're sent a new link.
 
@@ -184,7 +184,7 @@ You never set a password for a contact here - they choose their own from the ema
 
 ## Sign-ins
 
-**Admin > Logs > Sign-ins** shows who signs in and from where: each agent and portal contact with their last sign-in, how many sign-ins and failed ones, and how many addresses they've used. **People** and **IP addresses**, beside the search, switch between the two, with how many of each: **IP addresses** shows each address, the accounts it tried, and whether it's being turned away now.
+**Admin > Logs > Sign-ins** shows who signs in and from where: each agent and portal contact with their last sign-in, how many sign-ins and failed ones, and how many addresses they've used. **People** and **IP Addresses**, beside the search, switch between the two, with how many of each: **IP Addresses** shows each address, the accounts it tried, and whether it's being turned away now.
 
 ![Sign-ins](adm-sign-ins.webp "Sign-ins: who signs in, from where, and the failures")
 

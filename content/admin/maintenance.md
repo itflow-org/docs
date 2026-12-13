@@ -228,7 +228,7 @@ The Update Check job looks for updates once a day; **Check Now** looks straight 
 - **What's new** - each release's notes from the changelog, newest first, with any step of its own under **Upgrading**. The notes for developers and the commits behind them are folded away.
 - **What to do first** - take a backup, read what's changing, pick a quiet time - and whether any of ITFlow's own files have been changed on this install. Updating puts back the released versions, so those changes would be lost. Your `config.php`, `uploads` and `custom` folders are never touched.
 
-**Update ITFlow** hands the update to cron, which updates the files and then the database within a minute. The page shows it running and refreshes itself, then says when ITFlow was updated - or, if it stopped, what stopped it. When the database is behind ITFlow's files - after the files were put in place by hand, say - the button is **Finish updating**.
+**Update ITFlow** hands the update to cron, which updates the files and then the database within a minute. The page shows it running and refreshes itself, then says when ITFlow was updated - or, if it stopped, what stopped it. When the database is behind ITFlow's files - after the files were put in place by hand, say - the button is **Finish Updating**.
 
 **From the command line** has the command to run the same update in a shell, with this server's folder and user filled in. See [Updating ITFlow](/install/updating).
 
@@ -247,7 +247,7 @@ An ITFlow [managed by another](/admin/managed-instances#managed-by) is updated f
 
 ![Starter content](adm-starter.webp "Starter content: how much there is to add, each pack with its Add, and the totals at a glance")
 
-The top of the page says how much of the library you don't have yet, and **Add all** adds all of it at once. Each pack under it says how many it would add and how many of it you already have, with its own **Add**. **At a glance**, at the side, has the totals.
+The top of the page says how much of the library you don't have yet, and **Add All** adds all of it at once. Each pack under it says how many it would add and how many of it you already have, with its own **Add**. **At a glance**, at the side, has the totals.
 
 Adding never overwrites or deletes anything: what you already have under the same name is skipped, so adding twice never makes duplicates. When a newer version of ITFlow brings improved templates, **Update**, beside a pack you have some of, brings yours up to date - it asks first, as it replaces what they hold.
 
@@ -265,7 +265,7 @@ Everything is ticked to start with. Untick what you don't want, or use **All** a
 
 ### Clear out unused {#clear-out}
 
-**Clear out unused**, beside a pack's counts, is there when some of what you have from it isn't used yet: a category no ticket, invoice, expense or product has, a tag on nothing, a template nothing was made from, a canned response never put in a reply, a Knowledge Base article still the draft it came in as, or a product on no invoice, quote or asset. It lists them, all ticked, and says how many are in use and stay. Untick what you want to keep and click **Archive Them**.
+**Clear Out Unused**, beside a pack's counts, is there when some of what you have from it isn't used yet: a category no ticket, invoice, expense or product has, a tag on nothing, a template nothing was made from, a canned response never put in a reply, a Knowledge Base article still the draft it came in as, or a product on no invoice, quote or asset. It lists them, all ticked, and says how many are in use and stay. Untick what you want to keep and click **Archive Them**.
 
 ![Clear out unused, open on Categories](adm-starter-clear.webp "Clear out unused: what came from the Categories pack that nothing uses yet, to archive")
 

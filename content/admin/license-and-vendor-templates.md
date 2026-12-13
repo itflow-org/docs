@@ -31,7 +31,7 @@ A vendor template is a vendor your clients use again and again - the ISPs, the h
 
 - **Add to Clients** adds it as a vendor to several clients at once.
 - **Who should have it** - every client, or those with a tag. **Required** shows who's missing it.
-- **Out of step** shows clients' vendors made from it whose details now differ from the template - a support number that changed, say - so you can bring them back in line.
+- **Out of Step** shows clients' vendors made from it whose details now differ from the template - a support number that changed, say - so you can bring them back in line.
 
 Agents pick a template when they add a vendor to a client - see [Vendors](/clients/vendors). A client's own account number, PIN and contacts stay on the client's vendor.
 

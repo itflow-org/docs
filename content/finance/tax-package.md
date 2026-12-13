@@ -4,7 +4,7 @@ description: Everything your accountant asks for at year end - the year's summar
 where: Tools > Reports > Tax Collected > Tax Package
 ---
 
-At year end your accountant, bookkeeper or tax preparer asks for the same things every time: what came in and went out, the sales tax, the bank balances, what clients still owed, who you paid for a 1099, the mileage, and the receipts. **Tax Package** gathers all of it for one tax year, and **Download package** hands it over as a single ZIP file.
+At year end your accountant, bookkeeper or tax preparer asks for the same things every time: what came in and went out, the sales tax, the bank balances, what clients still owed, who you paid for a 1099, the mileage, and the receipts. **Tax Package** gathers all of it for one tax year, and **Download Package** hands it over as a single ZIP file.
 
 ![The Tax Package report](fin-tax-package.webp "Tax Package: the year's figures, then profit and loss by quarter")
 
@@ -35,7 +35,7 @@ With **Bookkeeping** switched off in [Admin > Settings > Modules](/admin/setting
 
 ## Download the package
 
-Click **Download package**. The ZIP has:
+Click **Download Package**. The ZIP has:
 
 | File | What's in it |
 |---|---|
