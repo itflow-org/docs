@@ -10,7 +10,12 @@ Click a ticket to open its page. The line above it - the client, **Tickets**, th
 
 ## The header
 
-At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. If someone else on your team has the ticket open, it says so here, so you don't both reply.
+At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. Its status and priority are pills under the subject - click one to change it, as in **Details**.
+
+- Click the subject to change it in place - <kbd>Enter</kbd> or **Save** keeps it, <kbd>Esc</kbd> puts it back. The change goes in the ticket's history.
+- The buttons beside the subject copy the ticket's number, and its link to send to someone on your team.
+- When someone else on your team has the ticket open, their picture shows beside the status, with a pen on it while they're writing a reply - point at it for who - so you don't both reply.
+- While the reply box's timer has time on it, it shows beside **Resolve** too: click it to pause the timer or carry on, without scrolling down to the reply box.
 
 If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge under the subject says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
 
@@ -20,9 +25,24 @@ Under it are **Edit**, which opens **Edit Ticket**, and the one action for where
 - **Reopen** and **Close** once it's resolved.
 - **Invoice** once a billable ticket is done.
 
-The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Log a Trip**, **Merge into Another Ticket**, **[Link Related Tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
+The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **[Keyboard Shortcuts](#shortcuts)**, **Log a Trip**, **Merge into Another Ticket**, **[Link Related Tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
 
 ![The ticket's menu](sd-ticket-menu.webp "The ticket's ⋮ menu")
+
+## Keyboard shortcuts {#shortcuts}
+
+On a ticket, while you aren't typing in a box:
+
+| Key | Does |
+|---|---|
+| <kbd>R</kbd> | Reply - an email reply, or a public note when it can't be emailed |
+| <kbd>N</kbd> | Internal note |
+| <kbd>P</kbd> | Public note |
+| <kbd>Ctrl</kbd> <kbd>Enter</kbd> | Send the reply, from the reply box - <kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac |
+| <kbd>E</kbd> | Edit the ticket |
+| <kbd>J</kbd> / <kbd>K</kbd> | The next / previous reply |
+| <kbd>A</kbd>, <kbd>T</kbd>, <kbd>H</kbd> | The **All**, **Tasks** and **History** tabs |
+| <kbd>?</kbd> | The list of shortcuts - **Keyboard Shortcuts** in the ticket's **⋮** menu shows it too |
 
 ## Print a work order {#work-order}
 
@@ -74,7 +94,7 @@ What you type is kept as a draft as you go, with the type you picked. Come back 
 2. Add files under **Attach files** if you need to, or drop them onto the reply box.
 3. Pick the **Status after this** - for example, set it to On Hold while you wait for a part.
 4. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. **+15m**, **+30m** and **+1h** add time in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - or type the date, start and end yourself. See [When the time was worked](#work-times).
-5. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
+5. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply - or press <kbd>Ctrl</kbd> <kbd>Enter</kbd> (<kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac) in the reply box. The arrow beside it sends and changes the status in one go: **... and Resolve**, while no tasks are open, or **... and Put On Hold**. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
 
 On a billable ticket, a reply with no time asks first: **Send without time**, or **Add time** to go back and enter it.
 
@@ -177,7 +197,15 @@ Under the reply box, the ticket's work is in tabs, each with a count:
 
 Come back to the same ticket - reload it, or after adding or ticking a task - and the tab you were on is still open. Open it from anywhere else and it starts on **All**.
 
+Above the reply box is the request - what was asked for when the ticket was opened - as the conversation's first message, under who asked: the contact, the agent who opened it, or what raised it, such as a recurring ticket. Its **⋮** has **Quote in Reply** and **Edit**.
+
 The conversation is a thread, newest first, each reply under its writer's picture. Each kind has its colour: a client's reply grey, marked **From client** - and **By text** when they texted it - an internal note amber, a public note teal, an email reply blue and a text reply green, each saying which in words too, with the time logged with it. A text reply says who it was texted to and whether it went. A note that [mentions you](#mention) also says **Mentions you**.
+
+On **All**, what changed - the status, priority, who it's assigned to, CCs, what was linked - shows as a small line between the replies, when it changed. More than three in a row show two, with **more changes** for the rest. **Public** and **Internal** leave them out.
+
+A long message shows its start, with **Show more** for the rest. The email a client's reply quoted - "On ... wrote:" and what follows - is folded behind **•••** under the reply, as a mail program does: click it to see it.
+
+**Quote in Reply** in a reply's **⋮** puts what it says in the reply box as a quote, under who wrote it - an email reply for the client's, an internal note for one of yours, unless you'd picked a type already.
 
 An email reply also says who it was emailed to - **Emailed to Priya Raghavan and 1 more**. Click that to see each person and where their email stands:
 
