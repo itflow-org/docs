@@ -43,7 +43,7 @@ Anything nothing fills in - a contract with no contact, say - is pointed out bef
 3. Add **A note for them**, if you like. It goes in the email.
 4. Click **Send**. **Preview** shows the document first.
 
-![The Send to sign window](bill-contract-send.webp "Send to sign: who signs for the client, and a note for them")
+![The Send to Sign window](bill-contract-send.webp "Send to Sign: who signs for the client, and a note for them")
 
 They're emailed a link to read and sign it. They can sign from the link, or in the [client portal](/portal/billing#contracts), where **Billing > Contracts** lists their contracts and the home page shows the ones waiting for their signature.
 

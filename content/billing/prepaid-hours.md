@@ -35,7 +35,7 @@ After-hours work is covered too, unless the contract has an **After hours** rate
 
 Hours are added to a draft or active contract, or a cancelled one until its last day.
 
-![The Add hours window](bill-contract-hours-add.webp "Add hours: how many, the price, the days they're good for, and a draft invoice")
+![The Add Hours window](bill-contract-hours-add.webp "Add Hours: how many, the price, the days they're good for, and a draft invoice")
 
 ## How hours are drawn {#draw}
 

@@ -87,7 +87,7 @@ To do it for many assets at once, tick them on the assets list and use **Bulk Ac
 
 When a device is linked to the wrong asset - or came in as a new asset beside the one you'd already entered for it - use **⋮ > Link to another asset** on its card. Pick the asset it is. Assets another device from Tactical already has can't be picked.
 
-![The Link to another asset window](doc-asset-rmm-link.webp "Link to another asset: the asset it is, and archiving the one Tactical made for it")
+![The Link to Another Asset window](doc-asset-rmm-link.webp "Link to Another Asset: the asset it is, and archiving the one Tactical made for it")
 
 The asset you pick keeps its name and what you've entered, and gets what it's missing from Tactical straight away. Tick **Archive** to archive the asset the device had - it's ticked when Tactical made that asset for this device. The message has **Undo** for the archive. Both assets' history says what was linked.
 

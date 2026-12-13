@@ -30,7 +30,7 @@ Rather than downloading the PDF and attaching it to an email, you can send it as
 3. Pick who it's for, how long it **Works for**, how many times it **Can be opened** and what it asks for **Before it opens**, as for any shared link.
 4. Click **Make the Link**. Copy the link, and the passphrase if it has one - they're shown once.
 
-![The share window for the IT documentation, with the parts to include, passwords switched on, and who it's for](cl-export-share.webp "Share the IT documentation: the parts to include, then who it's for and how long it works")
+![The share window for the IT documentation, with the parts to include, passwords switched on, and who it's for](cl-export-share.webp "Share the IT Documentation: the parts to include, then who it's for and how long it works")
 
 The PDF is made when you make the link, from what you can see - changes to the client after that aren't in it. It's kept encrypted with the link's own key until the link stops working, and then deleted, so neither the server's disk nor its database can open it without the link.
 

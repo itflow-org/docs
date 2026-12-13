@@ -145,7 +145,7 @@ To add one, open the asset and click **New > Interface** (or **New Interface** o
 3. On **Connected to**, pick the device and port it's plugged into - port 12 on the switch, say. The other end is linked too.
 4. Click **Create**.
 
-![The New interface window](doc-interface-form.webp "A new interface: its port, type and VLANs, then its address and what it's plugged into")
+![The New Interface window](doc-interface-form.webp "A new interface: its port, type and VLANs, then its address and what it's plugged into")
 
 ### Port maps
 

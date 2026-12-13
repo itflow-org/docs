@@ -51,7 +51,7 @@ A document opens laid out as on its page, with the **Contents** of a long one be
 3. Pick who to **Ask**, how long the request **Works for**, and whether it asks for a passphrase or code first.
 4. Click **Make the request**.
 
-![The Ask for a login window](doc-share-ask.webp "Ask for a login: they get a form to send it to you safely")
+![The Ask for a Login window](doc-share-ask.webp "Ask for a Login: they get a form to send it to you safely")
 
 They get a form for the website, username, password and 2FA secret. When they send it, you get a notification and an email, and it waits in **Shared Links** under **Sent back** until you save it to the client's credentials or discard it.
 

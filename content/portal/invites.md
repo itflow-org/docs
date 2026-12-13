@@ -13,7 +13,7 @@ You don't have to make someone a contact before they can use the portal. Invite 
 3. Under **What else they see**, switch on **Technical** or **Billing** for what they should see beyond their own tickets. See [What each contact can see](/portal/access#what-each-contact-can-see).
 4. Click **Send Invites**.
 
-![The Invite people window](cl-contact-invite.webp "Invite people: their addresses, and what else they see")
+![The Invite to the Portal window](cl-contact-invite.webp "Invite to the Portal: their addresses, and what else they see")
 
 Each gets an email from you with a link to join. The link works once, for 7 days.
 
