@@ -10,11 +10,12 @@ Click a ticket to open its page. The line above it - the client, **Tickets**, th
 
 ## The header
 
-At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. Its status and priority are pills under the subject - click one to change it, as in **Details**.
+At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. Its status and priority are pills under the subject - click one to change it.
 
 - Click the subject to change it in place - <kbd>Enter</kbd> or **Save** keeps it, <kbd>Esc</kbd> puts it back. The change goes in the ticket's history.
 - The buttons beside the subject copy the ticket's number, and its link to send to someone on your team.
 - When someone else on your team has the ticket open, their picture shows beside the status, with a pen on it while they're writing a reply - point at it for who - so you don't both reply.
+- When someone else replies while you have the ticket open - the client, or a note from your team - a bar at the bottom of the screen says who. **Show It** loads the page with it; what you've typed in the reply box is kept as a draft.
 - While the reply box's timer has time on it, it shows beside **Resolve** too: click it to pause the timer or carry on, without scrolling down to the reply box.
 
 If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge under the subject says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
@@ -40,6 +41,7 @@ On a ticket, while you aren't typing in a box:
 | <kbd>P</kbd> | Public note |
 | <kbd>Ctrl</kbd> <kbd>Enter</kbd> | Send the reply, from the reply box - <kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac |
 | <kbd>E</kbd> | Edit the ticket |
+| <kbd>M</kbd> | Assign it to you |
 | <kbd>J</kbd> / <kbd>K</kbd> | The next / previous reply |
 | <kbd>A</kbd>, <kbd>T</kbd>, <kbd>H</kbd> | The **All**, **Tasks** and **History** tabs |
 | <kbd>?</kbd> | The list of shortcuts - **Keyboard Shortcuts** in the ticket's **⋮** menu shows it too |
@@ -62,16 +64,14 @@ Internal notes and fill-ins for your team only never print, so a work order is s
 
 ## Details
 
-The **Details** card shows where the ticket stands. Click a value to change it.
+The **Details** card, first on the right, shows where the ticket stands. Click a value to change it. The ticket's status and priority are in [the header](#the-header), under its subject: the status - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor", some of which pause the SLA clock - and the priority, Low, Medium, High or Urgent.
 
-![The Details card: status, priority, assigned to, SLA, category, scheduled, billing and time logged](sd-ticket-details.webp "Details: click any value to change it")
+![The Details card: assigned to, SLA, category, scheduled, billing and time logged](sd-ticket-details.webp "Details: click any value to change it")
 
-- **Status** - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor". Some statuses pause the SLA clock.
-- **Priority** - Low, Medium, High or Urgent.
-- **Assigned to** - the technician working it. They're told when you change it. If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
+- **Assigned to** - the technician working it. They're told when you change it. **Assign to Me** under it takes the ticket in one click - or press <kbd>M</kbd>. If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
 - **Additional agents** - other technicians helping, each with their booking. See [Get help from another technician](#helpers).
 - **SLA** - the next target and when it's due, or **Breached** once it's missed. Its pencil changes the ticket's SLA plan. See [SLAs](#slas) below.
-- **Category**, **Scheduled** (see [Book a visit](#book-a-visit-or-a-call)), **Project** - the project it's part of, with its phase or progress, when it's on one - **Billing** and **Time logged**.
+- **Category**, **Scheduled** (see [Book a visit](#book-a-visit-or-a-call)), **Project** - the project it's part of, with its phase or progress, when it's on one - **Billing** and **Time logged**, which says who logged it when more than one technician did.
 
 ## Reply to the client or your team {#reply}
 
@@ -91,12 +91,14 @@ What you type is kept as a draft as you go, with the type you picked. Come back 
 ![The reply box with Email reply picked](sd-reply.webp "The reply box: who will see it, the To line, the editor, files, the time worked and when, and the status after it")
 
 1. Type your reply. To use a canned response, click **Canned Response** or type <kbd>/</kbd> in the reply. See [Canned responses](/service-desk/canned-responses). To send a how-to, click **Knowledge Base** - see [Knowledge Base](/service-desk/knowledge-base#tickets).
-2. Add files under **Attach files** if you need to, or drop them onto the reply box.
+2. Add files under **Attach files** if you need to, or drop them onto the reply box. Each one shows under it with its size - its **×** takes it off again.
 3. Pick the **Status after this** - for example, set it to On Hold while you wait for a part.
 4. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. **+15m**, **+30m** and **+1h** add time in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - or type the date, start and end yourself. See [When the time was worked](#work-times).
 5. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply - or press <kbd>Ctrl</kbd> <kbd>Enter</kbd> (<kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac) in the reply box. The arrow beside it sends and changes the status in one go: **... and Resolve**, while no tasks are open, or **... and Put On Hold**. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
 
 On a billable ticket, a reply with no time asks first: **Send without time**, or **Add time** to go back and enter it.
+
+On a phone, a bar along the bottom of the screen has **Note**, **Email** - **Public note** when it can't be emailed - **Tasks** and **Top**, wherever you've scrolled to.
 
 Sending a reply or note puts the time on it and stops the timer. The ticket comes back with the timer stopped - "Stopped with your reply" - and it stays stopped until you click ▶ to time more. When your admin has the timer start on opening a ticket, it starts again the next time you open the ticket from somewhere else. Choosing On Hold, Resolved or Closed under **Status after this** pauses the timer too, as the work is done.
 
@@ -199,7 +201,11 @@ Come back to the same ticket - reload it, or after adding or ticking a task - an
 
 Above the reply box is the request - what was asked for when the ticket was opened - as the conversation's first message, under who asked: the contact, the agent who opened it, or what raised it, such as a recurring ticket. Its **⋮** has **Quote in Reply** and **Edit**.
 
-The conversation is a thread, newest first, each reply under its writer's picture. Each kind has its colour: a client's reply grey, marked **From client** - and **By text** when they texted it - an internal note amber, a public note teal, an email reply blue and a text reply green, each saying which in words too, with the time logged with it. A text reply says who it was texted to and whether it went. A note that [mentions you](#mention) also says **Mentions you**.
+#### Pinned replies {#pinned}
+
+**Pin to the Top** in a reply's **⋮** keeps it under the request, above the reply box, for everyone on your team - a handover note, or how the client wants to be reached. **Show** beside it opens the conversation at the reply, and **×** unpins it - so does **Unpin** in its **⋮**. Pinning and unpinning go in the ticket's history.
+
+The conversation is a thread, newest first, each reply under its writer's picture, with how long ago it was - kept current while the page stays open. Each kind has its colour: a client's reply grey, marked **From client** - and **By text** when they texted it - an internal note amber, a public note teal, an email reply blue and a text reply green, each saying which in words too, with the time logged with it. A text reply says who it was texted to and whether it went. A note that [mentions you](#mention) also says **Mentions you**.
 
 On **All**, what changed - the status, priority, who it's assigned to, CCs, what was linked - shows as a small line between the replies, when it changed. More than three in a row show two, with **more changes** for the rest. **Public** and **Internal** leave them out.
 
