@@ -4,7 +4,7 @@ description: The ticket page - replying to the client or your team, logging time
 where: Support > Tickets > a ticket
 ---
 
-Click a ticket to open its page. The line above it - the client, **Tickets**, then the ticket's number - goes back to the client's tickets, or all of them. On the left is the conversation and the reply box. On the right is everything you need to work it: its details, who it's for, where they are, its tasks and what's linked to it.
+Click a ticket to open its page. The line above it - the client, **Tickets**, then the ticket's number - goes back to the client's tickets, or all of them. On the left is the reply box and, under it, the ticket's work in tabs - its conversation, tasks, trips and history. On the right is everything you need to work it: its details, who it's for and who's copied in, what's linked to it - its assets, and the documents, files, articles and credentials that help - the vendor's case and where the client is.
 
 ![A ticket's page: the header, description, reply buttons and conversation on the left, details, contact and site on the right](sd-ticket.webp "A ticket's page")
 
@@ -51,18 +51,18 @@ The **Details** card shows where the ticket stands. Click a value to change it.
 - **Assigned to** - the technician working it. They're told when you change it. If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
 - **Additional agents** - other technicians helping, each with their booking. See [Get help from another technician](#helpers).
 - **SLA** - the next target and when it's due, or **Breached** once it's missed. Its pencil changes the ticket's SLA plan. See [SLAs](#slas) below.
-- **Category**, **Scheduled** (see [Book a visit](#book-a-visit-or-a-call)), **Billing** and **Time logged**.
+- **Category**, **Scheduled** (see [Book a visit](#book-a-visit-or-a-call)), **Project** - the project it's part of, with its phase or progress, when it's on one - **Billing** and **Time logged**.
 
 ## Reply to the client or your team {#reply}
 
-Above the conversation are the reply buttons. Nothing is picked for you, so who sees a reply is always your choice:
+Above the conversation are the reply types, each with its own colour - the reply box takes it on along its top edge, its button is that colour, and the replies in the conversation wear it too. Nothing is picked for you, so who sees a reply is always your choice:
 
-| Button | Who sees it |
+| Type | Who sees it |
 |---|---|
-| **Internal note** | Only your team. For notes, findings and handovers. |
-| **Public note** | The client, in the client portal. No email is sent. |
-| **Email reply** | The people in its **To** line, by email - the contact and the ticket's CCs to start with - and it shows in the portal. Only there when mail is set up and the contact has an email address. |
-| **Text reply** | The contact, by text to their mobile, and it shows in the portal. Only there when [text messaging](/admin/text-messaging) is set up to send and the contact has a mobile number - or someone who isn't a contact is texting on the ticket. With texting set to [Receive only](/admin/text-messaging#receive-only), a ticket that came in by text says so under the reply types, with the number to call. |
+| **Internal note** (amber) | Only your team. For notes, findings and handovers. |
+| **Public note** (teal) | The client, in the client portal. No email is sent. |
+| **Email reply** (blue) | The people in its **To** line, by email - the contact and the ticket's CCs to start with - and it shows in the portal. Only there when mail is set up and the contact has an email address. |
+| **Text reply** (green) | The contact, by text to their mobile, and it shows in the portal. Only there when [text messaging](/admin/text-messaging) is set up to send and the contact has a mobile number - or someone who isn't a contact is texting on the ticket. With texting set to [Receive only](/admin/text-messaging#receive-only), a ticket that came in by text says so under the reply types, with the number to call. |
 
 Pick one and the reply box opens, with a line saying exactly who will see it. An email reply carries the conversation so far, as short excerpts, and a link to the ticket that opens without signing in - see [The ticket link in emails](/portal/tickets#ticket-link).
 
@@ -74,7 +74,7 @@ What you type is kept as a draft as you go, with the type you picked. Come back 
 2. Add files under **Attach files** if you need to, or drop them onto the reply box.
 3. Pick the **Status after this** - for example, set it to On Hold while you wait for a part.
 4. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. **+15m**, **+30m** and **+1h** add time in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - or type the date, start and end yourself. See [When the time was worked](#work-times).
-5. Click the button: **Add note** for an internal note, **Post note** for a public note, **Send email** for an email reply. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
+5. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
 
 On a billable ticket, a reply with no time asks first: **Send without time**, or **Add time** to go back and enter it.
 
@@ -168,7 +168,16 @@ On the ticket, a note that mentions you says **Mentions you**, and your name in 
 
 ### The conversation
 
-Replies are listed newest first. Client replies are marked **From client**, and **By text** when they texted it. Yours are marked **Internal**, **Public note**, **Email reply** or **Text reply**, and each shows the time logged with it. A text reply says who it was texted to and whether it went. A note that [mentions you](#mention) also says **Mentions you**. Use **All**, **Public** and **Internal** above the conversation to filter it.
+Under the reply box, the ticket's work is in tabs, each with a count:
+
+- **All** - the whole conversation. **Public** is what the client can see - their replies, and your emails and public notes - and **Internal** the notes only your team can read.
+- **Tasks** - its checklist, with how many are done. See [Tasks](#tasks).
+- **Trips** - the driving done for it, with the miles, and **Log a Trip**. See [Trips and mileage](/billing/trips).
+- **History** - when it was opened, first answered and resolved, its SLA targets and who worked on it, then every change made to it, newest first: status, priority, who it's assigned to, CCs, and what was linked to it or taken off.
+
+Come back to the same ticket - reload it, or after adding or ticking a task - and the tab you were on is still open. Open it from anywhere else and it starts on **All**.
+
+The conversation is a thread, newest first, each reply under its writer's picture. Each kind has its colour: a client's reply grey, marked **From client** - and **By text** when they texted it - an internal note amber, a public note teal, an email reply blue and a text reply green, each saying which in words too, with the time logged with it. A text reply says who it was texted to and whether it went. A note that [mentions you](#mention) also says **Mentions you**.
 
 An email reply also says who it was emailed to - **Emailed to Priya Raghavan and 1 more**. Click that to see each person and where their email stands:
 
@@ -239,10 +248,12 @@ A client's reply also has **Split into a New Ticket** - for when they raise a se
 
 ## Contact, site and vendor
 
-- **Contact** - who the ticket is for, with their phone numbers, email and PIN. Click the pencil to change the contact - it opens **Edit Ticket**.
+- **Contact** - who the ticket is for, with their phone numbers, email and PIN. Click the pencil to change the contact - it opens **Edit Ticket**. Under them is **CC** - see below.
+- **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email, site and status page, each with a copy button. Its pencil changes the vendor or their case number on the **Related** tab of **Edit Ticket**.
 - **Site** - the location's address, phone, opening hours and access notes, with directions - and the time there, when it's in another time zone than you and the client's primary location.
 - **Also open** - the client's other open tickets, in case they're about the same thing.
-- **Trips** - the driving done for the ticket, for onsite work. See [Trips and mileage](/billing/trips).
+
+**CC** under the contact is who else is copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client copies in when they email you are added for you - on the email that raises the ticket, or on a reply to one of its emails. **Add CC** copies people in - pick several of the client's contacts, or type any email address - and the **×** beside one, shown when you point at it, stops copying them in.
 
 ![The Contact card with the contact's PIN as dots](sd-ticket-contact-pin.webp "The PIN shows as dots until you click the eye")
 
@@ -250,28 +261,32 @@ When someone calls about a ticket, ask for their PIN and click the eye beside **
 
 ## Tasks
 
-Tasks are the steps to the job. They come from the ticket's template, or you add them - or apply a template to a ticket that's already open, from the **⋮** menu (see [Copy a ticket or apply a template](#copy)):
+Tasks are the steps to the job, on the ticket's **Tasks** tab. They come from the ticket's template, or you add them - or apply a template to a ticket that's already open, from the **⋮** menu (see [Copy a ticket or apply a template](#copy)):
 
 - Type in **Add a task** and press <kbd>Enter</kbd>.
 - Tick a task when it's done. Drag tasks by their handle to reorder them.
 - A task's **⋮** has **Require Approval**: the task waits until someone approves it - **Our team** (a technician you pick) or **The client** (a contact, who approves it in the client portal or by email).
-- The menu on the card has **Mark All Complete** and **Mark All Incomplete**.
+- The **⋮** beside how many are done has **Mark All Complete** and **Mark All Incomplete**.
 
 The ticket can't be resolved until its tasks are done.
 
 ## Linked records
 
-The **Linked** card shows what the ticket is about and who's on it:
+The **Linked** card has what the ticket is about and what helps with it, a tab each - with a count on the ones that have something:
 
-![The Linked card: assets, the vendor with their ticket number and support details, the project, services and CCs](sd-ticket-linked.webp "Linked: the asset, the vendor's case, the project, the services it affects and the CCs")
+- **Assets** - the devices the ticket is about, and under them the client services it affects, directly or through its asset.
+- **Documents** - the client's documents that help: the runbook, the how-to, the network diagram.
+- **Files** - the client's files: a config backup, a quote, a screenshot.
+- **Articles** - [Knowledge Base](/service-desk/knowledge-base) articles it follows, each saying whether the client could read it - in the public help center, in their portal, or not shared with them.
+- **Credentials** - the logins the work needs, with the username to copy and the password and 2FA code a click away, as on the client's [Credentials](/documentation/credentials).
 
-- **Assets** - the devices the ticket is about. The **×** beside one takes it off the ticket.
-- **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email and site, each with a copy button.
-- **Project** - the project it's part of, with its progress.
-- **Services** - the client services it affects, directly or through its asset.
-- **CC** - extra people copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client copies in when they email you are added for you - on the email that raises the ticket, or on a reply to one of its emails.
+The first tab with something on it opens, or the one you had open when you come back to the same ticket.
 
-Use the **+** on the card to **Change assets**, **Change vendor**, **Change project**, **Link a service** or **Add CC**. The assets, the vendor and the project are set on the **Related** tab of **Edit Ticket**, which those three open on - with the vendor's case number under **Vendor ticket number** - and the change shows in the ticket's history.
+Each tab has a button to link more - **Link Documents**, **Link Files**, **Link Articles**, **Link Credentials**, or **Change Assets** and **Link Services** on Assets - and so does the **+** on the card. Tick what helps in the list that opens, untick what doesn't, and it's saved as the list closes. The **×** beside one, shown when you point at it, takes it off the ticket. Only the client's own records are offered, and each link and unlink goes in the ticket's history. Once a ticket is closed nothing more can be linked, and only the tabs with something on them show.
+
+Merging a ticket links what was linked to it to the ticket it goes into.
+
+The assets, the vendor and the project are set on the **Related** tab of **Edit Ticket** - **Change Assets**, **Add Vendor** and **Add to a Project** in the card's **+** open it there - and the change shows in the ticket's history.
 
 ## Fill-ins
 

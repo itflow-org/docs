@@ -231,7 +231,7 @@ Both take `ticket_reply_id` and `client_id`, the ticket's own client.
 
 ## CCs {#ccs}
 
-A ticket's CCs are copied in on every email about it, and their replies count as the client's - the **CC** list on the ticket's [Linked card](/service-desk/working-a-ticket#linked-records).
+A ticket's CCs are copied in on every email about it, and their replies count as the client's - the **CC** list under the contact on the [ticket page](/service-desk/working-a-ticket#contact-site-and-vendor).
 
 | Endpoint | Does |
 |---|---|
