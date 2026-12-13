@@ -59,7 +59,7 @@ The page is built around calling them.
 - **Notes**, such as who is allowed to call them.
 - **Also used by** lists your other clients with the same vendor - handy when one of them has an outage.
 
-For a client's vendor, the tabs list the **Cases** you've opened with them (with their reference numbers, open ones first), and the **Licenses**, **Assets**, **Domains**, **Services**, **Logins**, **Documents** and **Files** that involve them, and **History**.
+For a client's vendor, the tabs list the **Cases** you've opened with them (with their reference numbers, open ones first), and the **Licenses**, **Assets**, **Domains**, **Services**, **Credentials**, **Documents** and **Files** that involve them, and **History**.
 
 For one of your own vendors, the tabs are what you spend with them: **Expenses**, **Recurring** expenses, the **Products** you buy from them, any **Cases**, the **Client domains** they host, and **History**. The page also shows your spend this year, last year and in total.
 

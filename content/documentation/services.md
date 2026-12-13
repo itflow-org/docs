@@ -42,7 +42,7 @@ The star beside its name makes it a favorite - favorite services come first in t
 
 Down the side: the **Service** card (importance, review schedule, where it opens), **Backup and recovery**, **Who to call** (its vendors with their support line, account number and PIN, and the people at the client who own it) and **Notes**.
 
-The tabs list what it **Runs on**, its **Logins**, its **Domains & SSL**, **Documents**, **Tickets** and **History**.
+The tabs list what it **Runs on**, its **Credentials**, its **Domains & SSL**, **Documents**, **Tickets** and **History**.
 
 ## When a service needs attention
 

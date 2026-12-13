@@ -30,7 +30,7 @@ Email the support mailbox took but couldn't make a ticket from waits in [Unproce
 
 When the views don't all fit across the screen, the last ones go into **More** - and **More** shows the Overdue count in red, or Unassigned and Needs reply in amber, when one of them is in there.
 
-Beside the search box, pick a technician (**Anyone**) or a client to narrow any view - or **Internal**, for your own work, or **No client**, for tickets from someone who isn't a client yet. The sliders button opens more filters: **Status**, **Priority**, **Category**, **Project**, **Tags**, **SLA**, **Billing** and when it was **Created**. Set ones open with the page, and the **×** at the end of the search box takes them all off.
+Beside the search box, pick a technician (**Anyone**) or a client to narrow any view - or **Internal**, for your own work, or **No client**, for tickets from someone who isn't a client yet. The sliders button opens more filters: **Status**, **Priority**, **Category**, **Project**, **Tags**, **SLA**, **Billing** and when it was **Opened**. Set ones open with the page, and the **×** at the end of the search box takes them all off.
 
 The search box finds tickets by number, subject, client, contact, asset or the vendor's reference.
 
