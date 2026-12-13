@@ -10,11 +10,11 @@ Click a ticket to open its page. The line above it - the client, **Tickets**, th
 
 ## The header
 
-At the top: the ticket number, the client and contact - **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - the subject (click the pencil to edit the ticket), where it came from, and its tags. If someone else on your team has the ticket open, it says so here, so you don't both reply.
+At the top: the ticket number - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - the subject, where it came from, and its tags. The client is in the path above the ticket, and the contact has their own card on the right. If someone else on your team has the ticket open, it says so here, so you don't both reply.
 
-If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge beside their name says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
+If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge beside the ticket number says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
 
-On the right is the one action for where the ticket is:
+Under it are **Edit**, which opens **Edit Ticket**, and the one action for where the ticket is:
 
 - **Resolve** while it's open. If the ticket has tasks, they must all be done first.
 - **Reopen** and **Close** once it's resolved.

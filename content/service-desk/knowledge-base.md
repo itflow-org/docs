@@ -54,7 +54,7 @@ The **Readers** column shows how many times each article was read by your client
 
 Search everywhere in the top bar finds articles too, in their own **Knowledge Base** group, and the full results page also looks through the words inside them.
 
-Tick articles in the list to change several at once: **Set Category**, **Publish**, **Make Drafts**, **Archive**, **Restore** or **Delete**.
+Tick articles in the list to change several at once: **Set Category**, **Publish**, **Make Drafts**, **Archive**, **Restore** or **Delete**. After **Archive** - here or on an article - **Undo** on the message puts them back.
 
 ## Read an article
 

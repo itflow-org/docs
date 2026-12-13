@@ -10,7 +10,7 @@ A contact is a person at a client: the owner, the office manager, the person who
 
 ![A client's contacts list with role tabs, reach details and linked records](cl-contacts.webp "Contacts: role tabs, how to reach each person, and what's linked to them")
 
-The tabs split contacts by role - **Important**, **Billing**, **Technical** and **Portal** (those who can sign in to the client portal) - and **Invites** lists people invited to the portal who haven't joined yet. Each row shows:
+The tabs split contacts by role - **Important**, **Billing**, **Technical** and **Portal** (those who can sign in to the client portal) - and **Invites** lists people invited to the portal who haven't joined yet. With every client's contacts together, on **Across Clients > Contacts**, **Primary** lists each client's primary contact. Each row shows:
 
 - the contact's name, title and department, with role labels such as **Primary** and **Billing**, and their tags
 - **Reach** - phone with extension, mobile, email and [alternate email](#alternate-email), each with a copy button when you point at it, and **Email bounced** when mail to them has come back - see [Email bounced](#bounced)
