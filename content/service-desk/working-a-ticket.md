@@ -16,7 +16,7 @@ At the top: the subject, then when it was opened and where it came from - with *
 
 - Click the subject to change it in place - <kbd>Enter</kbd> or **Save** keeps it, <kbd>Esc</kbd> puts it back. The change goes in the ticket's history.
 - When someone else on your team has the ticket open, their picture shows beside the status, with a pen on it while they're writing a reply - point at it for who - so you don't both reply.
-- When someone else replies while you have the ticket open - the client, or a note from your team - a bar at the bottom of the screen says who. **Show It** brings it in; what you've typed in the reply box stays where it is.
+- When someone else replies while you have the ticket open - the client, or a note from your team - a bar at the bottom of the screen says who. It says when the ticket is changed somewhere else too - its status set, or someone taking it - in the words its history uses. **Show It** brings it in; what you've typed in the reply box stays where it is.
 
 If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge under the subject says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
 
@@ -42,6 +42,8 @@ On a ticket, while you aren't typing in a box:
 | <kbd>Ctrl</kbd> <kbd>Enter</kbd> | Send the reply, from the reply box - <kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac |
 | <kbd>E</kbd> | Edit the ticket |
 | <kbd>M</kbd> | Assign it to you |
+| <kbd>S</kbd> | Change the status |
+| <kbd>C</kbd> | Copy someone in - see [CC](#contact-site-and-vendor) |
 | <kbd>J</kbd> / <kbd>K</kbd> | The next / previous reply |
 | <kbd>A</kbd>, <kbd>T</kbd>, <kbd>H</kbd> | The **All**, **Tasks** and **History** tabs |
 | <kbd>?</kbd> | The list of shortcuts - **Keyboard Shortcuts** in the ticket's **⋮** menu shows it too |
@@ -71,7 +73,9 @@ The **Details** card, first on the right, shows where the ticket stands. Click a
 - **Assigned to** - the technician working it. They're told when you change it. **Assign to Me** under it takes the ticket in one click - or press <kbd>M</kbd> - and **Add an Agent** beside it brings in [another technician to help](#helpers). If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
 - **Additional agents** - once someone is helping: each with their booking. See [Get help from another technician](#helpers).
 - **SLA** - the next target and when it's due, or **Breached** once it's missed. Click it to pick another SLA plan from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
-- **Category** - click it to pick another from the list. **Scheduled** (see [Book a visit](#book-a-visit-or-a-call)), **Project** - the project it's part of, with its phase or progress, when it's on one - **Billing** and **Time logged**, which says who logged it when more than one technician did.
+- **Category** - click it to pick another from the list.
+- **Due** - when it's due, if it has a date: click it to change it, or **Clear** it, right there. **Set a Due Date** in the **⋮** menu gives it one.
+- **Scheduled** (see [Book a visit](#book-a-visit-or-a-call)), **Project** - the project it's part of, with its phase or progress, when it's on one - **Billing** and **Time logged**, which says who logged it when more than one technician did.
 
 ## Reply to the client or your team {#reply}
 
@@ -282,18 +286,18 @@ A client's reply also has **Split into a New Ticket** - for when they raise a se
 
 ## Contact, site and vendor
 
-These cards have no heading - what's in them says what they are - and their buttons are in their top corner.
+These cards have no heading - what's in them says what they are - and their buttons are at the end of the first line.
 
-- **Contact** - who the ticket is for, with their phone numbers, email and PIN. The button in the corner picks another of the client's contacts from a list, or none. Under them is **CC** - see below.
-- **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email, site and status page, each with a copy button. The arrows in the corner pick another of the client's vendors; **#** changes their case number, on the **Related** tab of **Edit Ticket**.
-- **Site** - the location's address, phone, opening hours and access notes, with directions - and the time there, when it's in another time zone than you and the client's primary location. The arrows in the corner pick another of the client's locations.
+- **Contact** - who the ticket is for, with their phone numbers, email and PIN. The arrows beside them pick another of the client's contacts from a list, or none. Under them is **CC** - see below.
+- **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email, site and status page - with copy buttons on the case number, account number and address. The arrows beside **Vendor** pick another of the client's vendors; the pencil beside their case number changes it right there - **Add Their Ticket Number** when there's none.
+- **Site** - the location's address, phone, opening hours and access notes, with directions - and the time there, when it's in another time zone than you and the client's primary location. The arrows beside its name pick another of the client's locations.
 - **Also open** - the client's other open tickets, in case they're about the same thing.
 
-**CC** under the contact is who else is copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client copies in when they email you are added for you - on the email that raises the ticket, or on a reply to one of its emails. **Add CC** copies people in - pick several of the client's contacts, or type any email address - and the **×** beside one, shown when you point at it, stops copying them in.
+**CC** under the contact is who else is copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client copies in when they email you are added for you - on the email that raises the ticket, or on a reply to one of its emails. **Add CC** opens a list - who is copied in, ticked, then the client's other contacts with an email: tick several, type any email address, or untick someone to stop copying them in, and it's saved as the list closes. Beside each one, shown when you point at it, the paper plane emails them a link to the ticket, and the **×** stops copying them in.
 
 ![The Contact card with the contact's PIN as dots](sd-ticket-contact-pin.webp "The PIN shows as dots until you click the eye")
 
-When someone calls about a ticket, ask for their PIN and click the eye beside **PIN** on the Contact card to check it - it's dots until then, in case your screen is being shared. The copy button copies it either way. The PIN is set on the contact.
+When someone calls about a ticket, ask for their PIN and click the eye beside **PIN** on the Contact card to check it - it's dots until then, in case your screen is being shared. The PIN is set on the contact.
 
 ## Tasks
 
@@ -318,7 +322,7 @@ The **Linked** card has what the ticket is about and what helps with it, a tab e
 
 The first tab with something on it opens, or the one you had open when you come back to the same ticket.
 
-Each tab has a button to link more - **Link Documents**, **Link Files**, **Link Articles**, **Link Credentials**, or **Add Assets** (**Change Assets** once it has some) and **Link Services** on Assets - and so does the **+** at the end of the tabs. Tick what helps in the list that opens, untick what doesn't, and it's saved as the list closes. The **×** beside one, shown when you point at it, takes it off the ticket. Only the client's own records are offered, and each link and unlink goes in the ticket's history. Once a ticket is closed nothing more can be linked, and only the tabs with something on them show.
+Each tab has a button to link more - **Link Documents**, **Link Files**, **Link Articles**, **Link Credentials**, or **Add Assets** (**Change Assets** once it has some) and **Link Services** on Assets - and so does **Link** at the end of the tabs. Tick what helps in the list that opens, untick what doesn't, and it's saved as the list closes. The **×** beside one, shown when you point at it, takes it off the ticket. Only the client's own records are offered, and each link and unlink goes in the ticket's history. Once a ticket is closed nothing more can be linked, and only the tabs with something on them show.
 
 Merging a ticket links what was linked to it to the ticket it goes into.
 

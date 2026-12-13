@@ -54,7 +54,7 @@ The page is built around calling them.
 - **Call Support** dials their support line with the extension, and **Email** and **Support site** are beside it.
 - **New** starts something with them: a **Case with Them** (a ticket you're working with the vendor), a **License from Them**, an **Asset Bought from Them**, a **Portal Credential** for their site, a document or a file. For your own vendors there's also an expense.
 - **Support** - phone, hours, SLA, email, support site and status page.
-- **Account** - your account number and the PIN (hidden until you show or copy it).
+- **Account** - your account number and the PIN (hidden until you show it).
 - **Contacts** - the people there: the account manager, the support engineer who knows the client's setup, billing. See [Contacts at a vendor](#contacts-at-a-vendor).
 - **Notes**, such as who is allowed to call them.
 - **Also used by** lists your other clients with the same vendor - handy when one of them has an outage.
@@ -82,7 +82,7 @@ When you need the vendor to fix something - the internet is down, a server part 
 1. Open the vendor and click **New > Case with Them**. This starts a ticket for the client, linked to the vendor.
 2. Once the vendor gives you their case number, type it into **Their reference** in the ticket's Edit window.
 
-The ticket shows a **Vendor** card with their support line, hours, SLA, account number and PIN, and your case number, each with a copy button - so whoever picks up the ticket can chase the vendor without looking anything up. See [Working a ticket](/service-desk/working-a-ticket).
+The ticket shows a **Vendor** card with their support line, hours, SLA, account number and PIN, and your case number - copy buttons on the account and case numbers - so whoever picks up the ticket can chase the vendor without looking anything up. See [Working a ticket](/service-desk/working-a-ticket).
 
 > [!TIP]
 > Wondering whether an outage is the vendor's fault? Their **status page** is linked from the vendor's quick look, the vendors list and the tickets they're on.

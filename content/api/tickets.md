@@ -265,7 +265,7 @@ A ticket's CCs are copied in on every email about it, and their replies count as
 |---|---|
 | `ticket_id` | Required |
 | `ticket_cc_email` | Required. An email address, or several - a list, or one string separated by commas. One that isn't an email address is refused with `400`, and nothing is added. |
-| `ticket_cc_notify` | `1` to email each new CC a link to the ticket now, as **Email them a link to this ticket now** does on **Add CC** - when ITFlow sends email |
+| `ticket_cc_notify` | `1` to email each new CC a link to the ticket now, as the paper plane beside a CC on the ticket does - when ITFlow sends email |
 | `client_id` | The ticket's client. Needed when the key's agent can see only some clients. |
 
 Addresses already on the ticket and your own support addresses are left off - with nothing left to add, it's refused with `400`. A closed ticket's CCs can't be changed. Each one added goes in the ticket's history, from the key's agent.
