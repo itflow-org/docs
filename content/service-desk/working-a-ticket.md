@@ -8,25 +8,25 @@ Click a ticket to open its page. The line above it - the client, **Tickets**, th
 
 ![A ticket's page: the header, description, reply buttons and conversation on the left, details, contact and site on the right](sd-ticket.webp "A ticket's page")
 
+Everything you do on a ticket - ticking a task, sending a reply, pinning, resolving, saving a window such as **Edit Ticket** - happens without the page loading again: it stays where you were scrolled to, on the tab you were on, and a message says what was done. A thin line along the top of the screen shows while it's saving.
+
 ## The header
 
 At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. Its status and priority are pills under the subject - click one to change it.
 
 - Click the subject to change it in place - <kbd>Enter</kbd> or **Save** keeps it, <kbd>Esc</kbd> puts it back. The change goes in the ticket's history.
-- The buttons beside the subject copy the ticket's number, and its link to send to someone on your team.
 - When someone else on your team has the ticket open, their picture shows beside the status, with a pen on it while they're writing a reply - point at it for who - so you don't both reply.
-- When someone else replies while you have the ticket open - the client, or a note from your team - a bar at the bottom of the screen says who. **Show It** loads the page with it; what you've typed in the reply box is kept as a draft.
-- While the reply box's timer has time on it, it shows beside **Resolve** too: click it to pause the timer or carry on, without scrolling down to the reply box.
+- When someone else replies while you have the ticket open - the client, or a note from your team - a bar at the bottom of the screen says who. **Show It** brings it in; what you've typed in the reply box stays where it is.
 
 If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge under the subject says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
 
-Under it are **Edit**, which opens **Edit Ticket**, and the one action for where the ticket is:
+Beside the subject on a wide screen, or under it, are **Edit**, which opens **Edit Ticket**, and the one action for where the ticket is:
 
 - **Resolve** while it's open. If the ticket has tasks, they must all be done first.
 - **Reopen** and **Close** once it's resolved.
 - **Invoice** once a billable ticket is done.
 
-The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **[Keyboard Shortcuts](#shortcuts)**, **Log a Trip**, **Merge into Another Ticket**, **[Link Related Tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
+The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Copy Ticket Number** and **Copy Link** - its link, to send to someone on your team - **[Keyboard Shortcuts](#shortcuts)**, **Log a Trip**, **Merge into Another Ticket**, **[Link Related Tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
 
 ![The ticket's menu](sd-ticket-menu.webp "The ticket's ⋮ menu")
 
@@ -68,10 +68,10 @@ The **Details** card, first on the right, shows where the ticket stands. Click a
 
 ![The Details card: assigned to, SLA, category, scheduled, billing and time logged](sd-ticket-details.webp "Details: click any value to change it")
 
-- **Assigned to** - the technician working it. They're told when you change it. **Assign to Me** under it takes the ticket in one click - or press <kbd>M</kbd>. If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
-- **Additional agents** - other technicians helping, each with their booking. See [Get help from another technician](#helpers).
-- **SLA** - the next target and when it's due, or **Breached** once it's missed. Its pencil changes the ticket's SLA plan. See [SLAs](#slas) below.
-- **Category**, **Scheduled** (see [Book a visit](#book-a-visit-or-a-call)), **Project** - the project it's part of, with its phase or progress, when it's on one - **Billing** and **Time logged**, which says who logged it when more than one technician did.
+- **Assigned to** - the technician working it. They're told when you change it. **Assign to Me** under it takes the ticket in one click - or press <kbd>M</kbd> - and **Add an Agent** beside it brings in [another technician to help](#helpers). If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
+- **Additional agents** - once someone is helping: each with their booking. See [Get help from another technician](#helpers).
+- **SLA** - the next target and when it's due, or **Breached** once it's missed. Click it to pick another SLA plan from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
+- **Category** - click it to pick another from the list. **Scheduled** (see [Book a visit](#book-a-visit-or-a-call)), **Project** - the project it's part of, with its phase or progress, when it's on one - **Billing** and **Time logged**, which says who logged it when more than one technician did.
 
 ## Reply to the client or your team {#reply}
 
@@ -282,9 +282,11 @@ A client's reply also has **Split into a New Ticket** - for when they raise a se
 
 ## Contact, site and vendor
 
-- **Contact** - who the ticket is for, with their phone numbers, email and PIN. Click the pencil to change the contact - it opens **Edit Ticket**. Under them is **CC** - see below.
-- **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email, site and status page, each with a copy button. Its pencil changes the vendor or their case number on the **Related** tab of **Edit Ticket**.
-- **Site** - the location's address, phone, opening hours and access notes, with directions - and the time there, when it's in another time zone than you and the client's primary location.
+These cards have no heading - what's in them says what they are - and their buttons are in their top corner.
+
+- **Contact** - who the ticket is for, with their phone numbers, email and PIN. The button in the corner picks another of the client's contacts from a list, or none. Under them is **CC** - see below.
+- **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email, site and status page, each with a copy button. The arrows in the corner pick another of the client's vendors; **#** changes their case number, on the **Related** tab of **Edit Ticket**.
+- **Site** - the location's address, phone, opening hours and access notes, with directions - and the time there, when it's in another time zone than you and the client's primary location. The arrows in the corner pick another of the client's locations.
 - **Also open** - the client's other open tickets, in case they're about the same thing.
 
 **CC** under the contact is who else is copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client copies in when they email you are added for you - on the email that raises the ticket, or on a reply to one of its emails. **Add CC** copies people in - pick several of the client's contacts, or type any email address - and the **×** beside one, shown when you point at it, stops copying them in.
@@ -316,11 +318,11 @@ The **Linked** card has what the ticket is about and what helps with it, a tab e
 
 The first tab with something on it opens, or the one you had open when you come back to the same ticket.
 
-Each tab has a button to link more - **Link Documents**, **Link Files**, **Link Articles**, **Link Credentials**, or **Change Assets** and **Link Services** on Assets - and so does the **+** on the card. Tick what helps in the list that opens, untick what doesn't, and it's saved as the list closes. The **×** beside one, shown when you point at it, takes it off the ticket. Only the client's own records are offered, and each link and unlink goes in the ticket's history. Once a ticket is closed nothing more can be linked, and only the tabs with something on them show.
+Each tab has a button to link more - **Link Documents**, **Link Files**, **Link Articles**, **Link Credentials**, or **Add Assets** (**Change Assets** once it has some) and **Link Services** on Assets - and so does the **+** at the end of the tabs. Tick what helps in the list that opens, untick what doesn't, and it's saved as the list closes. The **×** beside one, shown when you point at it, takes it off the ticket. Only the client's own records are offered, and each link and unlink goes in the ticket's history. Once a ticket is closed nothing more can be linked, and only the tabs with something on them show.
 
 Merging a ticket links what was linked to it to the ticket it goes into.
 
-The assets, the vendor and the project are set on the **Related** tab of **Edit Ticket** - **Change Assets**, **Add Vendor** and **Add to a Project** in the card's **+** open it there - and the change shows in the ticket's history.
+The vendor and the project can also be set on the **Related** tab of **Edit Ticket** - **Add Vendor** and **Add to a Project** in the card's **+** open it there - and the change shows in the ticket's history.
 
 ## Fill-ins
 
@@ -342,7 +344,7 @@ The contact, the CCs and the assigned technician are emailed the start and end, 
 
 A ticket can have more than one technician on it. The one it's **Assigned to** stays the lead; the others help.
 
-1. In the **Details** card, click **Add an agent** under **Additional agents**.
+1. In the **Details** card, click **Add an Agent** under **Assigned to** - or **Add another** under **Additional agents**, once someone is helping.
 2. Pick the **Agent** - anyone who can open the ticket.
 3. Under **When**, pick **Same time as the lead** (it moves, and is cancelled, with the lead's booking), **A time of their own** - with the **Date and time** and **How long**, and their day underneath - or **Not booked**.
 4. Click **Add**.
