@@ -10,9 +10,9 @@ Click a ticket to open its page. The line above it - the client, **Tickets**, th
 
 ## The header
 
-At the top: the ticket number - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - the subject, where it came from, and its tags. The client is in the path above the ticket, and the contact has their own card on the right. If someone else on your team has the ticket open, it says so here, so you don't both reply.
+At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. If someone else on your team has the ticket open, it says so here, so you don't both reply.
 
-If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge beside the ticket number says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
+If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge under the subject says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
 
 Under it are **Edit**, which opens **Edit Ticket**, and the one action for where the ticket is:
 
