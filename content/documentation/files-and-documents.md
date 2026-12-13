@@ -13,7 +13,7 @@ where: Clients > a client > Files
 
 ![A client's Files in grid view, with folders, a diagram and documents](doc-files-grid.webp "Files in grid view: folders on the left, a preview of each file and document")
 
-- **Folders** are down the left, with how many items each holds. The buttons above them expand or collapse the tree. **New Folder**, in the menu beside **Upload**, adds one to the folder you're in; a folder's own **⋮** has **New Folder Inside**, **Rename or Move** and **Delete**.
+- **Folders** are down the left, with how many items each holds. **New Folder** above them adds one inside the folder you're in, and the buttons beside it expand or collapse the tree; a folder's own **⋮** has **New Folder Inside**, **Rename or Move** and **Delete**.
 - The tabs show **All**, **Documents** or **Uploads**. A **Review due** tab appears when documents are due a review.
 - **Search all folders** searches every folder at once - names and the text of documents - and shows where each result lives.
 - The list and grid buttons switch views. The grid shows real previews: image thumbnails, the first page of a PDF, the start of a document. Click one to open the previewer, and use the arrow keys to move between files.
@@ -69,7 +69,7 @@ Click a document to open its page. **Quick Look** in its row's **⋮** menu - an
 
 ## Write a document
 
-1. In **Files**, use the arrow beside **Upload** and pick **New Document**.
+1. In **Files**, click **New Document** at the top.
 2. Give it a **Name** and a summary, pick its folder, and write it in the editor. The editor shows it as it will read on its page, headings and tables included, and its toolbar has what a document is made of: headings, bold, italic, struck text and colour, links, lists, quotes, code blocks, tables and lines. Pictures can be pasted or dropped in. To write it in Markdown instead, see [Write it in Markdown](#markdown).
 3. Click **Create**.
 
