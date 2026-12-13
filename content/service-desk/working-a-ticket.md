@@ -10,7 +10,7 @@ Click a ticket to open its page. The line above it - the client, **Tickets**, th
 
 ## The header
 
-At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. If someone else on your team has the ticket open, it says so here, so you don't both reply.
+At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. If someone else on your team has the ticket open, it says so here, so you don't both reply.
 
 If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge under the subject says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
 
@@ -332,7 +332,7 @@ For a client who hasn't replied after several tries, use the arrow beside **Reso
 
 Link tickets that are about the same thing - one outage at several clients, or a problem that keeps coming back - so each shows the others, and one update or resolve can go to them all. Unlike merging, each ticket stays open with its own client and conversation.
 
-1. In the ticket's **⋮** menu, click **Link related tickets** - or the **+** on its **Related** card.
+1. In the ticket's **⋮** menu, click **Link Related Tickets** - or the **+** on its **Related** card.
 2. Tick the tickets it's related to. Any client's open tickets are offered, and those closed in the last 90 days - search by number, subject or client. The ones it's related to already are ticked: untick one to take it out.
 3. Click **Done**, or anywhere else.
 
