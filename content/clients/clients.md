@@ -36,7 +36,7 @@ Leads stay out of the way of the clients you work for. They aren't offered when 
 2. On **Details**, type the client's **Name**. The rest is optional:
    - **Shortened name** - up to 6 letters, shown where space is tight. Without one, ITFlow uses the initials.
    - **Industry**, **Referral** (where they came from), **Website** and **Tags**.
-   - Tick **Is Lead**, beside the name, if they aren't a client yet.
+   - Tick **is lead**, beside the name, if they aren't a client yet.
 3. On **Location**, add their main office's address and phone. It becomes their primary location.
 4. On **Contact**, add the main person you deal with. They become the primary contact.
 5. On **Billing**, pick a **Contract** template if you like, and set their tax and reminders (see below).

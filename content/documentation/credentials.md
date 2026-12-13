@@ -94,4 +94,4 @@ ITFlow compares the passwords as the page opens, using your vault key, and keeps
 
 Never email a password. Use **Share** (in the row's menu or the quick look) to send it as a link that works for a set time, can be opened a set number of times, and can ask for a passphrase or a code first. See [Shared links](/documentation/shared-links).
 
-To get a login *from* the client - their domain registrar, say - use **Ask the Client for a Login** in the New Credential menu. They get a form to fill in, and what they send waits in Shared Links for you to save.
+To get a credential *from* the client - their domain registrar, say - use **Ask the Client for a Credential** in the New Credential menu. They get a form to fill in, and what they send waits in Shared Links for you to save.

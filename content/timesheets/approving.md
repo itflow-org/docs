@@ -11,8 +11,8 @@ access: Approvers, and agents whose role has Timesheets access
 
 Open **Timesheets > Team**. The arrows at the top move between pay periods. Each person has a row with their hours for the period:
 
-- **Billable** and **Other Tickets** - their ticket time
-- **Admin & Work** - hours on work codes
+- **Billable** and **Other tickets** - their ticket time
+- **Admin & work** - hours on work codes
 - **Lost** - lost-time codes and unaccounted time
 - **Leave**, the **Total**, **Overtime** if your admin has set it, and the **Billable %**
 - **Status** - **Open**, **Submitted**, **Sent back** or **Approved**, with **Late** when the period has ended and it isn't in

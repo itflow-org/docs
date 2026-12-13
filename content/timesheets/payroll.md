@@ -20,13 +20,13 @@ Along the top: the **Paid hours**, the **Billable** share of the hours worked, *
 The table has a row for each person, with:
 
 - **Employee ID**, when people have one - set on the [People](/admin/timesheets#people) tab
-- **Billable** and **Other Tickets** - their ticket time
+- **Billable** and **Other tickets** - their ticket time
 - a column for each charge code with hours on it
 - **Unaccounted** - normal hours nothing accounted for, when your admin counts it
-- **Worked**, **Leave**, **Unpaid** and **Paid Hours** - hours worked, plus paid breaks and paid leave, less hours on unpaid codes. Lunch and other break codes aren't hours worked.
-- **Regular** and **Overtime** - and for anyone on [California rules](/timesheets/california), **Double Time**, **Meal Premium** and **Rest Premium**
+- **Worked**, **Leave**, **Unpaid** and **Paid hours** - hours worked, plus paid breaks and paid leave, less hours on unpaid codes. Lunch and other break codes aren't hours worked.
+- **Regular** and **Overtime** - and for anyone on [California rules](/timesheets/california), **Double time**, **Meal premium** and **Rest premium**
 - **Billable %**
-- their mileage and purchases, and what's still **To Pay Back** - paid back in Trips and Expenses, not with payroll
+- their mileage and purchases, and what's still **To pay back** - paid back in Trips and Expenses, not with payroll
 - each leave bank's balance at the end of the dates
 - **Approved** - how many of their pay periods in the dates are approved
 

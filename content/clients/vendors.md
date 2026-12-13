@@ -52,7 +52,7 @@ The page is built around calling them.
 
 - The star beside the name makes it a favorite - favorite vendors come first. Click it again to take it off.
 - **Call Support** dials their support line with the extension, and **Email** and **Support site** are beside it.
-- **New** starts something with them: a **Case with Them** (a ticket you're working with the vendor), a **License from Them**, an **Asset Bought from Them**, a **Portal Login** for their site, a document or a file. For your own vendors there's also an expense.
+- **New** starts something with them: a **Case with Them** (a ticket you're working with the vendor), a **License from Them**, an **Asset Bought from Them**, a **Portal Credential** for their site, a document or a file. For your own vendors there's also an expense.
 - **Support** - phone, hours, SLA, email, support site and status page.
 - **Account** - your account number and the PIN (hidden until you show or copy it).
 - **Contacts** - the people there: the account manager, the support engineer who knows the client's setup, billing. See [Contacts at a vendor](#contacts-at-a-vendor).

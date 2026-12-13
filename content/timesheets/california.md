@@ -55,4 +55,4 @@ An approver who changes their times has to say **Why**. Every change is kept, wi
 
 ## In the payroll report {#payroll}
 
-The [payroll report](/timesheets/payroll) adds their **Double Time**, **Meal Premium** and **Rest Premium** hours, and the detail export has each day's work times.
+The [payroll report](/timesheets/payroll) adds their **Double time**, **Meal premium** and **Rest premium** hours, and the detail export has each day's work times.
