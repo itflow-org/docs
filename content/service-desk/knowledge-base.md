@@ -163,7 +163,7 @@ Search engines find the help center through a link to it, such as one on your we
 
 ### Send an article in a reply
 
-Above a ticket's reply box, beside **Canned Response**, **Knowledge Base** opens the published articles that look like they answer the ticket, going by its subject and what was asked. The number on the button is how many there are. Type in the search box to find any other article.
+Under a ticket's reply box, beside **Canned Response**, **Knowledge Base** opens the published articles that look like they answer the ticket, going by its subject and what was asked. The number on the button is how many there are. Type in the search box to find any other article.
 
 ![The Knowledge Base picker over a ticket's reply box](sd-kb-picker.webp "Knowledge Base on a ticket: an article that might help, how the client could read it, and Link and Insert")
 

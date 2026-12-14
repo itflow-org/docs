@@ -92,16 +92,16 @@ Above the conversation are the reply types - point at one for who sees it - each
 | **Email reply** (blue) | The people in its **To** line, by email - the contact and the ticket's CCs to start with - and it shows in the portal. Only there when mail is set up and the contact has an email address. |
 | **Text reply** (green) | The contact, by text to their mobile, and it shows in the portal. Only there when [text messaging](/admin/text-messaging) is set up to send and the contact has a mobile number - or someone who isn't a contact is texting on the ticket. With texting set to [Receive only](/admin/text-messaging#receive-only), a ticket that came in by text says so under the reply types, with the number to call. |
 
-Pick one and the reply box opens, with a line saying exactly who will see it. An email reply carries the conversation so far, as short excerpts, and a link to the ticket that opens without signing in - see [The ticket link in emails](/portal/tickets#ticket-link).
+Pick one and the reply box opens, with a line at the end of the buttons' row saying exactly who will see it. An email reply carries the conversation so far, as short excerpts, and a link to the ticket that opens without signing in - see [The ticket link in emails](/portal/tickets#ticket-link).
 
 What you type is kept as a draft as you go, with the type you picked. Come back to the ticket - after a call, the next day, on another computer - and the reply box is open on that type with your words in it, to carry on or **discard it**. It's open too when you come back to a ticket whose timer is still running, on the type you picked last there in this browser, or **Internal note**. A timer that only started as you opened the ticket leaves it shut. Either way the page isn't moved down to it.
 
 ![The reply box with Email reply picked](sd-reply.webp "The reply box: who will see it, the To line, the editor, files, the time worked and when, and the status after it")
 
-1. Type your reply. To use a canned response, click **Canned Response** or type <kbd>/</kbd> in the reply. See [Canned responses](/service-desk/canned-responses). To send a how-to, click **Knowledge Base** - see [Knowledge Base](/service-desk/knowledge-base#tickets).
-2. Add files under **Attach files** if you need to, or drop them onto the reply box. Each one shows under it with its size - its **×** takes it off again.
+1. Type your reply. To use a canned response, type <kbd>/</kbd> in the reply or click **Canned Response** under it. See [Canned responses](/service-desk/canned-responses). To send a how-to, click **Knowledge Base** beside it - see [Knowledge Base](/service-desk/knowledge-base#tickets).
+2. Add files with **Attach Files** under the reply if you need to, or drop them onto the reply box. Each one shows under it with its size - its **×** takes it off again.
 3. Pick the **Status after this** - for example, set it to On Hold while you wait for a part.
-4. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. **+15m**, **+30m** and **+1h** add time in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - or type the date, start and end yourself. See [When the time was worked](#work-times).
+4. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. **+15m**, **+30m** and **+1h** add time in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - and shows as one line, such as *Today, 2:05 - 2:30 PM*: click it to type the date, start and end yourself. See [When the time was worked](#work-times).
 5. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply - or press <kbd>Ctrl</kbd> <kbd>Enter</kbd> (<kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac) in the reply box. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
 
 On a billable ticket, a reply with no time asks first: **Send without time**, or **Add time** to go back and enter it.
@@ -123,7 +123,7 @@ Once an email reply is sent, the message at the top says how many people it went
 A note with time on it keeps when the work was done, beside the time in the conversation - "25m (Tue Nov 17, 2:05 - 2:30 PM)".
 
 - Until you type them, the date, start and end follow the timer: the work ends now, and started the time worked ago.
-- Type a start and end - for a visit this morning, or a call you're writing up later - and the time worked follows them. Typing pauses the timer. **Use the timer** goes back to it.
+- Click the line under **When it was worked** and type a start and end - for a visit this morning, or a call you're writing up later - and the time worked follows them. Typing pauses the timer. **Use the timer** goes back to it, and to the one line.
 - After typing the times, changing the time worked moves the start - the end stays.
 - An end before the start runs past midnight - 11:30 PM to 12:45 AM is an hour and a quarter.
 
