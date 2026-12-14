@@ -94,7 +94,7 @@ Above the conversation are the reply types - point at one for who sees it - each
 
 Pick one and the reply box opens, with a line at the end of the buttons' row saying exactly who will see it. An email reply carries the conversation so far, as short excerpts, and a link to the ticket that opens without signing in - see [The ticket link in emails](/portal/tickets#ticket-link).
 
-What you type is kept as a draft as you go, with the type you picked and any status a canned response set. Come back to the ticket - after a call, the next day, on another computer - and the reply box is open on that type with your words in it, and the button says the status, to carry on or **discard it**. A status the ticket has by then - someone else put it On Hold, say - is dropped, and the button leaves the status as it is. It's open too when you come back to a ticket whose timer is still running, on the type you picked last there in this browser, or **Internal note**. A timer that only started as you opened the ticket leaves it shut. Either way the page isn't moved down to it.
+What you type is kept as a draft as you go, with the type you picked and any status a canned response set. Come back to the ticket - after a call, the next day, on another computer - and the reply box is open on that type with your words in it, and the button says the status, to carry on or **discard it**. A status the ticket has by then - someone else put it On Hold, say - isn't shown while it has it, and the button leaves the status as it is. Files you attached aren't kept with a draft - attach them again. It's open too when you come back to a ticket whose timer is still running, on the type you picked last there in this browser, or **Internal note**. A timer that only started as you opened the ticket leaves it shut. Either way the page isn't moved down to it.
 
 ![The reply box with Email reply picked](sd-reply.webp "The reply box: who will see it, the To line, the editor with files, canned responses and the Knowledge Base on its toolbar, the time worked and when, and the button with the statuses on its arrow")
 
@@ -124,7 +124,7 @@ Once an email reply is sent, the message at the top says how many people it went
 A note with time on it keeps when the work was done, beside the time in the conversation - "25m (Tue Nov 17, 2:05 - 2:30 PM)".
 
 - Until you type them, the date, start and end follow the timer: the work ends now, and started the time worked ago.
-- Click the line under **When it was worked** and type a start and end - for a visit this morning, or a call you're writing up later - and the time worked follows them. Typing pauses the timer. **Use the timer** goes back to it, and to the one line.
+- Click the line under **When it was worked** and type a start and end - for a visit this morning, or a call you're writing up later - and the time worked follows them. Typing pauses the timer, and *Typed by you* shows under the reply box - click **use the timer** there to go back to it, and to the one line.
 - After typing the times, changing the time worked moves the start - the end stays.
 - An end before the start runs past midnight - 11:30 PM to 12:45 AM is an hour and a quarter.
 
@@ -221,7 +221,7 @@ On **All**, what changed - the status, priority, who it's assigned to, CCs, a ta
 #### Long tickets {#long-tickets}
 
 - **New since you last looked** - a line in the conversation above what someone else wrote after you last had the ticket open.
-- More than 40 replies show the newest 30, with **Show 25 Older** at the end for the rest. A link to an older reply - from a mention, or a pinned reply's **Show** - brings them, opened at it. Printing a work order always has every reply the client saw.
+- More than 40 replies show the newest 30, with a button at the end for the rest - **Show 26 Older**, say. A link to an older reply - from a mention, or a pinned reply's **Show** - brings them, opened at it. Printing a work order always has every reply the client saw.
 - With more than five replies, **Search the conversation** over it narrows the replies to the ones with every word you type - <kbd>Esc</kbd> clears it.
 - **Newest first** beside it turns the conversation round to **Oldest first** - kept for you on every ticket, until you click it again.
 - Blank lines a reply ends with are left off.
