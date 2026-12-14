@@ -9,7 +9,7 @@ A canned response is a reply you write once and reuse: "we've received your tick
 ## Use a canned response
 
 1. On a ticket, pick **Internal note**, **Public note** or **Email reply** to open the reply box.
-2. Type <kbd>/</kbd> in the reply and keep typing to narrow the list, or click **Canned Response** under the reply.
+2. Type <kbd>/</kbd> in the reply and keep typing to narrow the list, or click the speech bubble - **Canned Response** - on the reply's toolbar.
 3. Search by name or by what it says, and click one (or press <kbd>Enter</kbd> for the first).
 
 Changed your mind? **Cancel**, beside the search, closes the list and puts you back in your reply - or just click into the reply.

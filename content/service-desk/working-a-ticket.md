@@ -6,7 +6,7 @@ where: Support > Tickets > a ticket
 
 Click a ticket to open its page. The line above it - the client, **Tickets**, then the ticket's number - goes back to the client's tickets, or all of them. On the left is the reply box and, under it, the ticket's work in tabs - its conversation, tasks, trips and history. On the right is everything you need to work it: its details, who it's for and who's copied in, what's linked to it - its assets, and the documents, files, articles and credentials that help - the vendor's case and where the client is.
 
-![A ticket's page: the header, description, reply buttons and conversation on the left, details, contact and site on the right](sd-ticket.webp "A ticket's page")
+![A ticket's page: the header, the request, the reply buttons and the conversation on the left, Details, the contact and what's linked on the right](sd-ticket.webp "A ticket's page")
 
 Everything you do on a ticket - ticking a task, sending a reply, pinning, resolving, saving a window such as **Edit Ticket** - happens without the page loading again: it stays where you were scrolled to, on the tab you were on, and a message says what was done. A thin line along the top of the screen shows while it's saving.
 
@@ -70,7 +70,7 @@ Internal notes and fill-ins for your team only never print, so a work order is s
 
 The **Details** card, first on the right, shows where the ticket stands. Click a value to change it. The ticket's status, priority and who it's assigned to are in [the header](#the-header), under its subject: the status - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor", some of which pause the SLA clock - and the priority, Low, Medium, High or Urgent.
 
-![The Details card: category, project and billing](sd-ticket-details.webp "Details: click any value to change it")
+![The Details card: SLA, category, scheduled, project, billing, time logged and tasks done](sd-ticket-details.webp "Details: click any value to change it")
 
 - **Additional agents** - once someone is helping: each with their booking. See [Get help from another technician](#helpers).
 - **SLA** - the next target and how long is left - point at it for when it's due - or **Breached**, **Met** or **Paused**, with its SLA plan under it. Click it to pick another plan from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
@@ -96,10 +96,10 @@ Pick one and the reply box opens, with a line at the end of the buttons' row say
 
 What you type is kept as a draft as you go, with the type you picked. Come back to the ticket - after a call, the next day, on another computer - and the reply box is open on that type with your words in it, to carry on or **discard it**. It's open too when you come back to a ticket whose timer is still running, on the type you picked last there in this browser, or **Internal note**. A timer that only started as you opened the ticket leaves it shut. Either way the page isn't moved down to it.
 
-![The reply box with Email reply picked](sd-reply.webp "The reply box: who will see it, the To line, the editor, files, the time worked and when, and the status after it")
+![The reply box with Email reply picked](sd-reply.webp "The reply box: who will see it, the To line, the editor with files, canned responses and the Knowledge Base on its toolbar, the time worked and when, and the status after it")
 
-1. Type your reply. To use a canned response, type <kbd>/</kbd> in the reply or click **Canned Response** under it. See [Canned responses](/service-desk/canned-responses). To send a how-to, click **Knowledge Base** beside it - see [Knowledge Base](/service-desk/knowledge-base#tickets).
-2. Add files with **Attach Files** under the reply if you need to, or drop them onto the reply box. Each one shows under it with its size - its **×** takes it off again.
+1. Type your reply. To use a canned response, type <kbd>/</kbd> in the reply or click the speech bubble - **Canned Response** - at the start of the reply's toolbar. See [Canned responses](/service-desk/canned-responses). To send a how-to, click the book beside it - **Knowledge Base**, with how many articles might help - see [Knowledge Base](/service-desk/knowledge-base#tickets).
+2. Add files with the paperclip - **Attach Files** - on the reply's toolbar if you need to, or drop them onto the reply box. Each one shows under it with its size - its **×** takes it off again.
 3. Pick the **Status after this** - for example, set it to On Hold while you wait for a part.
 4. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. **+15m**, **+30m** and **+1h** add time in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - and shows as one line, such as *Today, 2:05 - 2:30 PM*: click it to type the date, start and end yourself. See [When the time was worked](#work-times).
 5. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply - or press <kbd>Ctrl</kbd> <kbd>Enter</kbd> (<kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac) in the reply box. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
@@ -213,9 +213,17 @@ Above the reply box is the request - what was asked for when the ticket was open
 
 **Pin to the Top** in a reply's **⋮** keeps it under the request, above the reply box, for everyone on your team - a handover note, or how the client wants to be reached. **Show** beside it opens the conversation at the reply, and **×** unpins it - so does **Unpin** in its **⋮**. Pinning and unpinning go in the ticket's history.
 
-The conversation is a thread, newest first, each reply under its writer's picture, with how long ago it was - kept current while the page stays open. Each kind has its colour: a client's reply grey - marked **By text** when they texted it - an internal note amber, a public note teal, an email reply blue and a text reply green, with the time logged with it. An internal note also says **Internal note**, so it's never taken for something the client saw; the others have an icon beside the writer's name - point at it for which kind it is. A text reply says who it was texted to and whether it went. A note that [mentions you](#mention) also says **Mentions you**.
+The conversation is a thread, newest first - or oldest first, see [Long tickets](#long-tickets) - each reply under its writer's picture, with how long ago it was - kept current while the page stays open. Each kind has its colour: a client's reply grey - marked **By text** when they texted it - an internal note amber, a public note teal, an email reply blue and a text reply green, with the time logged with it. An internal note also says **Internal note**, so it's never taken for something the client saw; the others have an icon beside the writer's name - point at it for which kind it is. A text reply says who it was texted to and whether it went. A note that [mentions you](#mention) also says **Mentions you**.
 
 On **All**, what changed - the status, priority, who it's assigned to, CCs, a task done, what was linked, closing it - shows as a small line between the replies, when it changed. More than three in a row show two, with **more changes** for the rest. **Public** and **Internal** leave them out.
+
+#### Long tickets {#long-tickets}
+
+- **New since you last looked** - a line in the conversation above what someone else wrote after you last had the ticket open.
+- More than 40 replies show the newest 30, with **Show 25 Older** at the end for the rest. A link to an older reply - from a mention, or a pinned reply's **Show** - brings them, opened at it. Printing a work order always has every reply the client saw.
+- With more than five replies, **Search the conversation** over it narrows the replies to the ones with every word you type - <kbd>Esc</kbd> clears it.
+- **Newest first** beside it turns the conversation round to **Oldest first** - kept for you on every ticket, until you click it again.
+- Blank lines a reply ends with are left off.
 
 A long message shows its start, with **Show more** for the rest. The email a client's reply quoted - "On ... wrote:" and what follows - is folded behind **•••** under the reply, as a mail program does: click it to see it.
 
