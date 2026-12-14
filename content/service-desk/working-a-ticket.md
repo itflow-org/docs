@@ -12,7 +12,9 @@ Everything you do on a ticket - ticking a task, sending a reply, pinning, resolv
 
 ## The header
 
-At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. Its status and priority are pills under the subject - click one to change it.
+At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. Its status and priority are pills under the subject - click one to change it - and beside them is who it's assigned to.
+
+- **Assigned to** - the technician working it: click them to pick someone else. They're told when you change it. **Assign to Me** beside it takes the ticket in one click - or press <kbd>M</kbd> - and **Add an Agent** brings in [another technician to help](#helpers). If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
 
 - Click the subject to change it in place - <kbd>Enter</kbd> or **Save** keeps it, <kbd>Esc</kbd> puts it back. The change goes in the ticket's history.
 - When someone else on your team has the ticket open, their picture shows beside the status, with a pen on it while they're writing a reply - point at it for who - so you don't both reply.
@@ -64,18 +66,25 @@ On a ticket, while you aren't typing in a box:
 
 Internal notes and fill-ins for your team only never print, so a work order is safe to leave with the client.
 
+## How it stands {#stats}
+
+Under the header, as on a [project's page](/service-desk/projects), four cards say how the ticket stands. On a phone they go two to a row.
+
+- **SLA** - how long is left until the next target, or **Breached**, **Met** or **Paused**, with when it was due. Under it is its SLA plan: click it to pick another from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
+- **Scheduled** - when the visit or call is booked, and whether it's **Onsite** or **Remote**. **Book a Visit or Call**, or **Change**, opens the booking - see [Book a visit](#book-a-visit-or-a-call).
+- **Time logged** - the time on its replies and notes, and who logged it.
+- **Tasks done** - how many of its tasks are done, with **Show Tasks** to open the [Tasks](#tasks) tab - or **Add a Task** when it has none.
+
 ## Details
 
-The **Details** card, first on the right, shows where the ticket stands. Click a value to change it. The ticket's status and priority are in [the header](#the-header), under its subject: the status - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor", some of which pause the SLA clock - and the priority, Low, Medium, High or Urgent.
+The **Details** card, first on the right, has the rest. Click a value to change it. The ticket's status, priority and who it's assigned to are in [the header](#the-header), under its subject: the status - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor", some of which pause the SLA clock - and the priority, Low, Medium, High or Urgent.
 
-![The Details card: assigned to, SLA, category, scheduled, billing and time logged](sd-ticket-details.webp "Details: click any value to change it")
+![The Details card: category, project and billing](sd-ticket-details.webp "Details: click any value to change it")
 
-- **Assigned to** - the technician working it. They're told when you change it. **Assign to Me** under it takes the ticket in one click - or press <kbd>M</kbd> - and **Add an Agent** beside it brings in [another technician to help](#helpers). If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
 - **Additional agents** - once someone is helping: each with their booking. See [Get help from another technician](#helpers).
-- **SLA** - the next target and when it's due, or **Breached** once it's missed. Click it to pick another SLA plan from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
 - **Category** - click it to pick another from the list.
 - **Due** - when it's due, if it has a date: click it to change it, or **Clear** it, right there. **Set a Due Date** in the **⋮** menu gives it one.
-- **Scheduled** (see [Book a visit](#book-a-visit-or-a-call)), **Project** - the project it's part of, with its phase or progress, when it's on one - **Billing** and **Time logged**, which says who logged it when more than one technician did.
+- **Project** - the project it's part of, with its phase or progress, when it's on one - and **Billing**.
 
 ## Reply to the client or your team {#reply}
 
@@ -336,7 +345,7 @@ A ticket raised from a template that asks questions has a **Fill-ins** card with
 
 ## Book a visit or a call
 
-Click **Scheduled** in the Details card, pick the **Date and time**, **How long** it takes - an hour unless you pick otherwise - and whether it's a **Remote** or **Onsite** visit. **Agent** is who does it: picking someone else gives them the ticket, and the agent who had it is emailed that it's off their calendar. Under the fields is that agent's day, so you can see when they're free. If they already have a ticket or an event at that time, ITFlow books it anyway and tells you what overlaps.
+Click **Book a Visit or Call** - or **Change** - on the **Scheduled** card under the header, pick the **Date and time**, **How long** it takes - an hour unless you pick otherwise - and whether it's a **Remote** or **Onsite** visit. **Agent** is who does it: picking someone else gives them the ticket, and the agent who had it is emailed that it's off their calendar. Under the fields is that agent's day, so you can see when they're free. If they already have a ticket or an event at that time, ITFlow books it anyway and tells you what overlaps.
 
 ![The Schedule window](sd-ticket-schedule.webp "Schedule: the date and time, the agent, how long, remote or onsite - and the agent's day")
 
@@ -348,7 +357,7 @@ The contact, the CCs and the assigned technician are emailed the start and end, 
 
 A ticket can have more than one technician on it. The one it's **Assigned to** stays the lead; the others help.
 
-1. In the **Details** card, click **Add an Agent** under **Assigned to** - or **Add another** under **Additional agents**, once someone is helping.
+1. Click **Add an Agent** beside who it's assigned to, under the subject - or **Add another** under **Additional agents** in the **Details** card, once someone is helping.
 2. Pick the **Agent** - anyone who can open the ticket.
 3. Under **When**, pick **Same time as the lead** (it moves, and is cancelled, with the lead's booking), **A time of their own** - with the **Date and time** and **How long**, and their day underneath - or **Not booked**.
 4. Click **Add**.
