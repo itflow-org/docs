@@ -36,7 +36,7 @@ The review opens on **Money out**: every charge, with the vendor, category and c
 
 ![Reviewing the charges before importing](fin-import-review.webp "Money out: each charge matched to a vendor, ready to check before importing")
 
-- A line is matched to a vendor you picked for that merchant last time, or one of your vendors whose name is in it. Otherwise it's a **New vendor**, named from the line's text - change the name if you like.
+- A line is matched to a vendor you picked for that merchant last time, or one of your vendors whose name is in it. Otherwise it's a **New vendor**, named from the line's text - on a card line with a `*`, the merchant before it - change the name if you like.
 - Picking a vendor for one line fills in the other lines from the same merchant, and is remembered for next time.
 - Lines **already in** - imported before, or matching an expense entered by hand within a few days - are left out unless you tick them.
 - **Money in** - payments to the card and refunds - is on the **Money in** tab. A refund from a vendor can be ticked here instead, to come in as money back.
