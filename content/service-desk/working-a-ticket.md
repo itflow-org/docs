@@ -68,12 +68,12 @@ Internal notes and fill-ins for your team only never print, so a work order is s
 
 ## How it stands {#stats}
 
-Under the header, as on a [project's page](/service-desk/projects), four cards say how the ticket stands. On a phone they go two to a row.
+Along the foot of the header, one line each, is how the ticket stands. On a phone they go two to a row. Point at one that's cut short for the whole of it.
 
-- **SLA** - how long is left until the next target, or **Breached**, **Met** or **Paused**, with when it was due. Under it is its SLA plan: click it to pick another from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
-- **Scheduled** - when the visit or call is booked, and whether it's **Onsite** or **Remote**. **Book a Visit or Call**, or **Change**, opens the booking - see [Book a visit](#book-a-visit-or-a-call).
+- **SLA** - how long is left until the next target, or **Breached**, **Met** or **Paused** - point at it for when it was due. Beside it is its SLA plan: click it to pick another from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
+- **Scheduled** - when the visit or call is booked, and whether it's **Onsite** or **Remote**. **Book**, or **Change**, opens the booking - see [Book a visit](#book-a-visit-or-a-call).
 - **Time logged** - the time on its replies and notes, and who logged it.
-- **Tasks done** - how many of its tasks are done, with **Show Tasks** to open the [Tasks](#tasks) tab - or **Add a Task** when it has none.
+- **Tasks done** - how many of its tasks are done, with **Show** to open the [Tasks](#tasks) tab - or **Add** when it has none.
 
 ## Details
 
@@ -345,7 +345,7 @@ A ticket raised from a template that asks questions has a **Fill-ins** card with
 
 ## Book a visit or a call
 
-Click **Book a Visit or Call** - or **Change** - on the **Scheduled** card under the header, pick the **Date and time**, **How long** it takes - an hour unless you pick otherwise - and whether it's a **Remote** or **Onsite** visit. **Agent** is who does it: picking someone else gives them the ticket, and the agent who had it is emailed that it's off their calendar. Under the fields is that agent's day, so you can see when they're free. If they already have a ticket or an event at that time, ITFlow books it anyway and tells you what overlaps.
+Click **Book** - or **Change** - beside **Scheduled** along the foot of the header, pick the **Date and time**, **How long** it takes - an hour unless you pick otherwise - and whether it's a **Remote** or **Onsite** visit. **Agent** is who does it: picking someone else gives them the ticket, and the agent who had it is emailed that it's off their calendar. Under the fields is that agent's day, so you can see when they're free. If they already have a ticket or an event at that time, ITFlow books it anyway and tells you what overlaps.
 
 ![The Schedule window](sd-ticket-schedule.webp "Schedule: the date and time, the agent, how long, remote or onsite - and the agent's day")
 
