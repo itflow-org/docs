@@ -174,7 +174,7 @@ Each article says how the ticket's client could read it - on the **Public help c
 
 Click an article's title to read it first, in a new tab.
 
-To keep an article with the ticket it helps with, link it on the ticket's **Linked** card - **Articles** has the ones linked, each saying how the client could read it. See [Linked records](/service-desk/working-a-ticket#linked-records).
+To keep an article with the ticket it helps with, link it on the ticket's **Linked** card - **Articles** has the ones linked, each saying how the client could read it. Click one to read it in its quick look, with **Copy Link** to send it. See [Linked records](/service-desk/working-a-ticket#linked-records).
 
 ### Write up a ticket {#write-up}
 

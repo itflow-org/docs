@@ -96,19 +96,20 @@ Pick one and the reply box opens, with a line at the end of the buttons' row say
 
 What you type is kept as a draft as you go, with the type you picked. Come back to the ticket - after a call, the next day, on another computer - and the reply box is open on that type with your words in it, to carry on or **discard it**. It's open too when you come back to a ticket whose timer is still running, on the type you picked last there in this browser, or **Internal note**. A timer that only started as you opened the ticket leaves it shut. Either way the page isn't moved down to it.
 
-![The reply box with Email reply picked](sd-reply.webp "The reply box: who will see it, the To line, the editor with files, canned responses and the Knowledge Base on its toolbar, the time worked and when, and the status after it")
+![The reply box with Email reply picked](sd-reply.webp "The reply box: who will see it, the To line, the editor with files, canned responses and the Knowledge Base on its toolbar, the time worked and when, and the button with the statuses on its arrow")
 
 1. Type your reply. To use a canned response, type <kbd>/</kbd> in the reply or click the speech bubble - **Canned Response** - at the start of the reply's toolbar. See [Canned responses](/service-desk/canned-responses). To send a how-to, click the book beside it - **Knowledge Base**, with how many articles might help - see [Knowledge Base](/service-desk/knowledge-base#tickets).
 2. Add files with the paperclip - **Attach Files** - on the reply's toolbar if you need to, or drop them onto the reply box. Each one shows under it with its size - its **×** takes it off again.
-3. Pick the **Status after this** - for example, set it to On Hold while you wait for a part.
-4. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. **+15m**, **+30m** and **+1h** add time in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - and shows as one line, such as *Today, 2:05 - 2:30 PM*: click it to type the date, start and end yourself. See [When the time was worked](#work-times).
-5. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply - or press <kbd>Ctrl</kbd> <kbd>Enter</kbd> (<kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac) in the reply box. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
+3. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. The **+** at the end of it adds 15 minutes, 30 minutes or an hour in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - and shows as one line, such as *Today, 2:05 - 2:30 PM*: click it to type the date, start and end yourself. See [When the time was worked](#work-times).
+4. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply - or press <kbd>Ctrl</kbd> <kbd>Enter</kbd> (<kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac) in the reply box. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
+
+The button on its own leaves the status as it is - except that a reply to a New ticket makes it Open. To change the status as the reply goes, click the arrow on the button and pick one: **Add Note** and On Hold while you wait for a part, say, or **Send Email** and Resolved once it's fixed. **Resolved** is on the list once the tasks are done. A canned response that sets a status shows it on the button, such as *Send Email - Resolved*.
 
 On a billable ticket, a reply with no time asks first: **Send without time**, or **Add time** to go back and enter it.
 
 On a phone, a bar along the bottom of the screen has **Note**, **Email** - **Public note** when it can't be emailed - **Tasks** and **Top**, wherever you've scrolled to.
 
-Sending a reply or note puts the time on it and stops the timer. The ticket comes back with the timer stopped - "Stopped with your reply" - and it stays stopped until you click ▶ to time more. When your admin has the timer start on opening a ticket, it starts again the next time you open the ticket from somewhere else. Choosing On Hold, Resolved or Closed under **Status after this** pauses the timer too, as the work is done.
+Sending a reply or note puts the time on it and stops the timer. The ticket comes back with the timer stopped - "Stopped with your reply" - and it stays stopped until you click ▶ to time more. When your admin has the timer start on opening a ticket, it starts again the next time you open the ticket from somewhere else.
 
 #### Undo send {#undo-send}
 
@@ -333,6 +334,8 @@ The **Linked** card has what the ticket is about and what helps with it, a tab e
 - **Credentials** - the logins the work needs, with the username to copy and the password and 2FA code a click away, as on the client's [Credentials](/documentation/credentials).
 
 The first tab with something on it opens, or the one you had open when you come back to the same ticket.
+
+Click an asset, document, file, article or credential to open its quick look over the ticket, so you don't lose your place or what you're typing - **Open Document**, **Open Article** and the like go to its page.
 
 Each tab has a link under it to link more - **Link Documents**, **Link Files**, **Link Articles**, **Link Credentials**, or **Add Assets** (**Change Assets** once it has some) and **Link Services** on Assets - and so does **Link** at the end of the tabs. Tick what helps in the list that opens, untick what doesn't, and it's saved as the list closes. The **×** beside one, shown when you point at it, takes it off the ticket. Only the client's own records are offered, and each link and unlink goes in the ticket's history. Once a ticket is closed nothing more can be linked, and only the tabs with something on them show.
 
