@@ -221,7 +221,7 @@ On **Access**, or from **⋮** on its page:
 
 ![A suspended instance](adm-managed-suspended.webp "What a suspended instance's people see")
 
-Add a **Message** to say why - "Your subscription has ended - call us to carry on". **Make it active** puts it back. Each change takes effect at its next check-in, within a minute. While it's read-only or suspended, its other background jobs wait, and run once it's active again.
+Add a **Message** to say why - "Your subscription has ended - call us to carry on". **Make It Active** puts it back. Each change takes effect at its next check-in, within a minute. While it's read-only or suspended, its other background jobs wait, and run once it's active again.
 
 ## Sign in as support
 

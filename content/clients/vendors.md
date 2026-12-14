@@ -17,7 +17,7 @@ Your own vendors take the **Vendors** permission in [Admin > Users > Roles](/adm
 
 To keep technicians out of your suppliers' numbers, accounts and contacts, set the role's **Vendors** to **None**. Then:
 
-- **Vendors** in the main menu opens your clients' vendors, without the **Ours** tab - or isn't there for a role without **Clients** either - and your own vendors' pages can't be opened.
+- **Vendors** in the main menu opens your clients' vendors, without **Ours** - or isn't there for a role without **Clients** either - and your own vendors' pages can't be opened.
 - Where a client's license, network, ticket or service names one of your vendors, they see its name - not its number, account, PIN or contacts - and it doesn't open.
 - Search doesn't find your vendors, and their export can't be made.
 - Expenses, products and purchase orders still show which of your vendors each is from.

@@ -35,7 +35,7 @@ An archived record can be deleted for good - its **⋮** menu has **Delete**, an
 
 At the foot of the list you can change how many rows show on a page, from 5 to 500, and move between pages. Your choice is remembered for every list. You can also set it in [Your account](/getting-started/account).
 
-When a search or filter leaves nothing, the list says so, with **Clear filters** to go back to the whole list. A tab that only ever shows trouble - Overdue, Expiring soon - shows a tick when it's empty, because nothing there is good news.
+When a search or filter leaves nothing, the list says so, with **Clear Filters** to go back to the whole list. A tab that only ever shows trouble - Overdue, Expiring soon - shows a tick when it's empty, because nothing there is good news.
 
 ## Add something new
 
