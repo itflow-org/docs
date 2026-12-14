@@ -12,7 +12,7 @@ A canned response is a reply you write once and reuse: "we've received your tick
 2. Type <kbd>/</kbd> in the reply - the list opens where you're typing - or click the speech bubble - **Canned Response** - on the reply's toolbar. It's the same list either way.
 3. Keep typing to search by name or by what it says, and click one (or press <kbd>Enter</kbd> for the first). One picked after a <kbd>/</kbd> goes in its place.
 
-Changed your mind? **Cancel**, beside the search, closes the list and puts you back in your reply - or just click into the reply. Opened with <kbd>/</kbd>, what you searched for stays in the reply after the <kbd>/</kbd>, as if you'd typed it there, and <kbd>Backspace</kbd> in the empty search takes the <kbd>/</kbd> away again. A <kbd>/</kbd> in the middle of a word - *and/or*, *1/2* - doesn't open it.
+Changed your mind? **Cancel**, beside the search, or <kbd>Esc</kbd> closes the list and puts you back in your reply - or just click into the reply. Opened with <kbd>/</kbd>, what you searched for stays in the reply after the <kbd>/</kbd>, as if you'd typed it there, and <kbd>Backspace</kbd> in the empty search takes the <kbd>/</kbd> away again. A <kbd>/</kbd> in the middle of a word - *and/or*, *1/2* - doesn't open it.
 
 ![The canned response picker over the reply box](sd-canned-picker.webp "The picker: the responses for this ticket's category first, then the ones for every ticket, each with what it sets up")
 

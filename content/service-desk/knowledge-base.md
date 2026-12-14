@@ -172,7 +172,7 @@ Each article says how the ticket's client could read it - on the **Public help c
 - **Link** puts a link to the article in your reply where the cursor is - to the public help center while it's on and the article is for anyone, otherwise to their portal, where they sign in to read it. It's only there when the client can read the article.
 - **Insert** puts what the article says in your reply, pictures and all - for an article they can't read, or when the steps are better in the reply itself. Read it through for this ticket before you send it.
 
-Click an article's title to read it first, in a new tab.
+Click an article's title to read it first, in its quick look - the list stays open behind it, ready for **Link** or **Insert**.
 
 To keep an article with the ticket it helps with, link it on the ticket's **Linked** card - **Articles** has the ones linked, each saying how the client could read it. Click one to read it in its quick look, with **Copy Link** to send it. See [Linked records](/service-desk/working-a-ticket#linked-records).
 
