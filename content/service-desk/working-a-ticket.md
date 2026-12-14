@@ -14,7 +14,7 @@ Everything you do on a ticket - ticking a task, sending a reply, pinning, resolv
 
 At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. Its status and priority are pills under the subject - click one to change it - and beside them is who it's assigned to.
 
-- **Assigned to** - the technician working it: click them to pick someone else. They're told when you change it. **Assign to Me** beside it takes the ticket in one click - or press <kbd>M</kbd> - and **Add an Agent** brings in [another technician to help](#helpers). If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
+- **Assigned to** - the technician working it: click them to pick someone else. They're told when you change it. **Assign to Me** beside it takes the ticket in one click - or press <kbd>M</kbd> - and **Add an Agent** in the **⋮** menu brings in [another technician to help](#helpers). If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
 
 - Click the subject to change it in place - <kbd>Enter</kbd> or **Save** keeps it, <kbd>Esc</kbd> puts it back. The change goes in the ticket's history.
 - When someone else on your team has the ticket open, their picture shows beside the status, with a pen on it while they're writing a reply - point at it for who - so you don't both reply.
@@ -28,7 +28,7 @@ Beside the subject on a wide screen, or under it, are **Edit**, which opens **Ed
 - **Reopen** and **Close** once it's resolved.
 - **Invoice** once a billable ticket is done.
 
-The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Copy Ticket Number** and **Copy Link** - its link, to send to someone on your team - **[Keyboard Shortcuts](#shortcuts)**, **Log a Trip**, **Merge into Another Ticket**, **[Link Related Tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
+The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Copy Ticket Number** and **Copy Link** - its link, to send to someone on your team - **[Keyboard Shortcuts](#shortcuts)**, **[Add an Agent](#helpers)** - until someone is helping - **Log a Trip**, **Merge into Another Ticket**, **[Link Related Tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, **Create Invoice** - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
 
 ![The ticket's menu](sd-ticket-menu.webp "The ticket's ⋮ menu")
 
@@ -102,7 +102,7 @@ What you type is kept as a draft as you go, with the type you picked. Come back 
 2. Add files under **Attach files** if you need to, or drop them onto the reply box. Each one shows under it with its size - its **×** takes it off again.
 3. Pick the **Status after this** - for example, set it to On Hold while you wait for a part.
 4. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. **+15m**, **+30m** and **+1h** add time in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - or type the date, start and end yourself. See [When the time was worked](#work-times).
-5. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply - or press <kbd>Ctrl</kbd> <kbd>Enter</kbd> (<kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac) in the reply box. The arrow beside it sends and changes the status in one go: **... and Resolve**, while no tasks are open, or **... and Put On Hold**. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
+5. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply - or press <kbd>Ctrl</kbd> <kbd>Enter</kbd> (<kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac) in the reply box. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
 
 On a billable ticket, a reply with no time asks first: **Send without time**, or **Add time** to go back and enter it.
 
@@ -202,8 +202,8 @@ Under the reply box, the ticket's work is in tabs, each with a count:
 
 - **All** - the whole conversation. **Public** is what the client can see - their replies, and your emails and public notes - and **Internal** the notes only your team can read.
 - **Tasks** - its checklist, with how many are done. See [Tasks](#tasks).
-- **Trips** - the driving done for it, with the miles, and **Log a Trip**. See [Trips and mileage](/billing/trips).
-- **History** - when it was opened, first answered and resolved, its SLA targets and who worked on it, then every change made to it, newest first: status, priority, who it's assigned to, CCs, and what was linked to it or taken off.
+- **Trips** - the driving done for it, with the miles, and **Log a Trip**. It shows once a trip is logged - **Log a Trip** in the **⋮** menu logs the first. See [Trips and mileage](/billing/trips).
+- **History** - when it was opened, first answered and resolved, its SLA targets and who worked on it, then every change made to it, newest first: status, priority, who it's assigned to, CCs, tasks done, and what was linked to it or taken off.
 
 Come back to the same ticket - reload it, or after adding or ticking a task - and the tab you were on is still open. Open it from anywhere else and it starts on **All**.
 
@@ -215,7 +215,7 @@ Above the reply box is the request - what was asked for when the ticket was open
 
 The conversation is a thread, newest first, each reply under its writer's picture, with how long ago it was - kept current while the page stays open. Each kind has its colour: a client's reply grey, marked **From client** - and **By text** when they texted it - an internal note amber, a public note teal, an email reply blue and a text reply green, each saying which in words too, with the time logged with it. A text reply says who it was texted to and whether it went. A note that [mentions you](#mention) also says **Mentions you**.
 
-On **All**, what changed - the status, priority, who it's assigned to, CCs, what was linked - shows as a small line between the replies, when it changed. More than three in a row show two, with **more changes** for the rest. **Public** and **Internal** leave them out.
+On **All**, what changed - the status, priority, who it's assigned to, CCs, a task done, what was linked, closing it - shows as a small line between the replies, when it changed. More than three in a row show two, with **more changes** for the rest. **Public** and **Internal** leave them out.
 
 A long message shows its start, with **Show more** for the rest. The email a client's reply quoted - "On ... wrote:" and what follows - is folded behind **•••** under the reply, as a mail program does: click it to see it.
 
@@ -326,7 +326,7 @@ The **Linked** card has what the ticket is about and what helps with it, a tab e
 
 The first tab with something on it opens, or the one you had open when you come back to the same ticket.
 
-Each tab has a button to link more - **Link Documents**, **Link Files**, **Link Articles**, **Link Credentials**, or **Add Assets** (**Change Assets** once it has some) and **Link Services** on Assets - and so does **Link** at the end of the tabs. Tick what helps in the list that opens, untick what doesn't, and it's saved as the list closes. The **×** beside one, shown when you point at it, takes it off the ticket. Only the client's own records are offered, and each link and unlink goes in the ticket's history. Once a ticket is closed nothing more can be linked, and only the tabs with something on them show.
+Each tab has a link under it to link more - **Link Documents**, **Link Files**, **Link Articles**, **Link Credentials**, or **Add Assets** (**Change Assets** once it has some) and **Link Services** on Assets - and so does **Link** at the end of the tabs. Tick what helps in the list that opens, untick what doesn't, and it's saved as the list closes. The **×** beside one, shown when you point at it, takes it off the ticket. Only the client's own records are offered, and each link and unlink goes in the ticket's history. Once a ticket is closed nothing more can be linked, and only the tabs with something on them show.
 
 Merging a ticket links what was linked to it to the ticket it goes into.
 
@@ -352,7 +352,7 @@ The contact, the CCs and the assigned technician are emailed the start and end, 
 
 A ticket can have more than one technician on it. The one it's **Assigned to** stays the lead; the others help.
 
-1. Click **Add an Agent** beside who it's assigned to, under the subject - or **Add another** under **Additional agents** in the **Details** card, once someone is helping.
+1. Click **Add an Agent** in the ticket's **⋮** menu - or **Add another** under **Additional agents** in the **Details** card, once someone is helping.
 2. Pick the **Agent** - anyone who can open the ticket.
 3. Under **When**, pick **Same time as the lead** (it moves, and is cancelled, with the lead's booking), **A time of their own** - with the **Date and time** and **How long**, and their day underneath - or **Not booked**.
 4. Click **Add**.

@@ -15,7 +15,7 @@ A trip is a drive: to a client's site for a ticket, to the supplier to collect p
 
 ## Log a trip
 
-The quickest way is from the ticket: its **⋮** menu has **Log a Trip**, and so does its **Trips** tab. A client's location has **Log Trip**. Or go to **Finance > Expenses > Trips** and click **New Trip**.
+The quickest way is from the ticket: its **⋮** menu has **Log a Trip**, and so does its **Trips** tab once it has a trip. A client's location has **Log Trip**. Or go to **Finance > Expenses > Trips** and click **New Trip**.
 
 1. Check the **Date** and the **Driver**. You log your own trips; agents with Financial access can log them for anyone.
 2. Pick the **Client** and **Their site** - or **Our own - not for a client** for your own errands. Pick **For the ticket** to link it to a ticket.

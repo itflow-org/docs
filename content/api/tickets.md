@@ -338,7 +338,7 @@ Each task has its `approvals`: who is asked - `approval_scope` `client` or `inte
 
 ### Mark done {#tasks-complete}
 
-`complete.php` takes `task_id`, `client_id`, and `completed`: `1` (the default) marks it done, as the key's agent, and `0` not done again. The ticket gets an internal note saying so, as when it's ticked on the ticket. A task waiting on an approval, or whose approval was declined, can't be marked done. Nor can a task on a closed ticket change.
+`complete.php` takes `task_id`, `client_id`, and `completed`: `1` (the default) marks it done, as the key's agent, and `0` not done again. The ticket's history says so, as when it's ticked on the ticket. A task waiting on an approval, or whose approval was declined, can't be marked done. Nor can a task on a closed ticket change.
 
 ### Approvals {#tasks-approvals}
 
