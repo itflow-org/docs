@@ -24,7 +24,7 @@ Your company as it appears on invoices, quotes, statements, emails and the clien
 
 ![Company details](adm-company.webp "Company details: your name, your own client record, your address and contact details, as clients see them")
 
-The logo is at the top of **Logo and branding** - click its box to add or change it - a PNG or JPG. Drag the corners and edges in to just the logo, or click **Trim the Edges** to cut away the empty space round it. A wide logo prints best, and a PNG keeps a see-through background. See [Change a picture](/getting-started/account#picture).
+The logo is at the top of **Logo and branding** - click its box to add or change it - a PNG or JPG. Drag the corners and edges in to just the logo, or click **Trim the Edges** to cut away the empty space round it. A wide logo prints best, and a PNG keeps a see-through background. In dark mode - the client portal and help center as your clients have them, and your own pages when you use it - the logo sits on a white tile, so dark lettering still shows. See [Change a picture](/getting-started/account#picture).
 
 **Your own client record**, under **Your company**, links your company to a client in ITFlow, so your own internal tickets, assets and documentation have a home.
 
