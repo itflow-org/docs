@@ -66,25 +66,20 @@ On a ticket, while you aren't typing in a box:
 
 Internal notes and fill-ins for your team only never print, so a work order is safe to leave with the client.
 
-## How it stands {#stats}
-
-Along the foot of the header, one line each, is how the ticket stands. On a phone they go two to a row. Point at one that's cut short for the whole of it.
-
-- **SLA** - how long is left until the next target, or **Breached**, **Met** or **Paused** - point at it for when it was due. Beside it is its SLA plan: click it to pick another from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
-- **Scheduled** - when the visit or call is booked, and whether it's **Onsite** or **Remote**. **Book**, or **Change**, opens the booking - see [Book a visit](#book-a-visit-or-a-call).
-- **Time logged** - the time on its replies and notes, and who logged it.
-- **Tasks done** - how many of its tasks are done, with **Show** to open the [Tasks](#tasks) tab - or **Add** when it has none.
-
 ## Details
 
-The **Details** card, first on the right, has the rest. Click a value to change it. The ticket's status, priority and who it's assigned to are in [the header](#the-header), under its subject: the status - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor", some of which pause the SLA clock - and the priority, Low, Medium, High or Urgent.
+The **Details** card, first on the right, shows where the ticket stands. Click a value to change it. The ticket's status, priority and who it's assigned to are in [the header](#the-header), under its subject: the status - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor", some of which pause the SLA clock - and the priority, Low, Medium, High or Urgent.
 
 ![The Details card: category, project and billing](sd-ticket-details.webp "Details: click any value to change it")
 
 - **Additional agents** - once someone is helping: each with their booking. See [Get help from another technician](#helpers).
+- **SLA** - the next target and how long is left - point at it for when it's due - or **Breached**, **Met** or **Paused**, with its SLA plan under it. Click it to pick another plan from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
 - **Category** - click it to pick another from the list.
+- **Scheduled** - when the visit or call is booked, and whether it's **Onsite** or **Remote**. Click it to book one or change it - see [Book a visit](#book-a-visit-or-a-call).
 - **Due** - when it's due, if it has a date: click it to change it, or **Clear** it, right there. **Set a Due Date** in the **⋮** menu gives it one.
 - **Project** - the project it's part of, with its phase or progress, when it's on one - and **Billing**.
+- **Time logged** - the time on its replies and notes, and who logged it.
+- **Tasks done** - how many of its tasks are done, with a bar. Click it to open the [Tasks](#tasks) tab - or, with none yet, to add one.
 
 ## Reply to the client or your team {#reply}
 
@@ -345,7 +340,7 @@ A ticket raised from a template that asks questions has a **Fill-ins** card with
 
 ## Book a visit or a call
 
-Click **Book** - or **Change** - beside **Scheduled** along the foot of the header, pick the **Date and time**, **How long** it takes - an hour unless you pick otherwise - and whether it's a **Remote** or **Onsite** visit. **Agent** is who does it: picking someone else gives them the ticket, and the agent who had it is emailed that it's off their calendar. Under the fields is that agent's day, so you can see when they're free. If they already have a ticket or an event at that time, ITFlow books it anyway and tells you what overlaps.
+Click **Scheduled** in the Details card, pick the **Date and time**, **How long** it takes - an hour unless you pick otherwise - and whether it's a **Remote** or **Onsite** visit. **Agent** is who does it: picking someone else gives them the ticket, and the agent who had it is emailed that it's off their calendar. Under the fields is that agent's day, so you can see when they're free. If they already have a ticket or an event at that time, ITFlow books it anyway and tells you what overlaps.
 
 ![The Schedule window](sd-ticket-schedule.webp "Schedule: the date and time, the agent, how long, remote or onsite - and the agent's day")
 
