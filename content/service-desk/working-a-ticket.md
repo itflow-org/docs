@@ -83,7 +83,7 @@ The **Details** card, first on the right, shows where the ticket stands. Click a
 
 ## Reply to the client or your team {#reply}
 
-Above the conversation are the reply types, each with its own colour - the reply box takes it on along its top edge, its button is that colour, and the replies in the conversation wear it too. Nothing is picked for you, so who sees a reply is always your choice:
+Above the conversation are the reply types - point at one for who sees it - each with its own colour. The reply box takes it on along its top edge, its button is that colour, and the replies in the conversation wear it too. Nothing is picked for you, so who sees a reply is always your choice:
 
 | Type | Who sees it |
 |---|---|
@@ -213,7 +213,7 @@ Above the reply box is the request - what was asked for when the ticket was open
 
 **Pin to the Top** in a reply's **⋮** keeps it under the request, above the reply box, for everyone on your team - a handover note, or how the client wants to be reached. **Show** beside it opens the conversation at the reply, and **×** unpins it - so does **Unpin** in its **⋮**. Pinning and unpinning go in the ticket's history.
 
-The conversation is a thread, newest first, each reply under its writer's picture, with how long ago it was - kept current while the page stays open. Each kind has its colour: a client's reply grey, marked **From client** - and **By text** when they texted it - an internal note amber, a public note teal, an email reply blue and a text reply green, each saying which in words too, with the time logged with it. A text reply says who it was texted to and whether it went. A note that [mentions you](#mention) also says **Mentions you**.
+The conversation is a thread, newest first, each reply under its writer's picture, with how long ago it was - kept current while the page stays open. Each kind has its colour: a client's reply grey - marked **By text** when they texted it - an internal note amber, a public note teal, an email reply blue and a text reply green, with the time logged with it. An internal note also says **Internal note**, so it's never taken for something the client saw; the others have an icon beside the writer's name - point at it for which kind it is. A text reply says who it was texted to and whether it went. A note that [mentions you](#mention) also says **Mentions you**.
 
 On **All**, what changed - the status, priority, who it's assigned to, CCs, a task done, what was linked, closing it - shows as a small line between the replies, when it changed. More than three in a row show two, with **more changes** for the rest. **Public** and **Internal** leave them out.
 
