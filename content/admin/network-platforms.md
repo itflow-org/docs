@@ -163,7 +163,7 @@ Turn them on in the platform's **Edit**, with **Alerts open tickets** - **Errors
 
 **A site whose gateway goes offline** gets the one ticket, for the gateway, saying how many of the site's other devices went offline with it - not a ticket for every switch and access point behind it.
 
-**Through Site Manager**, a console that's offline can't be asked about its devices at all. When Site Manager says the console isn't connected, its site gets an alert on its gateway - "RDG UDM Pro went offline - Site Manager can't reach it" - resolved once the console is back.
+**Through Site Manager**, a console that's offline can't be asked about its devices at all. When Site Manager says the console isn't connected, its site gets an alert on its gateway - "RDG UDM Pro went offline - Site Manager can't reach it" - resolved once the console is back. Until then the gateway's asset shows **Offline** and the site's other devices stay as they were; the sync carries on with the other consoles, and only fails when none of them can be reached.
 
 UniFi decides when a device is offline. One that reboots can be offline for a minute or two - long enough to open a ticket, which is resolved when it's back.
 

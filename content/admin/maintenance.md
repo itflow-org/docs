@@ -58,7 +58,7 @@ The list starts in the order the day runs - the every-minute jobs, then the nigh
 | Nightly Tasks | daily | Recurring invoices and tickets, reminders, autopay, late fees, clean-up |
 | Certificate Refresher | daily | Checks every certificate |
 | Domain Refresher | daily | Looks up domains that are due |
-| Cron Watch | every 5 minutes | Emails your admins when a job fails, gets stuck or falls behind. See [Alerts](#cron-alerts). |
+| Cron Watch | every 5 minutes | Emails your admins when a job keeps failing, gets stuck or falls behind. See [Alerts](#cron-alerts). |
 | Demo Reset | daily | Puts a [public demo](/install/demo) back to fresh demo data. Only there in demo mode, where the domain and certificate refreshers aren't. |
 
 Each job's menu has:
@@ -77,7 +77,7 @@ Beside the list, **At a glance** has whether cron is running, when it last ran, 
 
 The **Cron Watch** job emails your admins when a job needs looking at: once when a problem starts, again once a day while it lasts, and once more when it's fixed - or, when everything is, an all clear. It emails when:
 
-- a job failed on its last run, with its error
+- a job keeps failing, with its error. A job that runs every few minutes counts once every run has failed for 15 minutes - an hourly one, two runs in a row - so one that fails once and works the next time, with Microsoft 365 busy for a moment or a network hiccup, isn't emailed about. A nightly job is emailed about the first time it fails.
 - a job is still running two hours after it started, and may have stopped part way
 - a job has fallen behind - an every-minute job that hasn't run for ten minutes, say, or a nightly one two hours after its time. A job that's **Not in use** isn't expected to run, so it never falls behind.
 
