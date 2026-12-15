@@ -22,9 +22,11 @@ Each settings page saves on its own. **Undo Changes** puts back what was there b
 
 Your company as it appears on invoices, quotes, statements, emails and the client portal: its **Company name** and **Tax ID**, address, **Phone** (with its country code), **Email**, **Website** and logos. The tax ID is under your address on invoices, quotes and statements whenever there's one - leave it empty to show none.
 
-![Company details](adm-company.webp "Company details: your name, your own client record, your address and contact details, as clients see them")
+The page has four tabs: **Company** - your name, your own client record, your address and contact details - then [Offices](#offices), [Branding](#branding) and [Localization](#localization). One **Save** keeps what you changed on any of them, and you come back to the tab you were on. A required field left empty on another tab opens that tab.
 
-The logos are at the top of **Logo and branding** - click a box to add or change one, a PNG or JPG. There are four:
+![Company details](adm-company.webp "Company details: the Company tab - your name, your own client record, your address and contact details, as clients see them")
+
+The logos are at the top of the **Branding** tab - click a box to add or change one, a PNG or JPG. There are four:
 
 - **Wide logo** - on invoices, quotes and statements, emails, the sign-in page and the client portal.
 - **Wide logo for dark backgrounds** - the same where the page is dark: the client portal and help center in dark mode, and invoices and quotes when you use dark mode. Without one, the wide logo shows there on a white tile, so dark lettering still shows.
@@ -35,11 +37,9 @@ Each is cropped to its shape - 4:1 for the wide ones, square for the square ones
 
 **Your own client record**, under **Your company**, links your company to a client in ITFlow, so your own internal tickets, assets and documentation have a home.
 
-The Company details page also has your [branding](#branding) and your [language, currency and timezone](#localization).
-
 ### Offices {#offices}
 
-If you work from more than one place, list the others under **Offices** on the Company details page. The **Main office** is the address and phone above.
+If you work from more than one place, list the others on the **Offices** tab of the Company details page. The **Main office** is the address and phone on its **Company** tab.
 
 1. Click **Add an Office**.
 2. Give it a **Name**, and its address, **Phone** and **Email**. Leave the phone empty to show the main office's, and the email empty to show the address ticket emails come from.
@@ -57,17 +57,19 @@ Invoices, quotes and contracts always show the main office. To change an office,
 
 ### Logo and branding {#branding}
 
-Under **Logo and branding** on the Company details page, below the logos, pick the colour of the top bar, links, buttons and highlights, for everyone. The page takes on the colour as you pick it, and **Save** keeps it.
+On the **Branding** tab of the Company details page, below the logos, pick the colour of the top bar, links, buttons and highlights, for everyone. The page takes on the colour as you pick it, and **Save** keeps it.
 
 Below the colours is the icon on ITFlow's browser tabs and bookmarks - ITFlow's paper plane, or an `.ico` file of your own, up to 1 MB. **Back to ITFlow's Icon** puts the paper plane back.
 
 Last is the **White-label key** - a key from the ITFlow project that takes "Powered by ITFlow" off the sign-in page, the client portal, shared links and client exports. Left empty, it shows. Above it, ITFlow says whether the key is in force and until when, and a week before it stops once it has run out. On an ITFlow that's [managed](/admin/managed-instances) by someone who sets the key, it's theirs to change - and one managed by a white-labeled ITFlow is [white-labeled as that one is](/admin/managed-instances#white-label), with no key to put in.
 
-![Logo and branding, and language, currency and timezone](adm-branding.webp "Company details: your logos, the colour ITFlow is shown in, the browser tab's icon, the white-label key, and how money and dates are written")
+![The Branding tab](adm-branding.webp "Company details, Branding: your logos, the colour ITFlow is shown in, the browser tab's icon and the white-label key")
 
 ### Language, currency and timezone {#localization}
 
-Under **Language, currency and timezone** on the Company details page: the **Language** dates and numbers are written in, the **Currency** you bill in - new clients, invoices and quotes start in it, and nothing already entered is converted - and the **Timezone** ITFlow keeps time in. It shows how money and the time now will look as you pick them. The language also sets the day weeks start on - on the calendar, Dispatch and project timelines.
+On the **Localization** tab of the Company details page: the **Language** dates and numbers are written in, the **Currency** you bill in - new clients, invoices and quotes start in it, and nothing already entered is converted - and the **Timezone** ITFlow keeps time in. It shows how money and the time now will look as you pick them. The language also sets the day weeks start on - on the calendar, Dispatch and project timelines.
+
+![The Localization tab](adm-localization.webp "Company details, Localization: how money and dates are written, and the clock ITFlow keeps")
 
 ## Modules
 
