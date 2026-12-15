@@ -102,7 +102,7 @@ What you type is kept as a draft as you go, with the type you picked and any sta
 
 1. Type your reply. To use a canned response, type <kbd>/</kbd> in the reply or click the speech bubble - **Canned Response** - at the start of the reply's toolbar. See [Canned responses](/service-desk/canned-responses). To send a how-to, click the book beside it - **Knowledge Base**, with how many articles might help - see [Knowledge Base](/service-desk/knowledge-base#tickets).
 2. Add files with the paperclip - **Attach Files** - on the reply's toolbar if you need to, or drop them onto the reply box. Each one shows under it with its size - its **×** takes it off again.
-3. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. The **+** at the end of it adds 15 minutes, 30 minutes or an hour in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - and shows as one line, such as *2:05 - 2:30 PM* for today or *Yesterday, 4:00 - 5:15 PM*: click it to type the date, start and end yourself. See [When the time was worked](#work-times).
+3. Enter the **Time worked**, or click ▶ to start a timer and let it count while you work. Type it in hours, minutes and seconds, or all in one box - *1:15* or *1.5* in hours, *90* in minutes - and it's shown back as hours, minutes and seconds. The **+** at the end of it adds 15 minutes, 30 minutes or an hour in one click - the timer stops at the new total. **When it was worked** fills in from the timer - the work ends now - and shows as one line, such as *2:05 - 2:30 PM* for today or *Yesterday, 4:00 - 5:15 PM*: click it to type the date, start and end yourself. See [When the time was worked](#work-times).
 4. Click the button: **Add Note** for an internal note, **Post Note** for a public note, **Send Email** for an email reply, **Send Text** for a text reply - or press <kbd>Ctrl</kbd> <kbd>Enter</kbd> (<kbd>&#8984;</kbd> <kbd>Enter</kbd> on a Mac) in the reply box. Your signature is added to email replies, and they come from you by name at your support address - *Tess Tech | PittPC Support* - see [From addresses](/admin/mail#from-addresses).
 
 The button on its own leaves the status as it is - except that a reply to a New ticket makes it Open. To change the status as the reply goes, click the arrow on the button and pick one: **Add Note** and On Hold while you wait for a part, say, or **Send Email** and Resolved once it's fixed. The list leaves out the status the button gives on its own, and **Resolved** is on it once the tasks are done. A canned response that sets a status shows it on the button, such as *Send Email - Resolved* - or, when it's the status the ticket has, says it stays.
@@ -132,6 +132,8 @@ A note with time on it keeps when the work was done, beside the time in the conv
 
 A note with time worked won't send without a date, start and end. Times are your company's time zone.
 
+A note holds less than a day's work. With a day or more on the timer - left running overnight, say - the note won't send until you type the time you worked.
+
 ### Timers in the top bar {#timers}
 
 A ticket's timer keeps counting when you go to another page. The stopwatch in the top bar shows how many timers have time on them - it pulses while one is running. Click it to see each ticket and its time.
@@ -142,6 +144,12 @@ A ticket's timer keeps counting when you go to another page. The stopwatch in th
 - **Pause** or **Resume** a timer from here.
 - The bin throws a timer's time away, after you confirm - for time that shouldn't go on the ticket.
 - At the bottom, the time you've logged on tickets today and this week. The week starts on the day your [calendar does](/getting-started/account#preferences) - the day your company's language starts it.
+
+One timer counts at a time, so the same minutes don't go on two tickets. Starting one - ▶ on a ticket, **Resume** here, or the timer without a ticket - pauses the one that was counting, and a message says which. Opening a ticket while another timer counts doesn't start its timer, even with it set to [start when you open a ticket](/getting-started/account#preferences): the reply box says which timer is counting, and ▶ switches to this ticket.
+
+A timer that has counted for 8 hours without a pause turns red - in the stopwatch, here, and on its ticket - and says when it started, such as *Counting since yesterday 4:52 PM*, in case it was left running.
+
+While a ticket's timer counts, the ticket's browser tab starts with its time - *▶ 0:23*. In the tickets list and on the board, a ticket with a timer shows it beside the ticket number: amber while it counts, grey while it's paused.
 
 Timers are kept in your browser, so the list shows the ones in this browser on this computer.
 

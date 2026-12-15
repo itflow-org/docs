@@ -91,7 +91,7 @@ Click **Remove** beside a passkey you no longer use. You're emailed whenever one
 - **Theme** - **Light** or **Dark**.
 - **Compact rows** - tighter rows on every list, so more fit on screen.
 - **Open ITFlow on** - the page you land on after signing in, and when you click the logo. Pick one, or type any page of ITFlow as it is after `/agent/` in its address - `tickets.php?status=Open`, say. A page of a part of ITFlow that's switched off opens the dashboard instead.
-- **Start a ticket's timer when I open it** - the timer runs from opening a ticket, rather than from pressing start. A reply or note puts the time on the ticket and stops it; press start to time more.
+- **Start a ticket's timer when I open it** - the timer runs from opening a ticket, rather than from pressing start - unless another ticket's timer is counting, as [one counts at a time](/service-desk/working-a-ticket#timers). A reply or note puts the time on the ticket and stops it; press start to time more.
 - **Email me tickets assigned to me** - an email when someone else assigns you a ticket, or one listing them when they assign you several at once. Off, you still get the bell notice.
 - **Email me client replies on tickets I help on** - a copy of a client's reply on a ticket you're [helping](/service-desk/working-a-ticket#helpers) on. On a ticket that's yours, you always get them.
 - **Email me the weekly summary** - for admins: how the last week went, early each Monday. **Send me one now** shows you one. See [Weekly summary](/admin/mail#weekly-summary).
