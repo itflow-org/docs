@@ -4,9 +4,9 @@ description: The ticket page - replying to the client or your team, logging time
 where: Support > Tickets > a ticket
 ---
 
-Click a ticket to open its page. The line above it - the client, **Tickets**, then the ticket's number - goes back to the client's tickets, or all of them. On the left is the reply box and, under it, the ticket's work in tabs - its conversation, tasks, trips and history. On the right is everything you need to work it: its details, who it's for and who's copied in, what's linked to it - its assets, and the documents, files, articles and credentials that help - the vendor's case and where the client is.
+Click a ticket to open its page. The line above it - the client, **Tickets**, then the ticket's number - goes back to the client's tickets, or all of them. On the left is the reply box and, under it, the ticket's work in tabs - its conversation, trips and history. On the right is everything you need to work it: its details, its tasks, who it's for and who's copied in, what's linked to it - its assets, and the documents, files, articles and credentials that help - the vendor's case and where the client is.
 
-![A ticket's page: the header, the request, the reply buttons and the conversation on the left, Details, the contact and what's linked on the right](sd-ticket.webp "A ticket's page")
+![A ticket's page: the header, the request, the reply buttons and the conversation on the left, Details, the tasks, the contact and what's linked on the right](sd-ticket.webp "A ticket's page")
 
 Everything you do on a ticket - ticking a task, sending a reply, pinning, resolving, saving a window such as **Edit Ticket** - happens without the page loading again: it stays where you were scrolled to, on the tab you were on, and a message says what was done. A thin line along the top of the screen shows while it's saving.
 
@@ -47,7 +47,8 @@ On a ticket, while you aren't typing in a box:
 | <kbd>S</kbd> | Change the status |
 | <kbd>C</kbd> | Copy someone in - see [CC](#contact-site-and-vendor) |
 | <kbd>J</kbd> / <kbd>K</kbd> | The next / previous reply |
-| <kbd>A</kbd>, <kbd>T</kbd>, <kbd>H</kbd> | The **All**, **Tasks** and **History** tabs |
+| <kbd>A</kbd>, <kbd>H</kbd> | The **All** and **History** tabs |
+| <kbd>T</kbd> | The [tasks](#tasks), with **Add a task** ready to type in |
 | <kbd>?</kbd> | The list of shortcuts - **Keyboard Shortcuts** in the ticket's **⋮** menu shows it too |
 
 ## Print a work order {#work-order}
@@ -70,7 +71,7 @@ Internal notes and fill-ins for your team only never print, so a work order is s
 
 The **Details** card, first on the right, shows where the ticket stands. Click a value to change it. The ticket's status, priority and who it's assigned to are in [the header](#the-header), under its subject: the status - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor", some of which pause the SLA clock - and the priority, Low, Medium, High or Urgent.
 
-![The Details card: SLA, category, scheduled, project, billing, time logged and tasks done](sd-ticket-details.webp "Details: click any value to change it")
+![The Details card: SLA, category, scheduled, project, billing and time logged](sd-ticket-details.webp "Details: click any value to change it")
 
 - **Additional agents** - once someone is helping: each with their booking. See [Get help from another technician](#helpers).
 - **SLA** - the next target and how long is left - point at it for when it's due - or **Breached**, **Met** or **Paused**, with its SLA plan under it. Click it to pick another plan from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
@@ -79,7 +80,8 @@ The **Details** card, first on the right, shows where the ticket stands. Click a
 - **Due** - when it's due, if it has a date: click it to change it, or **Clear** it, right there. **Set a Due Date** in the **⋮** menu gives it one.
 - **Project** - the project it's part of, with its phase or progress, when it's on one - and **Billing**.
 - **Time logged** - the time on its replies and notes, and who logged it.
-- **Tasks done** - how many of its tasks are done, with a bar. Click it to open the [Tasks](#tasks) tab - or, with none yet, to add one.
+
+Under Details are its [tasks](#tasks).
 
 ## Reply to the client or your team {#reply}
 
@@ -202,11 +204,10 @@ On the ticket, a note that mentions you says **Mentions you**, and your name in 
 Under the reply box, the ticket's work is in tabs, each with a count:
 
 - **All** - the whole conversation. **Public** is what the client can see - their replies, and your emails and public notes - and **Internal** the notes only your team can read.
-- **Tasks** - its checklist, with how many are done. See [Tasks](#tasks).
 - **Trips** - the driving done for it, with the miles, and **Log a Trip**. It shows once a trip is logged - **Log a Trip** in the **⋮** menu logs the first. See [Trips and mileage](/billing/trips).
 - **History** - when it was opened, first answered and resolved, its SLA targets and who worked on it, then every change made to it, newest first: status, priority, who it's assigned to, CCs, tasks done, and what was linked to it or taken off.
 
-Come back to the same ticket - reload it, or after adding or ticking a task - and the tab you were on is still open. Open it from anywhere else and it starts on **All**.
+Come back to the same ticket - reload it - and the tab you were on is still open. Open it from anywhere else and it starts on **All**.
 
 Above the reply box is the request - what was asked for when the ticket was opened - as the conversation's first message, under who asked: the contact, the agent who opened it, or what raised it, such as a recurring ticket. Its **⋮** has **Quote in Reply** and **Edit**.
 
@@ -314,12 +315,17 @@ When someone calls about a ticket, ask for their PIN and click the eye beside **
 
 ## Tasks
 
-Tasks are the steps to the job, on the ticket's **Tasks** tab. They come from the ticket's template, or you add them - or apply a template to a ticket that's already open, from the **⋮** menu (see [Copy a ticket or apply a template](#copy)):
+Tasks are the steps to the job, in the **Tasks** card on the right, under Details. They come from the ticket's template, or you add them - or apply a template to a ticket that's already open, from the **⋮** menu (see [Copy a ticket or apply a template](#copy)).
 
-- Type in **Add a task** and press <kbd>Enter</kbd>.
-- Tick a task when it's done. Drag tasks by their handle to reorder them.
-- A task's **⋮** has **Require Approval**: the task waits until someone approves it - **Our team** (a technician you pick) or **The client** (a contact, who approves it in the client portal or by email).
-- The **⋮** beside how many are done has **Mark All Complete** and **Mark All Incomplete**.
+![The Tasks card: one of three done, two still to do, the line to add one, and the done one under 1 done](sd-ticket-tasks.webp "Tasks: what's still to do, with the done ones folded away")
+
+The card keeps to what's left to do, so it doesn't push the rest of the side down:
+
+- At the top, how many are done, with a bar. Its **⋮** has **Mark All Done** and **Mark All Not Done**.
+- The tasks still to do - the first six, then **Show more** for the rest. A long name shows in full when you point at it.
+- Click a task's circle when it's done, and it moves down to the done ones - folded under how many there are, such as **3 done**. Click that to see them, and a done task's tick if it isn't done after all.
+- Type in **Add a task** and press <kbd>Enter</kbd> - it's ready for the next one straight away. <kbd>T</kbd> takes you there from anywhere on the page.
+- Point at a task for its handle, to drag it up or down the list, and its **⋮**: **Edit**, **Require Approval** and **Delete**. **Require Approval** makes the task wait until someone approves it - **Our team** (a technician you pick) or **The client** (a contact, who approves it in the client portal or by email). On a phone or tablet the handle and **⋮** are always there.
 
 The ticket can't be resolved until its tasks are done.
 
