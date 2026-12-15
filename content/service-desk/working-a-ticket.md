@@ -12,12 +12,10 @@ Everything you do on a ticket - ticking a task, sending a reply, pinning, resolv
 
 ## The header
 
-At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. Its status and priority are pills under the subject - click one to change it - and beside them is who it's assigned to.
-
-- **Assigned to** - the technician working it: click them to pick someone else. They're told when you change it. **Assign to Me** beside it takes the ticket in one click - or press <kbd>M</kbd> - and **Add an Agent** in the **⋮** menu brings in [another technician to help](#helpers). If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
+At the top: the subject, then when it was opened and where it came from - with **Internal** for [your own work](/service-desk/new-ticket#internal), or **No client** with **Pick a Client** for one from someone who isn't a client yet - and its tags, once it has some: add them from **Tags** in the **⋮** menu. The ticket number and the client are in the path above the ticket, and the contact has their own card on the right. Point at when it was opened for the date and time. Its status, priority and who it's assigned to are the first rows of [Details](#details), on the right.
 
 - Click the subject to change it in place - <kbd>Enter</kbd> or **Save** keeps it, <kbd>Esc</kbd> puts it back. The change goes in the ticket's history.
-- When someone else on your team has the ticket open, their picture shows beside the status, with a pen on it while they're writing a reply - point at it for who - so you don't both reply.
+- When someone else on your team has the ticket open, their picture shows beside when it was opened, with a pen on it while they're writing a reply - point at it for who - so you don't both reply.
 - When someone else replies while you have the ticket open - the client, or a note from your team - a bar at the bottom of the screen says who. It says when the ticket is changed somewhere else too - its status set, or someone taking it - in the words its history uses. **Show It** brings it in; what you've typed in the reply box stays where it is.
 
 If you can see invoices and the client owes on invoices past their due date, a red **overdue** badge under the subject says how much - point at it for how many invoices and how late the oldest is, or click it to open them. When you open the ticket from the client, the client's header shows what they owe instead.
@@ -69,9 +67,13 @@ Internal notes and fill-ins for your team only never print, so a work order is s
 
 ## Details
 
-The **Details** card, first on the right, shows where the ticket stands. Click a value to change it. The ticket's status, priority and who it's assigned to are in [the header](#the-header), under its subject: the status - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor", some of which pause the SLA clock - and the priority, Low, Medium, High or Urgent.
+The **Details** card, first on the right, shows where the ticket stands. Click a value to change it. On a phone it comes straight after the header.
 
-![The Details card: SLA, category, scheduled, project, billing and time logged](sd-ticket-details.webp "Details: click any value to change it")
+![The Details card: status, priority, assigned to, SLA, category, scheduled, project, billing and time logged](sd-ticket-details.webp "Details: click any value to change it")
+
+- **Status** - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor", some of which pause the SLA clock. Click it to pick another - or press <kbd>S</kbd>. Resolved isn't on the list: **Resolve** in the header does that, as it also tells the client.
+- **Priority** - Low, Medium, High or Urgent.
+- **Assigned to** - the technician working it: click them to pick someone else. They're told when you change it. **Assign to Me** under it takes the ticket in one click - or press <kbd>M</kbd> - and **Add an Agent** in the **⋮** menu brings in [another technician to help](#helpers). If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
 
 - **Additional agents** - once someone is helping: each with their booking. See [Get help from another technician](#helpers).
 - **SLA** - the next target and how long is left - point at it for when it's due - or **Breached**, **Met** or **Paused**, with its SLA plan under it. Click it to pick another plan from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
