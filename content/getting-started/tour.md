@@ -57,8 +57,6 @@ The client menu has:
 
 The client's audit log and shared links open from their **Overview** - **Audit log**, on the **Recent activity** card, and **All shared links**, on the **Shared links** card.
 
-**Calendar**, **Services** and **Trips** stay out of the menu while the client has none of them, to keep it short - when at least two are empty. **More**, at the bottom of the menu, shows them, such as to add a client's first rack. Each one shows as soon as the client has something there.
-
 Every page inside a client starts with the client's header: their initials, name, industry and tags, with their primary location, open tickets and balance. Click the arrow at the left of the header to see more about them. The **⋮** button on the right has **New Ticket**, **New Project**, **Edit Client**, **Export Data**, **Client Review** and **Offboard & Archive**.
 
 ### Switch to another client
