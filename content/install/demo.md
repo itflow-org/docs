@@ -13,7 +13,7 @@ Demo mode makes an ITFlow a demo for anyone to try, like [demo.itflow.org](https
 
 1. Install ITFlow as usual on its own server or hosting account, with its own database. See [Install with the script](/install/install-script) or [Install by hand](/install/manual).
 2. Add its [cron job](/install/after-install), so it runs every minute.
-3. Set the company's name, address and logo in [Company details](/admin/settings#company-details), and the timezone under [Language, currency and timezone](/admin/settings#localization) on the same page. They stay as they are through every reset, and visitors can't change them.
+3. Set the company's name, address and logos in [Company details](/admin/settings#company-details), and the timezone under [Language, currency and timezone](/admin/settings#localization) on the same page. They stay as they are through every reset, and visitors can't change them.
 4. Add this line to the end of its [config.php](/install/config-php#demo):
 
    ```php
@@ -48,7 +48,7 @@ The **Demo Reset** job in [Admin > Cron](/admin/maintenance#cron) runs at 2:00 A
 - empties the database and makes it again, as a new install
 - loads all of the [starter content](/admin/maintenance#starter-content) and the twenty demo clients, with two years of tickets, invoices, documentation and finances up to that day, and a Knowledge Base with its readers' feedback
 - makes the four demo accounts again
-- empties the uploads folder, apart from the company's logo
+- empties the uploads folder, apart from the company's logos
 - signs everyone out
 
 It keeps the company's details, the timezone and each cron job's schedule.
@@ -71,7 +71,7 @@ Visitors can add and change anything an MSP would use day to day: clients, ticke
 - sign-in security and identity providers
 - mail settings, payment providers and card payments, AI providers, text messaging and RMM providers
 - API keys, backups, updates, cron, log forwarding and telemetry
-- the company's details and logo, modules, client portal settings and custom links. The company's color can be changed, to try each one - Save on Company details keeps the color alone, and the reset puts it back
+- the company's details and logos, modules, client portal settings and custom links. The company's color can be changed, to try each one - Save on Company details keeps the color alone, and the reset puts it back
 - the starter content, the demo data and Get started
 - share links, which would open what's in the demo to people who haven't signed in
 - links that open without signing in - an invoice's or a quote's, a ticket's, the calendar feed. They still work, but only for someone signed in to the demo, so it can't be used to pass on what a visitor wrote.

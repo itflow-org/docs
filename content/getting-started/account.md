@@ -22,14 +22,14 @@ Click **Save** when you're done.
 Pictures - yours, a user's or a contact's, the photos of assets, locations and racks, an expense's receipt, a product's or quote line's picture and your company's logo - show on their form as the picture itself, with a camera on it: the person's initials, or a camera and **Add a photo**, when there isn't one yet. Click it to open the **Picture** window.
 
 1. Drop a picture on the window, paste one, or click **Choose a picture**. It can be a JPG, PNG, GIF or WebP. On a phone or tablet, **Take a Photo** opens the camera straight away.
-2. Crop it to fit. It sits in a frame the shape it's shown in - a circle for a person. Drag it into place, and scroll, pinch or use the slider to zoom; on the keyboard the arrow keys move it and **+** and **-** zoom. The arrow button turns it a quarter, and the one beside it fits it again. A photo of an asset, location or rack can also be **Square**, **4:3**, **3:4** or **Whole**. A receipt, a logo or a product's picture has no set shape: drag the corners and edges of the frame in to just what you want, and drag inside it to move it. For a logo or a product's picture, **Trim the Edges** cuts away the empty or plain-coloured space round it.
+2. Crop it to fit. It sits in a frame the shape it's shown in - a circle for a person. Drag it into place, and scroll, pinch or use the slider to zoom; on the keyboard the arrow keys move it and **+** and **-** zoom. The arrow button turns it a quarter, and the one beside it fits it again. A photo of an asset, location or rack can also be **Square**, **4:3**, **3:4** or **Whole**. A logo starts fitted whole in its frame - 4:1 for a wide logo, square for a square one - with see-through room round it, and zooms in from there. A receipt or a product's picture has no set shape: drag the corners and edges of the frame in to just what you want, and drag inside it to move it. For a logo or a product's picture, **Trim the Edges** cuts away the empty or plain-coloured space round it.
 3. Click **Use This Picture**, then save the form. On an expense's quick look, a receipt is saved straight away.
 
 ![The Picture window, cropping a contact's photo to a circle](gs-picture.webp "The Picture window: drag the picture into the frame and zoom - what's in the frame is what's kept")
 
 **Remove** takes the picture off when you save the form. Clicking the picture again opens the one you picked, as you left it, to change.
 
-What's kept is what's in the frame, at up to 512 pixels across for a person, 2048 for a photo, 2400 for a receipt, 1200 for a logo and 800 for a product's picture - so a big phone photo goes in at a sensible size, the right way up, and without its location or camera details. A logo's or product's see-through background stays see-through. A receipt can also be a PDF, which goes in as it is.
+What's kept is what's in the frame, at up to 512 pixels across for a person, 2048 for a photo, 2400 for a receipt, 1200 for a wide logo, 512 for a square one and 800 for a product's picture - so a big phone photo goes in at a sensible size, the right way up, and without its location or camera details. A logo's or product's see-through background stays see-through. A receipt can also be a PDF, which goes in as it is.
 
 ## Security
 
