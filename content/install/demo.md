@@ -71,7 +71,7 @@ Visitors can add and change anything an MSP would use day to day: clients, ticke
 - sign-in security and identity providers
 - mail settings, payment providers and card payments, AI providers, text messaging and RMM providers
 - API keys, backups, updates, cron, log forwarding and telemetry
-- the company's details, modules, client portal settings and custom links
+- the company's details and logo, modules, client portal settings and custom links. The company's color can be changed, to try each one - Save on Company details keeps the color alone, and the reset puts it back
 - the starter content, the demo data and Get started
 - share links, which would open what's in the demo to people who haven't signed in
 - links that open without signing in - an invoice's or a quote's, a ticket's, the calendar feed. They still work, but only for someone signed in to the demo, so it can't be used to pass on what a visitor wrote.
