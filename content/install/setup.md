@@ -54,7 +54,7 @@ Your company, as it appears on invoices, quotes and emails.
 
 ![The Company step, filled in](inst-company.webp "Company: as it shows on invoices, quotes and emails")
 
-Only the **Company name** and **Country** are needed now. The address, phone, email, website, tax ID and logo can wait. To add the logo now, click the **Logo** box - it's cropped to 4:1, and **Trim the Edges** cuts away the empty space round it. You can change any of them later in [Admin > Settings](/admin/settings), which also has the square logo for the sidebar and the versions for dark backgrounds.
+Only the **Company name** and **Country** are needed now. The address, phone, email, website, tax ID and logo can wait. To add the logo now, click the **Logo** box - it's cropped to 4:1, and **Trim the Edges** cuts away the empty space round it. You can change any of them later in [Admin > Settings](/admin/settings), which also has the square logo for browser tabs and the versions for dark backgrounds.
 
 ## Region {#region}
 

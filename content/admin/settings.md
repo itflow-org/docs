@@ -26,14 +26,14 @@ The page has four tabs: **Company** - your name, your own client record, your ad
 
 ![Company details](adm-company.webp "Company details: the Company tab - your name, your own client record, your address and contact details, as clients see them")
 
-The logos are at the top of the **Branding** tab - click a box to add or change one, a PNG or JPG. There are four:
+The logos are at the top of the **Branding** tab - click a box to add or change one, a PNG or JPG. Until you add yours, ITFlow's own show in the boxes, the sidebar and on the sign-in page; what your clients get - invoices, quotes, emails and the client portal - has no logo until you add one. There are four:
 
-- **Wide logo** - on invoices, quotes and statements, emails, the sign-in page and the client portal.
-- **Wide logo for dark backgrounds** - the same where the page is dark: the client portal and help center in dark mode, and invoices and quotes when you use dark mode. Without one, the wide logo shows there on a white tile, so dark lettering still shows.
-- **Square logo** - in the sidebar, beside your company name, on a white tile. Without one, the sidebar has the wide logo.
-- **Square logo for dark backgrounds** - the sidebar is always dark, so this one shows there in place of the square logo, without the tile.
+- **Wide logo** - on invoices, quotes and statements, emails, the sign-in page, the client portal and the top of the sidebar.
+- **Wide logo for dark backgrounds** - the same where the page is dark: the sidebar, which always is, the client portal and help center in dark mode, and invoices and quotes when you use dark mode. Without one, the wide logo shows there on a white tile, so dark lettering still shows.
+- **Square logo** - the icon on browser tabs and bookmarks. Without one, it's ITFlow's paper plane.
+- **Square logo for dark backgrounds** - the browser tab icon when the browser is set to dark.
 
-Each is cropped to its shape - 4:1 for the wide ones, square for the square ones. A picture that isn't that shape starts fitted whole in the frame, with see-through room round it: zoom in and drag it to crop it, or click **Trim the Edges** to fill the frame with what's on the picture. A PNG keeps a see-through background; a JPG's room round it is white. To take one off, click it, click **Remove**, then **Save**. See [Change a picture](/getting-started/account#picture).
+Each is cropped to its shape - 4:1 for the wide ones, square for the square ones. A picture that isn't that shape starts fitted whole in the frame, with see-through room round it: zoom in and drag it to crop it, or click **Trim the Edges** to fill the frame with what's on the picture. A PNG keeps a see-through background; a JPG's room round it is white. To take one off, click it, click **Remove** - **Back to ITFlow's Logo** where ITFlow's comes back in its place - then **Save**. See [Change a picture](/getting-started/account#picture).
 
 **Your own client record**, under **Your company**, links your company to a client in ITFlow, so your own internal tickets, assets and documentation have a home.
 
@@ -59,11 +59,9 @@ Invoices, quotes and contracts always show the main office. To change an office,
 
 On the **Branding** tab of the Company details page, below the logos, pick the colour of the top bar, links, buttons and highlights, for everyone. The page takes on the colour as you pick it, and **Save** keeps it.
 
-Below the colours is the icon on ITFlow's browser tabs and bookmarks - ITFlow's paper plane, or an `.ico` file of your own, up to 1 MB. **Back to ITFlow's Icon** puts the paper plane back.
-
 Last is the **White-label key** - a key from the ITFlow project that takes "Powered by ITFlow" off the sign-in page, the client portal, shared links and client exports. Left empty, it shows. Above it, ITFlow says whether the key is in force and until when, and a week before it stops once it has run out. On an ITFlow that's [managed](/admin/managed-instances) by someone who sets the key, it's theirs to change - and one managed by a white-labeled ITFlow is [white-labeled as that one is](/admin/managed-instances#white-label), with no key to put in.
 
-![The Branding tab](adm-branding.webp "Company details, Branding: your logos, the colour ITFlow is shown in, the browser tab's icon and the white-label key")
+![The Branding tab](adm-branding.webp "Company details, Branding: your logos, the colour ITFlow is shown in and the white-label key")
 
 ### Language, currency and timezone {#localization}
 
