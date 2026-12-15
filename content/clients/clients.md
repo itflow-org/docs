@@ -22,7 +22,7 @@ Each row shows:
 
 Click anywhere in the client's name to open it. The **⋮** at the end of the row has **Edit** and **New Ticket**.
 
-**More filters**, the button beside the search box, opens the filters: **Tags**, **Industry**, **Referral**, **Contract** - one in force, none in force, or one started from a particular template - and when the client was **Added**. Click **Contract** at the top of the column to sort by it.
+Pick one or more **tags** in the box beside the search to see the clients that have them. **More filters**, the button in the search box, opens the rest: **Industry**, **Referral**, **Contract** - one in force, none in force, or one started from a particular template - and when the client was **Added**. Click **Contract** at the top of the column to sort by it.
 
 ### Leads
 
