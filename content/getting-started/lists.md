@@ -127,6 +127,8 @@ Most records also have a full page of their own. They share one layout:
 - the key details in cards
 - everything related - tickets, files, licenses, history - in tabs with counts. Most pages remember the last tab you had open. The tabs keep to one line: those that don't fit are under **More** at the end, which shows a red count when one in it needs attention, such as a contact's open tickets.
 
+A record opens inside its client, with the client's menu, and the breadcrumbs above it lead back up through the client. Opened from a list of every client's - **Tickets**, **Projects**, **Invoices**, **Assets** and the rest - the breadcrumbs start with that list, such as **All Tickets**, and it takes you back to the list as you left it: the same view, filters and page. A ticket opened from its project has the project in its breadcrumbs, to go back to it - **All Projects / Ravenwood Dental Group / PRJ-12 / TCK-93** when the project came from all projects.
+
 **Link** - along the top of a page, on a tab or in a quick look - opens a list right under it of the client's records you can link: assets, documents, licenses, services and so on, or tickets on a project, a service or a ticket. What's linked already is ticked. Tick more to link them, untick one to unlink it, and click **Done** or anywhere else - the page shows the change, with a message saying what was linked and unlinked. A document's or file's **Link** lists every kind it can be linked to, in groups.
 
 ![Linking assets to a contact from its Assets tab](gs-link.webp "Link on a contact's Assets tab: what's hers is ticked - tick another to give it to her")
