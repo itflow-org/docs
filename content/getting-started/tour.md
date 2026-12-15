@@ -63,7 +63,9 @@ Every page inside a client starts with the client's header: their initials, name
 
 ### Switch to another client
 
-Click the client's name at the top of the client menu and pick another client. You stay on the same page - from one client's Assets straight to another's Assets. **All Clients**, above it, takes you back to the clients list - or, on a record you opened from a list of every client's, back to that list, such as **All Tickets**.
+Click the client's name at the top of the client menu and pick another client. You stay on the same page - from one client's Assets straight to another's Assets.
+
+**All Clients**, above the client's name, takes you back to the clients list - or, on a record you opened from a list of every client's, back to that list, such as **All Tickets**. The clients list is also at the foot of the switcher, as **All Clients**, wherever you are.
 
 ## Across clients
 
