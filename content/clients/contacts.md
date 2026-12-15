@@ -73,7 +73,7 @@ Click a contact's name to open their page.
 
 - Along the top: **Call** and **Email**, **New** (a ticket, recurring ticket, meeting, asset, credential, document, file, license or note for them), **Link** (to link a service, file or other record that already exists) and **Edit**.
 - **Reach** - their phone numbers, email and alternate email.
-- **Details** - the sites they work at, with **Change** to add or take one off, their PIN, whether they can sign in to the portal and when they last did, whether they get [bulk email](#bulk-email), which ticket emails they get, and whether they agreed to texts. **View portal as them** opens the client portal as they see it, read only. **Ask them by text** asks whether texts are all right - a YES turns them on.
+- **Details** - the sites they work at - click one to open it - with **Change** to add or take one off, their PIN, whether they can sign in to the portal and when they last did, whether they get [bulk email](#bulk-email), which ticket emails they get, and whether they agreed to texts. **View portal as them** opens the client portal as they see it, read only. **Ask them by text** asks whether texts are all right - a YES turns them on.
 - **Quick notes** - notes that save as you click away.
 - Tabs for their **Assets**, **Credentials**, **Tickets**, **Calls** (once a [phone system](/admin/phone-systems) is set up), **Recurring** tickets, **Licenses**, **Documents**, **Files**, **Services**, **Notes** and **History**.
 
