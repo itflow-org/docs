@@ -4,7 +4,7 @@ description: The ticket page - replying to the client or your team, logging time
 where: Support > Tickets > a ticket
 ---
 
-Click a ticket to open its page. The line above it - the client, **Tickets**, then the ticket's number - goes back to the client's tickets, or all of them. On the left is the reply box and, under it, the ticket's work in tabs - its conversation, trips and history. On the right is everything you need to work it: its details, its tasks, who it's for and who's copied in, what's linked to it - its assets, and the documents, files, articles and credentials that help - the vendor's case and where the client is.
+Click a ticket to open its page. The line above it - the client, **Tickets**, then the ticket's number - goes back to the client's tickets, or all of them. On the left is the reply box and, under it, the ticket's work in tabs - its conversation, trips and history. On the right is everything you need to work it: its details, its tasks, who it's for, who's copied in and where the work is, what's linked to it - its assets, the documents, files, articles and credentials that help, and other tickets - and the vendor's case.
 
 ![A ticket's page: the header, the request, the reply buttons and the conversation on the left, Details, the tasks, the contact and what's linked on the right](sd-ticket.webp "A ticket's page")
 
@@ -69,19 +69,16 @@ Internal notes and fill-ins for your team only never print, so a work order is s
 
 The **Details** card, first on the right, shows where the ticket stands. Click a value to change it. On a phone it comes straight after the header.
 
-![The Details card: status, priority, assigned to, SLA, category, scheduled, project, billing and time logged](sd-ticket-details.webp "Details: click any value to change it")
+![The Details card: status, priority, assigned to, SLA, category, scheduled, project and time](sd-ticket-details.webp "Details: click any value to change it")
 
 - **Status** - New, Open, On Hold, and any statuses your admin added, such as "Waiting on Vendor", some of which pause the SLA clock. Click it to pick another - or press <kbd>S</kbd>. Resolved isn't on the list: **Resolve** in the header does that, as it also tells the client.
 - **Priority** - Low, Medium, High or Urgent.
-- **Assigned to** - the technician working it: click them to pick someone else. They're told when you change it. **Assign to Me** under it takes the ticket in one click - or press <kbd>M</kbd> - and **Add an Agent** in the **⋮** menu brings in [another technician to help](#helpers). If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
-
-- **Additional agents** - once someone is helping: each with their booking. See [Get help from another technician](#helpers).
-- **SLA** - the next target and how long is left - point at it for when it's due - or **Breached**, **Met** or **Paused**, with its SLA plan under it. Click it to pick another plan from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below.
+- **Assigned to** - the technician working it: click them to pick someone else. They're told when you change it. **Assign to Me** under it takes the ticket in one click - or press <kbd>M</kbd> - and **Add an Agent** in the **⋮** menu brings in [another technician to help](#helpers). Technicians helping show as faces after the name - point at one for their booking. If nobody has it, the first technician to reply where the client can see it - a public note, an email reply or a text reply - is assigned it. An internal note doesn't assign it, so you can look into a ticket or [mention someone](#mention) on it without taking it. Your admin can switch this off.
+- **SLA** - the next target and how long is left - point at it for when it's due - or **Breached**, **Met** or **Paused**, with its SLA plan under it. Click it to pick another plan from the list - its deadlines are worked out again from when the ticket was opened. See [SLAs](#slas) below. When the ticket has a due date, it's under the SLA: click it to change it, or **Clear** it, right there. **Set a Due Date** in the **⋮** menu gives it one. Where SLAs aren't used, **Due** is a row of its own.
 - **Category** - click it to pick another from the list.
 - **Scheduled** - when the visit or call is booked, and whether it's **Onsite** or **Remote**. Click it to book one or change it - see [Book a visit](#book-a-visit-or-a-call).
-- **Due** - when it's due, if it has a date: click it to change it, or **Clear** it, right there. **Set a Due Date** in the **⋮** menu gives it one.
-- **Project** - the project it's part of, with its phase or progress, when it's on one - and **Billing**.
-- **Time logged** - the time on its replies and notes, and who logged it.
+- **Project** - the project it's part of, with its phase or progress, when it's on one.
+- **Time** - the time on its replies and notes, and who logged it, then how it bills: **Billable** or **Not billable** - click it to change it - or the invoice or quote it's on. When its time comes out of [prepaid hours](/billing/prepaid-hours), that's under it, with the contract.
 
 Under Details are its [tasks](#tasks).
 
@@ -312,14 +309,14 @@ A client's reply also has **Split into a New Ticket** - for when they raise a se
 
 These cards have no heading - what's in them says what they are - and their buttons are at the end of the first line.
 
-- **Contact** - who the ticket is for, with their phone numbers, email and PIN. The arrows beside them pick another of the client's contacts from a list, or none. Under them is **CC** - see below.
+- **Contact** - who the ticket is for, with their phone numbers, email and PIN. The arrows beside them pick another of the client's contacts from a list, or none. Under them is **CC** - see below - and then the **site**: the location's address, phone, opening hours and access notes, with directions - and the time there, when it's in another time zone than you and the client's primary location. The arrows beside its name pick another of the client's locations.
 - **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email, site and status page - with copy buttons on the case number, account number and address. The arrows beside **Vendor** pick another of the client's vendors; the pencil beside their case number changes it right there - **Add Their Ticket Number** when there's none.
-- **Site** - the location's address, phone, opening hours and access notes, with directions - and the time there, when it's in another time zone than you and the client's primary location. The arrows beside its name pick another of the client's locations.
-- **Also open** - the client's other open tickets, in case they're about the same thing.
+
+The client's other open tickets for the same contact or asset, in case they're about the same thing, are under **Also open** on the [Tickets](#related) tab of the Linked card.
 
 **CC** under the contact is who else is copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client copies in when they email you are added for you - on the email that raises the ticket, or on a reply to one of its emails. **Add CC** opens a list - who is copied in, ticked, then the client's other contacts with an email: tick several, type any email address, or untick someone to stop copying them in, and it's saved as the list closes. Beside each one, shown when you point at it, the paper plane emails them a link to the ticket, and the **×** stops copying them in.
 
-![The Contact card with the contact's PIN as dots](sd-ticket-contact-pin.webp "The PIN shows as dots until you click the eye")
+![The Contact card: the contact with their PIN as dots, who's copied in, and the site with its access notes](sd-ticket-contact-pin.webp "The PIN shows as dots until you click the eye")
 
 When someone calls about a ticket, ask for their PIN and click the eye beside **PIN** on the Contact card to check it - it's dots until then, in case your screen is being shared. The PIN is set on the contact.
 
@@ -348,6 +345,7 @@ The **Linked** card has what the ticket is about and what helps with it, a tab e
 - **Files** - the client's files: a config backup, a quote, a screenshot.
 - **Articles** - [Knowledge Base](/service-desk/knowledge-base) articles it follows, each saying whether the client could read it - in the public help center, in their portal, or not shared with them.
 - **Credentials** - the logins the work needs, with the username to copy and the password and 2FA code a click away, as on the client's [Credentials](/documentation/credentials).
+- **Tickets** - once there are some: the tickets [related](#related) to it, any client's, and under **Also open** the client's other open tickets for the same contact or asset.
 
 The first tab with something on it opens, or the one you had open when you come back to the same ticket.
 
@@ -379,7 +377,7 @@ The contact, the CCs and the assigned technician are emailed the start and end, 
 
 A ticket can have more than one technician on it. The one it's **Assigned to** stays the lead; the others help.
 
-1. Click **Add an Agent** in the ticket's **⋮** menu - or **Add another** under **Additional agents** in the **Details** card, once someone is helping.
+1. Click **Add an Agent** in the ticket's **⋮** menu - or, once someone is helping, the **+** after their faces on **Assigned to** in **Details**.
 2. Pick the **Agent** - anyone who can open the ticket.
 3. Under **When**, pick **Same time as the lead** (it moves, and is cancelled, with the lead's booking), **A time of their own** - with the **Date and time** and **How long**, and their day underneath - or **Not booked**.
 4. Click **Add**.
@@ -388,7 +386,7 @@ A ticket can have more than one technician on it. The one it's **Assigned to** s
 
 They're emailed their booking with a calendar invite of its own, so it never replaces the lead's - or, when they aren't booked, that they're on the ticket. A helper finds the ticket under **Mine** and on their dashboard, has their booking on the [calendar](/service-desk/calendar) and in their calendar link, and is emailed the client's replies as the lead is. The client is only ever told about the lead's booking.
 
-Click a helper in the **Details** card to change their booking, or **Take Off** to take them off the ticket - a booking they had is cancelled, and they're emailed the cancellation. If a helper becomes the one it's assigned to, they're the lead from then on.
+Click a helper's face in the **Details** card to change their booking, or **Take Off** to take them off the ticket - a booking they had is cancelled, and they're emailed the cancellation. If a helper becomes the one it's assigned to, they're the lead from then on.
 
 ## Resolve and close
 
@@ -418,7 +416,7 @@ For a client who hasn't replied after several tries, use the arrow beside **Reso
 
 Link tickets that are about the same thing - one outage at several clients, or a problem that keeps coming back - so each shows the others, and one update or resolve can go to them all. Unlike merging, each ticket stays open with its own client and conversation.
 
-1. In the ticket's **⋮** menu, click **Link Related Tickets** - or the **+** on its **Related** card.
+1. In the ticket's **⋮** menu, click **Link Related Tickets** - or **Link Tickets** under the **Tickets** tab of the Linked card, or in its **Link**.
 2. Tick the tickets it's related to. Any client's open tickets are offered, and those closed in the last 90 days - search by number, subject or client. The ones it's related to already are ticked: untick one to take it out.
 3. Click **Done**, or anywhere else.
 
@@ -426,15 +424,15 @@ Link tickets that are about the same thing - one outage at several clients, or a
 
 Linking a ticket to one that's already related to others brings it in with them all. To link several at once, tick them on the [tickets list](/service-desk/tickets#bulk) and use **Bulk Action** > **Link Together**.
 
-The **Related** card on each ticket lists the others, with their client, status and technician:
+The **Tickets** tab of the Linked card on each ticket lists the others under **Related**, with their client, status and technician:
 
-![The Related card with three tickets at other clients](sd-ticket-related.webp "Related: the same outage at three other clients")
+![The Tickets tab with three related tickets at other clients](sd-ticket-related.webp "Related: the same outage at three other clients")
 
-- **+** links more.
-- The **⋮** has **Reply to all** and **Resolve all**, for this ticket and every open one related to it - one update for an outage, sent to each client from their own ticket. See [Reply to many tickets at once](/service-desk/tickets#bulk-reply).
+- **Link Tickets** links more.
+- The **⋮** beside **Related** has **Reply to all** and **Resolve all**, for this ticket and every open one related to it - one update for an outage, sent to each client from their own ticket. See [Reply to many tickets at once](/service-desk/tickets#bulk-reply).
 - The **×** beside a ticket takes it out; the others stay related.
 
-The [tickets list](/service-desk/tickets) shows a link and a count on related tickets. Merging a ticket passes its related tickets to the one it's merged into. You only see the related tickets of clients you can open - the card says how many others there are.
+The [tickets list](/service-desk/tickets) shows a link and a count on related tickets. Merging a ticket passes its related tickets to the one it's merged into. You only see the related tickets of clients you can open - the tab says how many others there are.
 
 ## Merge, move and delete
 
@@ -444,7 +442,7 @@ The [tickets list](/service-desk/tickets) shows a link and a count on related ti
 
 ## Billing a ticket
 
-Set **Billing** in the Details card to **Billable** for work the client pays for. Once it's resolved, the ticket waits in [Unbilled time](/billing/unbilled-time) with everything else to bill - or click **Invoice** on the ticket to bill it on its own. The Invoice window shows the time each technician logged, the hours that bills, and the rate - the client's contract's, or your default. A new invoice's scope is the ticket's number and subject - change it on the invoice if you like. **Create Quote** in the menu starts a quote from a billable ticket, for work that needs agreeing first.
+Set the billing on the **Time** row of the Details card to **Billable** for work the client pays for. Once it's resolved, the ticket waits in [Unbilled time](/billing/unbilled-time) with everything else to bill - or click **Invoice** on the ticket to bill it on its own. The Invoice window shows the time each technician logged, the hours that bills, and the rate - the client's contract's, or your default. A new invoice's scope is the ticket's number and subject - change it on the invoice if you like. **Create Quote** in the menu starts a quote from a billable ticket, for work that needs agreeing first.
 
 ## SLAs
 

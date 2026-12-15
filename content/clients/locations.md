@@ -49,4 +49,4 @@ The tabs list everything at the location: **People**, **Assets**, **Networks**, 
 **People** lists everyone who works at the site. **Link** adds people who work here - someone who covers several sites stays at the others too - and the unlink button beside a person takes them off this one. **New Contact** adds someone who works here.
 
 > [!TIP]
-> Tickets show the site's address, hours and access notes in their **Site** card, so whoever goes out has them without looking them up. See [Working a ticket](/service-desk/working-a-ticket).
+> Tickets show the site's address, hours and access notes under the contact on their Contact card, so whoever goes out has them without looking them up. See [Working a ticket](/service-desk/working-a-ticket).

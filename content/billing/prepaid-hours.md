@@ -50,7 +50,7 @@ A ticket the hours cover leaves [Unbilled time](/billing/unbilled-time). One the
 
 Each ticket's history says what it drew. A ticket worked on again after it was covered goes back to Unbilled Time for the extra time.
 
-A billable ticket with no time on it is covered too, with nothing drawn, so it doesn't wait in Unbilled Time at 0.00. It shows as **No time** among the tickets drawn, and the ticket's **Prepaid** line says it's covered by the contract. Time added to it later sends it back to Unbilled Time for the next draw.
+A billable ticket with no time on it is covered too, with nothing drawn, so it doesn't wait in Unbilled Time at 0.00. It shows as **No time** among the tickets drawn, and the line under the **Time** row of the ticket's Details says it's covered by the contract. Time added to it later sends it back to Unbilled Time for the next draw.
 
 ## The Prepaid hours card {#card}
 
