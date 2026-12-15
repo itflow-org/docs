@@ -4,7 +4,7 @@ description: Your name, picture and email signature, your password, multi-factor
 where: Your name > Account
 ---
 
-Click your name in the top bar and pick **Account**. Your account has its own menu: **Profile**, **Security**, **Preferences**, **Calendar**, **Canned Responses** and **Activity**.
+Click your name in the top bar and pick **Account** - or click your picture at the top of that menu. Your account has its own menu: **Profile**, **Security**, **Preferences**, **Calendar**, **Canned Responses** and **Activity**.
 
 ## Profile
 
