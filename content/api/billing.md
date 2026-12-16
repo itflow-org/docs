@@ -376,7 +376,7 @@ Like invoices, each quote comes with `quote_subtotal`, `quote_tax`, `quote_taxes
 }
 ```
 
-**Fields:** `quote_id`, `quote_prefix`, `quote_number`, `quote_scope`, `quote_status`, `quote_discount_amount`, `quote_discount_percent`, `quote_date`, `quote_expire`, `quote_amount`, `quote_monthly_amount`, `quote_currency_code`, `quote_note`, `quote_url_key`, `quote_category_id`, `quote_client_id`, `quote_created_at`, `quote_updated_at`, `quote_archived_at`, and the sums above.
+**Fields:** `quote_id`, `quote_prefix`, `quote_number`, `quote_scope`, `quote_status`, `quote_discount_amount`, `quote_discount_percent`, `quote_date`, `quote_expire`, `quote_amount`, `quote_monthly_amount`, `quote_currency_code`, `quote_note`, `quote_url_key`, `quote_category_id`, `quote_client_id`, `quote_created_at`, `quote_updated_at`, `quote_archived_at`, and the sums above. A quote the client signed to accept also has `quote_signed_name`, `quote_signed_title`, `quote_signed_at`, `quote_signed_via` (`link` or `portal`), `quote_signed_contact_id` (the portal contact, or `0`), `quote_signed_ip`, `quote_signed_user_agent` and `quote_signed_hash`, the fingerprint of the quote they signed - empty until then. The signature itself isn't sent.
 
 ### Create {#quotes-create}
 
@@ -407,7 +407,7 @@ Each takes `quote_id` and `client_id`, the quote's own client.
 
 ### Accept, decline and invoice {#quotes-accept}
 
-**Accept** and **Decline** take `quote_id` and `client_id`, and record the client's answer as the buttons on the quote's page do. A quote that's been invoiced keeps its answer.
+**Accept** and **Decline** take `quote_id` and `client_id`, and record the client's answer as the buttons on the quote's page do - without a signature. A quote that's been invoiced keeps its answer.
 
 **Invoice** turns an accepted quote into invoices, as Invoice does on its page. Its one-time lines go on a new draft invoice, and its lines billed each month, quarter or year on a recurring invoice for each.
 

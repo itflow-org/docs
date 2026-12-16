@@ -1,6 +1,6 @@
 ---
 title: Invoices, quotes and payments
-description: What billing contacts see in the portal - their invoices and statement, paying by card, accepting quotes, their contracts, and saving a card for autopay.
+description: What billing contacts see in the portal - their invoices and statement, paying by card, signing quotes to accept them, their contracts, and saving a card for autopay.
 where: Client portal > Billing
 ---
 
@@ -40,15 +40,15 @@ When you have [clients pay the card fee](/admin/payment-providers#card-fee), **P
 
 ## Quotes
 
-**Quotes** has the ones waiting for an answer, the accepted ones, and all of them. A quote opens as it prints, with what it comes to - up front, and each month for the recurring part - how long it's good for, and **Accept** or **Decline**.
+**Quotes** has the ones waiting for an answer, the accepted ones, and all of them. A quote opens as it prints, with what it comes to - up front, and each month for the recurring part - how long it's good for, and **Accept and Sign** or **Decline**.
 
-![A quote in the portal](portal-quote.webp "A quote, with Accept and Decline while it waits for an answer")
+![A quote in the portal](portal-quote.webp "A quote, with Accept and Sign and Decline while it waits for an answer")
 
-To accept, they type their name, tick that they can accept it for their company, and can leave a note - a PO number, or when to start. To decline, they can say what would change their mind. Either way you're told straight away - see [Quotes](/billing/quotes#what-the-client-sees).
+To accept, they sign it: their **Full name** and **Job title**, filled in from their contact, a signature they **Draw** or **Type**, and a tick that they've read it and accept it for their company. They can leave a note too - a PO number, or when to start. To decline, they can say what would change their mind. Either way you're told straight away - see [Quotes](/billing/quotes#what-the-client-sees).
 
-![Accepting a quote](portal-quote-accept.webp "Accepting: their name, a note, and that they can accept it for the company")
+![Accepting a quote](portal-quote-accept.webp "Accepting: a note, their name and job title, and their signature, drawn or typed")
 
-Once accepted, **Signed copy or PO** lets them send you the signed quote or a purchase order. An expired quote says so, with **Ask for an Updated Quote**.
+Once accepted, the quote says who signed it and when, with their signature on it, and **Purchase order** lets them send you one. An expired quote says so, with **Ask for an Updated Quote**.
 
 ## Recurring invoices
 

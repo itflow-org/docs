@@ -1,6 +1,6 @@
 ---
 title: Quotes
-description: Put a price on work before you do it - one-off projects and monthly agreements - send it, let the client accept it online, and turn it into an invoice.
+description: Put a price on work before you do it - one-off projects and monthly agreements - send it, let the client sign it online to accept it, and turn it into an invoice.
 where: Billing > Quotes
 ---
 
@@ -92,7 +92,7 @@ With AI set up, **Write It with AI** under the lines drafts them from a sentence
 
 ## Send it
 
-Click **Send**. Pick who it goes to, add a message if you like, and choose whether to **Attach the PDF**. The email has a link to view it, accept or decline it, and download it. To send it to someone who isn't one of the client's contacts, type their address in **Also send to** - it isn't saved.
+Click **Send**. Pick who it goes to, add a message if you like, and choose whether to **Attach the PDF**. The email has a link to view it, sign to accept it or decline it, and download it. To send it to someone who isn't one of the client's contacts, type their address in **Also send to** - it isn't saved.
 
 ![The Send Quote window](bill-quote-send.webp "Send Quote: who it goes to, an address that isn't a contact, a message of your own, and the PDF")
 
@@ -103,13 +103,17 @@ The arrow beside **Send** has **Mark Sent**, for a quote you gave the client som
 
 ## What the client sees
 
-The link opens the quote with **Accept** and **Decline** buttons, how long it's good for, and **Download PDF**. Clients who use the [client portal](/portal/billing) see it there too.
+The link opens the quote with **Accept and Sign** and **Decline** buttons, how long it's good for, and **Download PDF**. Clients who use the [client portal](/portal/billing) see it there too.
 
-![The quote as the client sees it](bill-quote-guest.webp "The client's view: the quote, how long it's good for, and Accept or Decline")
+![The quote as the client sees it](bill-quote-guest.webp "The client's view: the quote, how long it's good for, and Accept and Sign or Decline")
 
-When they answer, you get a notification, and an email goes to the address your admin set for [billing notices](/admin/billing#billing-notices). The quote's **History** shows who answered, by name, and any note they left - a PO number, when to start. In the portal, a client can also send you a signed copy or a purchase order - it shows on the quote under **From the client**.
+To accept a quote online, the client always signs it, as they would a [contract](/billing/contract-signing#signing-page): their **Full name** and **Job title**, a signature they **Draw** or **Type**, and a tick that they've read it and accept it for their company. They can leave a note too - a PO number, when to start. If the quote changed while they had it open, they're asked to read it again before they accept.
 
-If they say yes by phone or email instead, use **Accepted** or **Declined** at the top of the quote yourself. Either way, its lines are locked.
+When they answer, you get a notification, and an email goes to the address your admin set for [billing notices](/admin/billing#billing-notices). The quote's **Details** show who signed it and when, and its **History** where from - the link or the portal, the IP address and device - and any note they left. Their signature goes on the quote, and the PDF adds how it was accepted and a fingerprint of the quote they signed.
+
+Once it's accepted, the client can send you a purchase order, from the link or the portal - it shows on the quote under **From the client**.
+
+If they say yes by phone or email instead, use **Accepted** or **Declined** at the top of the quote yourself - that records their answer without a signature. Either way, its lines are locked.
 
 ### When a quote expires
 
