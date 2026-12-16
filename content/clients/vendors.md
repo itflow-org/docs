@@ -31,7 +31,7 @@ Each row shows the vendor's support line with its extension, their hours and SLA
 1. Go to **Vendors** (or a client's **Vendors**) and click **New Vendor**.
 2. Fill in the tabs:
    - **Details** - the **Name** (the star at the end makes it a favorite, which lists it first), **What they are** to you (such as "Primary internet circuit"), and **Tags**.
-   - **Support** - the **Support phone** and **Extension / option**, **Support hours**, **SLA**, **Support email**, **Support site**, **Status page** and the **Support portal** you open cases in.
+   - **Support** - the **Support phone** and **Extension / option**, **Support hours**, **SLA**, **Support email**, **Support site**, **Status page** and the **Support portal** you open cases in. Write the **SLA** as how long they take to answer - *4 hours*, *Next business day*, *2 business days* - and a ticket [waiting on them](/service-desk/working-a-ticket#vendor-wait) tells its technician when they haven't answered in that time.
    - **Account** - the **Account number**, **PIN / passcode**, and your **Account manager** with their direct line and email. They become the vendor's main contact - anyone else there is added on its page.
    - **Notes**
 3. Click **Create**.
@@ -82,7 +82,7 @@ When you need the vendor to fix something - the internet is down, a server part 
 1. Open the vendor and click **New > Case with Them**. This starts a ticket for the client, linked to the vendor.
 2. Once the vendor gives you their case number, type it into **Their reference** in the ticket's Edit window.
 
-The ticket shows a **Vendor** card with their support line, hours, SLA, account number and PIN, and your case number - copy buttons on the account and case numbers - so whoever picks up the ticket can chase the vendor without looking anything up. See [Working a ticket](/service-desk/working-a-ticket).
+The ticket shows a **Vendor** card with their support line, hours, SLA, account number and PIN, and your case number - copy buttons on the account and case numbers - so whoever picks up the ticket can chase the vendor without looking anything up. It also says how long the ticket has been [waiting on them](/service-desk/working-a-ticket#vendor-wait) - **Start Waiting on Them** when you opened the case by phone or in their portal. See [Working a ticket](/service-desk/working-a-ticket).
 
 > [!TIP]
 > Wondering whether an outage is the vendor's fault? Their **status page** is linked from the vendor's quick look, the vendors list and the tickets they're on.

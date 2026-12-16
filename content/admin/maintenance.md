@@ -42,7 +42,7 @@ The list starts in the order the day runs - the every-minute jobs, then the nigh
 | Mail Queue | every minute | Sends invoices, quotes, ticket replies and notifications |
 | Text Messages | every minute | Sends the texts waiting to go, texts reminders of visits and calls coming up, and tidies the text log. Does nothing until [text messaging](/admin/text-messaging) is set up. |
 | Ticket Email Parser | every minute | Turns email to your support mailbox into tickets and replies |
-| Ticket SLA Monitor | every minute | Warns about SLAs close to a breach, and records breaches |
+| Ticket SLA Monitor | every minute | Warns about SLAs close to a breach, and records breaches; tells a ticket's technician when its vendor hasn't answered in time - see [Waiting on the vendor](/service-desk/working-a-ticket#vendor-wait) |
 | Reminders | every minute | Sends the [reminders](/service-desk/calendar#reminders) of events and of work booked on tickets |
 | Calendar Sync | every minute | Keeps the calendars technicians [connected](/admin/calendar-sync) in step with their bookings and calendar entries, and reads their appointments in as busy times. Not in use until someone connects theirs. |
 | AI Triage | every minute | Triages new tickets, when that's switched on |

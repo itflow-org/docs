@@ -216,7 +216,7 @@ Pick the SLA for **Low**, **Medium**, **High** and **Urgent** tickets - or **No 
 - **Business days** and **Business hours** - the days you work, and when the day starts and ends, in your company's time zone. SLA clocks only run then. Pick no days for cover around the clock.
 - **Also email warnings to** - a shared address that gets every warning and missed target as well. A ticket's agent is warned when 75% of a target is gone, and told again if it's missed, in ITFlow and by email.
 
-Saving works the targets out again on tickets that aren't closed yet. The warnings are sent by [cron](/admin/maintenance#cron), and the card says so if it isn't running. These are also the hours a contract's [after-hours rate](/billing/contracts#in-force) goes by.
+Saving works the targets out again on tickets that aren't closed yet. The warnings are sent by [cron](/admin/maintenance#cron), and the card says so if it isn't running. These are also the hours a contract's [after-hours rate](/billing/contracts#in-force) goes by, and that a ticket [waiting on its vendor](/service-desk/working-a-ticket#vendor-wait) counts the vendor's time in.
 
 ### Holidays and closure days {#closure-days}
 

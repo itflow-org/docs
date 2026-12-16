@@ -145,7 +145,7 @@ So you see a problem before your clients do. The **Mail Queue** line at the top 
 
 ## Previews {#previews}
 
-**Previews** shows every email ITFlow sends, as it goes out - with your logo, your details and your From addresses - and who gets it. Each is made on sample records, so looking sends and saves nothing. **Send Me a Copy** sends one to you, to see it in your own mail app. **Tickets - to vendors** has the email a [CC at the vendor](/service-desk/working-a-ticket#vendor-cc) gets - your words alone, without the link to the ticket or its conversation.
+**Previews** shows every email ITFlow sends, as it goes out - with your logo, your details and your From addresses - and who gets it. Each is made on sample records, so looking sends and saves nothing. **Send Me a Copy** sends one to you, to see it in your own mail app. **Tickets - to vendors** has the email a [CC at the vendor](/service-desk/working-a-ticket#vendor-cc) gets - your words alone, without the link to the ticket or its conversation - and **Tickets - to your team** the one a technician gets when the vendor hasn't answered in time (**Waiting on the vendor**).
 
 ### Your own wording {#wording}
 
