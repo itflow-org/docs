@@ -73,7 +73,8 @@ curl -G https://itflow.example.com/api/v1/tickets/read.php \
 | `client_id` | The client. Leave it out, or send `0`, for an [internal ticket](/service-desk/new-ticket#internal) - your own work, with no contact or assets, and never billable. |
 | `ticket_details` | The description. HTML is kept. A picture in it as data (`<img src="data:image/png;base64,...">`) is kept as the ticket's file, and comes back pointing at `/agent/ticket_attachment.php?attachment_id=...`. |
 | `ticket_priority` | `Low`, `Medium`, `High` or `Urgent`. Anything else is `Medium`. |
-| `ticket_contact_id` | Who it's for - one of the client's contacts. Leave it out for the client's primary contact. |
+| `ticket_contact_id` | Who it's for - one of the client's contacts. Leave it out for no one at the client, as for an alert from a monitoring tool. |
+| `ticket_primary_contact` | `1` for the client's primary contact when you leave `ticket_contact_id` out |
 | `ticket_ccs` | Its [CCs](#ccs) - people copied in on every email about it, whose replies count as the client's. Email addresses, as a list or one string separated by commas. One that isn't an email address is refused with `400`, and your own support addresses are left off. |
 | `ticket_asset_id` | One of the client's assets |
 | `ticket_vendor_id`, `ticket_vendor_ticket_number` | A vendor it's with - the client's or yours - and their reference for it |
