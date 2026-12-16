@@ -182,6 +182,7 @@ Every email about a ticket - your replies, and the ones ITFlow sends as it moves
 - Anyone else the client wrote to or copied in on their reply becomes a CC, and the ticket's history says so. Your own team and addresses at your own domain never do.
 - A CC's reply is the client's reply too, named by who sent it, and goes on to the contact the same way. A reply from a [CC at the vendor](#vendor-cc) isn't: it's a note from the vendor, which only your team sees.
 - What isn't the client talking shows as an internal note, and doesn't reopen the ticket: an out-of-office reply, a bounce saying an email couldn't reach someone, and a reply after the ticket was closed.
+- An email from someone who isn't on the ticket - the client's colleague writing from another address, a second engineer - is a note marked as from a stranger, without its attachments: anyone can put a ticket's number in a subject. See [Someone who isn't on the ticket](#stranger).
 - Answered the client from your own mailbox? Reply to all with the support address copied in, and it's on the ticket as your reply, emailed to them - nothing more is sent.
 
 How the support mailbox sorts what comes in is in [Mail](/admin/mail#receiving).
@@ -311,7 +312,7 @@ A client's reply also has **Split into a New Ticket** - for when they raise a se
 These cards have no heading - what's in them says what they are - and their buttons are at the end of the first line.
 
 - **Contact** - who the ticket is for, with their phone numbers, email and PIN. The arrows beside them pick another of the client's contacts from a list, or none. Under them is **CC** - see below - and then the **site**: the location's address, phone, opening hours and access notes, with directions - and the time there, when it's in another time zone than you and the client's primary location. The arrows beside its name pick another of the client's locations.
-- **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email, site and status page - with copy buttons on the case number, account number and address. The arrows beside **Vendor** pick another of the client's vendors; the pencil beside their case number changes it right there - **Add Their Ticket Number** when there's none.
+- **Vendor** - when a vendor is involved, their case number (**Their ticket**), support line, hours and SLA, account number and PIN, email, site and status page - with copy buttons on the case number, account number and address. The arrows beside **Vendor** pick another of the client's vendors; the pencil beside their case number changes it right there - **Add Their Ticket Number** when there's none. It fills itself in from the vendor's first email when it's empty, and their emails with it in the subject find the ticket - see [CCs at the vendor](#vendor-cc).
 
 The client's other open tickets for the same contact or asset, in case they're about the same thing, are under **Also open** on the [Tickets](#related) tab of the Linked card.
 
@@ -330,7 +331,20 @@ Working a problem with a vendor - their support engineer, the ISP's tech? Copy t
 - What they email back goes on the ticket as an internal note marked **From the vendor**, with its files. It isn't passed on to the client or shown in the portal, and can't be made public - **Quote in Reply** what the client should know, or **Redact** it. The technician the ticket is assigned to is told. It moves a ticket waiting on someone, such as **On Hold**, back to **Open**, but a resolved ticket stays resolved.
 - The people they copy in on their emails are CCs at the vendor too, unless they're the client's contacts or at the client's domain.
 
-Someone at the domain of the ticket's [vendor](#contact-site-and-vendor) - its email address or website - or of a CC at the vendor already, is made one when they're copied in: by you, by the client, or on an email. They have a **Vendor** badge in the CC list. Point at a CC to move them: the building beside one of the client's makes them a CC at the vendor, and the person beside a CC at the vendor puts them back with the client's. Only the client's CCs have the paper plane.
+Someone at the domain of the ticket's [vendor](#contact-site-and-vendor) - its email address or website - or of a CC at the vendor already, is made one when they're copied in: by you, by the client, or on an email. So is anyone at that domain who emails the ticket - their support desk's address, another of their engineers - so theirs is a note from the vendor, with its files, not a stranger's. A no-reply address isn't copied in. They have a **Vendor** badge in the CC list. Point at a CC to move them: the building beside one of the client's makes them a CC at the vendor, and the person beside a CC at the vendor puts them back with the client's. Only the client's CCs have the paper plane.
+
+A vendor's support desk usually answers from its own system, with their ticket number in the subject - "Case 01234567", "SR 1-2345678" - and without yours. An email from the vendor's domain with the ticket's **Their ticket** number in its subject goes on that ticket as a note from the vendor, even when it doesn't answer one of the ticket's emails. **Their ticket** fills itself in from the vendor's first email when it's empty - their automatic "we have your case" too - and the ticket's history says so; one you've set is never changed.
+
+### Someone who isn't on the ticket {#stranger}
+
+An email from someone who isn't the contact, another of the client's contacts, a CC or one of your team is kept as an internal note marked as from a stranger. The ticket isn't reopened, nothing is passed on, and its attachments aren't added - anyone can put a ticket's number in a subject.
+
+Under the note is who it's from, with two buttons:
+
+- **Add as CC** - they're one of the client's people. They're copied in, and the note becomes their reply, which the client can see.
+- **Add as CC at the Vendor** - they're at the vendor. They're copied in as a [CC at the vendor](#vendor-cc), and the note becomes a note from the vendor.
+
+Either way the email's attachments are added to it, with the email itself, as they would have been - ITFlow keeps a stranger's email for 30 days, so after that the note can still be theirs, without its files. Nothing is passed on and the ticket isn't reopened: reply or change the status yourself if it needs it. The ticket's history says who you added.
 
 ## Tasks
 
