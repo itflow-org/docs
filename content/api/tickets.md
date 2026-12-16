@@ -55,13 +55,13 @@ curl -G https://itflow.example.com/api/v1/tickets/read.php \
       "ticket_asset_id": "1",
       "ticket_client_id": "1",
       "tags": [ { "tag_id": 116, "tag_name": "Waiting on Vendor", "tag_kind": "ticket", "tag_color": "#ffc107", "tag_icon": "hourglass-half" } ],
-      "ticket_ccs": [ { "ticket_cc_id": 41, "ticket_cc_name": null, "ticket_cc_email": "mwhitfield@ravenwooddental.example" } ]
+      "ticket_ccs": [ { "ticket_cc_id": 41, "ticket_cc_name": null, "ticket_cc_email": "mwhitfield@ravenwooddental.example", "ticket_cc_vendor": 0 } ]
     }
   ]
 }
 ```
 
-`ticket_id` is the record's id, and what other endpoints take. `ticket_prefix` and `ticket_number` make the number people see, such as TCK-93. `ticket_ccs` is the ticket's [CCs](#ccs), as they were added.
+`ticket_id` is the record's id, and what other endpoints take. `ticket_prefix` and `ticket_number` make the number people see, such as TCK-93. `ticket_ccs` is the ticket's [CCs](#ccs), as they were added - `ticket_cc_vendor` is `1` for a [CC at the vendor](/service-desk/working-a-ticket#vendor-cc).
 
 **Fields:** `ticket_id`, `ticket_prefix`, `ticket_number`, `ticket_source`, `ticket_category`, `ticket_subject`, `ticket_details`, `ticket_priority`, `ticket_status`, `ticket_sla_id`, `ticket_billable`, `ticket_internal` (`1` for an internal ticket, `0` for a client's or one from someone who isn't a client yet), `ticket_schedule`, `ticket_onsite`, `ticket_vendor_ticket_number`, `ticket_feedback`, `ticket_url_key`, `ticket_created_at`, `ticket_updated_at`, `ticket_due_at`, `ticket_first_response_at`, `ticket_response_due_at`, `ticket_resolution_due_at`, `ticket_response_sla_met`, `ticket_resolution_sla_met`, `ticket_response_sla_alert_stage`, `ticket_resolution_sla_alert_stage`, `ticket_resolved_at`, `ticket_closed_at`, `ticket_archived_at`, `ticket_created_by`, `ticket_assigned_to`, `ticket_closed_by`, `ticket_vendor_id`, `ticket_client_id`, `ticket_contact_id`, `ticket_location_id`, `ticket_asset_id`, `ticket_quote_id`, `ticket_invoice_id`, `ticket_project_id`, `ticket_recurring_ticket_id`, `ticket_template_id`, `ticket_order`, `tags`, `ticket_ccs`. With `ticket_id`, also its status's `ticket_status_name`, `ticket_status_color`, `ticket_status_active`, `ticket_status_pauses_sla` and `ticket_status_order`.
 
@@ -252,12 +252,12 @@ A ticket's CCs are copied in on every email about it, and their replies count as
   "success": "True",
   "count": 1,
   "data": [
-    { "ticket_cc_id": "41", "ticket_cc_name": null, "ticket_cc_email": "mwhitfield@ravenwooddental.example", "ticket_cc_ticket_id": "93", "ticket_prefix": "TCK-", "ticket_number": "93", "ticket_client_id": "1" }
+    { "ticket_cc_id": "41", "ticket_cc_name": null, "ticket_cc_email": "mwhitfield@ravenwooddental.example", "ticket_cc_vendor": "0", "ticket_cc_ticket_id": "93", "ticket_prefix": "TCK-", "ticket_number": "93", "ticket_client_id": "1" }
   ]
 }
 ```
 
-[Tickets](#tickets-read) come with their CCs too, as `ticket_ccs`.
+`ticket_cc_vendor` is `1` for a [CC at the vendor](/service-desk/working-a-ticket#vendor-cc) - sent none of the client's emails, only the replies sent to them - and `0` for the client's. [Tickets](#tickets-read) come with their CCs too, as `ticket_ccs`.
 
 ### Add {#ccs-create}
 
@@ -265,7 +265,8 @@ A ticket's CCs are copied in on every email about it, and their replies count as
 |---|---|
 | `ticket_id` | Required |
 | `ticket_cc_email` | Required. An email address, or several - a list, or one string separated by commas. One that isn't an email address is refused with `400`, and nothing is added. |
-| `ticket_cc_notify` | `1` to email each new CC a link to the ticket now, as the paper plane beside a CC on the ticket does - when ITFlow sends email |
+| `ticket_cc_notify` | `1` to email each new CC a link to the ticket now, as the paper plane beside a CC on the ticket does - when ITFlow sends email. Never a CC at the vendor. |
+| `ticket_cc_vendor` | `1` to add them as [CCs at the vendor](/service-desk/working-a-ticket#vendor-cc), `0` as the client's. Left out, someone at the domain of the ticket's vendor, or of one of its CCs at the vendor, is one - as on the ticket page. |
 | `client_id` | The ticket's client. Needed when the key's agent can see only some clients. |
 
 Addresses already on the ticket and your own support addresses are left off - with nothing left to add, it's refused with `400`. A closed ticket's CCs can't be changed. Each one added goes in the ticket's history, from the key's agent.
@@ -278,10 +279,10 @@ curl -X POST https://itflow.example.com/api/v1/ticket_ccs/create.php \
 ```
 
 ```json
-{ "success": "True", "count": "1", "data": [ { "insert_id": 42 } ], "added": [ { "ticket_cc_id": 42, "ticket_cc_email": "jlee@ravenwooddental.example" }, { "ticket_cc_id": 43, "ticket_cc_email": "it@ravenwooddental.example" } ], "notified": 2 }
+{ "success": "True", "count": "1", "data": [ { "insert_id": 42 } ], "added": [ { "ticket_cc_id": 42, "ticket_cc_email": "jlee@ravenwooddental.example", "ticket_cc_vendor": 0 }, { "ticket_cc_id": 43, "ticket_cc_email": "it@ravenwooddental.example", "ticket_cc_vendor": 0 } ], "notified": 2 }
 ```
 
-`added` is each CC added, with the `ticket_cc_id` to take it off again. `notified` is how many were emailed.
+`added` is each CC added, with the `ticket_cc_id` to take it off again and whether they're at the vendor. `notified` is how many were emailed.
 
 ### Take one off {#ccs-delete}
 

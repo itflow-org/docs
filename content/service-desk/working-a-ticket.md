@@ -167,6 +167,7 @@ When the phone rings and you don't know yet whether it needs a ticket, open the 
 
 - Click the line to add the technician the ticket is assigned to or another of the client's contacts, or type an email address and press <kbd>Enter</kbd>.
 - Click **×** on anyone who shouldn't get this reply.
+- A [CC at the vendor](#vendor-cc) is offered but not ticked. Add them, and they get your words in an email of their own. Sent to them alone, the reply stays an internal note.
 - Everyone in To gets the email - one email, to the contact, with everyone else copied in (Cc), so they see who else has it and a reply to all reaches everyone. If your admin has switched that off, each gets an email of their own, told why they're getting it.
 - What you change is kept for the ticket, so its next email reply starts with the same people. Taking a CC out of To doesn't take them off the ticket - they still get its other emails.
 - When the client replies, the people in To who weren't on their reply get it too - see [Replies by email](#replies-by-email).
@@ -179,7 +180,7 @@ Every email about a ticket - your replies, and the ones ITFlow sends as it moves
 
 - The people in its To line who weren't on the client's reply get it by email too, with its files, so the CCs hear what the client said as they hear your replies. So does a reply in the client portal or by text. By email, it has to be a reply to one of the ticket's emails - one that only has the number in its subject isn't passed on, as anyone can type a number. Your admin can switch this off.
 - Anyone else the client wrote to or copied in on their reply becomes a CC, and the ticket's history says so. Your own team and addresses at your own domain never do.
-- A CC's reply is the client's reply too, named by who sent it, and goes on to the contact the same way.
+- A CC's reply is the client's reply too, named by who sent it, and goes on to the contact the same way. A reply from a [CC at the vendor](#vendor-cc) isn't: it's a note from the vendor, which only your team sees.
 - What isn't the client talking shows as an internal note, and doesn't reopen the ticket: an out-of-office reply, a bounce saying an email couldn't reach someone, and a reply after the ticket was closed.
 - Answered the client from your own mailbox? Reply to all with the support address copied in, and it's on the ticket as your reply, emailed to them - nothing more is sent.
 
@@ -210,7 +211,7 @@ On the ticket, a note that mentions you says **Mentions you**, and your name in 
 
 Under the reply box, the ticket's work is in tabs, each with a count:
 
-- **All** - the whole conversation. **Public** is what the client can see - their replies, and your emails and public notes - and **Internal** the notes only your team can read.
+- **All** - the whole conversation. **Public** is what the client can see - their replies, and your emails and public notes - and **Internal** the notes only your team can read, with what went to and came from a [CC at the vendor](#vendor-cc).
 - **Trips** - the driving done for it, with the miles, and **Log a Trip**. It shows once a trip is logged - **Log a Trip** in the **⋮** menu logs the first. See [Trips and mileage](/billing/trips).
 - **History** - when it was opened, first answered and resolved, its SLA targets and who worked on it, then every change made to it, newest first: status, priority, who it's assigned to, CCs, tasks done, and what was linked to it or taken off.
 
@@ -297,7 +298,7 @@ Files take the same kinds of file as an upload, so an email (`.eml`) or a `.log`
 
 A reply that came in by email keeps the email as it arrived, as **Original-parsed-email.eml** under it - and so does a ticket raised by email. **Read** beside it shows who it was from and to, when, its headers, and everything it said, including what ITFlow trimmed off below the reply line. **Download .eml** opens it in your email app.
 
-Each of your team's replies has **Edit or Change Type** and **Archive** in its **⋮**. A client's reply, and any reply once the ticket is closed, has **Redact** - to blank out something that shouldn't be kept, such as a password the client sent. Editing an email reply changes it on the ticket and in the portal - the people it was emailed to keep the email as it was sent.
+Each of your team's replies has **Edit or Change Type** and **Archive** in its **⋮**. A client's reply, an email from the vendor, and any reply once the ticket is closed, have **Redact** - to blank out something that shouldn't be kept, such as a password the client sent. Editing an email reply changes it on the ticket and in the portal - the people it was emailed to keep the email as it was sent.
 
 **Edit or Change Type** also changes who sees a note: **Internal note**, **Public note**, or **Email reply**. Email reply makes it public and emails it when you click **Save and Email** - to the people in its **To** line, from whoever wrote it by name, with their signature and the note's files - as the reply box would. It's there while the ticket isn't closed, mail is set up and the contact has an email address, until the note has been emailed. A note the client can see now counts as the ticket's first response, and a ticket nobody had becomes its writer's. The ticket's history says who changed it, and how.
 
@@ -314,11 +315,22 @@ These cards have no heading - what's in them says what they are - and their butt
 
 The client's other open tickets for the same contact or asset, in case they're about the same thing, are under **Also open** on the [Tickets](#related) tab of the Linked card.
 
-**CC** under the contact is who else is copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client copies in when they email you are added for you - on the email that raises the ticket, on a reply to one of its emails, or on their email a technician [forwards to support](/admin/tickets#forwarded-email). **Add CC** opens a list - who is copied in, ticked, then the client's other contacts with an email: tick several, type any email address, or untick someone to stop copying them in, and it's saved as the list closes. Beside each one, shown when you point at it, the paper plane emails them a link to the ticket, and the **×** stops copying them in.
+**CC** under the contact is who else is copied in on every email about the ticket, such as the client's IT contact. Their replies count as the client's. People the client copies in when they email you are added for you - on the email that raises the ticket, on a reply to one of its emails, or on their email a technician [forwards to support](/admin/tickets#forwarded-email). **Add CC** opens a list - who is copied in, ticked, then the client's other contacts with an email: tick several, type any email address, or untick someone to stop copying them in, and it's saved as the list closes. Beside each one, shown when you point at it, the paper plane emails them a link to the ticket, and the **×** stops copying them in. Someone at a vendor you're working the problem with can be a [CC at the vendor](#vendor-cc) instead.
 
 ![The Contact card: the contact with their PIN as dots, who's copied in, and the site with its access notes](sd-ticket-contact-pin.webp "The PIN shows as dots until you click the eye")
 
 When someone calls about a ticket, ask for their PIN and click the eye beside **PIN** on the Contact card to check it - it's dots until then, in case your screen is being shared. The PIN is set on the contact.
+
+### CCs at the vendor {#vendor-cc}
+
+Working a problem with a vendor - their support engineer, the ISP's tech? Copy them in as a CC at the vendor, and they're kept apart from the client:
+
+- They get none of the client's emails about the ticket - not when it's opened, booked, resolved or closed - never the link that opens it, and never a client's reply passed on.
+- They get an email reply only when you put them in its **To** line, where they're offered but not ticked. Theirs is an email of its own: your words, with the ticket's number and subject - not the link to the ticket or the conversation so far. Sent to them alone, it stays on the ticket as an internal note marked **To the vendor**, which the client never sees. With the client in **To** too, it's your reply to the client as usual, and the vendor gets their own copy - neither sees the other's address.
+- What they email back goes on the ticket as an internal note marked **From the vendor**, with its files. It isn't passed on to the client or shown in the portal, and can't be made public - **Quote in Reply** what the client should know, or **Redact** it. The technician the ticket is assigned to is told. It moves a ticket waiting on someone, such as **On Hold**, back to **Open**, but a resolved ticket stays resolved.
+- The people they copy in on their emails are CCs at the vendor too, unless they're the client's contacts or at the client's domain.
+
+Someone at the domain of the ticket's [vendor](#contact-site-and-vendor) - its email address or website - or of a CC at the vendor already, is made one when they're copied in: by you, by the client, or on an email. They have a **Vendor** badge in the CC list. Point at a CC to move them: the building beside one of the client's makes them a CC at the vendor, and the person beside a CC at the vendor puts them back with the client's. Only the client's CCs have the paper plane.
 
 ## Tasks
 

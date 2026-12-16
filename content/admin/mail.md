@@ -121,7 +121,7 @@ An address can be a contact at more than one client - someone who works for two,
 
 ### People copied in, and files {#copied-in}
 
-Anyone else in **To** or **Cc** on the email that raises a ticket, or on a reply from the client or a CC that answers one of the ticket's emails, becomes one of its CCs - so the rest of the conversation reaches them as it would by email. A reply found only by the number in its subject adds nobody: anyone can put a ticket's number in a subject, and a From line can be made up. Never ITFlow's own addresses, other addresses at your own domain, or your agents.
+Anyone else in **To** or **Cc** on the email that raises a ticket, or on a reply from the client or a CC that answers one of the ticket's emails, becomes one of its CCs - so the rest of the conversation reaches them as it would by email. A reply found only by the number in its subject adds nobody: anyone can put a ticket's number in a subject, and a From line can be made up. Never ITFlow's own addresses, other addresses at your own domain, or your agents. Those a [CC at the vendor](/service-desk/working-a-ticket#vendor-cc) copies in are CCs at the vendor too - unless they're the client's contacts or at the client's domain - and so is someone at a vendor CC's own domain, whoever copies them in.
 
 Files with an email are added to its ticket - the same kinds you can attach yourself, up to 15 MB each. One that isn't - another kind, or bigger - is named in an internal note on the ticket. It's still in the email as it came, **Original-parsed-email.eml** on the ticket, and in the mailbox's **ITFlow** folder.
 
@@ -145,7 +145,7 @@ So you see a problem before your clients do. The **Mail Queue** line at the top 
 
 ## Previews {#previews}
 
-**Previews** shows every email ITFlow sends, as it goes out - with your logo, your details and your From addresses - and who gets it. Each is made on sample records, so looking sends and saves nothing. **Send Me a Copy** sends one to you, to see it in your own mail app.
+**Previews** shows every email ITFlow sends, as it goes out - with your logo, your details and your From addresses - and who gets it. Each is made on sample records, so looking sends and saves nothing. **Send Me a Copy** sends one to you, to see it in your own mail app. **Tickets - to vendors** has the email a [CC at the vendor](/service-desk/working-a-ticket#vendor-cc) gets - your words alone, without the link to the ticket or its conversation.
 
 ### Your own wording {#wording}
 
