@@ -112,10 +112,6 @@ On a phone, a bar along the bottom of the screen has **Note**, **Email** - **Pub
 
 Sending a reply or note puts the time on it and stops the timer. The ticket comes back with the timer stopped - "Stopped with your reply" - and it stays stopped until you click ▶ to time more. When your admin has the timer start on opening a ticket, it starts again the next time you open the ticket from somewhere else.
 
-#### Undo send {#undo-send}
-
-An email or text reply waits 10 seconds before it goes - "Emailing it in 10 seconds" under the reply box, with **Undo** and **Send Now**. **Undo** (or <kbd>Esc</kbd>) leaves it in the reply box, just as it was, to change or send later. Nothing about it has happened yet: no email or text, no new status, no time added, no assigning. Leaving the page while it waits asks first - and what you typed is kept as a draft either way. Notes go at once.
-
 What you type is kept as you write. Leave the page, close the browser or get signed out, and it's still in the reply box next time, with a note saying so - pick who it's for to carry on, or **discard it**. Sending it clears it, and one left untouched for a month goes.
 
 Once an email reply is sent, the message at the top says how many people it went to. If nobody got it - the ticket has no contact or CC with an email address, or mail isn't set up - it says so, and the reply is kept as a public note.

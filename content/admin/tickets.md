@@ -121,7 +121,7 @@ Every email to a client about a ticket has the same subject, from the first to t
 - **One email, with the CCs copied in** - on to start with: an email about a ticket goes to its contact, with the CCs and the colleagues who asked for every update copied in. Everyone sees who else has it, and a reply to all reaches them all. Off, each gets an email of their own, as before.
 - **Pass a client's reply on to the CCs** - on to start with: when the client replies by email, text or in the portal, the people an agent's reply would go to get it too, with its files - not whoever it was already to or copied to, and never a [CC at the vendor](/service-desk/working-a-ticket#vendor-cc). By email, only a reply to one of the ticket's emails is passed on: anyone can put a ticket number in a subject, and a forged email would go on to them from your own mailbox.
 
-An email or text reply waits 10 seconds under the reply box, with **Undo**, before it goes - see [Undo send](/service-desk/working-a-ticket#undo-send). And when ticket emails are sent from another address than the mailbox ITFlow reads - a no-reply address, say, or one that isn't delivered to it - they ask for replies at that mailbox (Reply-To), so a client's reply isn't lost on an address nobody reads.
+When ticket emails are sent from another address than the mailbox ITFlow reads - a no-reply address, say, or one that isn't delivered to it - they ask for replies at that mailbox (Reply-To), so a client's reply isn't lost on an address nobody reads.
 
 ### Text to ticket {#text-to-ticket}
 
