@@ -48,6 +48,7 @@ The **Demo Reset** job in [Admin > Cron](/admin/maintenance#cron) runs at 2:00 A
 - empties the database and makes it again, as a new install
 - loads all of the [starter content](/admin/maintenance#starter-content) and the twenty demo clients, with two years of tickets, invoices, documentation and finances up to that day, and a Knowledge Base with its readers' feedback
 - makes the four demo accounts again
+- switches on the client portal, and the Purchasing and Timesheets [modules](/admin/settings#modules) a new install leaves off
 - empties the uploads folder, apart from the company's logos
 - signs everyone out
 
