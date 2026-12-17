@@ -55,15 +55,16 @@ curl -G https://itflow.example.com/api/v1/tickets/read.php \
       "ticket_asset_id": "1",
       "ticket_client_id": "1",
       "tags": [ { "tag_id": 116, "tag_name": "Waiting on Vendor", "tag_kind": "ticket", "tag_color": "#ffc107", "tag_icon": "hourglass-half" } ],
-      "ticket_ccs": [ { "ticket_cc_id": 41, "ticket_cc_name": null, "ticket_cc_email": "mwhitfield@ravenwooddental.example", "ticket_cc_vendor": 0 } ]
+      "ticket_ccs": [ { "ticket_cc_id": 41, "ticket_cc_name": null, "ticket_cc_email": "mwhitfield@ravenwooddental.example", "ticket_cc_vendor": 0 } ],
+      "ticket_people": [ 4, 7 ]
     }
   ]
 }
 ```
 
-`ticket_id` is the record's id, and what other endpoints take. `ticket_prefix` and `ticket_number` make the number people see, such as TCK-93. `ticket_ccs` is the ticket's [CCs](#ccs), as they were added - `ticket_cc_vendor` is `1` for a [CC at the vendor](/service-desk/working-a-ticket#vendor-cc).
+`ticket_id` is the record's id, and what other endpoints take. `ticket_prefix` and `ticket_number` make the number people see, such as TCK-93. `ticket_ccs` is the ticket's [CCs](#ccs), as they were added - `ticket_cc_vendor` is `1` for a [CC at the vendor](/service-desk/working-a-ticket#vendor-cc). `ticket_people` is the contact ids of the [people it's about](/service-desk/working-a-ticket#people), who aren't emailed - archived ones left out.
 
-**Fields:** `ticket_id`, `ticket_prefix`, `ticket_number`, `ticket_source`, `ticket_category`, `ticket_subject`, `ticket_details`, `ticket_priority`, `ticket_status`, `ticket_sla_id`, `ticket_billable`, `ticket_internal` (`1` for an internal ticket, `0` for a client's or one from someone who isn't a client yet), `ticket_schedule`, `ticket_onsite`, `ticket_vendor_ticket_number`, `ticket_feedback`, `ticket_url_key`, `ticket_created_at`, `ticket_updated_at`, `ticket_due_at`, `ticket_first_response_at`, `ticket_response_due_at`, `ticket_resolution_due_at`, `ticket_response_sla_met`, `ticket_resolution_sla_met`, `ticket_response_sla_alert_stage`, `ticket_resolution_sla_alert_stage`, `ticket_resolved_at`, `ticket_closed_at`, `ticket_archived_at`, `ticket_created_by`, `ticket_assigned_to`, `ticket_closed_by`, `ticket_vendor_id`, `ticket_client_id`, `ticket_contact_id`, `ticket_location_id`, `ticket_asset_id`, `ticket_quote_id`, `ticket_invoice_id`, `ticket_project_id`, `ticket_recurring_ticket_id`, `ticket_template_id`, `ticket_order`, `tags`, `ticket_ccs`. With `ticket_id`, also its status's `ticket_status_name`, `ticket_status_color`, `ticket_status_active`, `ticket_status_pauses_sla` and `ticket_status_order`.
+**Fields:** `ticket_id`, `ticket_prefix`, `ticket_number`, `ticket_source`, `ticket_category`, `ticket_subject`, `ticket_details`, `ticket_priority`, `ticket_status`, `ticket_sla_id`, `ticket_billable`, `ticket_internal` (`1` for an internal ticket, `0` for a client's or one from someone who isn't a client yet), `ticket_schedule`, `ticket_onsite`, `ticket_vendor_ticket_number`, `ticket_feedback`, `ticket_url_key`, `ticket_created_at`, `ticket_updated_at`, `ticket_due_at`, `ticket_first_response_at`, `ticket_response_due_at`, `ticket_resolution_due_at`, `ticket_response_sla_met`, `ticket_resolution_sla_met`, `ticket_response_sla_alert_stage`, `ticket_resolution_sla_alert_stage`, `ticket_resolved_at`, `ticket_closed_at`, `ticket_archived_at`, `ticket_created_by`, `ticket_assigned_to`, `ticket_closed_by`, `ticket_vendor_id`, `ticket_client_id`, `ticket_contact_id`, `ticket_location_id`, `ticket_asset_id`, `ticket_quote_id`, `ticket_invoice_id`, `ticket_project_id`, `ticket_recurring_ticket_id`, `ticket_template_id`, `ticket_order`, `tags`, `ticket_ccs`, `ticket_people`. With `ticket_id`, also its status's `ticket_status_name`, `ticket_status_color`, `ticket_status_active`, `ticket_status_pauses_sla` and `ticket_status_order`.
 
 ### Create {#tickets-create}
 
@@ -76,6 +77,7 @@ curl -G https://itflow.example.com/api/v1/tickets/read.php \
 | `ticket_contact_id` | Who it's for - one of the client's contacts. Leave it out for no one at the client, as for an alert from a monitoring tool. |
 | `ticket_primary_contact` | `1` for the client's primary contact when you leave `ticket_contact_id` out |
 | `ticket_ccs` | Its [CCs](#ccs) - people copied in on every email about it, whose replies count as the client's. Email addresses, as a list or one string separated by commas. One that isn't an email address is refused with `400`, and your own support addresses are left off. |
+| `ticket_people` | The [people it's about](/service-desk/working-a-ticket#people) - the new starter, everyone an outage hit - who aren't emailed, unlike the contact and CCs. Contact ids, as a list or one string separated by commas. One that isn't the client's, or is archived, is left off. |
 | `ticket_asset_id` | One of the client's assets |
 | `ticket_vendor_id`, `ticket_vendor_ticket_number` | A vendor it's with - the client's or yours - and their reference for it |
 | `ticket_assigned_to` | An active agent's `technician_id`. An assigned ticket starts Open, and an unassigned one starts New. |
@@ -132,7 +134,7 @@ The template's id is the number in its address in Admin > Templates > Tickets. F
 
 ### Update {#tickets-update}
 
-Send `ticket_id`, `client_id` (the ticket's own client), and any of these fields under [Create](#tickets-create): `ticket_subject`, `ticket_details`, `ticket_priority`, `ticket_contact_id`, `ticket_asset_id`, `ticket_vendor_id`, `ticket_vendor_ticket_number`, `ticket_assigned_to`, `ticket_billable`, `ticket_project_id` and `ticket_project_phase_id`. Its CCs are added and taken off with [CCs](#ccs). Only what you send changes, and a closed ticket can't be changed. A new `ticket_priority` picks the ticket's SLA again, as on the ticket page. `ticket_project_id` `0` takes it off its project. To change a ticket's status, add a [reply](#replies-create) with `ticket_status`, or resolve or close it.
+Send `ticket_id`, `client_id` (the ticket's own client), and any of these fields under [Create](#tickets-create): `ticket_subject`, `ticket_details`, `ticket_priority`, `ticket_contact_id`, `ticket_asset_id`, `ticket_vendor_id`, `ticket_vendor_ticket_number`, `ticket_assigned_to`, `ticket_billable`, `ticket_project_id`, `ticket_project_phase_id` and `ticket_people` - the whole list, so `[]` takes everyone off. Its CCs are added and taken off with [CCs](#ccs). Only what you send changes, and a closed ticket can't be changed. A new `ticket_priority` picks the ticket's SLA again, as on the ticket page. `ticket_project_id` `0` takes it off its project. To change a ticket's status, add a [reply](#replies-create) with `ticket_status`, or resolve or close it.
 
 ```json
 { "client_id": 1, "ticket_id": 1880, "ticket_assigned_to": 2, "ticket_priority": "Urgent" }

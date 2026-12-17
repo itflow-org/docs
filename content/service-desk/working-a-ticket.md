@@ -378,6 +378,7 @@ The ticket can't be resolved until its tasks are done.
 The **Linked** card has what the ticket is about and what helps with it, a tab each - with a count on the ones that have something:
 
 - **Assets** - the devices the ticket is about, and under them the client services it affects, directly or through its asset.
+- **People** - the client's people it's about: the new starter being set up, everyone an outage hit, the person whose laptop it is when someone else raised it. Unlike the contact and CCs, they aren't emailed. See [People on a ticket](#people).
 - **Documents** - the client's documents that help: the runbook, the how-to, the network diagram.
 - **Files** - the client's files: a config backup, a quote, a screenshot.
 - **Articles** - [Knowledge Base](/service-desk/knowledge-base) articles it follows, each saying whether the client could read it - in the public help center, in their portal, or not shared with them.
@@ -386,11 +387,22 @@ The **Linked** card has what the ticket is about and what helps with it, a tab e
 
 The first tab with something on it opens, or the one you had open when you come back to the same ticket.
 
-Click an asset, document, file, article or credential to open its quick look over the ticket, so you don't lose your place or what you're typing - **Open Document**, **Open Article** and the like go to its page.
+Click an asset, person, document, file, article or credential to open its quick look over the ticket, so you don't lose your place or what you're typing - **Open Document**, **Open Article** and the like go to its page.
 
-Each tab has a link under it to link more - **Link Documents**, **Link Files**, **Link Articles**, **Link Credentials**, or **Add Assets** (**Change Assets** once it has some) and **Link Services** on Assets - and so does **Link** at the end of the tabs. Tick what helps in the list that opens, untick what doesn't, and it's saved as the list closes. The **×** beside one, shown when you point at it, takes it off the ticket. Only the client's own records are offered, and each link and unlink goes in the ticket's history. Once a ticket is closed nothing more can be linked, and only the tabs with something on them show.
+Each tab has a link under it to link more - **Link People**, **Link Documents**, **Link Files**, **Link Articles**, **Link Credentials**, or **Add Assets** (**Change Assets** once it has some) and **Link Services** on Assets - and so does **Link** at the end of the tabs. Tick what helps in the list that opens, untick what doesn't, and it's saved as the list closes. The **×** beside one, shown when you point at it, takes it off the ticket. Only the client's own records are offered, and each link and unlink goes in the ticket's history. Once a ticket is closed nothing more can be linked, and only the tabs with something on them show.
 
-Merging a ticket links what was linked to it to the ticket it goes into.
+Merging a ticket links what was linked to it to the ticket it goes into. Moving it to another client takes off the old client's people, documents, files and credentials.
+
+### People on a ticket {#people}
+
+A ticket's contact is who it's for and hears about it, and its CCs are copied in on its emails. **People** are who it's about, with no email: link the new starter to their onboarding ticket, everyone an outage hit, or the person whose machine it is when their manager raised it.
+
+1. Click **Link** at the end of the Linked card's tabs, then **Link People** - or **Link People** under the **People** tab.
+2. Tick the people at the client it's about, and untick any it isn't. It's saved as the list closes.
+
+You can also pick them under **People** when you raise the ticket - see [New Ticket](/service-desk/new-ticket). Each person shows with their job title - click one for their quick look - and the **×** beside them, when you point at it, takes them off. Linking and unlinking go in the ticket's history.
+
+The ticket shows on each person's page too, on their **Tickets** tab with the ones they're the contact on, marked **Linked**. **Copy as a New Ticket** starts with the same people.
 
 The vendor and the project can also be set on the **Related** tab of **Edit Ticket** - **Add Vendor** and **Add to a Project** in the card's **+** open it there - and the change shows in the ticket's history.
 
