@@ -261,6 +261,7 @@ Paste or drop a screenshot straight into a reply, a note or the ticket's details
 - An email reply carries its pictures in the email, as you see them.
 - A picture from an internal note, put into a reply the client can see, is copied into that reply, so the client sees it too. Merging a ticket copies its pictures into the ticket it goes into.
 - Take a picture out when you edit a reply or the ticket's details, or redact it, and it's deleted.
+- A picture you copy from a web page - a GIF from Giphy, say - comes in as the site's address, not the picture. ITFlow fetches it as you send, and keeps it with the ticket like a pasted one, so it shows on the ticket and goes inside the email - still moving. One it can't fetch - the site doesn't answer, or it's over 8 MB - stays a link to the site, hidden on the ticket like a client's below and shown in the email only where the mail program loads pictures. A reply sent before 26.12.13 fetches its pictures when you edit and save it.
 
 Pictures a client's email loads from other sites - a logo, or a tracking pixel that tells the sender when the email was read and from where - are hidden, and a note above the conversation says so. Click **Show Pictures** to see them, on the ticket or its quick look. Pictures kept with the ticket always show.
 
