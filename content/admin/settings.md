@@ -57,7 +57,7 @@ Invoices, quotes and contracts always show the main office. To change an office,
 
 ### Logo and branding {#branding}
 
-On the **Branding** tab of the Company details page, below the logos, pick the colour of the top bar, links, buttons and highlights, for everyone. The page takes on the colour as you pick it, and **Save** keeps it.
+On the **Branding** tab of the Company details page, below the logos, pick the colour of the top bar, links, buttons and highlights, for everyone. The page takes on the colour as you pick it, and **Save** keeps it. In dark mode a dark colour, such as navy or black, is drawn in a lighter shade wherever it's text, an outline or a highlight, so it can still be read - a solid button or bar keeps the colour itself.
 
 Last is the **White-label key** - a key from the ITFlow project that takes "Powered by ITFlow" off the sign-in page, the client portal, shared links and client exports. Left empty, it shows. Above it, ITFlow says whether the key is in force and until when, and a week before it stops once it has run out. On an ITFlow that's [managed](/admin/managed-instances) by someone who sets the key, it's theirs to change - and one managed by a white-labeled ITFlow is [white-labeled as that one is](/admin/managed-instances#white-label), with no key to put in.
 
