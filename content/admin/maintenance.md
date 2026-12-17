@@ -275,7 +275,7 @@ The [Starter content step](/install/after-install#starter-content) of Get starte
 
 Request forms come with the ticket templates, turned off - turn each on in its template's **Client portal** card. Knowledge Base articles come in as drafts only your team can see - see [Start from the starter articles](/service-desk/knowledge-base#starter). Products come priced as starting points: hardware and resold licensing at zero, because they're quoted per deal.
 
-**Demo data**, under the packs, adds the sample clients and records for a demo or training install, and **Remove Demo Data** takes them out again in one go when you're ready for your own - it asks first, as it can't be undone.
+**Demo data**, under the packs, adds the sample clients and records for a demo or training install - recent [purchase orders](/billing/purchase-orders) among them, for when Purchasing is on - and **Remove Demo Data** takes them out again in one go when you're ready for your own - it asks first, as it can't be undone.
 
 ## Debug
 

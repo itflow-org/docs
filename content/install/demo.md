@@ -46,9 +46,10 @@ Every page has a note along the top: it's a demo, anyone can sign in so nothing 
 The **Demo Reset** job in [Admin > Cron](/admin/maintenance#cron) runs at 2:00 AM. It:
 
 - empties the database and makes it again, as a new install
-- loads all of the [starter content](/admin/maintenance#starter-content) and the twenty demo clients, with two years of tickets, invoices, documentation and finances up to that day, and a Knowledge Base with its readers' feedback
+- loads all of the [starter content](/admin/maintenance#starter-content) and the twenty demo clients, with two years of tickets, invoices, documentation and finances up to that day, recent [purchase orders](/billing/purchase-orders), and a Knowledge Base with its readers' feedback
 - makes the four demo accounts again
 - switches on the client portal, and the Purchasing and Timesheets [modules](/admin/settings#modules) a new install leaves off
+- gives the demo accounts [timesheets](/timesheets/your-timesheet) for the last few months: the technician works half the clients' tickets, the admin the other half, and the accountant books to a code only their role has. The pay periods before last are approved, the one just ended is waiting for approval - the accountant's was sent back - and PTO and Sick leave have been earned along the way
 - empties the uploads folder, apart from the company's logos
 - signs everyone out
 
