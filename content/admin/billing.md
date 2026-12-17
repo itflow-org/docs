@@ -21,7 +21,7 @@ What a client is billed on when no [contract](/billing/contracts#in-force) in fo
 
 - **Net terms** - when an invoice is due.
 - **Hourly rate** - what time bills at.
-- **After-hours rate** - what time bills at on a ticket opened outside the business days and hours in [Admin > Settings > Tickets > SLAs](/admin/tickets#slas). Leave it empty and that time bills at the hourly rate.
+- **After-hours rate** - what time worked outside the business days and hours in [Admin > Settings > Tickets > SLAs](/admin/tickets#slas) bills at, going by each note's start and end - see [Time after hours](/billing/unbilled-time#after-hours). Leave it empty and that time bills at the hourly rate.
 
 ![Rates and terms](adm-rates-terms.webp "Rates and terms: net terms, the hourly rate and the after-hours rate a client is billed on without a contract")
 

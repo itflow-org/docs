@@ -58,7 +58,7 @@ Leave a rate, the net terms or an SLA empty and what applies without it does - a
 
 A rate of **0** is a rate: the time it covers bills at no charge, but its tickets still wait in [Unbilled Time](/billing/unbilled-time) at $0 - put them on an invoice, where the time shows at $0, or mark them **Not Billable**. The **Cover** tab says so when you type a 0.
 
-For a plan that covers business-hours work and bills after hours, switch on [Unlimited support hours](/billing/prepaid-hours#unlimited) and give the contract an **After hours** rate instead: business-hours tickets are covered and leave Unbilled Time, and after-hours ones bill at the rate.
+For a plan that covers business-hours work and bills after hours, switch on [Unlimited support hours](/billing/prepaid-hours#unlimited) and give the contract an **After hours** rate instead: time worked in business hours is covered, and time worked after hours bills at the rate.
 
 **Terms** is the agreement itself, in an editor, with placeholders that fill in from the contract - see [Sending a contract to sign](/billing/contract-signing#placeholders). **Notes** are for your team only - what was agreed, who to talk to about renewing.
 
@@ -98,7 +98,7 @@ An archived client's contracts are left as they are - not renewed, ended or remi
 A client has no rates, net terms or SLAs of its own - they come from its contract. From its first day to its last - and while one that renews itself waits for the night's renewal - a contract sets the client's terms:
 
 - **SLAs** - a new ticket gets the contract's SLA for its priority, ahead of your default from Admin > Settings > Tickets > SLAs.
-- **Rates** - time bills at the contract's rate, and at its after-hours rate for a ticket opened outside the business days and hours in Admin > Settings > Tickets > SLAs. ITFlow goes by the contract in force on the day the work was done.
+- **Rates** - time bills at the contract's rate, and time worked outside the business days and hours in Admin > Settings > Tickets > SLAs at its after-hours rate - see [Time after hours](/billing/unbilled-time#after-hours). ITFlow goes by the contract in force on the day the work was done.
 - **Net terms** - new invoices are due on the contract's terms.
 
 When two contracts are in force, the one that started last comes first, and what it leaves empty comes from the other. Whatever no contract in force sets, your defaults apply: the hourly rate, after-hours rate and net terms in [Admin > Settings > Billing](/admin/billing#rates), and the SLAs in [Admin > Settings > Tickets > SLAs](/admin/tickets#slas). With no after-hours rate anywhere, after-hours time bills at the hourly rate. **What it covers**, on the contract's page, says whether it's in force now, and where each thing it leaves empty comes from - another contract, by name, or the default.

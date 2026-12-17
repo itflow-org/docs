@@ -51,7 +51,7 @@ These endpoints need the **Sales** area of the key's role, as [contracts](/billi
 | `contract_net_terms`, `contract_rate_standard`, `contract_rate_after_hours`, `contract_support_hours` | Empty rates are the default ones - 0 is a rate of nothing |
 | `contract_sla_low_id`, `contract_sla_medium_id`, `contract_sla_high_id`, `contract_sla_urgent_id` | The SLA for each priority |
 | `contract_monthly_hours`, `contract_hours_alert` | Hours included each month, and how few left to be told at |
-| `contract_unlimited_hours` | `1` for [unlimited support hours](/billing/prepaid-hours#unlimited) - it empties the two above - or `0`. With a `contract_rate_after_hours` above 0, tickets opened outside business hours aren't covered and bill at it |
+| `contract_unlimited_hours` | `1` for [unlimited support hours](/billing/prepaid-hours#unlimited) - it empties the two above - or `0`. With a `contract_rate_after_hours` above 0, time worked outside business hours isn't covered and bills at it |
 
 Update takes `contract_id` and changes only what you send. A contract stays with its client and in its status - those change through the calls below. One out for signature whose wording changes has that request withdrawn; the answer's `withdrawn` is `1` then.
 
