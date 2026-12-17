@@ -24,9 +24,9 @@ Beside the subject on a wide screen, or under it, are **Edit**, which opens **Ed
 
 - **Resolve** while it's open. If the ticket has tasks, they must all be done first.
 - **Reopen** and **Close** once it's resolved.
-- **Invoice** once a billable ticket is done.
+- **Invoice** once a billable ticket is done, or one with [parts](#parts) to bill.
 
-The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Copy Ticket Number** and **Copy Link** - its link, to send to someone on your team - **[Keyboard Shortcuts](#shortcuts)**, **[Add an Agent](#helpers)** - until someone is helping - **Log a Trip**, **Merge into Another Ticket**, **[Link Related Tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote** and **Create Invoice** on a billable ticket - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
+The **⋮** menu has the rest: **[Print Work Order](#work-order)**, **Copy Ticket Number** and **Copy Link** - its link, to send to someone on your team - **[Keyboard Shortcuts](#shortcuts)**, **[Add an Agent](#helpers)** - until someone is helping - **[Add a Part](#parts)**, **Log a Trip**, **Merge into Another Ticket**, **[Link Related Tickets](#related)**, **Move to Another Client**, **Copy as a New Ticket**, **Apply a Template**, **Create Quote**, and **Create Invoice** on a billable ticket or one with parts to bill - while it's open; once it's resolved that's the **Invoice** button - and **Delete Ticket**. With AI set up, it also has **Summarize with AI**, **Triage with AI** and **Write Up as a Document** - see [Using AI](/getting-started/ai). **Write Up for the Knowledge Base** starts a draft article from the ticket - see [Knowledge Base](/service-desk/knowledge-base#write-up).
 
 ![The ticket's menu](sd-ticket-menu.webp "The ticket's ⋮ menu")
 
@@ -213,6 +213,7 @@ On the ticket, a note that mentions you says **Mentions you**, and your name in 
 Under the reply box, the ticket's work is in tabs, each with a count:
 
 - **All** - the whole conversation. **Public** is what the client can see - their replies, and your emails and public notes - and **Internal** the notes only your team can read, with what went to and came from a [CC at the vendor](#vendor-cc).
+- **Parts** - the hardware and materials used on it, with **Add a Part**. It shows once a part is added - **Add a Part** in the **⋮** menu adds the first. See [Parts used on a ticket](#parts).
 - **Trips** - the driving done for it, with the miles, and **Log a Trip**. It shows once a trip is logged - **Log a Trip** in the **⋮** menu logs the first. See [Trips and mileage](/billing/trips).
 - **History** - when it was opened, first answered and resolved, its SLA targets and who worked on it, then every change made to it, newest first: status, priority, who it's assigned to, CCs, tasks done, and what was linked to it or taken off.
 
@@ -479,6 +480,22 @@ The [tickets list](/service-desk/tickets) shows a link and a count on related ti
 ## Billing a ticket
 
 Set the billing on the **Time** row of the Details card to **Billable** for work the client pays for. Once it's resolved, the ticket waits in [Unbilled time](/billing/unbilled-time) with everything else to bill - or click **Invoice** on the ticket to bill it on its own. The Invoice window shows the time each technician logged, the hours that bills, and the rate - the client's contract's, or your default. A new invoice's scope is the ticket's number and subject - change it on the invoice if you like. **Create Quote** in the menu starts a quote from a billable ticket, for work that needs agreeing first.
+
+### Parts used on a ticket {#parts}
+
+Record the hardware and materials that went into the work - an access point, a UPS, a box of cable - and they're billed with the ticket's time.
+
+1. Click **⋮ > Add a Part**, or **Add a Part** on the **Parts** tab.
+2. Pick the **Product** from your [products](/billing/products), which fills in the **Part** and its price - or leave it on **Not in Products** and type what it is under **Part**.
+3. Add a **Description** if you like, such as its serial number or what it replaced. It goes on the invoice under the part.
+4. Set **How many**, the **Price each** if you have Sales access, and the asset it **Went into** - the ticket's own come first.
+5. Click **Add Part**.
+
+Anyone who can work the ticket adds parts. Prices are for those with **Sales** access: they see each part's price and can change it, and a part that isn't a product waits for them to give it one. Click a part on the **Parts** tab to change it, or **Remove** it, until it's billed.
+
+The ticket's **Invoice** puts its time and its parts on the same invoice, a line each for the parts - untick any to leave for later, and change a price if you need to. When the ticket's time is already billed, or isn't billable, it bills just the parts. A product that [tracks stock](/billing/products#keep-track-of-stock) comes off the shelf when its part is billed; one there isn't enough of on the shelf waits, and you're told.
+
+Parts on a resolved or closed ticket also wait in [Unbilled time](/billing/unbilled-time#parts), and on an invoice's [Add Unbilled Work](/billing/invoices#add-unbilled-work). Merging a ticket moves its parts to the one you keep.
 
 ## SLAs
 

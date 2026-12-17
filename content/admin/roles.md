@@ -22,7 +22,7 @@ Open a role with **Edit**. Its name, description and the **Admin** switch are on
 | **Clients** | Clients, contacts, locations and their vendors |
 | **Support** | Tickets, projects, assets, documentation and the Knowledge Base - and [managed instances](/admin/managed-instances#access), where this ITFlow manages others |
 | **Credentials** | Client usernames, passwords and 2FA codes, and the verification codes texted to your number ([Texts > Codes](/service-desk/texts#codes)) |
-| **Sales** | Quotes, invoices, recurring invoices and products |
+| **Sales** | Quotes, invoices, recurring invoices and products - and the prices of [parts used on tickets](/service-desk/working-a-ticket#parts) |
 | **Financial** | Payments, income, expenses, accounts, budgets and trips |
 | **Vendors** | Your own vendors - suppliers, distributors, the colo - with their numbers, accounts and contacts. See [Who sees your own vendors](/clients/vendors#who-sees-them) |
 | **Purchasing** | Items to order, purchase orders to vendors and receiving - with invoicing on. See [Purchase orders](/billing/purchase-orders) |

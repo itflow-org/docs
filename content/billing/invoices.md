@@ -114,18 +114,19 @@ On the left is the invoice as the client will see it. Down the right:
 - **Payment** - the balance, when it's due, the client's terms, any reminders sent or due, and your margin on it. When autopay pays it, **Autopay** says which card and when - see below.
 - **Payments** - each payment taken. **Add Payment** at the top takes another.
 - **Hardware** - products on it that become client assets, with **Add to Assets**. See [Hardware becomes client assets](/billing/products#hardware-becomes-client-assets).
-- **Tickets**, **Expenses** and **Travel** - what's been billed on it, and how many unbilled tickets, expenses and trips could go on it, with **Add**.
+- **Tickets**, **Expenses**, **Travel** and **Parts** - what's been billed on it, and how many unbilled tickets, expenses, trips and [parts used on tickets](/service-desk/working-a-ticket#parts) could go on it, with **Add**. Taking a part's line off the invoice puts the part back to bill.
 - **History** - when it was made, sent, viewed, reminded and paid, and an email about it that bounced, with who it didn't reach and why.
 
 ### Add unbilled work {#add-unbilled-work}
 
-**Add** on the **Tickets**, **Expenses** or **Travel** card opens **Add Unbilled Work**, on that card's tab. It has a tab for each - with how many are waiting on each - so you can add the tickets, then the expenses, without going back to the invoice.
+**Add** on the **Tickets**, **Expenses**, **Travel** or **Parts** card opens **Add Unbilled Work**, on that card's tab. It has a tab for each - with how many are waiting on each - so you can add the tickets, then the expenses, without going back to the invoice.
 
-![Add Unbilled Work on an invoice, on its Tickets tab](bill-add-unbilled.webp "Add Unbilled Work: a tab each for the client's tickets, expenses and travel, and the line and rate to bill the tickets at")
+![Add Unbilled Work on an invoice, on its Tickets tab](bill-add-unbilled.webp "Add Unbilled Work: a tab each for the client's tickets, expenses, travel and parts, and the line and rate to bill the tickets at")
 
 - **Tickets** lists the client's billable tickets, resolved or closed, that aren't on an invoice yet, with the time logged on each - rounded the way your admin set. Tick the ones to bill and change the hours if you need to. With **Bill their time** on, they're added as lines at the client's rate - its contract's, else your default - **One each**, or **One for all** of them. Switch it off to put the tickets on the invoice without adding lines, for work you've already billed by hand.
 - **Expenses** does the same for billable expenses - what you paid on the client's behalf - at their cost with their markup. Each goes on as a line of its own.
 - **Travel** does the same for billable [trips](/billing/trips), at your trip charge and rate - each a line of its own.
+- **Parts** does the same for the parts used on the client's resolved or closed tickets, at the price set on each - give one with no price a price. Each goes on as a line of its own, at its product's tax unless you pick one, and a product that tracks stock comes off the shelf.
 
 Each tab adds its own with its **Add** button. The Expenses and Travel tabs need **Financial** at **Modify**.
 

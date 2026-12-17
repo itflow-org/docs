@@ -1,6 +1,6 @@
 ---
 title: Unbilled time
-description: Everything you've done for clients that hasn't been billed yet - ticket time, expenses and trips - and turning it into invoices in a few clicks.
+description: Everything you've done for clients that hasn't been billed yet - ticket time, expenses, trips and the parts used on tickets - and turning it into invoices in a few clicks.
 where: Billing > Invoices > Unbilled Time
 ---
 
@@ -9,6 +9,7 @@ where: Billing > Invoices > Unbilled Time
 - **tickets** - billable tickets that are resolved or closed and aren't on an invoice, with the time logged on them
 - **expenses** - billable expenses you paid on a client's behalf, at their cost plus markup
 - **trips** - billable trips to the client, at your trip charge
+- **parts** - the hardware and materials used on tickets that are resolved or closed, at the price set on each
 
 From here you turn it into draft invoices - for one client, or for every client at the end of the month.
 
@@ -18,7 +19,7 @@ From here you turn it into draft invoices - for one client, or for every client 
 
 Along the top: the total **To bill**, the **Hours** (logged, and rounded the way your admin set), how many tickets and other items, and what's been **Waiting longest**.
 
-The list shows each client's tickets, the time **Logged**, the hours to **Bill**, their **Rate**, their **Expenses & travel**, the **Amount** and how old the oldest item is. A client with a draft invoice says so under its name.
+The list shows each client's tickets, the time **Logged**, the hours to **Bill**, their **Rate**, their **Expenses & travel** and **Parts**, the **Amount** and how old the oldest item is. A client with a draft invoice says so under its name.
 
 To bill them all:
 
@@ -29,7 +30,7 @@ To bill them all:
 5. Under **Lines**, pick **A line for each ticket**, or **One line for all of them**.
 6. Click **Make Invoices**.
 
-Expenses and trips go on with a line each, at their price. Each client's time is billed at the rate its contract sets, else your default rate.
+Expenses, trips and parts go on with a line each, at their price. A part with no price yet stays waiting - give it one on the client's own Unbilled Time. Each client's time is billed at the rate its contract sets, else your default rate.
 
 ## One client {#one-client}
 
@@ -40,6 +41,7 @@ Click **Review** on a client, or open the **Unbilled Time** tab of the client's 
 - **Expenses to bill** shows what each cost, its markup and the price to **Bill**. Change a price before billing.
 - **Unbilled Time** lists each ticket, when it was done, the time **Logged** and the hours to **Bill**. Change the hours if you need to - a ticket left at 0 goes on the invoice with no charge.
 - Trips to bill are listed the same way.
+- **Parts to bill** lists the parts used on the client's done tickets - see [Parts](#parts) below.
 
 Untick anything to leave it for later. Then, under **Bill them**:
 
@@ -48,11 +50,15 @@ Untick anything to leave it for later. Then, under **Bill them**:
 3. Pick **Lines**: one for each ticket, or one for all.
 4. Click **Make Invoice**.
 
-The draft invoice opens. Check it and [send it](/billing/invoices#send-an-invoice). The tickets, expenses and trips on it stop being unbilled.
+The draft invoice opens. Check it and [send it](/billing/invoices#send-an-invoice). The tickets, expenses, trips and parts on it stop being unbilled.
+
+### Parts {#parts}
+
+**Parts to bill** shows each [part used on a ticket](/service-desk/working-a-ticket#parts) - its ticket and the asset it went into, when the ticket was done, **How many** and the price **Each**, ready to change. A part that isn't a product may have no price yet: give it one before you bill it. Each part goes on as a line of its own, and a product that [tracks stock](/billing/products#keep-track-of-stock) comes off the shelf.
 
 ### Work you won't bill
 
-Tick the tickets that shouldn't be billed - a warranty fix, a goodwill visit - and click **Not Billable**. They stop being billable and leave the list.
+Tick the tickets that shouldn't be billed - a warranty fix, a goodwill visit - and click **Not Billable**. They stop being billable and leave the list. The same goes for expenses, trips and parts - a part from a product that tracks stock is written off the shelf, as it was used.
 
 > [!TIP]
 > Want time on a ticket that's still open? Unbilled Time only lists tickets once they're resolved or closed, so the bill reflects finished work. To bill an open ticket now, use **⋮ > Create Invoice** on the ticket.
