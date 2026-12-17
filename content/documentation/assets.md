@@ -142,7 +142,7 @@ To add one, open the asset and click **New > Interface** (or **New Interface** o
 
 1. On **Details**, type its **Name or port** (eth0, Gi1/0/1, WAN), tick **Primary** if it's the device's main address, and set its **Type** and **VLANs** - a single VLAN, or a trunk such as `Trunk 1, 10-20`.
 2. On **Address**, pick its network and address. ITFlow checks the address is in the network, warns if another device has it, and can fill in the next free one.
-3. On **Connected to**, pick the device and port it's plugged into - port 12 on the switch, say. The other end is linked too.
+3. On **Connected to**, pick the device and port it's plugged into - port 12 on the switch, say. The other end is linked too. Each port in the list shows its network and VLANs, and the one you pick fills in this interface's **Network** and **VLANs** where they're empty, with a line under it saying so - document a VLAN on one side, and the other side picks it up when you connect it, whichever you do first. What you've set already is kept, and the line says what the other end has instead. Nothing on the other device changes.
 4. Click **Create**.
 
 ![The New Interface window](doc-interface-form.webp "A new interface: its port, type and VLANs, then its address and what it's plugged into")
@@ -150,6 +150,8 @@ To add one, open the asset and click **New > Interface** (or **New Interface** o
 ### Port maps
 
 Switches, firewalls, access points, modems, NAS units and NVRs show their interfaces as a **port map**: a grid of ports, coloured by whether each is connected, has an address, or is free, with the SFP cages on a row of their own. Click a port to see or change it. The list view beside it shows the same ports as a table.
+
+A cable whose two ends can't both be right is amber on the port map, and in the list under what it's connected to - *Other end: VLAN 30 - this end: VLAN 20*. That's when both ends name their VLANs and share none, such as an access port on 20 facing one on 30, or a trunk that doesn't carry the other end's VLAN; or when both ends are on a network, different ones, and neither is a trunk. Open the end that's wrong and correct it.
 
 ![A switch's page with its port map](doc-switch.webp "A 24-port switch with two SFP cages: which ports are connected and which are free")
 
