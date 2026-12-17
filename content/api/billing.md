@@ -418,8 +418,9 @@ Each takes `quote_id` and `client_id`, the quote's own client.
 | `date` | The invoice's date. Today if you leave it out. |
 | `first_period` | `1` puts the recurring lines on the invoice too, billing their first period now |
 | `recurring` | Where each frequency's lines go: `{"month": {"to": 0, "start": "2026-12-01"}}`. `to` is `0` for a new recurring invoice - the default - or one of the client's billed as often. `start` is a new one's first run, the first of next month if you leave it out. |
+| `ticket_covered` | `1` when the quote's price covers the time on the ticket it was raised from - that ticket is billed on the invoice with it. Left out, its time stays to bill on its own. |
 
-The quote becomes Invoiced. The answer has `invoice_id` - `0` when there were no one-time lines - `recurring_invoice_ids`, and `references`, such as `["INV-477", "REC-20"]`.
+The quote becomes Invoiced. The answer has `invoice_id` - `0` when there were no one-time lines - `recurring_invoice_ids`, `references`, such as `["INV-477", "REC-20"]`, and `tickets_to_bill`, the quote's tickets whose time is still to bill.
 
 ### Delete {#quotes-delete}
 

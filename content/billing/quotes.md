@@ -88,7 +88,7 @@ A product can keep a picture of its own, in its **Edit** window, and a line adde
 With AI set up, **Write It with AI** under the lines drafts them from a sentence such as "three new laptops for the new starters, set up and joined to the domain". It uses your catalog's prices and the client's rate, and you check the lines before adding them. See [Using AI](/getting-started/ai).
 
 > [!TIP]
-> Quoting from a ticket? On a billable ticket, use **⋮ > Create Quote**. The quote is linked to the ticket, and when it's invoiced the ticket goes on the same invoice.
+> Quoting from a ticket? On a billable ticket, use **⋮ > Create Quote**. The quote is linked to the ticket. When it's invoiced, **Make Invoice** asks whether the quote covers the ticket's time: switched on, the ticket is billed on the same invoice and its time isn't billed. Left off - the default - its time stays to bill on its own, from the ticket or Unbilled Time, and **Invoice** on the ticket can add it to the same draft.
 
 ## Send it
 
