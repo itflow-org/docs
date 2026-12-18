@@ -51,7 +51,7 @@ It flags problems: two devices with the same address, an address in the DHCP poo
 - **Document an Address** adds one address, or **a run of addresses** - up to 256 at a time.
 - **Free addresses** switches the free ranges on or off.
 
-The **Devices** tab lists every device with an interface on the network.
+The **Devices** tab lists every device with an interface on the network, and what each is plugged into. On a network with a VLAN, it then lists the other ports carrying that VLAN - the trunks it travels on, and ports on it that are set to another network or none - so you can see which switch ports and uplinks a VLAN goes through.
 
 ### Kinds of documented address
 

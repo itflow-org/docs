@@ -159,18 +159,18 @@ An interface is one of a device's network ports or connections: a server's manag
 
 To add one, open the asset and click **New > Interface** (or **New Interface** on the Interfaces tab):
 
-1. On **Details**, type its **Name or port** (eth0, Gi1/0/1, WAN), tick **Primary** if it's the device's main address, and set its **Type** and **VLANs** - a single VLAN, or a trunk such as `Trunk 1, 10-20`.
+1. On **Details**, type its **Name or port** (eth0, Gi1/0/1, WAN), tick **Primary** if it's the device's main address, and set its **Type** and **VLANs**: **Access** and the one VLAN it's on, or **Trunk**, the VLANs it carries, and its **Native** (untagged) VLAN. The pickers offer the client's networks by their VLAN - Office LAN as 10, say - and you can type a VLAN that isn't one, a range like 100-199, or pick **All VLANs** for a trunk that carries everything.
 2. On **Address**, pick its network and address. ITFlow checks the address is in the network, warns if another device has it, and can fill in the next free one.
-3. On **Connected to**, pick the device and port it's plugged into - port 12 on the switch, say. The other end is linked too. Each port in the list shows its network and VLANs, and the one you pick fills in this interface's **Network** and **VLANs** where they're empty, with a line under it saying so - document a VLAN on one side, and the other side picks it up when you connect it, whichever you do first. What you've set already is kept, and the line says what the other end has instead. Nothing on the other device changes.
+3. On **Connected to**, pick the device and port it's plugged into - port 12 on the switch, say. The other end is linked too. Each port in the list shows its network and VLANs, and the one you pick fills in this interface's **Network** and **VLANs** where they're empty, with a line under it saying so - document a VLAN on one side, and the other side picks it up when you connect it, whichever you do first. What you've set already is kept, and the line says what the other end has instead. It works the other way too: where the other port has no network or VLANs, saving fills them in from this interface - a line under **Connected to** says what before you save, and the other device's **History** says it was filled in and from where. Either way, you set them on one side only. What the other port has already is never changed.
 4. Click **Create**.
 
-![The New Interface window](doc-interface-form.webp "A new interface: its port, type and VLANs, then its address and what it's plugged into")
+![The New Interface window](doc-interface-form.webp "A new interface: its port, type and VLANs - access or trunk - then its address and what it's plugged into")
 
 ### Port maps
 
 Switches, firewalls, access points, modems, NAS units and NVRs show their interfaces as a **port map**: a grid of ports, coloured by whether each is connected, has an address, or is free, with the SFP cages on a row of their own. Click a port to see or change it. The list view beside it shows the same ports as a table.
 
-A cable whose two ends can't both be right is amber on the port map, and in the list under what it's connected to - *Other end: VLAN 30 - this end: VLAN 20*. That's when both ends name their VLANs and share none, such as an access port on 20 facing one on 30, or a trunk that doesn't carry the other end's VLAN; or when both ends are on a network, different ones, and neither is a trunk. Open the end that's wrong and correct it.
+A cable whose two ends can't both be right is amber on the port map, and in the list under what it's connected to - *Other end: VLAN 30 - this end: VLAN 20*. That's when both ends name their VLANs and share none, such as an access port on 20 facing one on 30, or a trunk that doesn't carry the other end's VLAN; or when both ends are on a network, different ones, and neither is a trunk. A trunk's native VLAN counts as one it carries. Open the end that's wrong and correct it.
 
 ![A switch's page with its port map](doc-switch.webp "A 24-port switch with two SFP cages: which ports are connected and which are free")
 

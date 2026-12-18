@@ -179,7 +179,7 @@ Read takes `asset_id` or `interface_id`, and `client_id`. Each interface has its
 | `interface_ip` | An IP address, `DHCP`, or empty for none. It has to be inside its network. |
 | `interface_network_id` | One of the client's [networks](#networks) |
 | `interface_mac` | Six pairs, such as `00:1A:2B:3C:4D:5E` |
-| `interface_nat_ip`, `interface_ipv6`, `interface_vlans` | `interface_vlans` such as `Trunk 1, 10, 20-29` |
+| `interface_nat_ip`, `interface_ipv6`, `interface_vlans` | `interface_vlans` such as `20`, `Trunk 10, 20-29 (native 1)` or `Trunk all` |
 | `interface_description`, `interface_notes` | |
 | `interface_primary` | `1` makes it the asset's primary - the one its address shows by. The asset's first interface is its primary anyway. |
 | `connected_to` | The `interface_id` it's plugged into, on another of the client's assets. `0` unplugs it. One cable per port: whatever either end was plugged into is let go. |
