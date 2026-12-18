@@ -30,7 +30,9 @@ Email from a contact is theirs whichever of their addresses it comes from - thei
 
 #### Forwarding a client's email {#forwarded-email}
 
-A client emailed one of your technicians instead of support? The technician forwards it to the support mailbox, and the ticket is the client's: from the person who sent it, with its own subject and their email as its details. Whatever the technician wrote above it - "She called about this too" - is their internal note on the ticket, and its history says who forwarded it. The client gets the usual "we have your email", and the ticket is assigned as any new ticket is.
+A client emailed one of your technicians instead of support? The technician forwards it to the support mailbox, and the ticket is the client's: from the person who sent it, with its subject and their email as its details. Whatever the technician wrote above it - "She called about this too" - is their internal note on the ticket, and its history says who forwarded it. The client gets the usual "we have your email", and the ticket is assigned as any new ticket is.
+
+The ticket's subject is the one it was forwarded with, without the **Fwd:** - so when the client's says nothing useful ("hey", "quick question"), write your own over it as you forward. Keep the **Fwd:** or **FW:** at the start: in Outlook, it's how a forward is told from a reply.
 
 The other people the client sent it to or copied in are the ticket's CCs, as they would be if the client had emailed support - so your replies reach them too - and the ticket's history says who was added. Outlook sometimes shows someone by their name alone, without their email address: they're added when one of the client's contacts has that name, and only one. Your own team, and addresses at your own domain, never are.
 
