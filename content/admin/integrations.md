@@ -13,7 +13,7 @@ access: Admins
 |---|---|---|
 | **Payment Providers** | Clients pay invoices by card, save a card and pay by autopay - Stripe. With invoicing on. | [Card payments with Stripe](/admin/payment-providers) |
 | **AI Providers** | Ticket summaries, triage, rewording and more. | [AI providers and models](/admin/ai) |
-| **Text Messaging** | Texts open tickets, agents reply by text, and clients are texted about their work. | [Text messaging with Skyetel](/admin/text-messaging) |
+| **Text Messaging** | Texts open tickets, agents reply by text, and clients are texted about their work. | [Text messaging with Skyetel or Twilio](/admin/text-messaging) |
 | **RMM Providers** | Devices come in as assets, and alerts can open tickets. | [RMM providers](/admin/rmm) |
 | **Network Platforms** | Gateways, switches and access points come in as assets. With IT documentation on. | [Network platforms with UniFi](/admin/network-platforms) |
 | **Phone Systems** | Calls pop up with who's calling, and calls are logged. | [Phone systems with FusionPBX](/admin/phone-systems) |

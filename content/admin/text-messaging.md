@@ -1,11 +1,11 @@
 ---
 title: Text messaging
-description: Text clients from one support number through Skyetel, or only take texts in - set it up, have texts come back into ITFlow, text clients about their tickets, visits and invoices, and see who opted out and every text sent and received.
+description: Text clients from one support number through Skyetel or Twilio, or only take texts in - set it up, have texts come back into ITFlow, text clients about their tickets, visits and invoices, and see who opted out and every text sent and received.
 where: Admin > Integrations > Text Messaging
 access: Admins
 ---
 
-ITFlow texts through Skyetel, from one support number. Once it's set up:
+ITFlow texts through Skyetel or Twilio, from one support number. Once it's set up:
 
 - Agents answer a ticket by text with **Text reply** - see [Working a ticket](/service-desk/working-a-ticket#reply).
 - A text from one of your contacts opens a ticket, and what they text next goes on it - see [Text to ticket](/admin/tickets#text-to-ticket).
@@ -16,24 +16,39 @@ If sending is a hassle to set up - registering a US number for texting, say - st
 
 ## Before you start
 
+### Skyetel {#skyetel}
+
 You need, in [Skyetel's portal](https://portal.skyetel.com):
 
 - A number with **SMS** turned on. A number has to be in a good state before Skyetel lets you turn it on.
 - For a US number, its **SMS registration** done. Carriers block texts from a US number that isn't registered. Canadian numbers don't need it. Not needed for [Receive only](#receive-only).
 - An API key - the gear at the top right, then **API Keys**. It gives you a **SID** and a **Secret**. The secret is shown once, so copy it then. Not needed for Receive only.
 
+### Twilio {#twilio}
+
+You need, in the [Twilio console](https://console.twilio.com):
+
+- A number that can send SMS - under **Phone Numbers > Manage > Active numbers**, SMS shows among its capabilities.
+- For a US number, its **A2P 10DLC** registration done - a brand and a campaign, with the number in the campaign's **Messaging Service** - or, for a toll-free number, its toll-free verification. Carriers block texts from a US number that isn't registered. Not needed for [Receive only](#receive-only).
+- Your **Account SID** and **Auth Token**, from **Account Info** on the console's home page. With the Auth Token saved, ITFlow checks that each text coming in is really from Twilio, so add it even for Receive only.
+
+A trial account only texts numbers you've verified in Twilio, and starts each text with a line saying it's from a trial account.
+
 ## Set it up
 
-1. In **Admin > Integrations > Text Messaging**, click **New Provider**.
-2. Under **Texts**, pick **Send and receive**, or **Receive only**. Enter **Your number**, with its dial code (+1 412 555 0100), and - to send - the **SID** and **Secret**.
+1. In **Admin > Integrations > Text Messaging**, click **New Provider**, and pick **Skyetel** or **Twilio**.
+2. Under **Texts**, pick **Send and receive**, or **Receive only**. Enter **Your number**, with its dial code (+1 412 555 0100), and - to send - its keys: Skyetel's **SID** and **Secret**, or Twilio's **Account SID** and **Auth Token**.
 3. Click **Create**. If anything is wrong, it says so beside the field, and nothing is saved until it's right.
 4. Copy the address in **Texts come back to** with the copy button.
-5. In Skyetel's portal, open the number, then its **SMS** tab. Send texts to a **Callback URL**, paste the address, and pick **POST**.
+5. Send texts to that address, in your provider's portal:
+   - **Skyetel** - open the number, then its **SMS** tab. Send texts to a **Callback URL**, paste the address, and pick **POST**.
+   - **Twilio**, a number in a Messaging Service, as A2P registration puts it - under **Messaging > Services**, open the service, then **Integration**. Pick **Send a webhook**, paste the address as the **Request URL**, pick **HTTP POST**, and save.
+   - **Twilio**, a number in no service - under **Phone Numbers > Manage > Active numbers**, open the number. Under **Messaging Configuration**, set **A message comes in** to **Webhook**, paste the address, pick **HTTP POST**, and save.
 6. On the provider's menu, click **Send a Test Text** and send one to your own mobile. For Receive only, skip this one.
 7. Text the number back from your mobile. It shows in **Texts > Unmatched** on the agent side, as your mobile isn't a contact.
 
 > [!NOTE]
-> The address carries a key, so only Skyetel can post texts to it. If it gets out, use **New Inbound Address** on the provider's menu, then paste the new one into Skyetel's portal. The old one stops working at once.
+> The address carries a key, so only your provider can post texts to it. If it gets out, use **New Inbound Address** on the provider's menu, then paste the new one into the provider's portal. The old one stops working at once. Twilio's texts are also signed with your Auth Token, and ITFlow turns away any that aren't - if texts to a Twilio number stop arriving after you change the Auth Token in Twilio, save the new one in the provider's **Edit** window. [App Logs](/admin/logs#app-logs) say when a text was turned away.
 
 ## Receive only {#receive-only}
 
@@ -43,7 +58,7 @@ Set to **Receive only**, ITFlow takes texts in and texts nothing out. Texts to y
 - No ticket number is texted back for a new ticket, and STOP, START and HELP aren't answered - a STOP is still kept.
 - No [texts to clients](#texts-to-clients) go, and the switches to agree to them are hidden on contacts and in the client portal.
 
-It needs no SID or secret, and the number doesn't have to be registered for sending. Set it in the provider's **Edit** window. Setting a provider that sent to Receive only cancels the texts waiting to go - they'd go late otherwise. To start sending, pick **Send and receive** and add the SID and secret.
+It needs no keys - though with Twilio's Auth Token saved, texts coming in are checked as being Twilio's - and the number doesn't have to be registered for sending. Set it in the provider's **Edit** window. Setting a provider that sent to Receive only cancels the texts waiting to go - they'd go late otherwise. To start sending, pick **Send and receive** and add the keys.
 
 ## The provider
 
@@ -51,11 +66,15 @@ The list shows the provider, whether it's on, whether it's **Receive only**, its
 
 From a provider's menu:
 
-- **Edit** - Send and receive or Receive only, its number, SID and secret. Leave the secret empty to keep the saved one.
-- **Send a Test Text** - to any number, through Skyetel, for real. Not for Receive only.
+- **Edit** - Send and receive or Receive only, its number and keys. Leave the secret or Auth Token empty to keep the saved one.
+- **Send a Test Text** - to any number, through the provider, for real. Not for Receive only.
 - **New Inbound Address** - a new key for the address texts come back to.
 - **Turn Off** - nothing is texted, and texts to the number aren't taken in. Texts waiting to go wait until it's on again.
 - **Delete** - nothing more is texted, and texts to the number stop reaching ITFlow. The texts already sent and received stay in the log and on their tickets.
+
+### Skyetel and Twilio together {#both}
+
+You can set up both - while moving from one to the other, say. Texts to either number come in, but ITFlow texts from one number only: the first set up that's on and sends. When more than one is on, the list says which. Once clients text the new number, turn the old provider off, or set it to Receive only.
 
 ## Texts to clients {#texts-to-clients}
 
@@ -87,7 +106,7 @@ The contact's page shows when and how they agreed, as a record. If they replied 
 
 ## STOP, START and HELP {#keywords}
 
-Carriers expect texts like these answered, and ITFlow answers them for you:
+Carriers expect texts like these answered, and ITFlow answers them for you - except on Twilio, which answers them itself, so ITFlow doesn't answer a second time. Either way, ITFlow keeps who opted out and back in:
 
 | They text | What happens |
 |---|---|
@@ -110,7 +129,9 @@ Each text shows where it stands:
 
 A text that failed can be retried, and one waiting can be cancelled. Tick several to do it to all of them.
 
-A text that can't go is tried three times, a couple of minutes apart. Texts go one a second, as Skyetel allows. The **Text Messages** job in [Maintenance > Cron](/admin/maintenance#cron) sends the ones waiting.
+A text that can't go is tried three times, a couple of minutes apart. Texts go one a second, as Skyetel and Twilio allow. The **Text Messages** job in [Maintenance > Cron](/admin/maintenance#cron) sends the ones waiting.
+
+Twilio takes a text before the carrier does, so one it took can still fail - to a number that isn't registered for texting, a landline, or one the carrier filtered as spam. Twilio says so within a minute or so, and the text turns to **Failed** with why.
 
 > [!NOTE]
 > Verification codes are masked here. Only [Texts > Codes](/service-desk/texts#codes) reveals them.

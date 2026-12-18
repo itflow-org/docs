@@ -42,7 +42,7 @@ Verification and MFA codes texted to your number, such as Microsoft, Google or D
 **Name This Sender** puts a name such as "Microsoft" on a short code, so it's clear which code is which. If something here isn't a code, **Not a Code** moves it to Unmatched, where everyone who works tickets can read it. **Clear** wipes a code and its words now and takes it off the list - one you can still reveal too. While codes are ticked, the list waits to come up to date, so they stay ticked.
 
 > [!NOTE]
-> Some services won't text codes to a VoIP number like Skyetel's, so a code may never arrive. Skyetel's own advice is not to rely on its numbers for other services' sign-in codes.
+> Some services won't text codes to a VoIP number like Skyetel's or Twilio's, so a code may never arrive. Skyetel's own advice is not to rely on its numbers for other services' sign-in codes.
 
 ## Spam {#spam}
 
