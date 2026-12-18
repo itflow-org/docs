@@ -26,6 +26,7 @@ A few things that are handy to know:
 - **Phone numbers, IP addresses and MAC addresses match.** Type the number a client is calling from to find the contact, or an IP address to find the device that has it and the network it belongs to.
 - **Tags match.** Searching `VIP` finds the clients, assets and tickets tagged VIP, with the tag next to each, and a Tags group to open each tag's list.
 - **Products match by part number.**
+- **Asset labels scan in.** The barcode on an [asset label](/documentation/assets#labels) holds a code such as `ASSET-204`; scanned into the search window, or typed, it's that asset - archived or not - and the scanner's <kbd>Enter</kbd> opens it.
 
 ![Searching for a number brings up the ticket with that number first](gs-search-number.webp "A ticket number comes first, ready to open with Enter")
 

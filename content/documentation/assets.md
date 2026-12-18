@@ -96,6 +96,7 @@ Along the top are the asset's photo or type icon, name, status, type, model and 
 - **Link** - link a service, file or other record that already exists
 - **Copy Details** - copies what a vendor's support case asks for as text, ready to paste: make and model, serial number, operating system, its details, IP and MAC address, warranty, when it was bought and installed, the site's address and its rack position. It's in the asset's quick look too.
 - **Print** (the printer) - prints a [spec sheet](#spec-sheet)
+- **Print Label** (the tag) - prints a [label](#labels) to stick on it
 - **Edit**, and **⋮** for **Copy** and **Archive**
 
 The cards show its **Network** details, its **Hardware** - model, serial, operating system or firmware, its details, warranty, when it was bought and installed, the vendor and order reference - and **Where & who**: its location - click it to open the location, or **Change** under it to move the asset - its rack position, and everyone it's assigned to with their email and phones - **Change** assigns it to someone else as well, or takes someone off. In a [rack holder](/documentation/racks#holders) it shows its slot and the holder; a holder that's an asset, such as a [multi-node server's chassis](/documentation/racks#chassis), has **Devices in it** too. **Quick notes** save as you click away.
@@ -133,6 +134,24 @@ The printer button beside **Copy Details** - or your browser's own print - print
 ![A printed spec sheet](doc-asset-spec-sheet.webp "A firewall's spec sheet, with the QR code that opens it in ITFlow")
 
 The QR code in the corner opens the asset in ITFlow - scanning it still needs signing in. Credentials and license keys never print.
+
+### Print labels {#labels}
+
+The tag button beside the printer prints a label to stick on the device. For several, tick them on the assets list and choose **Bulk Action > Print Labels** - they print in the list's order. Anyone who can see the assets can print their labels.
+
+![The Print Label window](doc-asset-labels.webp "Print Label: the sheet or label printer, the code, and where on a used sheet to start")
+
+Each label has the asset's name and serial number, and your company's name, phone number and support email, and your logo if you want it - set on [Company details > Branding](/admin/settings#branding). In the window, pick:
+
+- **Print on** - a Letter sheet of 30 (2⅝ × 1 in, such as Avery 5160), an A4 sheet of 21 (63.5 × 38.1 mm, such as Avery L7160), or a label printer: 57 × 32 mm (Dymo 30334) or 62 × 29 mm (Brother DK-1209), a label a page.
+- **Code** - a **QR code** opens the asset in ITFlow when it's scanned with a phone's camera, which still needs signing in. A **Barcode** holds the asset's label code, such as ASSET-204: scanned into the search at the top of ITFlow, or the assets list's, it finds the asset - even an archived one - and opens it. **No code** prints the words alone.
+- **Start at label** - on a sheet you've used some of, the first label left, counting across, then down.
+
+**Print** opens the labels as a PDF in a new tab, to print from there. Print a sheet at **Actual size** (100%), not **Fit to page**, or the labels won't line up; for a label printer, pick its label size in the print window. ITFlow remembers what you picked, in your browser.
+
+![Printed labels with a QR code and with a barcode](doc-asset-labels-printed.webp "Labels from a Letter sheet: with a QR code that opens the asset, and with a barcode that search finds")
+
+The words are as large as the label allows, made smaller to fit, and a long name goes onto two lines.
 
 ## Network interfaces
 
