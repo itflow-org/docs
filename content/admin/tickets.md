@@ -47,6 +47,8 @@ Forward it as you usually would - from Gmail, Outlook (on the desktop, on the we
 
 It used to be a ticket for your own company, or for a client the technician is a contact of, or left in the inbox.
 
+A forward that became the technician's own ticket instead of the client's? Forward from the address they sign in to ITFlow with - an alias, or a shared mailbox they send as, isn't one of your technicians. **Try an Email** in **Admin > Settings > Ticket**, with the address they forwarded from, answers *From one of your agents?* and says why not. The [app logs](/admin/logs#app-logs) say why for each email whose subject says it's forwarded but wasn't read as one - including when ITFlow found no forwarded email in it that it could read.
+
 #### Email rules {#email-rules}
 
 **Admin > Settings > Tickets > Email Rules** - also linked from **Email to ticket** - lists what the mailbox does with email from an address or a domain: a rule that **sets its email aside**, or one that **routes** its new tickets to a client. **All** lists them together, and **Route** and **Set aside** one kind. Each shows its sender, what happens to its email, how many emails or tickets it has matched and when it last did, and who added it. Search finds a rule by any part of it, and the headings sort the list. **New Rule** makes a routing rule, and the arrow beside it either kind.
