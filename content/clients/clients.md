@@ -30,6 +30,14 @@ A lead is a company that isn't a client yet - someone you're quoting for. **Clie
 
 Leads stay out of the way of the clients you work for. They aren't offered when you pick a client for something new - an asset, a contact, an invoice, a trip and so on - or in the client switcher and the client filters. They are offered when you pick a client for a quote, marked **Lead**, after your clients. Global search still finds a lead by name, marked **Lead**, after any clients that match. To add something to a lead, start from the lead's own page: whatever you add there is for it.
 
+### Your own company {#your-company}
+
+The client record set as your own in [Company details](/admin/settings#company-details) is marked **Your company**, here and on its own pages. It holds your own tickets, assets and documentation like any client's, but it isn't billed:
+
+- Its menu has no **Billing** section, its overview no **Financial** part, and its **Edit** window no **Billing** tab. Here, its contract, balance and recurring columns are blank.
+- It isn't offered when you pick a client for an invoice, quote, recurring invoice, contract, expense, payment or trip. An expense or trip already on it keeps it.
+- Its tickets have no **Invoice** or **Create Quote**, and nothing on it shows in [Unbilled time](/billing/unbilled-time) or the Client Profitability report.
+
 ## Add a client
 
 1. Go to **Clients** and click **New Client**.

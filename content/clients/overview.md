@@ -52,7 +52,7 @@ A row of tiles counting what needs doing for this client. Each one opens a list 
 
 ## Financial
 
-If your role covers billing, the overview ends with the client's money:
+If your role covers billing, the overview ends with the client's money - except on [your own company's](/clients/clients#your-company), which isn't billed:
 
 ![The Financial section: balance, paid this year, recurring, not yet invoiced and terms](cl-overview-financial.webp "Financial: what they owe, what they've paid, what's waiting to be billed")
 

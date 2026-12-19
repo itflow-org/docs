@@ -35,7 +35,7 @@ The logos are at the top of the **Branding** tab - click a box to add or change 
 
 Each is cropped to its shape - 4:1 for the wide ones, square for the square ones. A picture that isn't that shape starts fitted whole in the frame, with see-through room round it: zoom in and drag it to crop it, or click **Trim the Edges** to fill the frame with what's on the picture. A PNG keeps a see-through background; a JPG's room round it is white. To take one off, click it, click **Remove** - **Back to ITFlow's Logo** where ITFlow's comes back in its place - then **Save**. See [Change a picture](/getting-started/account#picture).
 
-**Your own client record**, under **Your company**, links your company to a client in ITFlow, so your own internal tickets, assets and documentation have a home.
+**Your own client record**, under **Your company**, links your company to a client in ITFlow, so your own internal tickets, assets and documentation have a home. You don't bill yourself, so that record isn't billed - see [Your own company](/clients/clients#your-company).
 
 ### Offices {#offices}
 
