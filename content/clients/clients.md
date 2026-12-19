@@ -32,7 +32,7 @@ Leads stay out of the way of the clients you work for. They aren't offered when 
 
 ### Your own company {#your-company}
 
-The client record set as your own in [Company details](/admin/settings#company-details) is marked **Your company**, here and on its own pages. It holds your own tickets, assets and documentation like any client's, but it isn't billed:
+The client record set as your own in [Company details](/admin/settings#company-details) is marked **Your company**, here and on its own pages. Setup makes it, named after your company - an install without one can create it in Company details. It holds your own tickets, assets and documentation like any client's, but it isn't billed:
 
 - Its menu has no **Billing** section, its overview no **Financial** part, and its **Edit** window no **Billing** tab. Here, its contract, balance and recurring columns are blank.
 - It isn't offered when you pick a client for an invoice, quote, recurring invoice, contract, expense, payment or trip. An expense or trip already on it keeps it.

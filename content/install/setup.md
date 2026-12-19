@@ -56,6 +56,8 @@ Your company, as it appears on invoices, quotes and emails.
 
 Only the **Company name** and **Country** are needed now. The address, phone, email, website, tax ID and logo can wait. To add the logo now, click the **Logo** box - it's cropped to 4:1, and **Trim the Edges** cuts away the empty space round it. You can change any of them later in [Admin > Settings](/admin/settings), which also has the square logo for browser tabs and the versions for dark backgrounds.
 
+Setup also makes a client record named after your company and sets it as [your own](/clients/clients#your-company) - where your own tickets, documentation, assets and staff go. It isn't billed, and its locations are your other offices.
+
 ## Region {#region}
 
 Setup suggests a language, currency and timezone from your country and your browser. Check them:
