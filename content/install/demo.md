@@ -48,6 +48,7 @@ The **Demo Reset** job in [Admin > Cron](/admin/maintenance#cron) runs at 2:00 A
 - empties the database and makes it again, as a new install
 - loads all of the [starter content](/admin/maintenance#starter-content) and the twenty demo clients, with two years of tickets, invoices, documentation and finances up to that day, recent [purchase orders](/billing/purchase-orders), and a Knowledge Base with its readers' feedback
 - makes the four demo accounts again
+- gives the company [its own client record](/clients/clients#your-company), with two branch offices as its locations and the three agents as its contacts - each linked to theirs, with a title, phones and a laptop. The technician works from the Cranberry office and the accountant from Greensburg, so their trips, purchase orders and ticket emails start from there; the admin works from the main office
 - switches on the client portal, and the Purchasing and Timesheets [modules](/admin/settings#modules) a new install leaves off
 - gives the demo accounts [timesheets](/timesheets/your-timesheet) for the last few months: the technician works half the clients' tickets, the admin the other half, and the accountant books to a code only their role has. The pay periods before last are approved, the one just ended is waiting for approval - the accountant's was sent back - and PTO and Sick leave have been earned along the way
 - empties the uploads folder, apart from the company's logos
