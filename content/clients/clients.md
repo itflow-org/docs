@@ -38,6 +38,8 @@ The client record set as your own in [Company details](/admin/settings#company-d
 - It isn't offered when you pick a client for an invoice, quote, recurring invoice, contract, expense, payment or trip. An expense or trip already on it keeps it.
 - Its tickets have no **Invoice** or **Create Quote**, and nothing on it shows in [Unbilled time](/billing/unbilled-time) or the Client Profitability report.
 
+Its **Vendors** are your own - see [Vendors](/clients/vendors).
+
 ## Add a client
 
 1. Go to **Clients** and click **New Client**.

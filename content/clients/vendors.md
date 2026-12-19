@@ -11,6 +11,8 @@ ITFlow keeps two kinds of vendor:
 
 **Vendors** in the main menu shows your own vendors, with **Ours** and **Clients'**, beside **Archived**, to switch between them and how many each has. A client's **Vendors** shows just that client's.
 
+[Your own company's client record](/clients/clients#your-company) has no vendors of its own: its **Vendors** shows your own vendors, the same list as **Ours**. A vendor added or imported there is one of yours, so it's offered for expenses and products. Vendors already on that record count as yours too - in **Ours**, not **Clients'** - and keep what they're linked to on it.
+
 ### Who sees your own vendors {#who-sees-them}
 
 Your own vendors take the **Vendors** permission in [Admin > Users > Roles](/admin/roles): **Read** to see them, **Modify** to add, edit, import and archive them, **Full** to delete them. A client's vendors go with **Clients**, as the rest of that client does. The **Technician** role starts at **Read**, and **Accountant** at **Full**.
@@ -61,7 +63,7 @@ The page is built around calling them.
 
 For a client's vendor, the tabs list the **Cases** you've opened with them (with their reference numbers, open ones first), and the **Licenses**, **Assets**, **Domains**, **Services**, **Credentials**, **Documents** and **Files** that involve them, and **History**.
 
-For one of your own vendors, the tabs are what you spend with them: **Expenses**, **Recurring** expenses, the **Products** you buy from them, any **Cases**, the **Client domains** they host, and **History**. The page also shows your spend this year, last year and in total.
+For one of your own vendors, the tabs are what you spend with them: **Expenses**, **Recurring** expenses, the **Products** you buy from them, any **Cases**, the **Client domains** they host, and **History**. The page also shows your spend this year, last year and in total. A vendor already on your own company's client record has a client vendor's tabs, with **Expenses** and **Recurring** before **History**.
 
 ## Contacts at a vendor
 
