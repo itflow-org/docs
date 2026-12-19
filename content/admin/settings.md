@@ -47,7 +47,7 @@ Each agent works from one office - anyone not put in another works from the main
 - **Ticket emails** - emails about a ticket show the address and phone of the office of the agent on it - the one it's assigned to, or the one sending it - at the bottom, with the address ticket emails come from.
 - **Purchase orders** - a new one ships to the office of the agent making it (see [Purchase orders](/billing/purchase-orders)).
 
-Invoices, quotes and contracts always show the main office. Archiving or deleting a location puts those who worked there back in the main office.
+Invoices, quotes and contracts always show the main office. A location at the same address as the **Company** tab is the main office, so it isn't offered twice. Archiving or deleting a location puts those who worked there back in the main office.
 
 ### Logo and branding {#branding}
 
