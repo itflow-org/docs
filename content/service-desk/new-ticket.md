@@ -37,7 +37,7 @@ For your own work - renewing your certificate, a new starter on your team, clean
 
 The ticket says **Internal** where a client's name would be, and the **Time** row of its Details says **Internal - not billed**. **Copy as a New Ticket** on one starts as Internal too. A [recurring ticket](/service-desk/recurring-tickets) can be internal, and an internal project's template raises internal tickets.
 
-Tickets on [your own company's client record](/clients/clients#your-company) are your own work too. They keep their contact, assets and site, but they're never billable - **Mark Billable** goes when you pick that client - and **Internal** on the tickets list shows them with the internal ones.
+Tickets on [your own company's client record](/clients/clients#your-company) are your own work too. They keep their contact, assets and site, but they're never billable - **Mark Billable** goes when you pick that client - and **Internal** on the tickets list shows them with the internal ones. That record's own **Tickets** lists the internal ones too.
 
 A ticket from someone who isn't a client yet - an email or a text from an unknown sender - isn't internal: it says **No client**, with **Pick a Client** beside it. See [Move to Another Client](/service-desk/working-a-ticket#merge-move-and-delete).
 

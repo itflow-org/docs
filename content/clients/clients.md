@@ -39,7 +39,13 @@ The client record set as your own in [Company details](/admin/settings#company-d
 - Its tickets are your own work, as [internal tickets](/service-desk/new-ticket#internal) are: never billable - the **Time** row of one says **Your company - not billed** - and with no **Invoice** or **Create Quote**. **Internal** on Tickets and Recurring Tickets lists them with the internal ones.
 - Nothing on it shows in [Unbilled time](/billing/unbilled-time) or the Client Profitability report.
 
-Picking a record as your own makes its tickets that aren't invoiced yet, and its recurring tickets, not billable. Its **Vendors** are your own - see [Vendors](/clients/vendors).
+Picking a record as your own makes its tickets that aren't invoiced yet, and its recurring tickets, not billable.
+
+Your company's own work and spending show on that record too:
+
+- Its **Tickets**, **Recurring Tickets** and **Projects** list your internal ones - with no client - beside its own, and so do its menu counts and overview. One opens where it lives, with no client.
+- Its **Vendors** are your own - see [Vendors](/clients/vendors).
+- Its menu has **Expenses**, under **Finance**: your company's [expenses](/finance/expenses), the same list as **Expenses** in the main menu.
 
 ## Add a client
 

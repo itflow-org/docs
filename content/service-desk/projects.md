@@ -6,7 +6,7 @@ where: Support > Projects
 
 A project groups the tickets for a job that's bigger than one ticket. It has a manager, a start and due date, a budget of hours and a scope, and it shows how far along the work is.
 
-A client's project holds that client's tickets. For work across several clients - a rollout to all of them, say - make it an internal project, with no client: it takes any client's tickets, each keeping its own client, contact and billing. A ticket's **Project** picker lists its client's open projects, then the internal ones.
+A client's project holds that client's tickets. For work across several clients - a rollout to all of them, say - make it an internal project, with no client: it takes any client's tickets, each keeping its own client, contact and billing. A ticket's **Project** picker lists its client's open projects, then the internal ones. [Your own company's client record](/clients/clients#your-company) lists the internal ones with its own.
 
 ## The projects list
 
