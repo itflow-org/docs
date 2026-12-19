@@ -30,7 +30,7 @@ Email the support mailbox took but couldn't make a ticket from waits in [Unproce
 
 When the views don't all fit across the screen, the last ones go into **More** - and **More** shows the Overdue count in red, or Unassigned and Needs reply in amber, when one of them is in there.
 
-Beside the search box, pick a technician (**Anyone**) or a client to narrow any view - or **Internal**, for your own work, or **No client**, for tickets from someone who isn't a client yet. The sliders button opens more filters: **Status**, **Priority**, **Category**, **Project**, **Tags**, **SLA**, **Billing** and when it was **Opened**. Set ones open with the page, and the **×** at the end of the search box takes them all off.
+Beside the search box, pick a technician (**Anyone**) or a client to narrow any view - or **Internal**, for your own work - internal tickets and those on [your own company's client record](/clients/clients#your-company) - or **No client**, for tickets from someone who isn't a client yet. The sliders button opens more filters: **Status**, **Priority**, **Category**, **Project**, **Tags**, **SLA**, **Billing** and when it was **Opened**. Set ones open with the page, and the **×** at the end of the search box takes them all off.
 
 The search box finds tickets by number, subject, client, contact, asset or the vendor's reference.
 
@@ -44,7 +44,7 @@ The search box finds tickets by number, subject, client, contact, asset or the v
 - **Priority** and **Assigned** - with **+1**, **+2** after the technician when others are helping, or **Helping** when one of them is you.
 - **Due** - when the SLA's next target is due, or **Breached** in red once it's missed. **Paused** shows when the ticket is in a status that stops the SLA clock. A first response that went out late stops showing as **Breached** once it's sent: **Due** then counts down to the resolution target, and the late response is in its hover text and on the ticket. The **SLA** filter's **Response missed** finds those tickets.
 - **Activity** - the latest reply: a paper plane when you replied, an arrow when the client did, with who and when. Rest the pointer on it to see what the reply said, without opening the ticket.
-- **Billing** - a green **$** for billable, grey for not billable. An internal ticket says **Internal** - it's never billable.
+- **Billing** - a green **$** for billable, grey for not billable. An internal ticket says **Internal**, and one on your own company's client record **Your company** - they're never billable.
 
 You can change a ticket's status, priority, technician and billable right in the row: click the value and pick another. See [Lists, quick looks and bulk actions](/getting-started/lists#change-it-where-you-see-it).
 

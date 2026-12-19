@@ -25,7 +25,7 @@ The nightly run raises the ticket on the day, then again each time it comes roun
 > [!TIP]
 > Placeholders such as `[Month]` and `[Quarter]` are filled in each time it raises a ticket, so "Monthly maintenance - [Month]" becomes "Monthly maintenance - November 2026". A template's fill-ins are answered once, here, for every ticket it raises.
 
-An internal recurring ticket - checking your own backups each month, say - raises [internal tickets](/service-desk/new-ticket#internal): no client, contact or assets, and never billable. The recurring tickets list says **Internal** for it, and **Internal** in its client filter lists them.
+An internal recurring ticket - checking your own backups each month, say - raises [internal tickets](/service-desk/new-ticket#internal): no client, contact or assets, and never billable. The recurring tickets list says **Internal** for it, and **Internal** in its client filter lists them, with those on [your own company's client record](/clients/clients#your-company) - whose tickets are never billable either.
 
 ## Repeat on a weekday {#weekday}
 

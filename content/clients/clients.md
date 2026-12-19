@@ -36,9 +36,10 @@ The client record set as your own in [Company details](/admin/settings#company-d
 
 - Its menu has no **Billing** section, its overview no **Financial** part, and its **Edit** window no **Billing** tab. Here, its contract, balance and recurring columns are blank.
 - It isn't offered when you pick a client for an invoice, quote, recurring invoice, contract, expense, payment or trip. An expense or trip already on it keeps it.
-- Its tickets have no **Invoice** or **Create Quote**, and nothing on it shows in [Unbilled time](/billing/unbilled-time) or the Client Profitability report.
+- Its tickets are your own work, as [internal tickets](/service-desk/new-ticket#internal) are: never billable - the **Time** row of one says **Your company - not billed** - and with no **Invoice** or **Create Quote**. **Internal** on Tickets and Recurring Tickets lists them with the internal ones.
+- Nothing on it shows in [Unbilled time](/billing/unbilled-time) or the Client Profitability report.
 
-Its **Vendors** are your own - see [Vendors](/clients/vendors).
+Picking a record as your own makes its tickets that aren't invoiced yet, and its recurring tickets, not billable. Its **Vendors** are your own - see [Vendors](/clients/vendors).
 
 ## Add a client
 
