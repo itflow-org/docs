@@ -97,7 +97,7 @@ Send `client_id` and any of the fields under [Create](#clients-create). Only wha
 { "client_id": 27, "client_type": "Veterinary", "client_notes": "Two clinics, one front desk." }
 ```
 
-`archive.php` and `unarchive.php` take just `client_id`. Archiving a client also stops their recurring invoices.
+`archive.php` and `unarchive.php` take just `client_id`. Archiving a client also stops their recurring invoices. Your [own company's client record](/clients/clients#your-company) can't be archived.
 
 ### Delete {#clients-delete}
 

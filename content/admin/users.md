@@ -77,7 +77,7 @@ Once someone has joined, **Edit** on their **Details** tab also has their **Cale
 
 ### Their contact {#contact}
 
-With [your own company's client record](/clients/clients#your-company) set, **Edit** also has **Contact**: them, as a contact on that record. Their title, department, phones and the devices assigned to them are kept there, and show on their quick look here and on their profile - edit them on the contact. The **+** beside it makes a new contact with their name and email filled in. To link yourself, pick your contact on your own **Account > Profile**.
+With [your own company's client record](/clients/clients#your-company) set, **Edit** also has **Contact**: them, as a contact on that record. Their title, department, phones and the devices assigned to them are kept there, and show on their quick look here and on their profile - edit them on the contact. If a contact there has their email and isn't linked yet, it's picked for you - **Save** links them, or pick **None**. The **+** beside it makes a new contact with their name and email filled in. To link yourself, pick your contact on your own **Account > Profile**.
 
 Each contact is one agent's, and a contact who signs in to the client portal can't be picked - an agent's contact signs in as an agent. An email of their own to the support mailbox is a ticket on your own record, as their contact, whichever address they write from - see [Email to ticket](/admin/tickets#email-to-ticket). Their signature can take their title, department and phones from it too - see [Your account](/getting-started/account#profile). The contact shows **Agent** and their picture when it has none of its own, and it has no client portal login. Deleting the contact takes the link off; the agent stays.
 

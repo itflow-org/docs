@@ -39,12 +39,14 @@ The client record set as your own in [Company details](/admin/settings#company-d
 - Its tickets are your own work, as [internal tickets](/service-desk/new-ticket#internal) are: never billable - the **Time** row of one says **Your company - not billed** - and with no **Invoice** or **Create Quote**. **Internal** on Tickets and Recurring Tickets lists them with the internal ones.
 - Nothing on it shows in [Unbilled time](/billing/unbilled-time) or the Client Profitability report.
 - In the [client portal](/portal/access), its contacts - your own staff - have no **Billing**, even the primary contact.
+- Its [Client Review](/finance/reports#clients-and-documentation) has no billing part.
+- It can't be archived - pick another record in Company details first.
 
 Picking a record as your own makes its tickets that aren't invoiced yet, and its recurring tickets, not billable.
 
 Your company's own work and spending show on that record too:
 
-- Its **Tickets**, **Recurring Tickets** and **Projects** list your internal ones - with no client - beside its own, and so do its menu counts and overview. One opens where it lives, with no client.
+- Its **Tickets**, **Recurring Tickets** and **Projects** list your internal ones - with no client - beside its own, and so do its menu counts, its overview and its Client Review. One opens where it lives, with no client.
 - Its **Calendar** has your company's events - those with no client - and your internal tickets, projects and recurring tickets, beside its own.
 - Its **Vendors** are your own - see [Vendors](/clients/vendors).
 - Its contacts can be your agents: link each agent to their contact under [Users](/admin/users#contact), and their title, phones and devices come from it. Those contacts sign in as agents, not to the client portal.
