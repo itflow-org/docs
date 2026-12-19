@@ -11,7 +11,7 @@ ITFlow keeps two kinds of vendor:
 
 **Vendors** in the main menu shows your own vendors, with **Ours** and **Clients'**, beside **Archived**, to switch between them and how many each has. A client's **Vendors** shows just that client's.
 
-[Your own company's client record](/clients/clients#your-company) has no vendors of its own: its **Vendors** shows your own vendors, the same list as **Ours**. A vendor added or imported there is one of yours, so it's offered for expenses and products. Vendors already on that record count as yours too - in **Ours**, not **Clients'** - and keep what they're linked to on it.
+[Your own company's client record](/clients/clients#your-company) has no vendors of its own: its **Vendors** shows your own vendors, the same list as **Ours**. A vendor added or imported there is one of yours, so it's offered for expenses and products. Vendors that were on that record are moved to yours - when you pick it in Company details, or merge a client into it - and keep what they're linked to.
 
 ### Who sees your own vendors {#who-sees-them}
 
