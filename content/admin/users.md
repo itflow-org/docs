@@ -18,7 +18,7 @@ Your own row can't be changed here - that's your [account](/getting-started/acco
 You invite people rather than set a password for them: they're emailed a link, and choose their own password when they join. Nobody else ever knows it - their password also unlocks their copy of the [credential vault](/documentation/credentials) - so there's no password to pass on, write down or email.
 
 1. Click **New User**.
-2. On **Details**, add their **Name**, the **Email** they sign in with, and their **Role** - what they can see and change (see [Roles](/admin/roles)). A picture is optional - click their initials to add one (see [Change a picture](/getting-started/account#picture)). If you have more than one office, pick the **Office** they'll work from (see [Offices](/admin/settings#offices)).
+2. On **Details**, add their **Name**, the **Email** they sign in with, and their **Role** - what they can see and change (see [Roles](/admin/roles)). A picture is optional - click their initials to add one (see [Change a picture](/getting-started/account#picture)). If your own client record has locations, pick the **Office** they'll work from (see [Offices](/admin/settings#offices)).
 3. On **Sign in**, leave **Invite them** picked. Switch on **Require it** under **Multi-factor authentication** to make them set up two-step sign-in as they first sign in.
 4. On **Client access**, limit them to some clients if you need to (see below).
 5. Click **Send Invite**.
@@ -39,7 +39,7 @@ They get an email from you with **Accept the invite**. Until they use it, they'r
 For a few new starters, or a whole team moving to ITFlow, pick **Invite Several** from the menu beside **New User**:
 
 1. Under **Who**, put one person on each line - `Jane Doe, jane@example.com`, `Sam Lee <sam@example.com>`, or just the email, and the name is made from it (`alex.morgan@example.com` becomes Alex Morgan). Up to 50 at a time.
-2. Pick the **Role** they all get, and the **Office** if you have more than one.
+2. Pick the **Role** they all get, and the **Office** if your own client record has locations.
 3. Switch on **Require multi-factor authentication** if they should all set up two-step sign-in.
 4. Click **Send Invites**.
 

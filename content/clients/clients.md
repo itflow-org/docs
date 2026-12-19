@@ -49,6 +49,7 @@ Your company's own work and spending show on that record too:
 - Its **Tickets**, **Recurring Tickets** and **Projects** list your internal ones - with no client - beside its own, and so do its menu counts, its overview and its Client Review. One opens where it lives, with no client.
 - Its **Calendar** has your company's events - those with no client - and your internal tickets, projects and recurring tickets, beside its own.
 - Its **Vendors** are your own - see [Vendors](/clients/vendors).
+- Its locations are your other offices, where agents work from - see [Offices](/admin/settings#offices).
 - Its contacts can be your agents: link each agent to their contact under [Users](/admin/users#contact), and their title, phones and devices come from it. Those contacts sign in as agents, not to the client portal.
 - Its menu has **Expenses**, under **Finance**, with **Recurring** and **Trips** as its tabs: your company's [expenses](/finance/expenses), [recurring expenses](/finance/recurring-expenses) and [trips](/billing/trips), the same lists as in the main menu.
 

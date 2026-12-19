@@ -1,6 +1,6 @@
 ---
 title: Settings
-description: Where ITFlow is set up for everyone - your company details and offices, its colour, language, currency and timezone, which parts of ITFlow are in use, and custom links.
+description: Where ITFlow is set up for everyone - your company details, its colour, language, currency and timezone, which parts of ITFlow are in use, and custom links.
 where: Admin > Settings
 access: Admins
 ---
@@ -22,7 +22,7 @@ Each settings page saves on its own. **Undo Changes** puts back what was there b
 
 Your company as it appears on invoices, quotes, statements, emails and the client portal: its **Company name** and **Tax ID**, address, **Phone** (with its country code), **Email**, **Website** and logos. The tax ID is under your address on invoices, quotes and statements whenever there's one - leave it empty to show none.
 
-The page has four tabs: **Company** - your name, your own client record, your address and contact details - then [Offices](#offices), [Branding](#branding) and [Localization](#localization). One **Save** keeps what you changed on any of them, and you come back to the tab you were on. A required field left empty on another tab opens that tab.
+The page has three tabs: **Company** - your name, your own client record, your address and contact details - then [Branding](#branding) and [Localization](#localization). One **Save** keeps what you changed on any of them, and you come back to the tab you were on. A required field left empty on another tab opens that tab.
 
 ![Company details](adm-company.webp "Company details: the Company tab - your name, your own client record, your address and contact details, as clients see them")
 
@@ -39,21 +39,15 @@ Each is cropped to its shape - 4:1 for the wide ones, square for the square ones
 
 ### Offices {#offices}
 
-If you work from more than one place, list the others on the **Offices** tab of the Company details page. The **Main office** is the address and phone on its **Company** tab.
+If you work from more than one place, your other offices are the [locations](/clients/locations) of [your own client record](/clients/clients#your-company) - add, change and archive them there, like any client's. The **Main office** is the address and phone on the **Company** tab.
 
-1. Click **Add an Office**.
-2. Give it a **Name**, and its address, **Phone** and **Email**. Leave the phone empty to show the main office's, and the email empty to show the address ticket emails come from.
-3. In **Who works there**, pick the agents who work from it. Picking someone moves them here from wherever they were.
-4. Click **Create**.
-
-![The Offices section](adm-offices.webp "Offices: the main office and the others, with who works from each")
-
-Each agent works from one office - anyone not put in another works from the main one. You can also pick someone's **Office** when you add or edit them in [Users](/admin/users).
+Each agent works from one office - anyone not put in another works from the main one. Pick someone's **Office** when you add or edit them in [Users](/admin/users).
 
 - **Trips** - a new trip starts **From** the driver's office (see [Trips](/billing/trips)).
-- **Ticket emails** - emails about a ticket show the address, phone and email of the office of the agent on it - the one it's assigned to, or the one sending it - at the bottom.
+- **Ticket emails** - emails about a ticket show the address and phone of the office of the agent on it - the one it's assigned to, or the one sending it - at the bottom, with the address ticket emails come from.
+- **Purchase orders** - a new one ships to the office of the agent making it (see [Purchase orders](/billing/purchase-orders)).
 
-Invoices, quotes and contracts always show the main office. To change an office, click **Edit**; **Remove** puts those who worked there back in the main office.
+Invoices, quotes and contracts always show the main office. Archiving or deleting a location puts those who worked there back in the main office.
 
 ### Logo and branding {#branding}
 
