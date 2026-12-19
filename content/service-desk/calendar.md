@@ -4,7 +4,7 @@ description: Your team's schedule - booked tickets, events, project dates, servi
 where: Calendar
 ---
 
-The **Calendar** shows what's booked: tickets scheduled for a visit or a call, events such as meetings and maintenance windows, and dates from the rest of ITFlow. Its **Dispatch** tab puts each technician's day beside the tickets still waiting - see [Dispatch](/service-desk/dispatch). Each client also has its own **Calendar** in its menu.
+The **Calendar** shows what's booked: tickets scheduled for a visit or a call, events such as meetings and maintenance windows, and dates from the rest of ITFlow. Its **Dispatch** tab puts each technician's day beside the tickets still waiting - see [Dispatch](/service-desk/dispatch). Each client also has its own **Calendar** in its menu. [Your own company's client record](/clients/clients#your-company)'s has your company's events too - those with no client - and your internal tickets and projects.
 
 ![The calendar in week view, with events, scheduled tickets and service reviews](sd-calendar-week.webp "The calendar: your own calendars on the left, dates from ITFlow below them, open tickets waiting to be booked, and the ones left behind")
 

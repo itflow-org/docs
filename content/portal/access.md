@@ -15,7 +15,7 @@ Any contact with an email address can be given access to the client portal. What
 | **Technical** contacts | Also every ticket at the company, and the company's devices, licenses, domains and certificates, documents and contacts |
 | The **Primary** contact | Everything - and adds people, changes their roles and gives or takes away their portal access |
 
-Roles are set on the contact's **Roles** tab - see [Contacts](/clients/contacts). Primary and technical contacts can switch the ticket list between **Everyone** and **Mine**.
+Roles are set on the contact's **Roles** tab - see [Contacts](/clients/contacts). The contacts on [your own company's client record](/clients/clients#your-company) - your own staff - have no **Billing**, whatever their roles: that record isn't billed. Primary and technical contacts can switch the ticket list between **Everyone** and **Mine**.
 
 ## Give a contact access
 

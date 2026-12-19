@@ -38,14 +38,16 @@ The client record set as your own in [Company details](/admin/settings#company-d
 - It isn't offered when you pick a client for an invoice, quote, recurring invoice, contract, expense, payment or trip. An expense or trip already on it keeps it.
 - Its tickets are your own work, as [internal tickets](/service-desk/new-ticket#internal) are: never billable - the **Time** row of one says **Your company - not billed** - and with no **Invoice** or **Create Quote**. **Internal** on Tickets and Recurring Tickets lists them with the internal ones.
 - Nothing on it shows in [Unbilled time](/billing/unbilled-time) or the Client Profitability report.
+- In the [client portal](/portal/access), its contacts - your own staff - have no **Billing**, even the primary contact.
 
 Picking a record as your own makes its tickets that aren't invoiced yet, and its recurring tickets, not billable.
 
 Your company's own work and spending show on that record too:
 
 - Its **Tickets**, **Recurring Tickets** and **Projects** list your internal ones - with no client - beside its own, and so do its menu counts and overview. One opens where it lives, with no client.
+- Its **Calendar** has your company's events - those with no client - and your internal tickets, projects and recurring tickets, beside its own.
 - Its **Vendors** are your own - see [Vendors](/clients/vendors).
-- Its menu has **Expenses**, under **Finance**: your company's [expenses](/finance/expenses), the same list as **Expenses** in the main menu.
+- Its menu has **Expenses**, under **Finance**, with **Recurring** and **Trips** as its tabs: your company's [expenses](/finance/expenses), [recurring expenses](/finance/recurring-expenses) and [trips](/billing/trips), the same lists as in the main menu.
 
 ## Add a client
 
