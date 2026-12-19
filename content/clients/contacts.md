@@ -55,7 +55,7 @@ Each contact has one alternate email. ITFlow tells you if another contact has it
 
 ### Give a contact client portal access
 
-On the contact's **Access** tab, set **Login**:
+On the contact's **Access** tab, set **Login**. A contact linked to one of your [agents](/admin/users#contact) has none - they sign in to ITFlow as an agent.
 
 - **With a password** - they sign in to the client portal with their email and a password. Leave **Password** empty and tick **Email them an invite to the portal**, and they get a link to set their own.
 - **Only with** an identity provider - they sign in with their Microsoft 365, Google Workspace or Nextcloud account, with no password here. It's offered once your admin has set one up for client contacts - see [Identity providers](/admin/identity-providers).

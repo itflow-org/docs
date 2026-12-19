@@ -75,6 +75,12 @@ If your installation has a limit on agents, an invite waiting holds a seat until
 
 Once someone has joined, **Edit** on their **Details** tab also has their **Calendar color** - the colour their booked tickets and the events assigned to them are drawn in on the [calendar](/service-desk/calendar#colours). They can change it themselves under **Account > Preferences**.
 
+### Their contact {#contact}
+
+With [your own company's client record](/clients/clients#your-company) set, **Edit** also has **Contact**: them, as a contact on that record. Their title, department, phones and the devices assigned to them are kept there, and show on their quick look here and on their profile - edit them on the contact. The **+** beside it makes a new contact with their name and email filled in. To link yourself, pick your contact on your own **Account > Profile**.
+
+Each contact is one agent's, and a contact who signs in to the client portal can't be picked - an agent's contact signs in as an agent. The contact shows **Agent** and their picture when it has none of its own, and it has no client portal login. Deleting the contact takes the link off; the agent stays.
+
 ## Which clients they see
 
 By default an agent sees every client. On **Client access** you can set each client to:

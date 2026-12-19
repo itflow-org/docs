@@ -14,6 +14,7 @@ Click your name in the top bar and pick **Account** - or click your picture at t
 - **Name** and **Email** - the email is also what you sign in with.
 - **Signature** - added to the end of your ticket replies and the emails they send.
 - **Role** - what you can open in ITFlow. Only an administrator can change it.
+- **From your contact** - when you're linked to a contact on your company's own client record: your title, department, phones and devices, kept there. An administrator picks the contact, here for themselves or under [Users](/admin/users#contact) for others.
 
 Click **Save** when you're done.
 
