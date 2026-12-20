@@ -40,7 +40,7 @@ The client record set as your own in [Company details](/admin/settings#company-d
 - Nothing on it shows in [Unbilled time](/billing/unbilled-time) or the Client Profitability report.
 - In the [client portal](/portal/access), its contacts - your own staff - have no **Billing**, even the primary contact.
 - Its [Client Review](/finance/reports#clients-and-documentation) has no billing part.
-- It can't be archived - pick another record in Company details first.
+- It can't be archived or deleted - pick another record in Company details first.
 
 Picking a record as your own makes its tickets that aren't invoiced yet, and its recurring tickets, not billable.
 

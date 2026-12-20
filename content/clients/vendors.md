@@ -11,7 +11,7 @@ ITFlow keeps two kinds of vendor:
 
 **Vendors** in the main menu shows your own vendors, with **Ours** and **Clients'**, beside **Archived**, to switch between them and how many each has. A client's **Vendors** shows just that client's.
 
-[Your own company's client record](/clients/clients#your-company) has no vendors of its own: its **Vendors** shows your own vendors, the same list as **Ours**. A vendor added or imported there is one of yours, so it's offered for expenses and products. Vendors that were on that record are moved to yours - when you pick it in Company details, or merge a client into it - and keep what they're linked to.
+[Your own company's client record](/clients/clients#your-company) has no vendors of its own: its **Vendors** shows your own vendors, the same list as **Ours**. A vendor added or imported there is one of yours, so it's offered for expenses and products. Vendors that were on that record are moved to yours - when you pick it in Company details, or merge a client into it - and keep what they're linked to. Its assets, licenses and tickets pick from your vendors, and its credentials, documents, files and services link to them.
 
 ### Who sees your own vendors {#who-sees-them}
 
@@ -63,7 +63,7 @@ The page is built around calling them.
 
 For a client's vendor, the tabs list the **Cases** you've opened with them (with their reference numbers, open ones first), and the **Licenses**, **Assets**, **Domains**, **Services**, **Credentials**, **Documents** and **Files** that involve them, and **History**.
 
-For one of your own vendors, the tabs are what you spend with them: **Expenses**, **Recurring** expenses, the **Products** you buy from them, any **Cases**, the **Client domains** they host, and **History**. The page also shows your spend this year, last year and in total. A vendor already on your own company's client record has a client vendor's tabs, with **Expenses** and **Recurring** before **History**.
+For one of your own vendors, the tabs are what you spend with them: **Expenses**, **Recurring** expenses, the **Products** you buy from them, any **Cases**, the **Client domains** they host, and **History**. The page also shows your spend this year, last year and in total. If you can open [your own company's client record](/clients/clients#your-company), the page also shows what it has from them: its cases with them under **Cases**, its **Licenses**, **Assets** and **Services** when it has any, and its **Credentials**, **Documents** and **Files**, to link.
 
 ## Contacts at a vendor
 
