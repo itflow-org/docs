@@ -35,7 +35,7 @@ Leads stay out of the way of the clients you work for. They aren't offered when 
 The client record set as your own in [Company details](/admin/settings#company-details) is marked **Your company**, here and on its own pages. Setup makes it, named after your company - an install without one can create it in Company details. It holds your own tickets, assets and documentation like any client's, but it isn't billed:
 
 - Its menu has no **Billing** section, its overview no **Financial** part, and its **Edit** window no **Billing** tab. Here, its contract, balance and recurring columns are blank.
-- It isn't offered when you pick a client for an invoice, quote, recurring invoice, contract, expense, payment or trip. An expense or trip already on it keeps it.
+- It isn't offered when you pick a client for an invoice, quote, recurring invoice, contract, expense, payment or trip, and a new invoice, quote, recurring invoice or contract for it is refused - **Start Contract** on this list skips it, and it has no **Onboard**. What is already on it stays.
 - Its tickets are your own work, as [internal tickets](/service-desk/new-ticket#internal) are: never billable - the **Time** row of one says **Your company - not billed** - and with no **Invoice** or **Create Quote**. **Internal** on Tickets and Recurring Tickets lists them with the internal ones.
 - Nothing on it shows in [Unbilled time](/billing/unbilled-time) or the Client Profitability report.
 - In the [client portal](/portal/access), its contacts - your own staff - have no **Billing**, even the primary contact.
@@ -159,7 +159,7 @@ The kept client's details stay as they are - name, billing settings, rates, prim
 
 The duplicate is left archived and empty, named "*Name* (merged into *Other*)", so nothing that pointed at it is lost. Delete it once you're happy.
 
-Merging into [your own client record](#your-company) - or merging it into another client, which then becomes your own - makes the tickets on it that aren't invoiced yet, and its recurring tickets, not billable, and moves its vendors to yours. The message after the merge says how many.
+Merging into [your own client record](#your-company) - or merging it into another client, which then becomes your own - makes the tickets on it that aren't invoiced yet, and its recurring tickets, not billable, and moves its vendors to yours. The window says so, and how many, once you pick the client to keep, and the message after the merge says it again.
 
 If some of your technicians only see some clients, the window names any whose access differs between the two - someone who could see the duplicate but not the kept client won't see what moved. Check their access in [Users](/admin/users) afterwards.
 

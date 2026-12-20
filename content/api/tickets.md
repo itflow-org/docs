@@ -411,7 +411,7 @@ Paused ones are listed too, with `recurring_ticket_paused_at` set. With `recurri
 | `repeat_on` | Monthly to yearly ones: the weekday it repeats on, as its first run falls - `3WE` the third Wednesday, `-1FR` the last Friday. Leave it out for the same date each time. One the first run doesn't fall on is refused. |
 | `details` | The description. HTML is kept. |
 | `priority` | `Low`, `Medium` (the default), `High` or `Urgent` |
-| `billable` | `1` if the time on its tickets is billable. Needs **Modify** on Sales. |
+| `billable` | `1` if the time on its tickets is billable. Needs **Modify** on Sales. Never billable on your own company's client record. |
 | `assigned_to` | The agent its tickets go to. They're told, unless it's the key's own agent. |
 | `contact_id`, `asset_id` | The client's contact and asset it's for |
 | `asset_ids` | The client's other assets, as a list |

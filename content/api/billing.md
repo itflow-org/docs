@@ -5,6 +5,8 @@ description: API reference for invoices and their lines, payments, recurring inv
 
 These endpoints need the **Sales** area of the key's role, apart from expenses, which need **Financial**, and payments, which need **Financial** with **Read** on Sales. Making and changing needs **Modify**, and deleting **Full**. See [Keys and permissions](/api/permissions).
 
+Your [own company's client record](/clients/clients#your-company) isn't billed: a new invoice, quote or recurring invoice for it is refused with `403`.
+
 ## Invoices {#invoices}
 
 | Endpoint | Does |

@@ -3,7 +3,7 @@ title: Contracts
 description: API reference for contracts - making and changing them, activating, renewing and cancelling, sending them to sign, prepaid hours, and the recurring invoice that bills them.
 ---
 
-These endpoints need the **Sales** area of the key's role, as [contracts](/billing/contracts) do in ITFlow: **Read** to list them, **Modify** to change them, and **Full** to delete one or a block of hours. See [Keys and permissions](/api/permissions).
+These endpoints need the **Sales** area of the key's role, as [contracts](/billing/contracts) do in ITFlow: **Read** to list them, **Modify** to change them, and **Full** to delete one or a block of hours. See [Keys and permissions](/api/permissions). A new contract for your [own company's client record](/clients/clients#your-company) is refused with `403` - it isn't billed.
 
 | Endpoint | Does |
 |---|---|

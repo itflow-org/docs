@@ -97,7 +97,7 @@ Send `client_id` and any of the fields under [Create](#clients-create). Only wha
 { "client_id": 27, "client_type": "Veterinary", "client_notes": "Two clinics, one front desk." }
 ```
 
-`archive.php` and `unarchive.php` take just `client_id`. Archiving a client also stops their recurring invoices. Your [own company's client record](/clients/clients#your-company) can't be archived.
+`archive.php` and `unarchive.php` take just `client_id`. Archiving a client also stops their recurring invoices. Your [own company's client record](/clients/clients#your-company) can't be archived, deleted or made a lead.
 
 ### Delete {#clients-delete}
 
@@ -283,7 +283,7 @@ Each takes `location_id` and `client_id`, the location's own client. `update.php
 
 ## Vendors {#vendors}
 
-A vendor belongs to a client - a supplier of theirs - or to no client, as one of your own suppliers.
+A vendor belongs to a client - a supplier of theirs - or to no client, as one of your own suppliers. Your [own company's client record](/clients/clients#your-company) has no vendors of its own: its `client_id` means your own vendors here, as `0` does.
 
 | Endpoint | Does |
 |---|---|
