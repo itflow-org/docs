@@ -159,7 +159,7 @@ The kept client's details stay as they are - name, billing settings, rates, prim
 
 The duplicate is left archived and empty, named "*Name* (merged into *Other*)", so nothing that pointed at it is lost. Delete it once you're happy.
 
-Merging into [your own client record](#your-company) - or merging it into another client, which then becomes your own - makes the tickets on it that aren't invoiced yet, and its recurring tickets, not billable, and moves its vendors to yours. The window says so, and how many, once you pick the client to keep, and the message after the merge says it again.
+Merging into [your own client record](#your-company) - or merging it into another client, which then becomes your own - makes the tickets on it that aren't invoiced yet, and its recurring tickets, not billable, and moves its vendors to yours. The window says so, and how many, once you pick the client to keep, and the message after the merge says it again. Your own client record isn't merged into a lead.
 
 If some of your technicians only see some clients, the window names any whose access differs between the two - someone who could see the duplicate but not the kept client won't see what moved. Check their access in [Users](/admin/users) afterwards.
 
