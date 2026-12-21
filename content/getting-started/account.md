@@ -78,7 +78,7 @@ A sign-in can also leave them locked although your passkey opens them - signing 
 
 Passkeys kept in some password managers, Bitwarden among them, never open your credentials - they don't give what it takes. Your password manager fills your ITFlow password in the **Unlock** window, though, just as it does when you sign in, so unlocking is a click.
 
-Click **Remove** beside a passkey you no longer use. You're emailed whenever one is added or removed. If you lose the device a passkey is on, remove it - or ask your administrator, whose MFA reset removes your passkeys too.
+Click **Rename** beside a passkey to change its name here - it signs you in as before, and your device or password manager keeps its own name for it. Click **Remove** beside one you no longer use. You're emailed whenever one is added or removed. If you lose the device a passkey is on, remove it - or ask your administrator, whose MFA reset removes your passkeys too.
 
 > [!NOTE]
 > A passkey works only at your ITFlow's own address, over HTTPS. If ITFlow moves to a new address, add your passkeys again.
