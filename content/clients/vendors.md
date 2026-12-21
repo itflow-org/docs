@@ -11,11 +11,11 @@ ITFlow keeps two kinds of vendor:
 
 **Vendors** in the main menu shows your own vendors, with **Ours** and **Clients'**, beside **Archived**, to switch between them and how many each has. A client's **Vendors** shows just that client's.
 
-[Your own company's client record](/clients/clients#your-company) has no vendors of its own: its **Vendors** shows your own vendors, the same list as **Ours**. A vendor added or imported there is one of yours, so it's offered for expenses and products. Vendors that were on that record are moved to yours - when you pick it in Company details, or merge a client into it - and keep what they're linked to. One with the same name as a vendor you already have is then in **Ours** twice - you're told which before and after, as two vendors can't be merged. Its assets, licenses and tickets pick from your vendors, and its credentials, documents, files and services link to them.
+[Your own company's client record](/clients/clients#your-company) has no vendors of its own: its **Vendors** shows your own vendors, the same list as **Ours**. A vendor added or imported there is one of yours, so it's offered for expenses and products. Vendors that were on that record are moved to yours - when you pick it in Company details, or merge a client into it - and keep what they're linked to. One you already have is [merged](#merge) into yours, unless the two have different account numbers - you're told which before you save. Its assets, licenses and tickets pick from your vendors, and its credentials, documents, files and services link to them.
 
 ### Who sees your own vendors {#who-sees-them}
 
-Your own vendors take the **Vendors** permission in [Admin > Users > Roles](/admin/roles): **Read** to see them, **Modify** to add, edit, import and archive them, **Full** to delete them. A client's vendors go with **Clients**, as the rest of that client does. The **Technician** role starts at **Read**, and **Accountant** at **Full**.
+Your own vendors take the **Vendors** permission in [Admin > Users > Roles](/admin/roles): **Read** to see them, **Modify** to add, edit, import and archive them, **Full** to delete and [merge](#merge) them. A client's vendors go with **Clients**, as the rest of that client does. The **Technician** role starts at **Read**, and **Accountant** at **Full**.
 
 To keep technicians out of your suppliers' numbers, accounts and contacts, set the role's **Vendors** to **None**. Then:
 
@@ -88,3 +88,17 @@ The ticket shows a **Vendor** card with their support line, hours, SLA, account 
 
 > [!TIP]
 > Wondering whether an outage is the vendor's fault? Their **status page** is linked from the vendor's quick look, the vendors list and the tickets they're on.
+
+## Merge duplicate vendors {#merge}
+
+When the same vendor has been added twice, what you spend with them and what you have from them end up split between the two. Merge them into one:
+
+1. Open the vendor you want to go - the duplicate - and click **⋮ > Merge into Another Vendor**. It's in the vendor's menu on the list too. To merge several, tick them on the list and click **Bulk Action > Merge into One**.
+2. Pick the vendor to keep under **Into**. One with the same name is picked for you.
+3. Tick **I understand this can't be undone**, and click **Merge**.
+
+Everything the duplicate had moves to the kept vendor: expenses and recurring expenses, purchase orders, products, cases, licenses, assets, domains, networks, services, credentials, documents, files, contacts and tags. The merchants [statements](/finance/importing-statements) remember for it move too.
+
+The kept vendor's details stay as they are. Any that are blank are filled from the duplicate, and where the two differ, the duplicate's go in the kept vendor's notes - except its PIN. The duplicate is left archived, named "*Name* (merged into *Other*)". Delete it once you're happy.
+
+Only vendors on one list can be merged - your own, or one client's. Merging takes **Full** on **Vendors** for your own, and on **Clients** for a client's.
