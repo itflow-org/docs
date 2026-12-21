@@ -101,6 +101,10 @@ server {
     add_header Referrer-Policy "same-origin" always;
     add_header Content-Security-Policy "frame-ancestors 'self'" always;
 
+    # Compression for what ITFlow sends as text, as its .htaccess does on Apache
+    gzip on;
+    gzip_types text/plain text/css text/javascript application/javascript application/json image/svg+xml;
+
     # What ITFlow's .htaccess files keep private on Apache
     location ~ /\.(?!well-known/) { deny all; }
     location = /config.php { deny all; }
