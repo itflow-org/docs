@@ -66,6 +66,9 @@ A passkey signs you in with your fingerprint, face or PIN instead of your passwo
 2. Give it a **Name** so you can tell your passkeys apart - left empty, it's named after the device you're on - and type **Your password**.
 3. Click **Add Passkey**. Your browser asks where to keep it, and for your fingerprint, face or PIN. Some passkeys ask a second time, so they can open your credentials too.
 
+> [!NOTE]
+> A security key, such as a YubiKey, needs a PIN before you add it. Some browsers offer to set one, others don't - set it with the key's own app, such as Yubico Authenticator, under **Passkeys**. Signing in with the key then takes its PIN and a tap.
+
 ![The Add a Passkey window, with a name and your password](gs-account-passkey.webp "Name it and type your password - your browser does the rest")
 
 To sign in with it, click **Sign In with a Passkey** on the sign-in page, or click in the email box and pick it from what your browser offers.
