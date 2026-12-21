@@ -1,6 +1,6 @@
 ---
 title: Your account
-description: Your name, picture and email signature, your password, multi-factor sign-in and passkeys, how ITFlow looks for you, your own calendar, and a record of everything you've done.
+description: Your name, picture and email signature, your password, multi-factor sign-in, security keys and passkeys, how ITFlow looks for you, your own calendar, and a record of everything you've done.
 where: Your name > Account
 ---
 
@@ -57,6 +57,23 @@ When you sign in, the code goes in the same six boxes and signs you in as soon a
 
 > [!NOTE]
 > Got a new phone? If you can turn MFA off yourself, turn it off and on again with the new phone. If your administrator requires MFA, ask them to reset it - you set it up again at your next sign in.
+
+### Add a security key {#security-key}
+
+With MFA on, you can tap a hardware security key, such as a YubiKey, instead of typing the code. You still type your password first. The key needs no PIN for this.
+
+1. Go to **Account > Security** and click **Add a Security Key**, under **Multi-factor authentication**.
+2. Give it a **Name**, and type **Your password**.
+3. Click **Add Security Key**, plug the key in and tap it when your browser asks.
+
+![Multi-factor authentication on, with a security key listed under it](gs-account-security-key.webp "Your security keys are under Multi-factor authentication - add a second one as a spare")
+
+When you sign in, type your password, then click **Use a Security Key** under the boxes for the code and tap the key. Tick **Remember this browser** first if you don't want to be asked there again for a while. Your authenticator app keeps working, so use its code when the key isn't with you.
+
+**Rename** and **Remove** are beside each key, and you're emailed when one is added or removed. Turning MFA off removes your security keys too, and so does your administrator resetting it.
+
+> [!TIP]
+> Want to sign in with the key alone, with no password? Add it as a [passkey](#passkeys) instead - that needs a PIN on the key. A key added as a passkey can be tapped after your password as well, so it doesn't need adding here.
 
 ### Add a passkey {#passkeys}
 

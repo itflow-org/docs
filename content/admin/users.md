@@ -94,7 +94,7 @@ This suits a contractor who looks after one client, or keeping a sensitive clien
 
 The **No MFA** tab shows who isn't using two-step sign-in. Tick users and use **Bulk Action > Require MFA**: they're asked to set it up at their next sign-in, and can't turn it off.
 
-If someone loses their phone, open them with **Edit** and use **Reset it** under **Multi-factor authentication**, or **Reset MFA** from their row's menu. Their authenticator app, their [passkeys](/getting-started/account#passkeys) and their remembered browsers are forgotten, and they set it up again. **Reset MFA** shows for an agent with only passkeys, too.
+If someone loses their phone, open them with **Edit** and use **Reset it** under **Multi-factor authentication**, or **Reset MFA** from their row's menu. Their authenticator app, their [security keys](/getting-started/account#security-key), their [passkeys](/getting-started/account#passkeys) and their remembered browsers are forgotten, and they set it up again. **Reset MFA** shows for an agent with only passkeys, too.
 
 **Forget Remembered Browsers**, in the bulk menu, makes them enter a code again everywhere.
 

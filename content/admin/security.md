@@ -21,6 +21,8 @@ To let people sign in with their Microsoft 365, Google Workspace or Nextcloud ac
 
 Each agent sets up two-step sign-in - a code from an authenticator app - from their own account. **Remember a browser for** so many days lets them skip the code on a browser they've used before. Each agent can see and forget their remembered browsers in their own security settings.
 
+Agents who have it on can add a hardware [security key](/getting-started/account#security-key), such as a YubiKey, and tap it instead of typing the code. The app's code still works, so a lost key doesn't lock anyone out.
+
 To make it compulsory, require it for each user, or several at once - see [Users](/admin/users#two-step-sign-in).
 
 **Client contacts must use it**, with the client portal on, asks contacts who sign in to the portal with a password for a code from an authenticator app too. Anyone who hasn't set it up is taken to set it up before anything else. See [Client portal settings](/admin/client-portal#two-step-sign-in).
