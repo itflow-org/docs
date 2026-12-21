@@ -289,7 +289,7 @@ Along the top are the version and the database's version (with an update waiting
 - **Background jobs** - cron running and switched on (with the crontab line when it isn't), jobs that failed in the last day, and jobs switched off
 - **Mail** - sending, email given up on or waiting to be tried again, and when the ticket mailbox was last read
 - **Backups** - the last one, one that failed, and the backup folder
-- **PHP** - the version, the extensions ITFlow needs, and the upload size, memory and time limits
+- **PHP** - the version, the extensions ITFlow needs, OPcache, and the upload size, memory and time limits
 - **Web and security** - HTTPS and the certificate, the address in ITFlow's emails against the one in use, and HTTPS only
 - **Files and disk**, **Server** and **Errors logged** - the uploads folder, free space, the web and database servers, the time zone, and the latest errors
 
