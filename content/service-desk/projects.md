@@ -44,7 +44,7 @@ Along the top, under its name, is the [phase](#phases) it's at, when it has phas
 - **Add Tickets** adds **Tickets Already Raised** - ticked in a list of the client's open tickets and those closed in the last 90 days (any client's for an internal project), with the project's own ticked already (untick one to take it off) - or more tickets **From a Project Template**.
 - **Edit**, **Mark Complete**, and **⋮** for its tickets on the ticket list, **Archive** and **Delete**.
 
-Then its **Phases**, when it has them - see below. The tabs list its **Tickets** (open first, under each phase, with each one's client on an internal project), its **Tasks** across every ticket, its **Timeline**, its **Activity** - the replies on its tickets - and **History**. Down the side are the **Scope**, the **Details** (client, contact, manager, dates and budget) and the **Team**, with the hours each person has logged.
+Then its **Phases**, when it has them - see below. The tabs list its **Tickets** (under each phase, open ones first, with each one's client on an internal project - a page at a time, sorted by the column headers and searched like the other lists), its **Tasks** across every ticket, its **Timeline**, its **Activity** - the replies on its tickets - and **History**. Down the side are the **Scope**, the **Details** (client, contact, manager, dates and budget) and the **Team**, with the hours each person has logged.
 
 ### Phases {#phases}
 
