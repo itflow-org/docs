@@ -38,7 +38,7 @@ Some reports have tabs across the top - **Profit & Loss** has **Budget**, **Inco
 | **Recurring Revenue** | Monthly and yearly recurring revenue by client and category |
 | **Quotes Pipeline** | Open quotes, your win rate, and the value won and lost |
 | **Inventory** | Stock on the shelf and what it's worth, what came in and went out, and what to reorder |
-| **Time Detail by Client** | Every reply with time on it, by client and ticket, rounded to your billing increment |
+| **Time Detail by Client** | Every reply with time on it and its first few lines, by client and ticket, rounded to your billing increment - the CSV has all of each reply |
 
 ### Client Profitability {#client-profitability}
 

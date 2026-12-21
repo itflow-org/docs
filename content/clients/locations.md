@@ -48,5 +48,7 @@ The tabs list everything at the location: **People**, **Assets**, **Networks**, 
 
 **People** lists everyone who works at the site. **Link** adds people who work here - someone who covers several sites stays at the others too - and the unlink button beside a person takes them off this one. **New Contact** adds someone who works here.
 
+**Assets** lists what's on site a page at a time, like the other lists. Click a column heading to sort by it, or search by name, kind, make, model, serial number, IP, MAC address or who it's assigned to.
+
 > [!TIP]
 > Tickets show the site's address, hours and access notes under the contact on their Contact card, so whoever goes out has them without looking them up. See [Working a ticket](/service-desk/working-a-ticket).

@@ -182,7 +182,7 @@ Admins get a notice when an email is given up on, an address is turned away for 
 
 An email whose last try was more than a day ago isn't picked up again by itself - **Retry Now** sends it. Tick emails to **Retry Now**, **Cancel** or **Delete** them. Sent, failed and cancelled email is kept for 90 days.
 
-Click an email to see it as it went. A sent email keeps what it said, its attachments and its calendar file. One with a link or code that opens something - a shared login and its code, a client portal or agent invite, a password link, a contract to sign or a task to approve - is cleared once it's sent, so the link isn't kept where others can see it, and a day after it was queued if it failed or was cancelled. One cleared like that can't be retried: send a new one from where it came from.
+Click an email to see it as it went. A sent email keeps what it said, its attachments and its calendar file for 30 days - after that the queue still shows who it went to and when, until the email goes at 90 days. One with a link or code that opens something - a shared login and its code, a client portal or agent invite, a password link, a contract to sign or a task to approve - is cleared once it's sent, so the link isn't kept where others can see it, and a day after it was queued if it failed or was cancelled. One cleared like that can't be retried: send a new one from where it came from.
 
 If something is stopping email going out - sending switched off, or cron not running - it says so at the top.
 

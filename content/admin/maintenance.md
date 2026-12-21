@@ -17,6 +17,8 @@ Much of ITFlow happens in the background: sending email, reading the support mai
 
 That one line is all cron needs. An install from before 26.08 may still have a line for each job, in `/etc/cron.d/itflow` - **Admin > Cron** lists any it finds, with the file and line, under **Old cron lines run some jobs a second time**. Take them out. While `cron.php` is running they step aside, and a job one of them started says so under its name - see [troubleshooting](/install/troubleshooting#cron-old-lines). Started as root, cron runs as the user that owns ITFlow's files.
 
+Cron keeps ITFlow's code compiled from one minute to the next, so each minute takes about half the CPU it would. It keeps it in a folder of its own in the server's temp folder, starting `itflow-opcache-`, which only that user can open. There's nothing to set up.
+
 Scripts of your own can keep their own cron lines, in the same file or another - only lines that run ITFlow's job scripts are listed. Keep the scripts in `cron/custom/`, which updating leaves alone.
 
 ![Cron and its jobs](adm-cron.webp "Cron: whether it's running, how each job's last run went, the alerts, and the cron line for your server")
