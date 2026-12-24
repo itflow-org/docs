@@ -3,7 +3,7 @@ title: Requests and responses
 description: How to call ITFlow's API - sending your key, reading with GET, writing with JSON, what comes back, paging through lists, the client a request is for, archived records and errors.
 ---
 
-## Endpoints
+## Endpoints {#endpoints}
 
 Every endpoint is at `https://your-itflow/api/v1/`, followed by the kind of record and what to do with it:
 
@@ -16,7 +16,7 @@ Every endpoint is at `https://your-itflow/api/v1/`, followed by the kind of reco
 | `delete.php` | POST | Deletes a record for good |
 | `resolve.php`, `close.php` | POST | Resolves or closes a ticket |
 
-Not every kind of record has every action. Each one's page in the reference lists what it has.
+Not every kind of record has every action, and some have more, such as `send.php`. [Every endpoint](/api/overview#endpoints) lists them.
 
 ## Your key {#key}
 
@@ -86,7 +86,7 @@ A record comes back with every field it has, named as ITFlow keeps them, such as
 
 - **Most values come back as text.** Numbers come back as `"145.00"`, yes-or-no fields as `"1"` or `"0"`, and anything not filled in as `null`. Convert them as you need. The few fields some endpoints work out, such as invoice tax totals, tags and role levels, are numbers.
 - **Times** are `YYYY-MM-DD HH:MM:SS`, in the timezone set in [Admin > Settings](/admin/settings).
-- **Tags.** A record that can be tagged comes with a `tags` list. See [Tags](/api/lookups#tags).
+- **Tags.** A record that can be tagged comes with a `tags` list. See [Tags](/api/tags).
 
 ## Lists and paging {#paging}
 
@@ -136,8 +136,8 @@ Check `..._archived_at`, such as `client_archived_at`, to tell the archived ones
 
 | HTTP status | Means |
 |---|---|
-| 200, with `"success": "False"` | Most failures. Nothing was found, a required field was missing, it would make a duplicate, or the record doesn't belong to that client. `message` says which kind. |
-| 400 | `invoice_items/read.php` needs `invoice_id` or `item_id` |
+| 200, with `"success": "False"` | Nothing was found, or nothing was changed. On older endpoints, also a required field that was missing or a duplicate. `message` says which kind. |
+| 400 | Something sent won't do, or something needed is missing. `message` says what. |
 | 401 | No key, a key that's wrong or has expired, or a key in the address. With no key at all, the body is empty. |
 | 403 | The key's agent isn't allowed to do it. `message` says what's missing. |
 | 405 | The wrong method, such as GET on a create |

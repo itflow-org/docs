@@ -91,7 +91,7 @@ $missing = [];
 foreach (docsPages() as $slug => $info) {
     $docsDepth = substr_count($slug, '/');
     $html = docsRenderPage($slug, $draft);
-    if (!is_file(__DIR__ . '/content/' . $slug . '.md')) {
+    if (!isset($info['resource']) && !is_file(__DIR__ . '/content/' . $slug . '.md')) {
         $missing[] = $slug;
     }
     if ($html === null) {

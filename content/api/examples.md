@@ -126,7 +126,7 @@ RDG-WS-14: added as asset 801
 RDG-WS-15: added as asset 802
 ```
 
-It sends the IP and MAC address every time, because an update clears them otherwise - see [Assets](/api/documentation#assets-update).
+It sends the IP and MAC address every time, so ITFlow has them right when they change. An update keeps what you leave out - see [Update an asset](/api/assets/update).
 
 ## Last month's time, by technician {#time-report}
 
@@ -174,4 +174,4 @@ $c = $r.data[0]
 Firewall Administrator: msp-admin / A265CDE06D86CE!aA1
 ```
 
-In Windows PowerShell 5.1, use `curl.exe` instead, as in [Credentials](/api/documentation#credentials-read).
+In Windows PowerShell 5.1, use `curl.exe` instead, as in [Credentials](/api/credentials/read).

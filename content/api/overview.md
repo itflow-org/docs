@@ -1,6 +1,7 @@
 ---
 title: Getting started with the API
-description: What ITFlow's API can do, how to get a key, and your first calls with curl and PowerShell.
+description: What ITFlow's API can do, how to get a key, your first calls with curl and PowerShell, and every endpoint.
+list: endpoints
 ---
 
 ITFlow's API lets other systems read and write ITFlow over HTTPS:
@@ -53,7 +54,7 @@ ITFlow answers with JSON:
 }
 ```
 
-Each record comes back with all its fields. The examples in these pages show only some of them.
+Each record comes back with all its fields. This shows only some of them.
 
 ## Make a change
 
@@ -86,9 +87,25 @@ $r.data[0].insert_id
 > [!WARNING]
 > `success` is the text `"True"` or `"False"`, not true or false. In PowerShell, JavaScript and Python, the text `"False"` counts as true when you test it on its own. Compare it instead, with `$r.success -eq 'True'` or `r["success"] == "True"`.
 
+## Try it from these pages {#try-it}
+
+Every endpoint has a page of its own with its fields, a sample to copy in curl, PowerShell, PHP, Python or Node.js, and an example of what comes back. Fill in the form and the sample follows it.
+
+**Try It** makes the call for real. Open **Your ITFlow** on the endpoint's page, enter your ITFlow's address and an API key, and click **Try It**:
+
+- The call goes straight from your browser to your ITFlow. The docs site never sees it, or your key.
+- The address is remembered in your browser. The key is forgotten when you close the tab.
+- It's your live ITFlow, not a test one. A call that changes something asks first.
+- It needs ITFlow 26.12.15 or later on an `https` address that your browser can open. For one on your own network, Chrome and Edge ask first whether the docs can reach it.
+
+Use a key made for this, with a role that allows no more than you want to try, and revoke it when you're done.
+
 ## Next
 
 - [Requests and responses](/api/requests) - parameters, paging, the client a request is for, and errors
 - [Keys and permissions](/api/permissions) - what a key can see and change
 - [Examples](/api/examples) - an RMM alert, a caller lookup, an asset sync and a time report
-- The reference: [clients and contacts](/api/clients), [tickets](/api/tickets), [projects](/api/projects), [calendar and trips](/api/calendar), [IT documentation](/api/documentation), [billing](/api/billing), [contracts](/api/contracts), [accounts and money](/api/finance), and [tags, categories and roles](/api/lookups)
+
+## Every endpoint {#endpoints}
+
+Each kind of record has its own endpoints:

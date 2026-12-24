@@ -9,13 +9,14 @@ It's a small PHP site with no dependencies. Pages are Markdown files; the site a
 | | |
 |---|---|
 | `content/<section>/<page>.md` | The pages - one Markdown file each |
+| `content/api/reference/<resource>.md` | The API reference - a file for each kind of record, with all its endpoints |
 | `content/index.md` | The home page |
 | `nav.php` | The sections and pages, in order, with their titles in the menu |
 | `config.php` | The site's name, address, version, top-bar links, and redirects from old addresses |
 | `config.local.php` | Your own settings, if any - copy `config.local.example.php` |
 | `assets/img/shots/` | The screenshots (WebP) |
 | `assets/css`, `assets/js`, `assets/fonts`, `assets/vendor` | The look, search and zoom; Inter and Font Awesome, served locally |
-| `includes/` | The Markdown renderer and the page layout |
+| `includes/` | The Markdown renderer, the page layout and the API reference |
 | `index.php` | The router, when served by PHP |
 | `build.php` | Exports the site to plain HTML, and checks links |
 
@@ -70,9 +71,45 @@ The first paragraph says what the thing is and why you'd use it.
 
 A new section is a new folder in `content/` and a new entry in `nav.php`, with an icon (a Font Awesome name) and a one-line summary for the home page.
 
+## The API reference
+
+Each kind of record in ITFlow's `api/v1` has a file, `content/api/reference/<resource>.md`, named for its folder there. It's drawn as a page for the record and one for each endpoint, at `/api/<resource>/<action>`, with the fields as a form, samples in each language, an example of what comes back and **Try It**. `nav.php` lists the resources by group under the API's `reference`.
+
+An endpoint is a heading, what the key's role needs, what it does, its fields, anything else worth knowing, and one or more examples:
+
+````markdown
+## POST create.php - Add a note
+
+Needs: Modify on Clients
+
+Adds a note to a contact, written by the key's agent.
+
+| Field | Type | Notes |
+|---|---|---|
+| `contact_id` | id, required | The contact |
+| `contact_note` | long text, required | What it says |
+
+### Example: A call
+
+```request
+{ "contact_id": 2, "contact_note": "Asked for a quote." }
+```
+
+```response 200
+{ "success": "True", "count": "1", "data": [ { "insert_id": 23 } ] }
+```
+````
+
+- A field's type is `text`, `long text`, `email`, `number`, `id`, `ids`, `list`, `date`, `time`, `date and time`, `yes or no`, `password`, `JSON` or `choice: Low, Medium, High`, with `, required` after it when the call needs it. It decides the box the form has and how the value is sent.
+- A GET's table starts with `Parameter` instead of `Field`.
+- The first example is the one shown to begin with. Its values stand behind the empty boxes.
+- The examples are real calls to the demo. Run a new one and paste what came back.
+
+**Try It** calls the reader's own ITFlow from their browser. ITFlow answers it from `https://docs.itflow.org` only (`API_DOCS_ORIGIN` in its `api/v1/validate_api_key.php`), so it doesn't work from a copy of the docs at another address.
+
 ## Search
 
-Search runs in the browser, over every page - no server or service needed. Its index is made from the pages as they are: by `index.php` when served by PHP, and by `build.php` in an export. <kbd>Ctrl</kbd>+<kbd>K</kbd> or <kbd>/</kbd> opens it.
+Search runs in the browser, over every page - no server or service needed. An endpoint of the API is found by its title, address and fields, and comes after the guides unless the words are about the API. Its index is made from the pages as they are: by `index.php` when served by PHP, and by `build.php` in an export. <kbd>Ctrl</kbd>+<kbd>K</kbd> or <kbd>/</kbd> opens it.
 
 ## Check and export
 

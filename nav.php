@@ -5,6 +5,7 @@
  * A page's file is content/<section>/<page>.md, and its address /<section>/<page>.
  * Add a page by adding a line here and its file. The title here is the one in
  * the menu; the page's own title (at the top of its file) can be longer.
+ * The API's endpoints are listed by group under its 'reference' - see includes/reference.php.
  */
 
 defined('ITFLOW_DOCS') || exit;
@@ -181,15 +182,22 @@ return [
             'requests' => 'Requests and responses',
             'permissions' => 'Keys and permissions',
             'examples' => 'Examples',
-            'clients' => 'Clients and contacts',
-            'tickets' => 'Tickets',
-            'projects' => 'Projects',
-            'calendar' => 'Calendar and trips',
-            'documentation' => 'IT documentation',
-            'billing' => 'Billing and expenses',
-            'contracts' => 'Contracts',
-            'finance' => 'Accounts and money',
-            'lookups' => 'Tags, categories and roles',
+        ],
+        // The endpoints, by group - each a folder in ITFlow's api/v1 and a file in content/api/reference
+        'reference' => [
+            'Clients and contacts' => ['clients', 'contacts', 'contact_notes', 'portal_invites', 'locations', 'vendors', 'vendor_contacts'],
+            'Service desk' => ['tickets', 'ticket_replies', 'ticket_ccs', 'tasks', 'task_approvals', 'recurring_tickets', 'technicians', 'kb_articles'],
+            'Projects and calendar' => ['projects', 'calendars', 'events', 'trips'],
+            'IT documentation' => [
+                'assets', 'asset_interfaces', 'asset_notes', 'networks', 'network_ips', 'racks', 'rack_units', 'credentials', 'software', 'software_keys',
+                'domains', 'certificates', 'services', 'documents', 'files', 'folders',
+            ],
+            'Billing' => [
+                'invoices', 'invoice_items', 'payments', 'recurring_invoices', 'recurring_invoice_items', 'quotes', 'quote_items', 'products', 'taxes',
+                'contracts', 'contract_hours',
+            ],
+            'Finance' => ['expenses', 'recurring_expenses', 'revenues', 'accounts', 'transfers'],
+            'Tags, categories and roles' => ['tags', 'categories', 'roles'],
         ],
     ],
     'install' => [

@@ -55,7 +55,7 @@ In **New Credential**, or **Edit** on one you have, set **Password stored** to *
 - Moving a login that has a password in ITFlow to an external vault takes its password, 2FA secret and [earlier passwords](#earlier) out of ITFlow when you save. The window says so first.
 - To keep a password in ITFlow again, set **Password stored** back to **In ITFlow** and type the password.
 
-To import them, give the link in an **External Vault** column and leave **Password** and **TOTP** empty. The [API](/api/documentation#credentials) takes it as `credential_external_url`.
+To import them, give the link in an **External Vault** column and leave **Password** and **TOTP** empty. The [API](/api/credentials) takes it as `credential_external_url`.
 
 ## Look at a password
 

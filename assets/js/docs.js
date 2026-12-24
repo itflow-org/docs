@@ -49,7 +49,7 @@
     });
 
     // Keep the current page in view in a long menu
-    var current = document.querySelector('.nav-pages a.is-current');
+    var current = document.querySelector('.nav-pages a.is-current, .api-menu a.is-current');
     if (current && current.scrollIntoView) {
         var scroller = document.querySelector('.sidebar-scroll');
         if (scroller && current.offsetTop > scroller.clientHeight - 80) {
@@ -137,6 +137,9 @@
     function search(query) {
         var terms = fold(query).split(/\s+/).filter(Boolean);
         if (!terms.length) { return []; }
+        // The API has an endpoint for most things the docs cover: its pages come after theirs, and
+        // before them when the words are about the API or the reader is in it
+        var aboutApi = document.querySelector('.api-menu') || /\bapi\b|endpoint|_|\.php/i.test(query);
         var found = [];
         window.DOCS_INDEX.forEach(function (page) {
             var title = fold(page.t), section = fold(page.s), desc = fold(page.d), text = fold(page.x);
@@ -166,6 +169,7 @@
                 if (title.indexOf(phrase) >= 0) { score += 25; }
                 if (text.indexOf(phrase) >= 0) { score += 8; }
             }
+            if (page.api) { score *= aboutApi ? 3 : .3; }
             found.push({ page: page, score: score, head: bestHead });
         });
         found.sort(function (a, b) { return b.score - a.score; });

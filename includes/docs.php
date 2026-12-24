@@ -14,6 +14,7 @@ define('DOCS_ROOT', dirname(__DIR__));
 
 require DOCS_ROOT . '/config.php';
 require __DIR__ . '/markdown.php';
+require __DIR__ . '/reference.php';
 
 $nav = require DOCS_ROOT . '/nav.php';
 
@@ -42,6 +43,9 @@ function docsPages()
                     'section' => $sectionSlug,
                     'section_title' => $section['title'],
                 ];
+            }
+            if (!empty($section['reference'])) {
+                $pages += apiPages();
             }
         }
     }
@@ -122,6 +126,9 @@ function docsWarn($message)
 /* A page's file, front matter and HTML. Null when there is no such page. */
 function docsLoad($slug)
 {
+    if (isset(docsPages()[$slug]['resource'])) {
+        return apiLoad($slug);
+    }
     $file = DOCS_ROOT . '/content/' . ($slug === '' ? 'index' : $slug) . '.md';
     if (!is_file($file)) {
         return null;
@@ -129,6 +136,9 @@ function docsLoad($slug)
     [$meta, $markdown] = DocsMarkdown::split(file_get_contents($file));
     $md = new DocsMarkdown('docLink', 'shotHref');
     $html = $md->render($markdown);
+    if (($meta['list'] ?? '') === 'endpoints') {
+        $html .= apiIndex();
+    }
     return [
         'slug' => $slug,
         'file' => $file,
@@ -159,6 +169,11 @@ function docsSearchIndex()
             continue;
         }
         $text = $page['html'];
+        if (isset($info['resource'])) {
+            // An endpoint is found by its title, what it does, its address and its fields
+            $address = $info['action'] !== '' ? $info['resource'] . '/' . $info['action'] . '.php ' : '';
+            $text = $address . implode(' ', array_keys($page['endpoint']['fields'] ?? []));
+        }
         $text = preg_replace('#<(h[1-4]|figcaption)[^>]*>.*?</\1>#s', ' ', $text);
         $text = preg_replace('#<[^>]+>#', ' ', $text);
         $text = html_entity_decode($text, ENT_QUOTES, 'UTF-8');
@@ -172,7 +187,7 @@ function docsSearchIndex()
                 return [$h['id'], $h['text']];
             }, $page['toc']),
             'x' => mb_substr($text, 0, 20000),
-        ];
+        ] + (isset($info['resource']) ? ['api' => 1] : []);
     }
     return $index;
 }
@@ -197,6 +212,7 @@ function docsLayout($slug, $title, $description, $body, array $toc = [])
     $pages = docsPages();
     $current = $slug !== null && isset($pages[$slug]) ? $pages[$slug] : null;
     $isHome = $slug === '';
+    $isApi = $current && !empty($nav[$current['section']]['reference']);
     $fullTitle = $isHome ? $docs['name'] : $title . ' - ' . $docs['name'];
     $canonical = rtrim($docs['url'], '/') . '/' . ($slug ?? '');
 
@@ -216,6 +232,7 @@ function docsLayout($slug, $title, $description, $body, array $toc = [])
     <link rel="icon" href="<?= e(asset('assets/img/favicon.svg')) ?>" type="image/svg+xml">
     <link rel="stylesheet" href="<?= e(asset('assets/vendor/fontawesome/css/all.min.css')) ?>">
     <link rel="stylesheet" href="<?= e(asset('assets/css/docs.css')) ?>">
+    <?php if ($isApi) { ?><link rel="stylesheet" href="<?= e(asset('assets/css/reference.css')) ?>"><?php } ?>
     <script>
         (function () {
             var d = document.documentElement, t = null;
@@ -241,6 +258,7 @@ function docsLayout($slug, $title, $description, $body, array $toc = [])
         <span class="search-button-keys" aria-hidden="true"><kbd>Ctrl</kbd><kbd>K</kbd></span>
     </button>
     <nav class="topbar-links" aria-label="ITFlow">
+        <a href="<?= e(docHref('api/overview')) ?>">API</a>
         <a href="<?= e($docs['website_url']) ?>">itflow.org</a>
         <a href="<?= e($docs['forum_url']) ?>">Forum</a>
         <a class="topbar-github" href="<?= e($docs['github_url']) ?>" title="ITFlow on GitHub"><i class="fab fa-github" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
@@ -254,6 +272,9 @@ function docsLayout($slug, $title, $description, $body, array $toc = [])
 <div class="shell">
     <aside class="sidebar" id="sidebar" aria-label="Documentation">
         <div class="sidebar-scroll">
+            <?php if ($isApi) {
+                echo apiSidebar($slug);
+            } else { ?>
             <a class="sidebar-home<?= $isHome ? ' is-current' : '' ?>" href="<?= e(docHref('')) ?>"><i class="fas fa-house" aria-hidden="true"></i>Home</a>
             <?php foreach ($nav as $sectionSlug => $section) {
                 $open = $current && $current['section'] === $sectionSlug; ?>
@@ -270,7 +291,7 @@ function docsLayout($slug, $title, $description, $body, array $toc = [])
                         <?php } ?>
                     </ul>
                 </div>
-            <?php } ?>
+            <?php } } ?>
         </div>
     </aside>
     <div class="nav-backdrop" data-nav-backdrop></div>
@@ -309,6 +330,8 @@ function docsLayout($slug, $title, $description, $body, array $toc = [])
     <p class="zoom-caption" data-zoom-caption></p>
 </dialog>
 
+<?php if (isset($current['resource'])) { ?><script src="<?= e(asset('assets/js/reference.js')) ?>" defer></script>
+<?php } ?>
 <script src="<?= e(asset('assets/js/docs.js')) ?>" data-index="<?= e(asset('assets/search-index.js')) ?>" data-root="<?= e(docsRoot()) ?>" data-ext="<?= $docsMode === 'export' ? '.html' : '' ?>" data-home="<?= e(docHref('')) ?>" defer></script>
 </body>
 </html>
@@ -328,11 +351,12 @@ function docsRenderPage($slug, $placeholder = false)
     if (!$page) {
         return null;
     }
+    if (isset($page['endpoint'])) {
+        return apiRenderEndpoint($page);
+    }
     $info = docsPages()[$slug];
     $title = $page['meta']['title'] ?? $info['title'];
     $description = $page['meta']['description'] ?? '';
-    [$prev, $next] = docsNeighbours($slug);
-    $pages = docsPages();
 
     ob_start(); ?>
     <article class="doc">
@@ -362,14 +386,7 @@ function docsRenderPage($slug, $placeholder = false)
             <p class="edit-link"><a href="<?= e(str_replace('{path}', $slug . '.md', $docs['edit_url'])) ?>"><i class="fas fa-pen" aria-hidden="true"></i>Suggest a change to this page</a></p>
         <?php } ?>
 
-        <nav class="pager" aria-label="Next and previous">
-            <?php if ($prev) { ?>
-                <a class="pager-prev" href="<?= e(docHref($prev)) ?>"><span class="pager-label"><i class="fas fa-arrow-left" aria-hidden="true"></i>Previous</span><span class="pager-title"><?= e($pages[$prev]['title']) ?></span></a>
-            <?php } else { ?><span></span><?php } ?>
-            <?php if ($next) { ?>
-                <a class="pager-next" href="<?= e(docHref($next)) ?>"><span class="pager-label">Next<i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="pager-title"><?= e($pages[$next]['title']) ?></span></a>
-            <?php } ?>
-        </nav>
+        <?= docsPager($slug) ?>
     </article>
     <?php if ($page['toc']) { ?>
         <aside class="toc" aria-label="On this page">
@@ -384,6 +401,24 @@ function docsRenderPage($slug, $placeholder = false)
     $body = ob_get_clean();
 
     return docsLayout($slug, $title, $description ?: $docs['description'], $body, $page['toc']);
+}
+
+/* Links to the page before and the page after */
+function docsPager($slug)
+{
+    $pages = docsPages();
+    [$prev, $next] = docsNeighbours($slug);
+    ob_start(); ?>
+    <nav class="pager" aria-label="Next and previous">
+        <?php if ($prev) { ?>
+            <a class="pager-prev" href="<?= e(docHref($prev)) ?>"><span class="pager-label"><i class="fas fa-arrow-left" aria-hidden="true"></i>Previous</span><span class="pager-title"><?= e($pages[$prev]['title']) ?></span></a>
+        <?php } else { ?><span></span><?php } ?>
+        <?php if ($next) { ?>
+            <a class="pager-next" href="<?= e(docHref($next)) ?>"><span class="pager-label">Next<i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="pager-title"><?= e($pages[$next]['title']) ?></span></a>
+        <?php } ?>
+    </nav>
+    <?php
+    return ob_get_clean();
 }
 
 /* "Billing > Invoices" as a path with arrows */
@@ -430,6 +465,9 @@ function docsRenderHome()
                         <?php } ?>
                         <?php if (count($section['pages']) > 5) { ?>
                             <li class="home-card-more"><a href="<?= e(docHref(docsFirstPage($sectionSlug))) ?>"><?= count($section['pages']) - 5 ?> more<i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
+                        <?php } ?>
+                        <?php if (!empty($section['reference'])) { ?>
+                            <li class="home-card-more"><a href="<?= e(docHref(docsFirstPage($sectionSlug), 'endpoints')) ?>">Every endpoint<i class="fas fa-arrow-right" aria-hidden="true"></i></a></li>
                         <?php } ?>
                     </ul>
                 </div>

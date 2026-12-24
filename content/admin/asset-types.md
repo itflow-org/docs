@@ -25,7 +25,7 @@ Add a type for anything ITFlow doesn't have one for - a badge reader, a kiosk, a
 
 ![The New Asset Type window](adm-asset-type-new.webp "A new type, started from Server: its name, group, colour and icon")
 
-A new type comes after ITFlow's in its group in the type pickers - after Server and NAS for a hypervisor - and it works everywhere theirs do: the asset form and page, the quick look, the **Details** column on the assets list, exports and imports, products and receiving, racks and the [API](/api/documentation#assets-details). A type with **Ports** or **SFP ports** gets a port map on its page, like a switch.
+A new type comes after ITFlow's in its group in the type pickers - after Server and NAS for a hypervisor - and it works everywhere theirs do: the asset form and page, the quick look, the **Details** column on the assets list, exports and imports, products and receiving, racks and the [API](/api/assets/create#details). A type with **Ports** or **SFP ports** gets a port map on its page, like a switch.
 
 **New Type from It**, in a built-in type's menu, starts one from that type. **Copy**, in one of yours, starts a new one from it, its own details and all.
 

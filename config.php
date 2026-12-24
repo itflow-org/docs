@@ -49,6 +49,12 @@ $redirects = [
     'finance/income' => 'finance/payments',
     'admin/labor-costs' => 'admin/users#labor-costs',
     'ticket_email_parse' => 'admin/tickets#email-to-ticket',
+    // The API reference, from when it was a page for each area
+    'api/calendar' => 'api/events',
+    'api/documentation' => 'api/assets',
+    'api/billing' => 'api/invoices',
+    'api/finance' => 'api/accounts',
+    'api/lookups' => 'api/tags',
     // The old wiki's pages, which people may have bookmarked
     'installation_script' => 'install/install-script',
     'installation_apt' => 'install/manual',

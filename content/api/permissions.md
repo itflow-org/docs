@@ -25,7 +25,7 @@ What a call does sets the level it needs in that area:
 |---|---|
 | `read.php`, `technicians/time.php`, `files/download.php` | Read |
 | `create.php`, `update.php`, `archive.php`, `unarchive.php`, and the calls that move a record along - `resolve.php`, `close.php`, `reopen.php`, `complete.php`, `send.php`, `mark_sent.php`, `cancel.php`, `accept.php`, `decline.php`, `approve.php`, `invoice.php`, `raise.php`, `apply_template.php`, `seats.php`, `renew.php`, `activate.php`, `skip.php`, `record.php`, `move_on.php`, `withdraw.php`, `draw.php`, `put_back.php`, `recurring.php`, `unlink.php`, `status.php` | Modify |
-| `delete.php` | Full - but Modify for `ticket_ccs/delete.php`, as [taking a CC off](/api/tickets#ccs-delete) on the ticket page needs |
+| `delete.php` | Full - but Modify for `ticket_ccs/delete.php`, as [taking a CC off](/api/ticket_ccs/delete) on the ticket page needs |
 
 An admin role can do everything. When the agent doesn't have the level, the call is turned away with a 403 that says what's missing:
 
@@ -45,14 +45,14 @@ A call for something of a module switched off in [Admin > Settings > Modules](/a
 }
 ```
 
-[Calendar events](/api/calendar#events) and [trips](/api/calendar#trips) have their own rules, as on their pages: an event with no client is anyone's, and anyone logs their own trips. [Tags](/api/lookups#tags) and [categories](/api/lookups#categories) follow the kind of record they're for. An asset's tags need Support, and expense categories need Financial. Only admins can make and delete tags. Anyone can read [roles](/api/lookups#roles), but an agent who isn't an admin sees only their own role.
+[Calendar events](/api/events) and [trips](/api/trips) have their own rules, as on their pages: an event with no client is anyone's, and anyone logs their own trips. [Tags](/api/tags) and [categories](/api/categories/read) follow the kind of record they're for. An asset's tags need Support, and expense categories need Financial. Only admins can make and delete tags. Anyone can read [roles](/api/roles/read), but an agent who isn't an admin sees only their own role.
 
 ## Which clients a key sees {#clients}
 
 An agent can be limited to some clients, in **Admin > Users** under **Client access**. Their key is limited the same way:
 
 - **Reads** return only records of the clients they can see, and records that belong to no client. Asking for another client's record finds nothing.
-- **Writes** have to name, in `client_id`, a client they can see. A key limited to some clients can't create or change records that belong to no client - apart from [Knowledge Base articles](/api/tickets#knowledge-base), which are no client's and take no `client_id`, as on their pages.
+- **Writes** have to name, in `client_id`, a client they can see. A key limited to some clients can't create or change records that belong to no client - apart from [Knowledge Base articles](/api/kb_articles), which are no client's and take no `client_id`, as on their pages.
 
 A write for a client outside the agent's access is turned away:
 
@@ -67,7 +67,7 @@ An agent who can see every client - every admin, and anyone whose access isn't l
 
 ## Credentials {#credentials}
 
-Usernames, passwords and 2FA keys in ITFlow are encrypted. To read or write [credentials](/api/documentation#credentials), send the key's **credential decryption password** as `api_key_decrypt_password`. It was shown with the key when the key was made. Opening the vault with it is slow by design, so a call that reads or writes credentials takes about half a second longer than one that doesn't.
+Usernames, passwords and 2FA keys in ITFlow are encrypted. To read or write [credentials](/api/credentials), send the key's **credential decryption password** as `api_key_decrypt_password`. It was shown with the key when the key was made. Opening the vault with it is slow by design, so a call that reads or writes credentials takes about half a second longer than one that doesn't.
 
 It goes in a JSON body - on a read too, so a GET request carries a body:
 
