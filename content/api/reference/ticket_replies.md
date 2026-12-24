@@ -16,8 +16,12 @@ Lists replies and notes, or gets one.
 | `type` | choice: Internal, Public, Client | `Internal` (notes), `Public` (replies to the client) or `Client` (the client's own replies) |
 | `include_archived` | yes or no | `1` to include archived replies |
 | `client_id` | id | Just replies on this client's tickets |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
+
+The answer has a `total` only with `ticket_id`.
 
 `ticket_reply_by` is an agent's id on Internal and Public replies, and a contact's id on Client replies. `ticket_reply_by_name` is their name either way.
 
@@ -35,6 +39,7 @@ Lists replies and notes, or gets one.
 {
   "success": "True",
   "count": 7,
+  "total": 7,
   "data": [
     {
       "ticket_reply_id": "131",
@@ -235,6 +240,7 @@ Lists replies and notes, or gets one.
 {
   "success": "True",
   "count": 5,
+  "total": 5,
   "data": [
     {
       "ticket_reply_id": "132",

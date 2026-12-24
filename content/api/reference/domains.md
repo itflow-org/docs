@@ -14,6 +14,7 @@ Lists domains, or finds one by its name. Archived domains are left out.
 | `domain_id` | id | Just this domain |
 | `domain_name` | text | The domain with this name, such as `ravenwooddental.example` |
 | `client_id` | id | Just this client's domains |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -29,6 +30,7 @@ Lists domains, or finds one by its name. Archived domains are left out.
 {
   "success": "True",
   "count": 2,
+  "total": 28,
   "data": [
     {
       "domain_id": "1",
@@ -100,6 +102,7 @@ Lists domains, or finds one by its name. Archived domains are left out.
 {
   "success": "True",
   "count": 1,
+  "total": 1,
   "data": [
     {
       "domain_id": "1",

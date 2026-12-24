@@ -18,6 +18,7 @@ Lists trips, or gets one.
 | `user_id` | id | Just this driver's |
 | `from` | date | Driven on or after this day |
 | `to` | date | Driven on or before this day |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -35,6 +36,7 @@ Each trip has its `driver_name` and `client_name`. `trip_miles` is the whole tri
 {
   "success": "True",
   "count": 2,
+  "total": 169,
   "data": [
     {
       "trip_id": "169",
@@ -106,6 +108,7 @@ Each trip has its `driver_name` and `client_name`. `trip_miles` is the whole tri
 {
   "success": "True",
   "count": 2,
+  "total": 27,
   "data": [
     {
       "trip_id": "46",

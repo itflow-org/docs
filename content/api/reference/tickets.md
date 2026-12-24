@@ -13,8 +13,21 @@ Lists tickets, or gets one.
 |---|---|---|
 | `ticket_id` | id | Just this ticket, with its status's name and colour |
 | `client_id` | id | Just this client's tickets |
+| `open` | yes or no | `1` for tickets neither resolved nor closed, `0` for the rest |
+| `ticket_status` | ids | In this status, by its number: `1` New, `2` Open, `3` On Hold, `4` Resolved, `5` Closed, then your own |
+| `ticket_priority` | list | `Low`, `Medium`, `High` or `Urgent` |
+| `ticket_assigned_to` | ids | Assigned to this [agent](/api/technicians/read). `0` for those assigned to nobody. |
+| `ticket_contact_id` | ids | For this [contact](/api/contacts) |
+| `ticket_asset_id` | ids | For this [asset](/api/assets) |
+| `ticket_project_id` | ids | In this [project](/api/projects). `0` for those in none. |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
+
+The filters go together: each one you add leaves fewer tickets. Those that take an id, and `ticket_priority`, take several with commas between them, and find tickets with any of them - `ticket_status=1,2` is New and Open.
+
+`changed_since` counts a new reply as a change to its ticket.
 
 The list has every ticket - new, open, resolved and closed. `ticket_status` is the status's number: 1 New, 2 Open, 3 On Hold, 4 Resolved and 5 Closed, then any you've added in [Admin > Settings > Tickets > Statuses](/admin/tickets#ticket-statuses).
 
@@ -34,6 +47,7 @@ The list has every ticket - new, open, resolved and closed. `ticket_status` is t
 {
   "success": "True",
   "count": 2,
+  "total": 1867,
   "data": [
     {
       "ticket_id": "1",
@@ -251,6 +265,7 @@ The list has every ticket - new, open, resolved and closed. `ticket_status` is t
 {
   "success": "True",
   "count": 2,
+  "total": 96,
   "data": [
     {
       "ticket_id": "1",
@@ -354,6 +369,409 @@ The list has every ticket - new, open, resolved and closed. `ticket_status` is t
       "ticket_quote_id": "0",
       "ticket_invoice_id": "0",
       "ticket_project_id": "1",
+      "ticket_project_phase_id": "0",
+      "ticket_recurring_ticket_id": "0",
+      "ticket_template_id": "0",
+      "ticket_order": "0",
+      "tags": [],
+      "ticket_people": [],
+      "ticket_ccs": []
+    }
+  ]
+}
+```
+
+### Example: Open, newest first
+
+```request
+{
+  "open": 1,
+  "order": "newest",
+  "limit": 2
+}
+```
+
+```response 200
+{
+  "success": "True",
+  "count": 2,
+  "total": 60,
+  "data": [
+    {
+      "ticket_id": "1866",
+      "ticket_prefix": "TCK-",
+      "ticket_number": "1866",
+      "ticket_source": "Portal",
+      "ticket_category": "78",
+      "ticket_subject": "Storage pool low space warning",
+      "ticket_details": "<p>Monitoring raised a low space alert on the storage pool - under 8% free.</p>",
+      "ticket_priority": "High",
+      "ticket_status": "1",
+      "ticket_sla_id": "2",
+      "ticket_sla_from": null,
+      "ticket_billable": "0",
+      "ticket_schedule": null,
+      "ticket_schedule_end": null,
+      "ticket_onsite": "0",
+      "ticket_vendor_ticket_number": null,
+      "ticket_vendor_waiting_at": null,
+      "ticket_vendor_chased_at": null,
+      "ticket_feedback": null,
+      "ticket_url_key": "dfaFn04SR96KJQWHQtD5xKrzMgkD-qmh",
+      "ticket_created_at": "2026-12-13 13:25:00",
+      "ticket_updated_at": "2026-12-14 16:09:22",
+      "ticket_due_at": null,
+      "ticket_resolved_at": null,
+      "ticket_no_response_at": null,
+      "ticket_archived_at": null,
+      "ticket_first_response_at": null,
+      "ticket_response_due_at": "2026-12-13 14:25:00",
+      "ticket_resolution_due_at": "2026-12-14 05:25:00",
+      "ticket_response_sla_met": null,
+      "ticket_resolution_sla_met": null,
+      "ticket_response_sla_alert_stage": "0",
+      "ticket_resolution_sla_alert_stage": "0",
+      "ticket_closed_at": null,
+      "ticket_created_by": "1",
+      "ticket_assigned_to": "0",
+      "ticket_closed_by": "0",
+      "ticket_vendor_id": "0",
+      "ticket_client_id": "20",
+      "ticket_internal": "0",
+      "ticket_contact_id": "78",
+      "ticket_location_id": "28",
+      "ticket_asset_id": "794",
+      "ticket_quote_id": "0",
+      "ticket_invoice_id": "0",
+      "ticket_project_id": "0",
+      "ticket_project_phase_id": "0",
+      "ticket_recurring_ticket_id": "0",
+      "ticket_template_id": "0",
+      "ticket_order": "0",
+      "tags": [],
+      "ticket_people": [],
+      "ticket_ccs": []
+    },
+    {
+      "ticket_id": "1865",
+      "ticket_prefix": "TCK-",
+      "ticket_number": "1865",
+      "ticket_source": "Agent",
+      "ticket_category": "80",
+      "ticket_subject": "Shared folder permissions wrong after department move",
+      "ticket_details": "<p>Two staff moved departments and can still see their old folders but not the new ones.</p>",
+      "ticket_priority": "Medium",
+      "ticket_status": "2",
+      "ticket_sla_id": "1",
+      "ticket_sla_from": null,
+      "ticket_billable": "1",
+      "ticket_schedule": null,
+      "ticket_schedule_end": null,
+      "ticket_onsite": "0",
+      "ticket_vendor_ticket_number": null,
+      "ticket_vendor_waiting_at": null,
+      "ticket_vendor_chased_at": null,
+      "ticket_feedback": null,
+      "ticket_url_key": "mH9ucL8NvRrrw7cjLa-Zd_95CO8mpgZp",
+      "ticket_created_at": "2026-12-11 12:25:00",
+      "ticket_updated_at": "2026-12-14 10:37:34",
+      "ticket_due_at": null,
+      "ticket_resolved_at": null,
+      "ticket_no_response_at": null,
+      "ticket_archived_at": null,
+      "ticket_first_response_at": "2026-12-11 13:40:00",
+      "ticket_response_due_at": "2026-12-11 16:25:00",
+      "ticket_resolution_due_at": "2026-12-13 12:25:00",
+      "ticket_response_sla_met": "1",
+      "ticket_resolution_sla_met": null,
+      "ticket_response_sla_alert_stage": "0",
+      "ticket_resolution_sla_alert_stage": "0",
+      "ticket_closed_at": null,
+      "ticket_created_by": "1",
+      "ticket_assigned_to": "1",
+      "ticket_closed_by": "0",
+      "ticket_vendor_id": "0",
+      "ticket_client_id": "20",
+      "ticket_internal": "0",
+      "ticket_contact_id": "77",
+      "ticket_location_id": "28",
+      "ticket_asset_id": "0",
+      "ticket_quote_id": "0",
+      "ticket_invoice_id": "0",
+      "ticket_project_id": "0",
+      "ticket_project_phase_id": "0",
+      "ticket_recurring_ticket_id": "0",
+      "ticket_template_id": "0",
+      "ticket_order": "0",
+      "tags": [],
+      "ticket_people": [],
+      "ticket_ccs": []
+    }
+  ]
+}
+```
+
+### Example: An agent's open tickets
+
+```request
+{
+  "open": 1,
+  "ticket_assigned_to": 1,
+  "limit": 2
+}
+```
+
+```response 200
+{
+  "success": "True",
+  "count": 2,
+  "total": 40,
+  "data": [
+    {
+      "ticket_id": "93",
+      "ticket_prefix": "TCK-",
+      "ticket_number": "93",
+      "ticket_source": "Email",
+      "ticket_category": "77",
+      "ticket_subject": "Site internet dropping intermittently",
+      "ticket_details": "<p>Connection drops for a minute or two several times an hour. Affecting card processing and handsets.</p>",
+      "ticket_priority": "High",
+      "ticket_status": "2",
+      "ticket_sla_id": "3",
+      "ticket_sla_from": null,
+      "ticket_billable": "1",
+      "ticket_schedule": "2026-12-15 10:00:00",
+      "ticket_schedule_end": null,
+      "ticket_onsite": "1",
+      "ticket_vendor_ticket_number": "V9DAC92E",
+      "ticket_vendor_waiting_at": null,
+      "ticket_vendor_chased_at": null,
+      "ticket_feedback": null,
+      "ticket_url_key": "WPAnZxBNFJZVRC3PpePLs-vtAeo28NEW",
+      "ticket_created_at": "2026-12-07 11:25:00",
+      "ticket_updated_at": "2026-12-14 16:02:00",
+      "ticket_due_at": null,
+      "ticket_resolved_at": null,
+      "ticket_no_response_at": null,
+      "ticket_archived_at": null,
+      "ticket_first_response_at": "2026-12-07 12:40:00",
+      "ticket_response_due_at": "2026-12-07 11:55:00",
+      "ticket_resolution_due_at": "2026-12-13 17:37:04",
+      "ticket_response_sla_met": "0",
+      "ticket_resolution_sla_met": "0",
+      "ticket_response_sla_alert_stage": "0",
+      "ticket_resolution_sla_alert_stage": "0",
+      "ticket_closed_at": null,
+      "ticket_created_by": "1",
+      "ticket_assigned_to": "1",
+      "ticket_closed_by": "0",
+      "ticket_vendor_id": "13",
+      "ticket_client_id": "1",
+      "ticket_internal": "0",
+      "ticket_contact_id": "4",
+      "ticket_location_id": "1",
+      "ticket_asset_id": "1",
+      "ticket_quote_id": "0",
+      "ticket_invoice_id": "0",
+      "ticket_project_id": "3",
+      "ticket_project_phase_id": "0",
+      "ticket_recurring_ticket_id": "0",
+      "ticket_template_id": "0",
+      "ticket_order": "0",
+      "tags": [],
+      "ticket_people": [],
+      "ticket_ccs": [
+        {
+          "ticket_cc_id": 1,
+          "ticket_cc_name": null,
+          "ticket_cc_email": "mwhitfield@ravenwooddental.example",
+          "ticket_cc_vendor": 0
+        }
+      ]
+    },
+    {
+      "ticket_id": "94",
+      "ticket_prefix": "TCK-",
+      "ticket_number": "94",
+      "ticket_source": "Agent",
+      "ticket_category": "82",
+      "ticket_subject": "New starter setup - workstation, mailbox and access",
+      "ticket_details": "<p>New hire starting a week Monday. Needs the standard build, a mailbox and access to the shared folders.</p>",
+      "ticket_priority": "Medium",
+      "ticket_status": "3",
+      "ticket_sla_id": "1",
+      "ticket_sla_from": null,
+      "ticket_billable": "1",
+      "ticket_schedule": null,
+      "ticket_schedule_end": null,
+      "ticket_onsite": "0",
+      "ticket_vendor_ticket_number": null,
+      "ticket_vendor_waiting_at": null,
+      "ticket_vendor_chased_at": null,
+      "ticket_feedback": null,
+      "ticket_url_key": "rX9PYCifbpWwk0dbWUS7uvf039MQyLNR",
+      "ticket_created_at": "2026-12-11 12:25:00",
+      "ticket_updated_at": null,
+      "ticket_due_at": null,
+      "ticket_resolved_at": null,
+      "ticket_no_response_at": null,
+      "ticket_archived_at": null,
+      "ticket_first_response_at": "2026-12-11 13:40:00",
+      "ticket_response_due_at": "2026-12-11 16:25:00",
+      "ticket_resolution_due_at": "2026-12-13 12:25:00",
+      "ticket_response_sla_met": "1",
+      "ticket_resolution_sla_met": null,
+      "ticket_response_sla_alert_stage": "0",
+      "ticket_resolution_sla_alert_stage": "0",
+      "ticket_closed_at": null,
+      "ticket_created_by": "1",
+      "ticket_assigned_to": "1",
+      "ticket_closed_by": "0",
+      "ticket_vendor_id": "0",
+      "ticket_client_id": "1",
+      "ticket_internal": "0",
+      "ticket_contact_id": "1",
+      "ticket_location_id": "1",
+      "ticket_asset_id": "14",
+      "ticket_quote_id": "0",
+      "ticket_invoice_id": "0",
+      "ticket_project_id": "3",
+      "ticket_project_phase_id": "0",
+      "ticket_recurring_ticket_id": "0",
+      "ticket_template_id": "0",
+      "ticket_order": "0",
+      "tags": [],
+      "ticket_people": [],
+      "ticket_ccs": []
+    }
+  ]
+}
+```
+
+### Example: Changed since
+
+```request
+{
+  "changed_since": "2026-12-14T00:00:00Z",
+  "limit": 2
+}
+```
+
+```response 200
+{
+  "success": "True",
+  "count": 2,
+  "total": 8,
+  "data": [
+    {
+      "ticket_id": "93",
+      "ticket_prefix": "TCK-",
+      "ticket_number": "93",
+      "ticket_source": "Email",
+      "ticket_category": "77",
+      "ticket_subject": "Site internet dropping intermittently",
+      "ticket_details": "<p>Connection drops for a minute or two several times an hour. Affecting card processing and handsets.</p>",
+      "ticket_priority": "High",
+      "ticket_status": "2",
+      "ticket_sla_id": "3",
+      "ticket_sla_from": null,
+      "ticket_billable": "1",
+      "ticket_schedule": "2026-12-15 10:00:00",
+      "ticket_schedule_end": null,
+      "ticket_onsite": "1",
+      "ticket_vendor_ticket_number": "V9DAC92E",
+      "ticket_vendor_waiting_at": null,
+      "ticket_vendor_chased_at": null,
+      "ticket_feedback": null,
+      "ticket_url_key": "WPAnZxBNFJZVRC3PpePLs-vtAeo28NEW",
+      "ticket_created_at": "2026-12-07 11:25:00",
+      "ticket_updated_at": "2026-12-14 16:02:00",
+      "ticket_due_at": null,
+      "ticket_resolved_at": null,
+      "ticket_no_response_at": null,
+      "ticket_archived_at": null,
+      "ticket_first_response_at": "2026-12-07 12:40:00",
+      "ticket_response_due_at": "2026-12-07 11:55:00",
+      "ticket_resolution_due_at": "2026-12-13 17:37:04",
+      "ticket_response_sla_met": "0",
+      "ticket_resolution_sla_met": "0",
+      "ticket_response_sla_alert_stage": "0",
+      "ticket_resolution_sla_alert_stage": "0",
+      "ticket_closed_at": null,
+      "ticket_created_by": "1",
+      "ticket_assigned_to": "1",
+      "ticket_closed_by": "0",
+      "ticket_vendor_id": "13",
+      "ticket_client_id": "1",
+      "ticket_internal": "0",
+      "ticket_contact_id": "4",
+      "ticket_location_id": "1",
+      "ticket_asset_id": "1",
+      "ticket_quote_id": "0",
+      "ticket_invoice_id": "0",
+      "ticket_project_id": "3",
+      "ticket_project_phase_id": "0",
+      "ticket_recurring_ticket_id": "0",
+      "ticket_template_id": "0",
+      "ticket_order": "0",
+      "tags": [],
+      "ticket_people": [],
+      "ticket_ccs": [
+        {
+          "ticket_cc_id": 1,
+          "ticket_cc_name": null,
+          "ticket_cc_email": "mwhitfield@ravenwooddental.example",
+          "ticket_cc_vendor": 0
+        }
+      ]
+    },
+    {
+      "ticket_id": "374",
+      "ticket_prefix": "TCK-",
+      "ticket_number": "374",
+      "ticket_source": "Portal",
+      "ticket_category": "92",
+      "ticket_subject": "Laptop screen cracked - needs replacement",
+      "ticket_details": "<p>Laptop was dropped in transit. Screen is cracked and the display is unusable.</p>",
+      "ticket_priority": "Medium",
+      "ticket_status": "1",
+      "ticket_sla_id": "1",
+      "ticket_sla_from": null,
+      "ticket_billable": "1",
+      "ticket_schedule": null,
+      "ticket_schedule_end": null,
+      "ticket_onsite": "0",
+      "ticket_vendor_ticket_number": null,
+      "ticket_vendor_waiting_at": null,
+      "ticket_vendor_chased_at": null,
+      "ticket_feedback": null,
+      "ticket_url_key": "GSsC7WgPevfz32aC13nuWk5VTZ2RTF_r",
+      "ticket_created_at": "2026-12-13 13:25:00",
+      "ticket_updated_at": "2026-12-14 03:15:12",
+      "ticket_due_at": null,
+      "ticket_resolved_at": null,
+      "ticket_no_response_at": null,
+      "ticket_archived_at": null,
+      "ticket_first_response_at": null,
+      "ticket_response_due_at": "2026-12-13 17:25:00",
+      "ticket_resolution_due_at": "2026-12-15 13:25:00",
+      "ticket_response_sla_met": null,
+      "ticket_resolution_sla_met": null,
+      "ticket_response_sla_alert_stage": "0",
+      "ticket_resolution_sla_alert_stage": "0",
+      "ticket_closed_at": null,
+      "ticket_created_by": "1",
+      "ticket_assigned_to": "0",
+      "ticket_closed_by": "0",
+      "ticket_vendor_id": "0",
+      "ticket_client_id": "3",
+      "ticket_internal": "0",
+      "ticket_contact_id": "12",
+      "ticket_location_id": "5",
+      "ticket_asset_id": "142",
+      "ticket_quote_id": "0",
+      "ticket_invoice_id": "0",
+      "ticket_project_id": "0",
       "ticket_project_phase_id": "0",
       "ticket_recurring_ticket_id": "0",
       "ticket_template_id": "0",

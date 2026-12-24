@@ -45,7 +45,7 @@ curl "https://itflow.example.com/api/v1/tickets/read.php?client_id=12" \
 
 Don't put the key in the address as `?api_key=` - your web server's access log keeps the address of every request, key and all, so ITFlow turns it away. See [Your key](/api/requests#key).
 
-[The API section](/api/overview) has everything else: how to call it, what a key can see, examples, and every endpoint.
+[The API section](/api/overview) has everything else: how to call it, what a key can see, examples, and every endpoint. **API Reference** on the API Keys page opens it.
 
 > [!WARNING]
 > Treat a key like a password: it can do whatever its agent can. Give it an expiry date, give it an agent with only the access it needs, and revoke it when the system using it is retired.

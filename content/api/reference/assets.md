@@ -19,6 +19,8 @@ Lists assets, or finds one by its name, serial number, MAC address or link.
 | `asset_uri` | text | Assets with this link |
 | `asset_uri_2` | text | Assets with this link |
 | `client_id` | id | Just this client's assets |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -42,6 +44,7 @@ The list and `asset_mac` include each asset's primary network interface - its IP
 {
   "success": "True",
   "count": 2,
+  "total": 799,
   "data": [
     {
       "asset_id": "1",
@@ -216,6 +219,7 @@ The list and `asset_mac` include each asset's primary network interface - its IP
 {
   "success": "True",
   "count": 1,
+  "total": 1,
   "data": [
     {
       "asset_id": "1",
@@ -251,6 +255,131 @@ The list and `asset_mac` include each asset's primary network interface - its IP
       "tags": [],
       "asset_specs": {},
       "asset_contact_ids": [],
+      "asset_rmm": []
+    }
+  ]
+}
+```
+
+### Example: Changed since
+
+```request
+{
+  "changed_since": "2026-08-01",
+  "limit": 2
+}
+```
+
+```response 200
+{
+  "success": "True",
+  "count": 2,
+  "total": 3,
+  "data": [
+    {
+      "asset_id": "435",
+      "asset_type": "Access Point",
+      "asset_name": "CCR-AP-01",
+      "asset_description": "Ceiling mounted wireless access point",
+      "asset_make": "Ubiquiti",
+      "asset_model": "U6-Pro",
+      "asset_serial": "BACB134305",
+      "asset_os": "UniFi AP firmware 6.6",
+      "asset_uri": "https://192.168.10.15",
+      "asset_uri_2": null,
+      "asset_uri_client": null,
+      "asset_status": "Deployed",
+      "asset_purchase_reference": "PO-916ECC",
+      "asset_purchase_date": "2026-08-08",
+      "asset_warranty_expire": "2029-08-08",
+      "asset_install_date": "2026-08-15",
+      "asset_photo": null,
+      "asset_physical_location": "Ceiling - open office",
+      "asset_notes": "",
+      "asset_favorite": "0",
+      "asset_created_at": "2026-08-15 12:00:00",
+      "asset_updated_at": null,
+      "asset_archived_at": null,
+      "asset_accessed_at": "2026-11-29 09:30:00",
+      "asset_vendor_id": "26",
+      "asset_location_id": "15",
+      "asset_client_id": "10",
+      "asset_product_id": "0",
+      "asset_invoice_id": "0",
+      "asset_invoice_item_id": "0",
+      "interface_id": "340",
+      "interface_name": "mgmt0",
+      "interface_description": "Management interface",
+      "interface_type": "Ethernet",
+      "interface_mac": "02:C6:C2:23:D1:01",
+      "interface_ip": "192.168.10.15",
+      "interface_nat_ip": null,
+      "interface_ipv6": null,
+      "interface_vlans": null,
+      "interface_notes": null,
+      "interface_primary": "1",
+      "interface_created_at": "2026-08-15 12:05:00",
+      "interface_updated_at": null,
+      "interface_archived_at": null,
+      "interface_network_id": "34",
+      "interface_asset_id": "435",
+      "tags": [],
+      "asset_specs": {},
+      "asset_contact_ids": [],
+      "asset_rmm": []
+    },
+    {
+      "asset_id": "442",
+      "asset_type": "Laptop",
+      "asset_name": "CCR-LT-01",
+      "asset_description": "Mobile staff laptop",
+      "asset_make": "Framework",
+      "asset_model": "Laptop 13",
+      "asset_serial": "0F2A8C5016",
+      "asset_os": "Pop!_OS 22.04 LTS",
+      "asset_uri": "",
+      "asset_uri_2": null,
+      "asset_uri_client": null,
+      "asset_status": "Deployed",
+      "asset_purchase_reference": "PO-2E0E00",
+      "asset_purchase_date": "2026-08-08",
+      "asset_warranty_expire": "2029-08-08",
+      "asset_install_date": "2026-08-15",
+      "asset_photo": null,
+      "asset_physical_location": "Staff desk",
+      "asset_notes": "",
+      "asset_favorite": "0",
+      "asset_created_at": "2026-08-15 12:00:00",
+      "asset_updated_at": null,
+      "asset_archived_at": null,
+      "asset_accessed_at": "2026-12-12 09:30:00",
+      "asset_vendor_id": "26",
+      "asset_location_id": "15",
+      "asset_client_id": "10",
+      "asset_product_id": "0",
+      "asset_invoice_id": "0",
+      "asset_invoice_item_id": "0",
+      "interface_id": null,
+      "interface_name": null,
+      "interface_description": null,
+      "interface_type": null,
+      "interface_mac": null,
+      "interface_ip": null,
+      "interface_nat_ip": null,
+      "interface_ipv6": null,
+      "interface_vlans": null,
+      "interface_notes": null,
+      "interface_primary": null,
+      "interface_created_at": null,
+      "interface_updated_at": null,
+      "interface_archived_at": null,
+      "interface_network_id": null,
+      "interface_asset_id": null,
+      "tags": [],
+      "asset_specs": {},
+      "asset_contact_ids": [
+        37
+      ],
       "asset_rmm": []
     }
   ]

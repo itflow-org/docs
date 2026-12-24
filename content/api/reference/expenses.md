@@ -15,8 +15,17 @@ Lists expenses, or gets one.
 |---|---|---|
 | `expense_id` | id | Just this expense |
 | `client_id` | id | Just this client's expenses. `0` for those that aren't a client's. |
+| `expense_vendor_id` | ids | To this [vendor](/api/vendors) |
+| `expense_category_id` | ids | In this [category](/api/categories/read) |
+| `expense_account_id` | ids | Paid from this [account](/api/accounts) |
+| `from` | date | Dated on or after this day |
+| `to` | date | Dated on or before this day |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
+
+The vendor, category and account each take several ids with commas between them.
 
 ### Example: List
 
@@ -30,6 +39,7 @@ Lists expenses, or gets one.
 {
   "success": "True",
   "count": 2,
+  "total": 611,
   "data": [
     {
       "expense_id": "1",
@@ -90,6 +100,86 @@ Lists expenses, or gets one.
       "expense_paid_by": "0",
       "expense_reimbursement_id": null,
       "expense_reconciliation_id": "3"
+    }
+  ]
+}
+```
+
+### Example: A month
+
+```request
+{
+  "from": "2026-11-01",
+  "to": "2026-11-30",
+  "limit": 2
+}
+```
+
+```response 200
+{
+  "success": "True",
+  "count": 2,
+  "total": 18,
+  "data": [
+    {
+      "expense_id": "36",
+      "expense_description": "Backup storage and licensing for Blackburn and Meyer LLP",
+      "expense_amount": "101.00",
+      "expense_tax_id": "0",
+      "expense_tax_amount": "0.00",
+      "expense_currency_code": "USD",
+      "expense_date": "2026-11-14",
+      "expense_reference": "INV-1699FAC5",
+      "expense_payment_method": "ACH",
+      "expense_receipt": null,
+      "expense_created_at": "2026-11-14 16:45:00",
+      "expense_updated_at": null,
+      "expense_archived_at": null,
+      "expense_created_by": "0",
+      "expense_vendor_id": "4",
+      "expense_client_id": "3",
+      "expense_category_id": "98",
+      "expense_account_id": "2",
+      "expense_refund_of_id": null,
+      "expense_recurring_expense_id": null,
+      "expense_billable": "1",
+      "expense_markup": "15.00",
+      "expense_invoice_id": null,
+      "expense_invoice_item_id": null,
+      "expense_import_key": null,
+      "expense_paid_by": "0",
+      "expense_reimbursement_id": null,
+      "expense_reconciliation_id": "24"
+    },
+    {
+      "expense_id": "57",
+      "expense_description": "Backup storage and licensing for Sinclair Property Group",
+      "expense_amount": "73.00",
+      "expense_tax_id": "0",
+      "expense_tax_amount": "0.00",
+      "expense_currency_code": "USD",
+      "expense_date": "2026-11-14",
+      "expense_reference": "INV-4C099C5C",
+      "expense_payment_method": "ACH",
+      "expense_receipt": null,
+      "expense_created_at": "2026-11-14 16:45:00",
+      "expense_updated_at": null,
+      "expense_archived_at": null,
+      "expense_created_by": "0",
+      "expense_vendor_id": "5",
+      "expense_client_id": "5",
+      "expense_category_id": "98",
+      "expense_account_id": "2",
+      "expense_refund_of_id": null,
+      "expense_recurring_expense_id": null,
+      "expense_billable": "1",
+      "expense_markup": "15.00",
+      "expense_invoice_id": null,
+      "expense_invoice_item_id": null,
+      "expense_import_key": null,
+      "expense_paid_by": "0",
+      "expense_reimbursement_id": null,
+      "expense_reconciliation_id": "24"
     }
   ]
 }

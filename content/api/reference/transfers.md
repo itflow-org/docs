@@ -15,6 +15,9 @@ Lists transfers, or gets one. Each has `transfer_date`, `transfer_amount`, both 
 |---|---|---|
 | `transfer_id` | id | Just this transfer |
 | `account_id` | id | Those out of or into this [account](/api/accounts) |
+| `from` | date | Moved on or after this day |
+| `to` | date | Moved on or before this day |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -30,6 +33,7 @@ Lists transfers, or gets one. Each has `transfer_date`, `transfer_amount`, both 
 {
   "success": "True",
   "count": 2,
+  "total": 64,
   "data": [
     {
       "transfer_id": "64",

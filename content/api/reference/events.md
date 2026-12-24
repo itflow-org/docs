@@ -18,6 +18,7 @@ Lists events, or gets one with who is on it.
 | `client_id` | id | Just this client's. `0` for those of no client. |
 | `from` | date | Starting on or after this day |
 | `to` | date | Starting on or before this day |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -37,6 +38,7 @@ A repeating event is one row: `event_repeat` - `Day`, `Week`, `Month` or `Year` 
 {
   "success": "True",
   "count": 2,
+  "total": 18,
   "data": [
     {
       "event_id": "56",

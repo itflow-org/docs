@@ -357,7 +357,7 @@ class DocsMarkdown
                 $href = call_user_func($this->linkFor, $href);
             }
             $label = $this->inline($m[1]);
-            return $hold('<a href="' . self::e($href) . '"' . ($external ? ' target="_blank" rel="noopener"' : '') . '>' . $label
+            return $hold('<a href="' . self::e($href) . '"' . ($external ? ' target="_blank" rel="noopener"' : (substr($href, -5) === '.json' ? ' download' : '')) . '>' . $label
                 . ($external ? '<i class="fas fa-arrow-up-right-from-square ext" aria-hidden="true"></i>' : '') . '</a>');
         }, $text);
 

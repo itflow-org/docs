@@ -1,6 +1,6 @@
 ---
 title: Requests and responses
-description: How to call ITFlow's API - sending your key, reading with GET, writing with JSON, what comes back, paging through lists, the client a request is for, archived records and errors.
+description: How to call ITFlow's API - sending your key, reading with GET, writing with JSON, what comes back, paging through lists, asking only for what you need or what changed, the client a request is for, archived records and errors.
 ---
 
 ## Endpoints {#endpoints}
@@ -46,6 +46,8 @@ curl -G https://itflow.example.com/api/v1/contacts/read.php \
 
 With no other parameters, a read lists records. Most reads also take a record's id, such as `contact_id`, to get just that one, and some take a lookup, such as `contact_email`. Give one id or lookup at a time. If you give several, the endpoint uses the first of them in the order its reference lists them.
 
+Many lists can be [narrowed](#filters) too, such as tickets to the open ones.
+
 Lookups match the whole value, without regard to capitals. `contact_email=dprescott@ravenwooddental.example` finds Dana, but `contact_email=dprescott` doesn't.
 
 ## Writing {#writing}
@@ -73,6 +75,7 @@ Every response is a JSON object:
 |---|---|
 | `success` | `"True"` or `"False"` - as text, so compare it to `"True"` |
 | `count` | How many records are in `data`. On an update, it's how many records changed. |
+| `total` | On a [list](#paging), how many records match in all |
 | `data` | The records - a list, even for one |
 | `message` | What went wrong, when `success` is `"False"`. Some calls also say what they did here. |
 
@@ -96,10 +99,17 @@ A list returns 50 records unless you set `limit`, in the order they were added. 
 |---|---|
 | `limit` | How many records to return. 50 if you leave it out. |
 | `offset` | How many to skip first. 0 if you leave it out. |
+| `order` | `newest` for the last one added first. Without it, or with `oldest`, the first one added is first. |
 
-A `limit` under 1 is read as 1, and an `offset` under 0 as 0.
+A `limit` under 1 is read as 1, and an `offset` under 0 as 0. A few lists keep an order of their own and don't take `order`, such as calendar events, by their start. The endpoint's page says which parameters it takes.
 
-`count` is the number on this page, not the total. Keep asking for pages until one comes back with fewer than `limit`. When there is nothing left, the response is `"success": "False"`:
+`count` is how many are on this page, and `total` how many match in all. To know how many tickets are open, ask for one and read `total`:
+
+```powershell
+(Invoke-RestMethod -Headers $headers -Uri "$base/tickets/read.php?open=1&limit=1").total
+```
+
+Short lists, such as a ticket's tasks or your tags, have no `total`, and neither does the list of every ticket's replies. To read a whole list of any kind, keep asking for pages until one comes back with fewer than `limit`. When there is nothing left, the response is `"success": "False"`:
 
 ```powershell
 $all = @(); $offset = 0; $limit = 100
@@ -110,6 +120,42 @@ do {
     $offset += $limit
 } while ($r.data.Count -eq $limit)
 ```
+
+## Asking for only what you need {#filters}
+
+Some lists take parameters that narrow them. They go together, so each one you add leaves fewer records:
+
+| To list | Ask for |
+|---|---|
+| Open tickets nobody has | `tickets/read.php?open=1&ticket_assigned_to=0` |
+| New and Open tickets, the latest first | `tickets/read.php?ticket_status=1,2&order=newest` |
+| Invoices that are late | `invoices/read.php?overdue=1` |
+| Quotes waiting on an answer | `quotes/read.php?quote_status=Sent,Viewed` |
+| November's payments | `payments/read.php?from=2026-11-01&to=2026-11-30` |
+
+[Tickets](/api/tickets/read), [invoices](/api/invoices/read), [quotes](/api/quotes/read), [payments](/api/payments/read), [expenses](/api/expenses/read), [other income](/api/revenues/read), [transfers](/api/transfers/read), [trips](/api/trips/read) and [calendar events](/api/events/read) have them, and each one's page lists what it takes. A value that won't do, such as a status that doesn't exist, is turned away with a 400 that says what it takes.
+
+> [!WARNING]
+> `total`, `order`, `changed_since` and the filters on tickets, invoices, quotes, payments, expenses, other income and transfers need ITFlow 26.12.15 or later. An older one takes no notice of them, and sends the whole list.
+
+### What changed since last time {#changed-since}
+
+To keep another system in step with ITFlow, read everything once, then ask for what was added or changed since:
+
+```powershell
+$since = '2026-12-14T09:00:00Z'   # when the last run started
+
+$r = Invoke-RestMethod -Headers $headers -Uri "$base/contacts/read.php?changed_since=$since&limit=1000"
+```
+
+`changed_since` is a day, such as `2026-12-14`, or a day and time. A time is in [ITFlow's timezone](/admin/settings#localization) unless it says otherwise: end it with `Z` for UTC, or with an offset such as `-05:00`. In an address, a `+` has to be sent as `%2B`. Keep the time each run starts, not the time it ends, so nothing that changes while it runs is missed.
+
+Most lists take it, and the endpoint's page says when one does. Two things it can't tell you:
+
+- **What was deleted.** A deleted record isn't in any list.
+- **What was archived**, on a list that [leaves archived records out](#archived).
+
+To catch those, read the whole list now and then, and remove what's no longer in it.
 
 ## The client a request is for {#client-id}
 

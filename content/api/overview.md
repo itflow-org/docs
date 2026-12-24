@@ -47,6 +47,7 @@ ITFlow answers with JSON:
 {
   "success": "True",
   "count": 2,
+  "total": 21,
   "data": [
     { "client_id": "1", "client_name": "Ravenwood Dental Group", "client_type": "Healthcare" },
     { "client_id": "2", "client_name": "Kestrel Precision Manufacturing", "client_type": "Manufacturing" }
@@ -100,9 +101,28 @@ Every endpoint has a page of its own with its fields, a sample to copy in curl, 
 
 Use a key made for this, with a role that allows no more than you want to try, and revoke it when you're done.
 
+## Postman, Bruno and other tools {#openapi}
+
+The whole reference is also an OpenAPI file, which other tools read to set up every endpoint for you:
+
+| File | For |
+|---|---|
+| [openapi.json](/api/openapi.json) | Postman, Bruno, Insomnia, and tools that write code from an OpenAPI file. It's OpenAPI 3.0. |
+| [swagger.json](/api/swagger.json) | A custom connector in Power Automate or Power Apps, which takes only OpenAPI 2.0, once called Swagger. It leaves out reading credentials, which sends a body with a GET. |
+
+In Postman or Bruno:
+
+1. Click **Import** and pick the file, or give its address, `https://docs.itflow.org/api/openapi.json`.
+2. Set the `baseUrl` variable to your ITFlow's address with `/api/v1` after it, such as `https://itflow.example.com/api/v1`.
+3. Add a variable called `apiKey` with your API key. Every request sends it in the `X-API-Key` header.
+
+In Bruno, both variables go in the **Your ITFlow** environment that comes with the import. You get a folder for each kind of record. Postman switches on every parameter a request can take, so untick the ones you don't want before you send it.
+
+For a custom connector, import the file under **Custom connectors > New custom connector > Import an OpenAPI file**, and change the **Host** to your ITFlow's. Microsoft's servers make the calls, so they need to be able to reach it.
+
 ## Next
 
-- [Requests and responses](/api/requests) - parameters, paging, the client a request is for, and errors
+- [Requests and responses](/api/requests) - parameters, paging, asking for only what you need or what changed, the client a request is for, and errors
 - [Keys and permissions](/api/permissions) - what a key can see and change
 - [Examples](/api/examples) - an RMM alert, a caller lookup, an asset sync and a time report
 

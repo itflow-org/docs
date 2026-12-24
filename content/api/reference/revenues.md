@@ -15,6 +15,9 @@ Lists other income, or gets one. Each has its `category_name`, `account_name` an
 |---|---|---|
 | `revenue_id` | id | Just this one |
 | `client_id` | id | Just this client's. `0` for income of no client. |
+| `from` | date | Dated on or after this day |
+| `to` | date | Dated on or before this day |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -30,6 +33,7 @@ Lists other income, or gets one. Each has its `category_name`, `account_name` an
 {
   "success": "True",
   "count": 2,
+  "total": 71,
   "data": [
     {
       "revenue_id": "134",

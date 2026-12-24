@@ -15,6 +15,8 @@ Lists recurring invoices, or gets one with its lines.
 |---|---|---|
 | `recurring_invoice_id` | id | Just this one, with its lines as `items` |
 | `client_id` | id | Just this client's |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -30,6 +32,7 @@ Lists recurring invoices, or gets one with its lines.
 {
   "success": "True",
   "count": 2,
+  "total": 19,
   "data": [
     {
       "recurring_invoice_id": "1",

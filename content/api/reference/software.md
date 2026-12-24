@@ -14,10 +14,12 @@ Lists licenses, or finds one by its key. Archived licenses are left out of the l
 | `software_id` | id | Just this license |
 | `software_key` | text | The license with this key - its own, or one of its keys |
 | `client_id` | id | Just this client's licenses |
-| `limit` | number | How many to return. 50 if you leave it out. |
-| `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 | `software_name` | text | Licenses with exactly this name |
 | `software_type` | text | Licenses of this type, such as `Operating Systems` |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
+| `limit` | number | How many to return. 50 if you leave it out. |
+| `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
 ### Example: List
 
@@ -31,6 +33,7 @@ Lists licenses, or finds one by its key. Archived licenses are left out of the l
 {
   "success": "True",
   "count": 2,
+  "total": 99,
   "data": [
     {
       "software_id": "1",

@@ -32,6 +32,7 @@ Lists files, newest first, archived ones too. Each has its `file_name`, `file_ex
 {
   "success": "True",
   "count": 1,
+  "total": 1,
   "data": [
     {
       "file_id": "1",

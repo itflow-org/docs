@@ -13,6 +13,8 @@ Lists recurring tickets, or gets one.
 |---|---|---|
 | `recurring_ticket_id` | id | Just this one, with its tasks, other assets and fill-ins |
 | `client_id` | id | Just this client's |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -30,6 +32,7 @@ Paused ones are listed too, with `recurring_ticket_paused_at` set. With `recurri
 {
   "success": "True",
   "count": 2,
+  "total": 20,
   "data": [
     {
       "recurring_ticket_id": "1",

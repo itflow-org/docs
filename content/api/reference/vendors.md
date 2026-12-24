@@ -15,6 +15,8 @@ Lists vendors, or gets one.
 |---|---|---|
 | `vendor_id` | id | Just this vendor |
 | `client_id` | id | Just this client's vendors. `0` for your own. |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -32,6 +34,7 @@ Archived vendors are left out.
 {
   "success": "True",
   "count": 2,
+  "total": 42,
   "data": [
     {
       "vendor_id": "1",
@@ -100,6 +103,7 @@ Archived vendors are left out.
 {
   "success": "True",
   "count": 2,
+  "total": 13,
   "data": [
     {
       "vendor_id": "1",

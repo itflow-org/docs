@@ -14,6 +14,7 @@ Lists certificates, or finds one.
 | `certificate_id` | id | Just this certificate |
 | `certificate_name` | text | Certificates with exactly this name |
 | `client_id` | id | Just this client's certificates |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -29,6 +30,7 @@ Lists certificates, or finds one.
 {
   "success": "True",
   "count": 2,
+  "total": 37,
   "data": [
     {
       "certificate_id": "1",

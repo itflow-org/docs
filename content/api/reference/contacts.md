@@ -15,6 +15,8 @@ Lists contacts, or finds one by their id, email or phone number - for a phone sy
 | `contact_email` | text | Contacts with exactly this email address, as their email or their alternate email |
 | `contact_phone_or_mobile` | text | The first contact with this phone or mobile number. ITFlow keeps numbers as digits only, so send digits only, such as `4125550101`. |
 | `client_id` | id | Just this client's contacts |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -32,6 +34,7 @@ The list includes archived contacts.
 {
   "success": "True",
   "count": 2,
+  "total": 80,
   "data": [
     {
       "contact_id": "1",

@@ -13,6 +13,8 @@ Lists documents, or gets one. Archived documents are left out.
 |---|---|---|
 | `document_id` | id | Just this document |
 | `client_id` | id | Just this client's documents |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -71,6 +73,7 @@ Lists documents, or gets one. Archived documents are left out.
 {
   "success": "True",
   "count": 1,
+  "total": 5,
   "data": [
     {
       "document_id": "1",

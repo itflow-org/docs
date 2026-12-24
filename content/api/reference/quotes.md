@@ -15,8 +15,15 @@ Lists quotes, or gets one.
 |---|---|---|
 | `quote_id` | id | Just this quote |
 | `client_id` | id | Just this client's quotes |
+| `quote_status` | list | `Draft`, `Sent`, `Viewed`, `Accepted`, `Declined` or `Invoiced` |
+| `from` | date | Dated on or after this day |
+| `to` | date | Dated on or before this day |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
+
+`quote_status` takes several with commas between them, such as `Sent,Viewed`.
 
 Each comes with `quote_subtotal`, `quote_tax`, `quote_taxes` and `quote_tax_registrations`, as [invoices](/api/invoices/read) do. On a quote with monthly lines, those are for the one-time part, and `quote_monthly_amount` is the monthly total. Its lines are under [quote lines](/api/quote_items).
 
@@ -32,6 +39,7 @@ Each comes with `quote_subtotal`, `quote_tax`, `quote_taxes` and `quote_tax_regi
 {
   "success": "True",
   "count": 2,
+  "total": 85,
   "data": [
     {
       "quote_id": "1",
@@ -176,6 +184,113 @@ Each comes with `quote_subtotal`, `quote_tax`, `quote_taxes` and `quote_tax_regi
       ],
       "quote_tax_registrations": [
         "PA Sales Tax No. 75520193"
+      ]
+    }
+  ]
+}
+```
+
+### Example: Waiting on an answer
+
+```request
+{
+  "quote_status": "Sent, Viewed",
+  "limit": 2
+}
+```
+
+```response 200
+{
+  "success": "True",
+  "count": 2,
+  "total": 14,
+  "data": [
+    {
+      "quote_id": "5",
+      "quote_prefix": "QUO-",
+      "quote_number": "5",
+      "quote_scope": "Uninterruptible power supply for the comms rack",
+      "quote_status": "Sent",
+      "quote_discount_amount": "0.00",
+      "quote_discount_percent": null,
+      "quote_date": "2026-08-09",
+      "quote_expire": "2026-09-09",
+      "quote_amount": "1312.95",
+      "quote_monthly_amount": "0.00",
+      "quote_currency_code": "USD",
+      "quote_note": "Pricing held for 30 days. Lead times confirmed at time of order.",
+      "quote_url_key": "lJSclcEKzp7cu7Y5XVo5K8b7bsdmbQhr",
+      "quote_signed_name": null,
+      "quote_signed_title": null,
+      "quote_signed_at": null,
+      "quote_signed_via": null,
+      "quote_signed_contact_id": "0",
+      "quote_signed_ip": null,
+      "quote_signed_user_agent": null,
+      "quote_signed_hash": "",
+      "quote_created_at": "2026-08-09 11:20:00",
+      "quote_updated_at": null,
+      "quote_archived_at": null,
+      "quote_category_id": "17",
+      "quote_client_id": "1",
+      "quote_subtotal": 1265,
+      "quote_tax": 47.95,
+      "quote_taxes": [
+        {
+          "name": "PA Sales Tax 6%",
+          "amount": 41.1
+        },
+        {
+          "name": "Allegheny County 1%",
+          "amount": 6.85
+        }
+      ],
+      "quote_tax_registrations": [
+        "Allegheny County Sales Tax No. 75520193"
+      ]
+    },
+    {
+      "quote_id": "15",
+      "quote_prefix": "QUO-",
+      "quote_number": "15",
+      "quote_scope": "Workstation refresh - machines past five years old",
+      "quote_status": "Sent",
+      "quote_discount_amount": "0.00",
+      "quote_discount_percent": null,
+      "quote_date": "2026-09-09",
+      "quote_expire": "2026-10-09",
+      "quote_amount": "3671.85",
+      "quote_monthly_amount": "0.00",
+      "quote_currency_code": "USD",
+      "quote_note": "Pricing held for 30 days. Lead times confirmed at time of order.",
+      "quote_url_key": "gL7CZj0fqRYKnAjyI6oprd7V-yxNu5XO",
+      "quote_signed_name": null,
+      "quote_signed_title": null,
+      "quote_signed_at": null,
+      "quote_signed_via": null,
+      "quote_signed_contact_id": "0",
+      "quote_signed_ip": null,
+      "quote_signed_user_agent": null,
+      "quote_signed_hash": "",
+      "quote_created_at": "2026-09-09 11:20:00",
+      "quote_updated_at": null,
+      "quote_archived_at": null,
+      "quote_category_id": "17",
+      "quote_client_id": "3",
+      "quote_subtotal": 3465,
+      "quote_tax": 206.85,
+      "quote_taxes": [
+        {
+          "name": "PA Sales Tax 6%",
+          "amount": 177.3
+        },
+        {
+          "name": "Allegheny County 1%",
+          "amount": 29.55
+        }
+      ],
+      "quote_tax_registrations": [
+        "Allegheny County Sales Tax No. 75520193"
       ]
     }
   ]

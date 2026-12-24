@@ -14,6 +14,8 @@ Lists networks, or finds one. Archived networks are left out.
 | `network_id` | id | Just this network |
 | `network_name` | text | Networks with exactly this name |
 | `client_id` | id | Just this client's networks |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -29,6 +31,7 @@ Lists networks, or finds one. Archived networks are left out.
 {
   "success": "True",
   "count": 2,
+  "total": 70,
   "data": [
     {
       "network_id": "1",
@@ -92,6 +95,7 @@ Lists networks, or finds one. Archived networks are left out.
 {
   "success": "True",
   "count": 4,
+  "total": 4,
   "data": [
     {
       "network_id": "1",

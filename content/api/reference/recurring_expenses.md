@@ -15,6 +15,7 @@ Lists recurring expenses, soonest first, or gets one. `recurring_expense_status`
 |---|---|---|
 | `recurring_expense_id` | id | Just this one |
 | `client_id` | id | Just this client's. `0` for the business's own. |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -30,6 +31,7 @@ Lists recurring expenses, soonest first, or gets one. `recurring_expense_status`
 {
   "success": "True",
   "count": 2,
+  "total": 5,
   "data": [
     {
       "recurring_expense_id": "5",

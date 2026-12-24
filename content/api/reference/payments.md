@@ -18,6 +18,10 @@ Lists payments, or gets one.
 | `payment_id` | id | Just this payment |
 | `invoice_id` | id | Just this invoice's payments |
 | `client_id` | id | Just this client's payments |
+| `from` | date | Paid on or after this day |
+| `to` | date | Paid on or before this day |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -35,6 +39,7 @@ Each payment comes with its invoice's `invoice_prefix`, `invoice_number` and `in
 {
   "success": "True",
   "count": 2,
+  "total": 455,
   "data": [
     {
       "payment_id": "1",
@@ -92,6 +97,7 @@ Each payment comes with its invoice's `invoice_prefix`, `invoice_number` and `in
 {
   "success": "True",
   "count": 1,
+  "total": 1,
   "data": [
     {
       "payment_id": "417",
@@ -111,6 +117,66 @@ Each payment comes with its invoice's `invoice_prefix`, `invoice_number` and `in
       "invoice_prefix": "INV-",
       "invoice_number": "431",
       "invoice_client_id": "19",
+      "account_name": "Operating Checking"
+    }
+  ]
+}
+```
+
+### Example: A month
+
+```request
+{
+  "from": "2026-11-01",
+  "to": "2026-11-30",
+  "limit": 2
+}
+```
+
+```response 200
+{
+  "success": "True",
+  "count": 2,
+  "total": 23,
+  "data": [
+    {
+      "payment_id": "24",
+      "payment_date": "2026-11-09",
+      "payment_amount": "3331.00",
+      "payment_currency_code": "USD",
+      "payment_method": "Credit Card",
+      "payment_reference": "CRE-AC1EC04A",
+      "payment_created_at": "2026-11-09 14:00:00",
+      "payment_updated_at": null,
+      "payment_archived_at": null,
+      "payment_account_id": "4",
+      "payment_invoice_id": "24",
+      "payment_import_key": null,
+      "payment_reconciliation_id": null,
+      "payment_deposit_transfer_id": null,
+      "invoice_prefix": "INV-",
+      "invoice_number": "24",
+      "invoice_client_id": "1",
+      "account_name": "Merchant Settlement"
+    },
+    {
+      "payment_id": "53",
+      "payment_date": "2026-11-10",
+      "payment_amount": "5502.00",
+      "payment_currency_code": "USD",
+      "payment_method": "Check",
+      "payment_reference": "CHE-81C67C37",
+      "payment_created_at": "2026-11-10 14:00:00",
+      "payment_updated_at": null,
+      "payment_archived_at": null,
+      "payment_account_id": "2",
+      "payment_invoice_id": "53",
+      "payment_import_key": null,
+      "payment_reconciliation_id": "24",
+      "payment_deposit_transfer_id": null,
+      "invoice_prefix": "INV-",
+      "invoice_number": "53",
+      "invoice_client_id": "2",
       "account_name": "Operating Checking"
     }
   ]

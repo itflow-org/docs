@@ -16,7 +16,7 @@ It's a small PHP site with no dependencies. Pages are Markdown files; the site a
 | `config.local.php` | Your own settings, if any - copy `config.local.example.php` |
 | `assets/img/shots/` | The screenshots (WebP) |
 | `assets/css`, `assets/js`, `assets/fonts`, `assets/vendor` | The look, search and zoom; Inter and Font Awesome, served locally |
-| `includes/` | The Markdown renderer, the page layout and the API reference |
+| `includes/` | The Markdown renderer, the page layout, the API reference and its OpenAPI files |
 | `index.php` | The router, when served by PHP |
 | `build.php` | Exports the site to plain HTML, and checks links |
 
@@ -105,6 +105,10 @@ Adds a note to a contact, written by the key's agent.
 - The first example is the one shown to begin with. Its values stand behind the empty boxes.
 - The examples are real calls to the demo. Run a new one and paste what came back.
 
+When an endpoint is added to ITFlow or taken out, check the reference against it - see [Check and export](#check-and-export).
+
+`/api/openapi.json` (OpenAPI 3.0) and `/api/swagger.json` (2.0, for Power Automate) are made from the same files by `includes/openapi.php`: by `index.php` when served by PHP, and by `build.php` in an export. What an endpoint answers with is worked out from its examples, so an example of each kind of answer makes them better.
+
 **Try It** calls the reader's own ITFlow from their browser. ITFlow answers it from `https://docs.itflow.org` only (`API_DOCS_ORIGIN` in its `api/v1/validate_api_key.php`), so it doesn't work from a copy of the docs at another address.
 
 ## Search
@@ -114,14 +118,15 @@ Search runs in the browser, over every page - no server or service needed. An en
 ## Check and export
 
 ```
-php build.php --check          # broken links and headings, missing pages, unused screenshots - writes nothing
-php build.php                  # exports to dist/
-php build.php /var/www/docs    # exports there instead
+php build.php --check                    # broken links and headings, missing pages, unused screenshots - writes nothing
+php build.php --check /var/www/itflow    # also the API reference against the ITFlow there
+php build.php                            # exports to dist/
+php build.php /var/www/docs              # exports there instead
 ```
 
 The export is plain HTML with relative links: it works on any web host, from a folder, or opened straight from disk. It also writes a small page at each old address in `config.php`, so old links still land.
 
-Run `--check` before publishing - it lists links to pages or headings that don't exist, and screenshots no page uses.
+Run `--check` before publishing - it lists links to pages or headings that don't exist, and screenshots no page uses. With the path of an ITFlow after it, it also lists every endpoint in that ITFlow's `api/v1` that the reference doesn't have, and every one in the reference that isn't there or takes the other method. `api/v1/custom` is left out.
 
 ## Hosting
 

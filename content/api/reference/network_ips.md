@@ -30,6 +30,7 @@ Lists a network's documented addresses, or gets one.
 {
   "success": "True",
   "count": 3,
+  "total": 14,
   "data": [
     {
       "ip_id": "1",

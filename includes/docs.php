@@ -15,6 +15,7 @@ define('DOCS_ROOT', dirname(__DIR__));
 require DOCS_ROOT . '/config.php';
 require __DIR__ . '/markdown.php';
 require __DIR__ . '/reference.php';
+require __DIR__ . '/openapi.php';
 
 $nav = require DOCS_ROOT . '/nav.php';
 
@@ -85,6 +86,9 @@ function docLink($href)
     }
     $parts = explode('#', $href, 2);
     $slug = trim($parts[0], '/');
+    if (isset(OPENAPI_FILES[$slug])) {
+        return docsRoot() . $slug;
+    }
     if ($slug !== '' && !isset(docsPages()[$slug])) {
         docsWarn("Link to a page that doesn't exist: $href");
     }

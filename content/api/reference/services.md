@@ -16,6 +16,8 @@ Lists services, or finds one.
 | `review_due` | yes or no | `1` for services whose review is due in the next 30 days or overdue, soonest first |
 | `archived` | yes or no | `1` to include archived services |
 | `client_id` | id | Just this client's services |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out, and always soonest first with `review_due`. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -31,6 +33,7 @@ Lists services, or finds one.
 {
   "success": "True",
   "count": 2,
+  "total": 109,
   "data": [
     {
       "service_id": "1",
@@ -87,6 +90,7 @@ Lists services, or finds one.
 {
   "success": "True",
   "count": 2,
+  "total": 30,
   "data": [
     {
       "service_id": "8",

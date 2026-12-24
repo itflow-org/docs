@@ -45,6 +45,14 @@ if ($path === 'assets/search-index.js') {
     exit;
 }
 
+// The API as an OpenAPI file
+if (isset(OPENAPI_FILES[$path])) {
+    header('Content-Type: application/json; charset=utf-8');
+    header('Cache-Control: public, max-age=300');
+    echo openApiFile(OPENAPI_FILES[$path]);
+    exit;
+}
+
 // Old addresses
 if (isset($redirects[$path])) {
     $to = $redirects[$path];

@@ -15,6 +15,8 @@ Lists contracts, or gets one with its prepaid hours and signature.
 |---|---|---|
 | `contract_id` | id | Just this contract, with its `hours` and `signature` |
 | `client_id` | id | Just this client's |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -32,6 +34,7 @@ Lists contracts, or gets one with its prepaid hours and signature.
 {
   "success": "True",
   "count": 2,
+  "total": 22,
   "data": [
     {
       "contract_id": "1",

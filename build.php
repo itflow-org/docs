@@ -5,6 +5,8 @@
  *   php build.php            writes the site to dist/
  *   php build.php /var/www   writes it there instead
  *   php build.php --check    writes nothing, lists broken links and missing screenshots
+ *   php build.php --check /var/www/itflow    also the API endpoints of the ITFlow there that the reference
+ *                            hasn't, and the ones it has that aren't there
  *
  * The export works from any web host, or opened straight from the folder:
  * every link is relative, and search works without a server.
@@ -114,6 +116,9 @@ foreach (docsPages() as $slug => $info) {
 
 $docsDepth = 0;
 put($out . '/assets/search-index.js', docsSearchScript());
+foreach (OPENAPI_FILES as $file => $two) {
+    put($out . '/' . $file, openApiFile($two));
+}
 
 // Old addresses (config.php): each has to land on a page and heading that exist, and the export gets a
 // small page at each one that sends the reader on - a static host has no rewrite rules to do it
@@ -135,6 +140,35 @@ foreach ($redirects as $from => $to) {
     if (!$artifact) {
         $h = htmlspecialchars($href, ENT_QUOTES);
         put($out . '/' . $from . '/index.html', "<!doctype html>\n<meta charset=\"utf-8\">\n<title>Moved</title>\n<meta http-equiv=\"refresh\" content=\"0; url=$h\">\n<link rel=\"canonical\" href=\"$h\">\n<p>This page has moved to <a href=\"$h\">$h</a>.</p>\n");
+    }
+}
+
+// The API reference against an ITFlow's api/v1: every file there that takes a GET or a POST is an endpoint
+if ($check && $args) {
+    $theirs = [];
+    foreach (glob("$out/api/v1/*/*.php") ?: [] as $file) {
+        if (preg_match('/require_(get|post)_method\.php/', file_get_contents($file), $m) && basename(dirname($file)) !== 'custom') {
+            $theirs[basename(dirname($file)) . '/' . basename($file)] = strtoupper($m[1]);
+        }
+    }
+    if (!$theirs) {
+        docsWarn("There's no ITFlow at $out - no endpoints in its api/v1");
+    }
+    foreach ($theirs ? docsPages() : [] as $info) {
+        if (empty($info['action'])) {
+            continue;
+        }
+        $path = $info['resource'] . '/' . $info['action'] . '.php';
+        $method = apiResource($info['resource'])['endpoints'][$info['action']]['method'];
+        if (!isset($theirs[$path])) {
+            docsWarn("The API reference has $path, and ITFlow doesn't");
+        } elseif ($theirs[$path] !== $method) {
+            docsWarn("The API reference has $path as a $method, and ITFlow takes a {$theirs[$path]}");
+        }
+        unset($theirs[$path]);
+    }
+    foreach ($theirs as $path => $method) {
+        docsWarn("ITFlow has $path ($method), and the API reference doesn't");
     }
 }
 

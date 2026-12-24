@@ -15,6 +15,8 @@ Lists projects, or gets one with its tickets, phases and progress.
 |---|---|---|
 | `project_id` | id | Just this project, with its tickets and progress |
 | `client_id` | id | Just this client's projects. `0` for internal ones. |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -41,6 +43,7 @@ With `project_id`, the project also has `tickets` - its tickets of the clients t
 {
   "success": "True",
   "count": 2,
+  "total": 42,
   "data": [
     {
       "project_id": "1",

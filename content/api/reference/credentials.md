@@ -16,6 +16,8 @@ Lists credentials, or gets one, with their passwords. The decryption password go
 | `api_key_decrypt_password` | password, required | The key's credential decryption password |
 | `credential_id` | id | Just this credential |
 | `client_id` | id | Just this client's credentials |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 

@@ -13,6 +13,8 @@ Lists locations, or gets one.
 |---|---|---|
 | `location_id` | id | Just this location |
 | `client_id` | id | Just this client's locations |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -30,6 +32,7 @@ Archived locations are left out.
 {
   "success": "True",
   "count": 2,
+  "total": 28,
   "data": [
     {
       "location_id": "1",
@@ -101,6 +104,7 @@ Archived locations are left out.
 {
   "success": "True",
   "count": 2,
+  "total": 2,
   "data": [
     {
       "location_id": "1",

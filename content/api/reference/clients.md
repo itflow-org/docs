@@ -15,6 +15,8 @@ Lists clients, or finds one by its id or its name.
 |---|---|---|
 | `client_id` | id | Just this client |
 | `client_name` | text | Clients with exactly this name. Every match is returned, without paging. |
+| `changed_since` | date and time | Added or changed [since then](/api/requests#changed-since) |
+| `order` | choice: newest, oldest | `newest` puts the last one added first. Oldest first if you leave it out. |
 | `limit` | number | How many to return. 50 if you leave it out. |
 | `offset` | number | How many to skip first, for the next [page](/api/requests#paging). |
 
@@ -32,6 +34,7 @@ The list includes archived clients.
 {
   "success": "True",
   "count": 2,
+  "total": 21,
   "data": [
     {
       "client_id": "1",
