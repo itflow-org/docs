@@ -33,6 +33,12 @@ Agents and client contacts can sign in with a passkey - their fingerprint, face 
 
 Passkeys are made for your ITFlow's address - the one shown here - and only work there, over HTTPS. If you move ITFlow to a new address, everyone adds theirs again. Failed passkey sign-ins count towards the same limit as passwords, below.
 
+## Browser add-on {#browser-add-on}
+
+Agents whose role can see credentials can connect Firefox to ITFlow with the [browser add-on](/documentation/browser-add-on), to fill in and save clients' logins. Each connects their own browsers with their password, and unlocks the add-on with a PIN. There's nothing to set up here: their role and clients decide what it shows, and what it opens is in the audit log.
+
+To cut off an agent's connected browsers, [set them a new password](/admin/users#new-password) or [reset their MFA](/admin/users#two-step-sign-in). Disabling or archiving them stops the add-on too.
+
 ## Failed sign-ins
 
 Failed sign-ins are counted over 10 minutes, from one address or against one account. After 10, each admin gets a notification and an email, and an address is turned away after 15.

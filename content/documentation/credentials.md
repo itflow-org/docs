@@ -66,6 +66,10 @@ Click a credential to open its quick look, with the username, the password (hidd
 > [!NOTE]
 > Every time a password is shown or copied, it's recorded in the audit log under **Data out**. Your admin can see who looked at which password, and when.
 
+## Fill in a login from Firefox {#browser}
+
+With the [ITFlow add-on for Firefox](/documentation/browser-add-on), you don't need to copy a password out of ITFlow to use it. It fills in the login on the site it's for, copies the 2FA code, and offers to save a login ITFlow doesn't have yet to a client. It goes by **Opens at** and **Also at**, so give each login the address you sign in at.
+
 ## Change a password
 
 When you change a password on the system itself, record it in ITFlow with **Edit** (in the row's menu or the quick look). It opens on **Login**, where the generator beside **Password / key** makes a passphrase or a random password to copy and set on the system. Saving dates the change so the credential's age starts again, and the password it replaces is kept - see [Earlier passwords](#earlier).
@@ -74,7 +78,7 @@ Passwords not changed in 90 days show on the client's overview and on the **Not 
 
 ### Earlier passwords {#earlier}
 
-When a password is changed - with **Edit**, an import or the API - the one it had is kept, still encrypted. **Earlier passwords**, in the credential's quick look, lists them newest first, with when each was in use and who changed it.
+When a password is changed - with **Edit**, the [Firefox add-on](/documentation/browser-add-on#update), an import or the API - the one it had is kept, still encrypted. **Earlier passwords**, in the credential's quick look, lists them newest first, with when each was in use and who changed it.
 
 ![A credential's quick look with the Reused password warning and an earlier password shown](doc-credential-earlier.webp "Earlier passwords: the one before, shown with the eye, and Put back")
 

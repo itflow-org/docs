@@ -1,6 +1,6 @@
 ---
 title: Your account
-description: Your name, picture and email signature, your password, multi-factor sign-in, security keys and passkeys, how ITFlow looks for you, your own calendar, and a record of everything you've done.
+description: Your name, picture and email signature, your password, multi-factor sign-in, security keys and passkeys, the browsers you've connected, how ITFlow looks for you, your own calendar, and a record of everything you've done.
 where: Your name > Account
 ---
 
@@ -41,6 +41,8 @@ What's kept is what's in the frame, at up to 512 pixels across for a person, 204
 3. Click **Change Password**. You're signed out, so you can sign in again with the new one.
 
 Your password also opens your copy of the [credential vault](/documentation/credentials) key. Your current password opens it, and the new one seals it again, so you can change your password with your credentials locked, too. If your copy doesn't open with your current password, your password isn't changed - ask an admin to [set a new one](/admin/users#new-password) for you.
+
+Browsers with the [ITFlow add-on](#browser-add-on) are disconnected when your password changes. Connect them again with the new one.
 
 ### Turn on multi-factor authentication (MFA)
 
@@ -103,7 +105,11 @@ Click **Rename** beside a passkey to change its name here - it signs you in as b
 > [!NOTE]
 > A passkey works only at your ITFlow's own address, over HTTPS. If ITFlow moves to a new address, add your passkeys again.
 
-![The Security page: password, multi-factor authentication, passkeys and remembered browsers](gs-account-security.webp "Security: your password, MFA, your passkeys and the browsers that skip the code")
+### Connect a browser {#browser-add-on}
+
+With the ITFlow add-on for Firefox, your clients' logins are filled in on the sites they're for. **Browser add-on** lists the browsers you've connected and when each was last used. Click **Disconnect** beside one you no longer use, or on a computer you've lost. See [Browser add-on for Firefox](/documentation/browser-add-on) to install and connect it.
+
+![The Security page: password, multi-factor authentication, passkeys, browsers with the add-on and remembered browsers](gs-account-security.webp "Security: your password, MFA, your passkeys, the browsers with the add-on and the ones that skip the code")
 
 ## Preferences {#preferences}
 
