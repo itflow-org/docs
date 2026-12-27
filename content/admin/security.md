@@ -35,9 +35,9 @@ Passkeys are made for your ITFlow's address - the one shown here - and only work
 
 ## Browser add-on {#browser-add-on}
 
-Agents whose role can see credentials can connect Firefox to ITFlow with the [browser add-on](/documentation/browser-add-on), to fill in and save clients' logins. Each connects their own browsers with their password, and unlocks the add-on with a PIN. There's nothing to set up here: their role and clients decide what it shows, and what it opens is in the audit log.
+Agents whose role can see credentials can connect Firefox, Chrome or Edge to ITFlow with the [browser add-on](/documentation/browser-add-on), to fill in and save clients' logins. Each connects their own browsers with their password, and unlocks the add-on with a PIN. There's nothing to set up here: their role and clients decide what it shows, and what it opens is in the audit log.
 
-To cut off an agent's connected browsers, [set them a new password](/admin/users#new-password) or [reset their MFA](/admin/users#two-step-sign-in). Disabling or archiving them stops the add-on too.
+To see every connected browser and disconnect any of them, open [Admin > Users > Browser Add-on](/admin/users#browsers). A new password, an MFA reset, and disabling or archiving an agent stop their add-on too.
 
 ## Failed sign-ins
 

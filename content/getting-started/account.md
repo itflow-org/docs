@@ -107,7 +107,7 @@ Click **Rename** beside a passkey to change its name here - it signs you in as b
 
 ### Connect a browser {#browser-add-on}
 
-With the ITFlow add-on for Firefox, your clients' logins are filled in on the sites they're for. **Browser add-on** lists the browsers you've connected and when each was last used. Click **Disconnect** beside one you no longer use, or on a computer you've lost. See [Browser add-on for Firefox](/documentation/browser-add-on) to install and connect it.
+With the ITFlow add-on for Firefox, Chrome or Edge, your clients' logins are filled in on the sites they're for. **Browser add-on** lists the browsers you've connected and when each was last used. Click **Disconnect** beside one you no longer use, or on a computer you've lost. **Get It for Firefox** - or for Chrome or Edge, when you're in one of those - installs the add-on. See [Browser add-on](/documentation/browser-add-on) for each step.
 
 ![The Security page: password, multi-factor authentication, passkeys, browsers with the add-on and remembered browsers](gs-account-security.webp "Security: your password, MFA, your passkeys, the browsers with the add-on and the ones that skip the code")
 

@@ -68,7 +68,7 @@ return [
             'networks' => 'Networks and IP addresses',
             'racks' => 'Racks',
             'credentials' => 'Credentials',
-            'browser-add-on' => 'Browser add-on for Firefox',
+            'browser-add-on' => 'Browser add-on',
             'licenses' => 'Licenses',
             'domains' => 'Domains',
             'certificates' => 'Certificates',

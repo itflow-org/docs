@@ -1,26 +1,46 @@
 ---
-title: Browser add-on for Firefox
-description: Fill in, copy and save your clients' logins from Firefox - installing the ITFlow add-on, connecting it, its PIN, and what it keeps.
+title: Browser add-on
+description: Fill in, copy and save your clients' logins from Firefox, Chrome or Edge - installing the ITFlow add-on, connecting it, its PIN, and what it keeps.
 where: Your name > Account > Security > Browser add-on
 access: Agents whose role has Credentials. Saving logins needs Modify
 ---
 
-The ITFlow add-on puts your [credentials](/documentation/credentials) in Firefox. On a sign-in page, click its button and pick whose login it is: the username and password are filled in, and the 2FA code is copied, ready to paste. Sign in somewhere new, and it offers to save the login to a client.
+The ITFlow add-on puts your [credentials](/documentation/credentials) in your browser. On a sign-in page, click its button and pick whose login it is: the username and password are filled in, and the 2FA code is copied, ready to paste. Sign in somewhere new, and it offers to save the login to a client.
 
 It shows what ITFlow shows you - your role and the clients you can see decide what's in it - and every password it opens is in the audit log.
 
 ![The add-on open on a firewall's sign-in page, listing each client's firewall login](doc-addon-popup.webp "Many clients' firewalls are at the same address, so each login shows its client first")
 
-It needs ITFlow 26.12.15 or later on an `https` address, and Firefox 140 or later on a computer.
+It needs ITFlow 26.12.15 or later on an `https` address, and Firefox 140, Chrome 153 or Edge 153 or later on a computer. It looks and works the same in each. The pictures here are of Firefox.
 
 ## Install it {#install}
 
-1. Get the add-on's file, which ends in `.xpi`, from whoever runs ITFlow at your company, and open it in Firefox - drag it onto a Firefox window, say.
+In the browser you want it in, open **Account > Security** in ITFlow and find **Browser add-on**. The button there names the browser you're in. If there isn't one, ask whoever runs ITFlow at your company for the add-on.
+
+![The Browser add-on card, with Get It for Firefox beside Connect a Browser](doc-addon-get.webp "The button offers the add-on for the browser you're in")
+
+### In Firefox {#install-firefox}
+
+1. Click **Get It for Firefox**. Firefox asks whether your ITFlow may install an add-on. Click **Continue to Installation**.
+
+   ![Firefox asking whether to allow your ITFlow to install an add-on](doc-addon-allow.webp "It should name your own ITFlow's address")
+
 2. Firefox lists what the add-on can do. Click **Add**. To use it in private windows too, tick **Allow extension to run in private windows** first.
 
-![Firefox asking whether to add ITFlow, with what it can do](doc-addon-install.webp "Firefox asks before it adds anything")
+   ![Firefox asking whether to add ITFlow, with what it can do](doc-addon-install.webp "Firefox asks before it adds anything")
 
-It asks for all websites so it can find the sign-in form on the page you're on, and for the clipboard to copy a password and take it off again. The authentication information it "collects" is your logins, which go between Firefox and your own ITFlow and nowhere else.
+### In Chrome or Edge {#install-chrome}
+
+1. Click **Get It for Chrome** or **Get It for Edge**. The add-on's page in the browser's store opens. Add it from there. Edge may ask you to allow extensions from the Chrome Web Store first.
+2. To keep the ITFlow button in sight, click the puzzle piece beside the address bar, then the pin next to ITFlow - the eye, in Edge.
+
+### What it asks for {#permissions}
+
+It asks for all websites so it can find the sign-in form on the page you're on, and for the clipboard to copy a password and take it off again. The authentication information it "collects" is your logins, which go between your browser and your own ITFlow and nowhere else.
+
+### Update it {#update-add-on}
+
+Chrome and Edge update it by themselves. In Firefox, new versions come with ITFlow: the add-on says when one is ready, and **Update** opens ITFlow with a button to click. Firefox asks you the same two things as before. You stay connected, with the same PIN. Clicked **Not now**? The button is still at the end of the add-on's [settings](#settings).
 
 ## Connect it to your ITFlow {#connect}
 
@@ -47,7 +67,7 @@ The paper plane turns blue: it's connected and unlocked. You're emailed that a b
 
 The number on the button is how many logins are for the page you're on. Click the button, then the login. For a login with a 2FA code, the code is copied as well.
 
-- **From the keyboard**, <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>L</kbd> fills it in straight away when only one login fits, and opens the list when there are more. <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>I</kbd> opens the list - type to search, and <kbd>Enter</kbd> picks the first. On a Mac, <kbd>Alt</kbd> is <kbd>Option</kbd>.
+- **From the keyboard**, <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>L</kbd> fills it in straight away when only one login fits, and opens the list when there are more. <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>K</kbd> opens the list - type to search, and <kbd>Enter</kbd> picks the first. On a Mac, <kbd>Alt</kbd> is <kbd>Option</kbd>.
 - **From the page**, right-click in the username or password box and pick **ITFlow > Fill in the login from ITFlow**.
 - **When a site asks in steps** - the username first, then the password, then a code - do the same again on each page. The add-on remembers which login you picked.
 
@@ -77,6 +97,18 @@ The add-on fills in a login only on the site it's for. Ask for it anywhere else 
 
 > [!WARNING]
 > A page that looks like Microsoft 365's sign-in, without the logins the add-on usually lists there, may well be a fake. Check its address before you click **Fill in anyway**.
+
+### When the browser itself asks {#browser-prompt}
+
+Many switches, printers and other devices don't have a sign-in page. The browser asks for the username and password in a box of its own. The add-on opens a window first, with the logins for that address: click the one to use.
+
+![The add-on's window for a device that asks through the browser, listing each client's login for it](doc-addon-prompt.webp "The page waits while you pick")
+
+- **It isn't in the list?** Search for it. The add-on asks before it uses a login kept for another address.
+- **Type it myself**, or closing the window, goes to the browser's own box.
+- **Never on this site** leaves that address to the browser from then on. [Settings](#settings) has the list.
+
+Nothing is sent until you click a login, even when only one fits. If the device turns it down, the window comes back and says which one it was.
 
 ## Save a new login {#save}
 
@@ -109,7 +141,7 @@ Click **Password** at the bottom of the add-on for a random one of the length yo
 
 ## Locking and the PIN {#locking}
 
-The add-on locks when you've been away from the computer for 30 minutes, when Firefox closes, and 12 hours after you unlocked it. The padlock locks it straight away. The paper plane is grey while it's locked - click it and type your PIN.
+The add-on locks when you've been away from the computer for 30 minutes, when the browser closes, and 12 hours after you unlocked it. The padlock locks it straight away. The paper plane is grey while it's locked - click it and type your PIN.
 
 Five wrong PINs in a row disconnect the browser, and you're emailed.
 
@@ -121,23 +153,26 @@ Click the sliders beside the padlock.
 
 ![The add-on's settings: locking, the clipboard, saving, the PIN and Disconnect](doc-addon-settings.webp "Changes are kept as you make them")
 
-- **Lock when you are away for** - 5 minutes to 4 hours, or not until Firefox closes.
+- **Lock when you are away for** - 5 minutes to 4 hours, or not until the browser closes.
 - **Clear what was copied after** - 15 seconds to 5 minutes, or never.
 - **After filling in a login that has a 2FA code, copy the code** - on, to start with.
+- **When a site asks with Firefox's own prompt, let me pick a login** - on, to start with. Under it are the sites you picked **Never on this site** for.
 - **Offer to save logins I type in** - on, to start with. Under it are the sites you picked **Never here** on, to take off the list again.
 - **PIN** - change it here, with the one you have.
 - **Disconnect this browser** - your credentials stay in ITFlow.
+- The add-on's version is at the end, with **Update** when ITFlow has a newer one for Firefox.
 
-Change the keyboard shortcuts in Firefox: open **Add-ons and themes**, click the gear, and pick **Manage Extension Shortcuts**.
+Change the keyboard shortcuts in the browser. In Firefox, open **Add-ons and themes**, click the gear, and pick **Manage Extension Shortcuts**. In Chrome go to `chrome://extensions/shortcuts`, in Edge to `edge://extensions/shortcuts`.
 
 ## Your connected browsers {#browsers}
 
 **Account > Security > Browser add-on** lists every browser you've connected, and when and from where each was last used. **Disconnect** one you no longer use, or on a computer you've lost - its add-on can't open anything from then on.
 
-These also disconnect all your browsers:
+These also disconnect them:
 
 - your ITFlow password changing, by you or an administrator
 - an administrator resetting your MFA, or archiving you
+- an administrator disconnecting them in [Admin > Users > Browser Add-on](/admin/users#browsers), one by one or all at once - you're emailed
 - an administrator running **Incident Response**
 
 While your account is disabled, the add-on opens nothing. [Remembered browsers](/getting-started/account#security), on the same page, are something else: the ones that skip your MFA code when you sign in to ITFlow.
@@ -145,8 +180,8 @@ While your account is disabled, the add-on opens nothing. [Remembered browsers](
 ## What it keeps, and what your admin sees {#what-it-keeps}
 
 - Passwords stay in ITFlow. The add-on asks for one when you use it, and ITFlow checks your role and clients each time.
-- On the computer it keeps what identifies this browser to ITFlow. That opens nothing without the PIN, which ITFlow checks - so a copied Firefox profile gets five tries and no more.
-- While it's unlocked, the names, usernames and websites of your credentials are in Firefox's memory. They're gone when it locks.
+- On the computer it keeps what identifies this browser to ITFlow. That opens nothing without the PIN, which ITFlow checks - so a copied browser profile gets five tries and no more.
+- While it's unlocked, the names, usernames and websites of your credentials are in the browser's memory. They're gone when it locks.
 - ITFlow isn't told which sites you visit. When you sign in to a site it has logins for, the add-on has ITFlow compare what you typed with them. A login for any other site is sent only if you save it.
 - Each password and 2FA code you fill in, copy or show is in the [audit log](/admin/logs), marked as opened in the browser add-on and with the browser's name. So are logins saved and passwords changed with it.
 
@@ -158,7 +193,8 @@ While your account is disabled, the add-on opens nothing. [Remembered browsers](
 | Your ITFlow "answered with something else" | A firewall, or a sign-in page in front of ITFlow such as Cloudflare Access, is stopping the add-on. Ask your administrator to let `/api/browser/addon.php` through. |
 | "It may need updating" | Your ITFlow is older than 26.12.15. See [Updating ITFlow](/install/updating). |
 | "ITFlow's database update has to run first" | An administrator runs it in **Admin > Maintenance > Update**. |
-| "There is no sign-in form on this page to fill in" | The browser's own username and password box, which some switches and printers use, isn't part of the page. Copy the username and password instead. |
+| "There is no sign-in form on this page to fill in" | Open the page the site signs in on. If the browser's own username and password box is up, close it and load the page again: the add-on's window [opens first](#browser-prompt). |
+| The browser's own box comes up by itself | You may have picked **Never on this site** for the address, or switched the window off - see [Settings](#settings). |
 | "This browser is no longer connected" | It was disconnected - see [Your connected browsers](#browsers). Connect it again. |
 | The vault "has a new key since this browser was last unlocked" | An administrator gave the credential vault a new key. Connect the browser again. |
 | No offer to save | Your role may only read credentials, the add-on may be locked, or you picked **Never here** for the site - see [Settings](#settings). |
